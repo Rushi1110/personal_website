@@ -112,6 +112,10 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   #bar #idk { border-color: #1f6f6b; color: #1f6f6b; }
   #fsBar { position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 40; background: #fff8e1; border: 1px solid #f9a825; border-radius: 6px; padding: 8px 12px; font-size: 15px; }
   #fsBar button { margin-left: 8px; background: #1f3864; color: #fff; border: 0; border-radius: 4px; padding: 4px 10px; }
+  #quick { max-width: 640px; width: 100%; text-align: left; display: grid; gap: 10px; }
+  #quick .qc { background: #fff; border: 1px solid #e5ddcc; border-radius: 12px; padding: 12px 16px; }
+  #quick .qc b { color: #1f6f6b; } #quick .qc button { margin-left: 8px; border: 1px solid #1f6f6b; color: #1f6f6b; background: #fff; border-radius: 999px; padding: 4px 14px; font-weight: 600; }
+  #quick ol { margin: 8px 0 0; padding-left: 22px; line-height: 1.7; } #quick .usual { color: #5b6475; font-size: 14px; margin-top: 6px; }
   #revNow { position: fixed; inset: 0; z-index: 50; background: #fff; display: flex; flex-direction: column; }
   #revNow .bar { display: flex; justify-content: space-between; align-items: center; padding: 8px 16px; background: #1f3864; color: #fff; }
   #revNow .bar button { background: #fff; color: #1f3864; border: 0; border-radius: 4px; padding: 6px 12px; font-weight: 600; }
@@ -126,7 +130,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
              align-items: center; justify-content: center; gap: 14px; padding: 16px; text-align: center; }
   .overlay h1 { margin: 0; font-size: 28px; }
 </style>
-  <script type="module" crossorigin src="./assets/test-Cv7jaZQV.js"></script>
+  <script type="module" crossorigin src="./assets/test-Bj1km8TZ.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/api-IPfG4NkI.js">
   <link rel="modulepreload" crossorigin href="./assets/heart-D7wB-zO4.js">
   <link rel="modulepreload" crossorigin href="./assets/pen-CqKdsq9J.js">
@@ -186,6 +190,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   <button id="review">Review with Feynmann →</button>
   <button id="nextStudent" hidden onclick="location.reload()">Next student →</button>
   <button id="toRoad" hidden onclick="location.href='road.html'">Back to your road →</button>
+  <div id="quick" hidden></div>
 </div>
 
 </body>
