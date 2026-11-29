@@ -104,6 +104,8 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   body.sit #name, body.sit #hrRow, body.sit #tabletNote, body.sit #recover, body.sit label:has(#studied), body.sit label:has(#limit) { display: none !important; }
   body.sit #fb { max-height: 38vh; }
   #bar #idk { border-color: #1f6f6b; color: #1f6f6b; }
+  #fsBar { position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 40; background: #fff8e1; border: 1px solid #f9a825; border-radius: 6px; padding: 8px 12px; font-size: 15px; }
+  #fsBar button { margin-left: 8px; background: #1f3864; color: #fff; border: 0; border-radius: 4px; padding: 4px 10px; }
   #revNow { position: fixed; inset: 0; z-index: 50; background: #fff; display: flex; flex-direction: column; }
   #revNow .bar { display: flex; justify-content: space-between; align-items: center; padding: 8px 16px; background: #1f3864; color: #fff; }
   #revNow .bar button { background: #fff; color: #1f3864; border: 0; border-radius: 4px; padding: 6px 12px; font-weight: 600; }
@@ -118,7 +120,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
              align-items: center; justify-content: center; gap: 14px; padding: 16px; text-align: center; }
   .overlay h1 { margin: 0; font-size: 28px; }
 </style>
-  <script type="module" crossorigin src="./assets/test-nWh6w5aD.js"></script>
+  <script type="module" crossorigin src="./assets/test-BhhAhqVj.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/api-IPfG4NkI.js">
   <link rel="modulepreload" crossorigin href="./assets/heart-D7wB-zO4.js">
 </head>
@@ -138,6 +140,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
     <div id="stat"></div>
   </div>
   <div id="penDot" hidden></div>
+  <div id="fsBar" hidden>The pen writes best in full screen: it can't click the browser's bars there. <button>Go full screen</button></div>
   <aside id="side">
     <div id="legend"></div>
     <div id="nav"></div>
