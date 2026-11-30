@@ -45,6 +45,8 @@ Every call's tokens and cost are shown live and saved in the review file (Downlo
   .feynmann { background: #f1ede4; align-self: flex-start; }
   .student { background: #e3ecfb; align-self: flex-end; }
   .note { align-self: center; font-size: 13px; color: #666; }
+  .note.thinking::after { content: ''; display: inline-block; width: 1.5em; text-align: left; animation: dots 1.2s steps(4, end) infinite; }
+  @keyframes dots { 0% { content: ''; } 25% { content: '.'; } 50% { content: '..'; } 75% { content: '...'; } }
   .note.time, .note.habit { align-self: stretch; padding: 6px 10px; border-radius: 8px; background: #fff4e6; color: #8a4b00; }
   .note.habit { background: #fff0f6; color: #a61e4d; }
   .fbd { margin-top: 6px; background: #fff; border-radius: 6px; }
@@ -59,7 +61,8 @@ Every call's tokens and cost are shown live and saved in the review file (Downlo
   .flag { align-self: flex-start; font-size: 12px; padding: 2px 8px; background: none; border: 1px solid #ccc; color: #666; }
   form { display: flex; gap: 8px; padding: 8px; border-top: 1px solid #ddd; }
   textarea { flex: 1; font: inherit; padding: 8px; resize: none; height: 56px; }
-  #mic { white-space: nowrap; } #mic.on { background: #b3261e; color: #fff; }
+  #mic, #tts { white-space: nowrap; } #mic.on { background: #b3261e; color: #fff; }
+  .m .say { font-size: 12px; margin-left: 6px; cursor: pointer; text-decoration: none; }
   .m .via { font-size: 12px; color: #777; margin-left: 6px; }
   input, button, select { font: inherit; padding: 6px 12px; }
   button.on { background: #222; color: #fff; }
@@ -102,9 +105,9 @@ Every call's tokens and cost are shown live and saved in the review file (Downlo
   .qstrip button { border: 0; border-radius: 8px; padding: 6px 10px; color: #fff; background: var(--c); font-size: 13px; cursor: pointer; }
   .soft { color: #777; font-size: 13px; }
 </style>
-  <script type="module" crossorigin src="./assets/review-DevS7JtX.js"></script>
+  <script type="module" crossorigin src="./assets/review-B9IqkM4N.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/api-IPfG4NkI.js">
-  <link rel="modulepreload" crossorigin href="./assets/heart-D7wB-zO4.js">
+  <link rel="modulepreload" crossorigin href="./assets/heart-BNPqC6c-.js">
 </head>
 <body>
 <header>
@@ -140,11 +143,12 @@ Every call's tokens and cost are shown live and saved in the review file (Downlo
     <div id="log"></div>
     <form id="f">
       <textarea id="msg" placeholder="Type or say your reply, or write on the board, then Send"></textarea>
+      <button type="button" id="tts" hidden title="Read Feynmann's replies aloud (the text stays as it is)">🔊 On</button>
       <button type="button" id="mic" hidden title="Say your reply: your words appear in the box as you speak">🎤 Speak</button>
       <button id="send">Send</button>
     </form>
   </section>
 </main>
-
+
 </body>
 </html>
