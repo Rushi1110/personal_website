@@ -59,6 +59,8 @@ Every call's tokens and cost are shown live and saved in the review file (Downlo
   .flag { align-self: flex-start; font-size: 12px; padding: 2px 8px; background: none; border: 1px solid #ccc; color: #666; }
   form { display: flex; gap: 8px; padding: 8px; border-top: 1px solid #ddd; }
   textarea { flex: 1; font: inherit; padding: 8px; resize: none; height: 56px; }
+  #mic { white-space: nowrap; } #mic.on { background: #b3261e; color: #fff; }
+  .m .via { font-size: 12px; color: #777; margin-left: 6px; }
   input, button, select { font: inherit; padding: 6px 12px; }
   button.on { background: #222; color: #fff; }
   @media (max-width: 800px) { main { flex-direction: column; } #chat { flex: 1; } }
@@ -100,7 +102,7 @@ Every call's tokens and cost are shown live and saved in the review file (Downlo
   .qstrip button { border: 0; border-radius: 8px; padding: 6px 10px; color: #fff; background: var(--c); font-size: 13px; cursor: pointer; }
   .soft { color: #777; font-size: 13px; }
 </style>
-  <script type="module" crossorigin src="./assets/review-XQHUHfWr.js"></script>
+  <script type="module" crossorigin src="./assets/review-DevS7JtX.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/api-IPfG4NkI.js">
   <link rel="modulepreload" crossorigin href="./assets/heart-D7wB-zO4.js">
 </head>
@@ -137,7 +139,8 @@ Every call's tokens and cost are shown live and saved in the review file (Downlo
   <section id="chat">
     <div id="log"></div>
     <form id="f">
-      <textarea id="msg" placeholder="Type your reply, or write on the board, then Send"></textarea>
+      <textarea id="msg" placeholder="Type or say your reply, or write on the board, then Send"></textarea>
+      <button type="button" id="mic" hidden title="Say your reply: your words appear in the box as you speak">🎤 Speak</button>
       <button id="send">Send</button>
     </form>
   </section>
