@@ -15,18 +15,63 @@
   .ins { background: #fff; border: 1px solid #ddd; border-left: 4px solid #1f6f6b; padding: 10px 12px; margin: 8px 0; }
   .ins div { margin-top: 4px; } .ins .act { color: #1f6f6b; }
   .soft { color: #666; }
-  #kg svg { width: 100%; height: auto; display: block; background: #fff; border: 1px solid #ddd; }
-  #kg text { font: 13px system-ui, sans-serif; fill: #222; } #kg .kh { font-weight: 600; fill: #666; }
-  #kg .kn { cursor: pointer; } #kg .kn.on circle { stroke: #111; stroke-width: 3; } #kg .kn:focus { outline: none; }
-  .kg-key { font-size: 13px; color: #555; margin: 6px 0; } .kg-key span { margin-right: 14px; }
-  .kg-key span::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin-right: 5px; } h3 { font-size: 15px; margin: 16px 0 6px; }
+  /* the knowledge map (1 Dec): a dark panel, "You" in the middle, rings outward; details pop up on a tap */
+  .kgp { --bg: #0e1a28; --ink: #e9eef5; --soft: #8ea0b8; --good: #3ddc97; --mid: #f5b942; --bad: #ff6b6b; --none: #5d6d82;
+    position: relative; background: radial-gradient(120% 90% at 50% 40%, #16283d 0%, var(--bg) 70%); color: var(--ink);
+    border-radius: 18px; padding: 18px 18px 10px; margin: 10px 0 18px; overflow: hidden; }
+  .kgp h2 { color: var(--ink); margin: 0; font-size: 18px; letter-spacing: 0; text-transform: none; }
+  .kgp .sub { color: var(--soft); font-size: 13px; margin: 2px 0 10px; }
+  .kgp .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 4px; }
+  .kgp .stat { background: rgba(255,255,255,.05); border-radius: 12px; padding: 8px 10px; }
+  .kgp .stat b { display: block; font-size: 24px; font-variant-numeric: tabular-nums; }
+  .kgp .stat span { font-size: 12px; color: var(--soft); }
+  .kgp svg { width: 100%; height: auto; display: block; touch-action: manipulation; }
+  .kgp text { font: 12px system-ui, sans-serif; fill: var(--ink); pointer-events: none; }
+  .kgp .lab-k { font-size: 14px; font-weight: 600; } .kgp .lab-t { fill: var(--soft); font-size: 11px; }
+  .kgp .e { fill: none; stroke-width: 1.4; stroke-opacity: .45; }
+  .kgp .e.alt { stroke-dasharray: 3 4; stroke-opacity: .2; }
+  .kgp .n { cursor: pointer; transform-box: fill-box; transform-origin: center; }
+  .kgp .n circle.core { stroke: rgba(255,255,255,.85); stroke-width: 1.5; }
+  .kgp svg.dim .n:not(.lit) { opacity: .18; } .kgp svg.dim .e:not(.lit) { stroke-opacity: .05; } .kgp svg.dim .e.lit { stroke-opacity: .9; stroke-width: 2.2; }
+  .kgp svg.dim .lab-t { opacity: .2; } .kgp svg.dim .n.lit .lab-t, .kgp svg.dim .lab-t.lit { opacity: 1; }
+  .kgp .n.sel circle.core { stroke: #fff; stroke-width: 3.5; }
+  .kgp .halo { fill: none; stroke-width: 2; opacity: 0; }
+  .kgp .held .halo { opacity: 1; animation: pulse 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+  .kgp .you circle { fill: url(#youG); } .kgp .you text { font-size: 15px; font-weight: 700; fill: #0e1a28; }
+  .kgp .you .glow { animation: breathe 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .kgp .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--soft); margin: 4px 0 6px; }
+  .kgp .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+  .kgp .tip { position: absolute; pointer-events: none; background: rgba(8,14,22,.92); color: var(--ink); font-size: 12px; padding: 5px 8px;
+    border-radius: 8px; max-width: 260px; opacity: 0; transition: opacity .15s; }
+  .kgp .card { position: absolute; width: min(320px, calc(100% - 32px)); background: #fbfaf6; color: #17202e; border-radius: 14px;
+    box-shadow: 0 18px 50px rgba(0,0,0,.45); padding: 14px 16px 12px; opacity: 0; transform: translateY(8px) scale(.97);
+    transition: opacity .18s, transform .18s; pointer-events: none; z-index: 2; }
+  .kgp .card.show { opacity: 1; transform: none; pointer-events: auto; }
+  .kgp .card h4 { margin: 0 24px 6px 0; font-size: 15px; } .kgp .card p { margin: 6px 0; font-size: 14px; line-height: 1.4; }
+  .kgp .card .x { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 18px; cursor: pointer; color: #6b6559; }
+  .kgp .card .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: 2px 8px; border-radius: 99px; color: #fff; margin-bottom: 6px; }
+  .kgp .card .fix { border-left: 3px solid #1f6f6b; padding-left: 8px; }
+  .kgp .card .meta { color: #6b6559; font-size: 12px; }
+  .kgp .card .bar { display: flex; height: 8px; border-radius: 99px; overflow: hidden; background: #e7e2d6; margin: 8px 0 4px; }
+  .kgp .card .bar i { display: block; height: 100%; }
+  .kgp .card .dots i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #e7e2d6; margin-right: 4px; } .kgp .card .dots i.on { background: #1f6f6b; }
+  @keyframes pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes pulse { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(2.4); opacity: 0; } }
+  @keyframes breathe { 0%, 100% { transform: scale(1); opacity: .35; } 50% { transform: scale(1.18); opacity: .6; } }
+  .kgp .n { animation: pop .5s cubic-bezier(.2,.9,.3,1.3) backwards; }
+  .kgp .e.in { stroke-dasharray: 1; animation: draw .7s ease-out backwards; }
+  @media (max-width: 640px) { .kgp .stats { grid-template-columns: repeat(2, 1fr); } .kgp .card { left: 16px !important; right: 16px; top: auto !important; bottom: 12px; position: absolute; width: auto; } }
+  @media (prefers-reduced-motion: reduce) { .kgp .n, .kgp .e.in, .kgp .halo, .kgp .glow { animation: none !important; } }
+  details.more { margin-top: 18px; } details.more > summary { cursor: pointer; color: #1f6f6b; font-weight: 600; padding: 8px 0; }
+  h3 { font-size: 15px; margin: 16px 0 6px; }
   #whoop { background: #fff; border: 1px solid #ddd; padding: 10px 12px; margin: 8px 0 4px; font-size: 14px; }
   #whoop button { font: inherit; padding: 4px 10px; margin-left: 6px; }
 </style>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-  <script type="module" crossorigin src="./assets/profile-BqiJ3x54.js"></script>
+  <script type="module" crossorigin src="./assets/profile-CVD21Of1.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/api-IPfG4NkI.js">
 </head>
 <body>
