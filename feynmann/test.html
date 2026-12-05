@@ -100,7 +100,18 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
      pen's events go to the page itself, which writes them on the pad) */
   body.penpad * { pointer-events: none !important; } body.penpad #c { pointer-events: auto !important; }
   body.penpad, body.penpad * { touch-action: none; user-select: none; }   /* the pen writes, it doesn't scroll or select */
+  /* pad mode with room for 1:1 (1 Dec): the question, answer and palette in a column on the left, the pad at the
+     tablet's real size on the right (its width and height set by layout()). The palette's row (1fr) takes the spare
+     height and scrolls, so the pad's height doesn't spread the left column apart. */
+  body.padmode #main { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: repeat(5, auto) minmax(0, 1fr); background: #fff; }
+  body.padmode #left { display: contents; }
+  body.padmode #qhead { grid-area: 1 / 1; } body.padmode #q { grid-area: 2 / 1; } body.padmode #ans { grid-area: 3 / 1; }
+  body.padmode #fb { grid-area: 4 / 1; } body.padmode #stat { grid-area: 5 / 1; }
+  body.padmode #side { grid-area: 6 / 1; width: auto; border-left: 0; border-top: 1px solid #ccc; }
+  body.padmode #c { grid-area: 1 / 2 / -1 / 3; flex: none; margin: 8px 16px; }
   #stat { padding: 6px 16px; font-size: 13px; color: #666; }
+  #camSnips { padding: 0 16px 8px; display: flex; gap: 8px; flex-wrap: wrap; align-items: flex-start; font-size: 12px; color: #666; }
+  #camSnips figure { margin: 0; } #camSnips img { max-height: 160px; max-width: 420px; border: 1px solid #ddd; display: block; }
   body.sit header { background: #1d2433; }
   body.sit #start { gap: 18px; }
   body.sit #start h1 { font: 600 34px Georgia, 'Times New Roman', serif; color: #1d2433; }
@@ -130,10 +141,10 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
              align-items: center; justify-content: center; gap: 14px; padding: 16px; text-align: center; }
   .overlay h1 { margin: 0; font-size: 28px; }
 </style>
-  <script type="module" crossorigin src="./assets/test-Dn4pwElf.js"></script>
+  <script type="module" crossorigin src="./assets/test-CdoSfCp5.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/api-IPfG4NkI.js">
   <link rel="modulepreload" crossorigin href="./assets/heart-BNPqC6c-.js">
-  <link rel="modulepreload" crossorigin href="./assets/pen-CqKdsq9J.js">
+  <link rel="modulepreload" crossorigin href="./assets/pen-B5J3EOKZ.js">
 </head>
 <body>
 <header>
@@ -149,6 +160,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
     <div id="fb" hidden role="status"></div>
     <canvas id="c"></canvas>
     <div id="stat"></div>
+    <div id="camSnips" hidden></div>
   </div>
   <div id="penDot" hidden></div>
   <div id="fsBar" hidden>The pen writes best in full screen: it can't click the browser's bars there. <button>Go full screen</button></div>
@@ -180,6 +192,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   <label>Timer <select id="limit"><option value="">No timer</option><option>5</option><option>10</option><option>15</option><option>20</option><option>30</option><option>45</option><option>60</option><option>90</option><option>180</option></select> <span id="limitNote"></span></label>
   <label>Pen tablet covers <select id="padMode"><option value="screen">the whole screen</option><option value="area">only the rough-work pad</option></select></label>
   <div id="hrRow">Heart-rate band (optional): <button id="hrBtn">Connect</button> <span id="hrStat"></span></div>
+  <div id="huionRow">Huion Note (write in the notebook; optional): <button id="huionBtn">Connect</button> <span id="huionStat"></span></div>
   <button id="go">Start</button>
   <button id="recover" hidden>Download unfinished attempt</button>
 </div>
@@ -192,6 +205,6 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   <button id="toRoad" hidden onclick="location.href='road.html'">Back to your road →</button>
   <div id="quick" hidden></div>
 </div>
-
+
 </body>
 </html>
