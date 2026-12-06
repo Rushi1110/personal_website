@@ -121,6 +121,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   body.sit #name, body.sit #hrRow, body.sit #tabletNote, body.sit #recover, body.sit label:has(#studied), body.sit label:has(#limit) { display: none !important; }
   body.sit #fb { max-height: 38vh; }
   #bar #idk { border-color: #1f6f6b; color: #1f6f6b; }
+  #huionDown { position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 41; background: #fdecea; border: 1px solid #b3261e; color: #7a1c14; border-radius: 6px; padding: 8px 12px; font-size: 15px; }
   #fsBar { position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 40; background: #fff8e1; border: 1px solid #f9a825; border-radius: 6px; padding: 8px 12px; font-size: 15px; }
   #fsBar button { margin-left: 8px; background: #1f3864; color: #fff; border: 0; border-radius: 4px; padding: 4px 10px; }
   #quick { max-width: 640px; width: 100%; text-align: left; display: grid; gap: 10px; }
@@ -141,7 +142,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
              align-items: center; justify-content: center; gap: 14px; padding: 16px; text-align: center; }
   .overlay h1 { margin: 0; font-size: 28px; }
 </style>
-  <script type="module" crossorigin src="./assets/test-CdoSfCp5.js"></script>
+  <script type="module" crossorigin src="./assets/test-DgwGTXCj.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/api-IPfG4NkI.js">
   <link rel="modulepreload" crossorigin href="./assets/heart-BNPqC6c-.js">
   <link rel="modulepreload" crossorigin href="./assets/pen-B5J3EOKZ.js">
@@ -163,6 +164,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
     <div id="camSnips" hidden></div>
   </div>
   <div id="penDot" hidden></div>
+  <div id="huionDown" hidden>The notebook lost its connection. Reconnecting… stop writing for a moment: ink written now isn't saved.</div>
   <div id="fsBar" hidden>The pen writes best in full screen: it can't click the browser's bars there. <button>Go full screen</button></div>
   <aside id="side">
     <div id="legend"></div>
