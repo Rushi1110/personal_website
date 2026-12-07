@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feynmann · Privacy</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #f6f4ef; --ink: #17202e; --soft: #6b6559; --line: #e4dfd3; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 Inter, system-ui, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font: 600 clamp(28px, 5vw, 38px)/1.15 Fraunces, Georgia, serif; margin: 28px 0 8px; }
+  h2 { font: 600 20px Fraunces, Georgia, serif; margin: 30px 0 6px; }
+  p, li { color: #2b3240; } .soft { color: var(--soft); }
+  a { color: var(--ink); }
+</style>
+</head>
+<body>
+<main>
+  <a href="index.html">← Home</a>
+  <h1>Your work, and who sees it</h1>
+  <p class="soft">The Feynmann pen-test pilot. Last updated 11 November 2026.</p>
+
+  <h2>What we keep</h2>
+  <ul>
+    <li><b>Your Google name and email</b>, to know it's you. Nothing else from your Google account.</li>
+    <li><b>Your pen strokes</b> on each test: where and when you wrote, how hard you pressed, and what you erased. This is how Feynmann sees where the time went and where you hesitated.</li>
+    <li><b>Your answers</b>, and how long each question took.</li>
+    <li><b>Your review with Feynmann</b>: what you wrote and said, and what Feynmann replied, question by question.</li>
+    <li><b>What the AI models answered</b> about your working, so we can check them and make them better.</li>
+    <li><b>Your heart rate during a test</b>, only if you connect a heart-rate band on the test page: one reading a second, to see which questions cost you more than usual.</li>
+    <li><b>Your sleep and recovery from WHOOP</b>, only if you connect WHOOP on your profile: how long you slept, your recovery score, resting heart rate and heart-rate variability, night by night. Used to read a test against how rested you were. Disconnect on your profile any time: Feynmann tells WHOOP to remove its access and deletes the nights it kept.</li>
+  </ul>
+
+  <h2>Where it's kept</h2>
+  <p>On Cloudflare, in an account run by Rushabh Parikh, who builds Feynmann. Not in any other company's database, not sold, not used for advertising.</p>
+
+  <h2>Who sees it</h2>
+  <ul>
+    <li><b>You.</b> Your papers and reviews, from any device you sign in on.</li>
+    <li><b>Teachers in the pilot</b> see each student's papers, mistakes and reviews, so they can plan the next class. During the pilot there is one class: every teacher on the list sees every student on it.</li>
+    <li><b>Rushabh</b>, to run the pilot and improve Feynmann.</li>
+  </ul>
+
+  <h2>The AI models</h2>
+  <p>To read your working and talk it through, a picture of your page and the review go to AI models (OpenAI's GPT models) through OpenRouter. We send them only to providers that don't keep it or train on it. They see the work, not your email.</p>
+  <p>Videos are played from YouTube in its privacy-enhanced mode, and only when you open one.</p>
+
+  <h2>Taking it back</h2>
+  <p>Write to <a href="mailto:rushabhparikh10@gmail.com">rushabhparikh10@gmail.com</a> and we'll delete your papers, strokes and reviews, or send you a copy of them.</p>
+</main>
+</body>
+</html>
