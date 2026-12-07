@@ -40,112 +40,11 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<style>
-  [hidden] { display: none !important; }
-  body { margin: 0; height: 100vh; display: flex; flex-direction: column; overflow: hidden;
-         font: 16px system-ui, sans-serif; background: #f6f4ef; color: #222; }
-  /* The JEE Main (NTA) computer-based test layout, which students already know (feedback 14 Nov): a title bar with the
-     timer, the question and options on the left with our writing pad under them, the question palette on the right,
-     and the action buttons along the bottom. */
-  header { padding: 8px 16px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; background: #1f3864; color: #fff; }
-  #ttl { font-weight: 700; } #who { opacity: .9; }
-  header button { background: #fff; color: #1f3864; border: 0; border-radius: 4px; padding: 4px 10px; font-size: 14px; }
-  header button.on { background: #f9a825; color: #000; }
-  #timer { font: 600 18px ui-monospace, monospace; margin-left: auto; background: #fff; color: #1f3864; padding: 2px 10px; border-radius: 4px; }
-  #timer::before { content: "Time Left: "; font: 500 14px system-ui; }
-  #timer:empty { display: none; }
-  #timer.low { color: #b3261e; }
-  #main { flex: 1; min-height: 0; display: flex; }
-  #left { flex: 1; min-width: 0; display: flex; flex-direction: column; background: #fff; }
-  #qhead { padding: 8px 16px; font-weight: 700; border-bottom: 1px solid #ddd; color: #1f3864; }
-  #side { width: 250px; border-left: 1px solid #ccc; background: #f2f6fc; display: flex; flex-direction: column; padding: 10px; gap: 10px; overflow: auto; }
-  #legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 8px; font-size: 12px; }
-  #legend span { display: flex; align-items: center; gap: 6px; }
-  #nav { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
-  #nav button, #legend i { width: 38px; height: 34px; padding: 0; font: 600 13px system-ui; border: 1px solid #9e9e9e; background: #e9e9e9; color: #333; border-radius: 4px; }
-  #legend i { width: 26px; height: 22px; display: inline-grid; place-items: center; font-style: normal; font-size: 11px; }
-  #nav .na, #legend .na { background: #d32f2f; color: #fff; border-color: #d32f2f; border-radius: 4px 4px 14px 14px; }
-  #nav .ans, #legend .ans { background: #2e7d32; color: #fff; border-color: #2e7d32; border-radius: 14px 14px 4px 4px; }
-  #nav .mr, #nav .amr, #legend .mr, #legend .amr { background: #6a1b9a; color: #fff; border-color: #6a1b9a; border-radius: 50%; }
-  #nav .amr, #legend .amr { box-shadow: inset -6px -6px 0 -2px #43a047; }
-  #nav .cur { outline: 3px solid #f9a825; outline-offset: 1px; }
-  #finish { background: #1f3864; color: #fff; border: 0; border-radius: 4px; padding: 8px; font-weight: 700; }
-  #bar { display: flex; gap: 8px; flex-wrap: wrap; padding: 8px 16px; border-top: 1px solid #ccc; background: #fff; }
-  #bar button { border: 1px solid #bbb; border-radius: 4px; background: #fff; font-size: 14px; padding: 6px 12px; }
-  #bar .save { background: #2e7d32; color: #fff; border-color: #2e7d32; }
-  #bar .smark { background: #ef6c00; color: #fff; border-color: #ef6c00; }
-  #bar .mnext { background: #1565c0; color: #fff; border-color: #1565c0; }
-  #bar .gap { margin-left: auto; }
-  #q { padding: 8px 16px 4px; font-size: 20px; line-height: 1.35; display: flex; gap: 16px; align-items: flex-start; }
-  #ans { padding: 4px 16px 8px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-  #ans .pick { background: #222; color: #fff; }
-  #ans .subj { color: #555; font-size: 14px; }
-  #ans .opt { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: #fff; border: 1px solid #ddd; border-radius: 4px; }
-  #ans .opt::before { content: ""; width: 16px; height: 16px; flex: none; border: 2px solid #555; border-radius: 50%; }
-  #ans .opt.pick { background: #e8f0fe; color: #222; border-color: #1565c0; }
-  #ans .opt.pick::before { background: radial-gradient(#1565c0 45%, #fff 50%); border-color: #1565c0; }
-  #ans .mrow { display: flex; gap: 4px; align-items: center; width: 100%; }
-  #ans input { min-width: 18em; }
-  #q { max-height: 40vh; overflow: auto; }
-  input, button { font: inherit; padding: 6px 12px; }
-  button.on { background: #222; color: #fff; }
-  canvas { display: block; flex: 1 1 0; min-height: 120px; margin: 0 16px 8px; width: calc(100% - 32px);
-           background: #fff; border: 1px solid #ccc; touch-action: none; cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Ccircle cx='6' cy='6' r='4' fill='%23000' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E") 6 6, crosshair; }
-  /* pad mode: the system cursor sits where the pen points on the MONITOR, the ink goes where it points on the PAD; two
-     pointers confused (29 Nov pen lab), so while the pen is near only the pen dot (the ink's place) shows */
-  body.penpad, body.penpad * { cursor: none !important; }
-  #penDot { position: fixed; width: 8px; height: 8px; transform: translate(-50%, -50%); border-radius: 50%; background: #000; box-shadow: 0 0 0 1.5px #fff; pointer-events: none; z-index: 5; }
-  #penDot.erase { background: rgba(198, 40, 40, .08); border: 2px solid #c62828; box-shadow: none; }
-  /* ...and nothing under the system cursor can take the pen: no button, option, answer box or link gets its touch (the
-     pen's events go to the page itself, which writes them on the pad) */
-  body.penpad * { pointer-events: none !important; } body.penpad #c { pointer-events: auto !important; }
-  body.penpad, body.penpad * { touch-action: none; user-select: none; }   /* the pen writes, it doesn't scroll or select */
-  /* pad mode with room for 1:1 (1 Dec): the question, answer and palette in a column on the left, the pad at the
-     tablet's real size on the right (its width and height set by layout()). The palette's row (1fr) takes the spare
-     height and scrolls, so the pad's height doesn't spread the left column apart. */
-  body.padmode #main { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: repeat(5, auto) minmax(0, 1fr); background: #fff; }
-  body.padmode #left { display: contents; }
-  body.padmode #qhead { grid-area: 1 / 1; } body.padmode #q { grid-area: 2 / 1; } body.padmode #ans { grid-area: 3 / 1; }
-  body.padmode #fb { grid-area: 4 / 1; } body.padmode #stat { grid-area: 5 / 1; }
-  body.padmode #side { grid-area: 6 / 1; width: auto; border-left: 0; border-top: 1px solid #ccc; }
-  body.padmode #c { grid-area: 1 / 2 / -1 / 3; flex: none; margin: 8px 16px; }
-  #stat { padding: 6px 16px; font-size: 13px; color: #666; }
-  #camSnips { padding: 0 16px 8px; display: flex; gap: 8px; flex-wrap: wrap; align-items: flex-start; font-size: 12px; color: #666; }
-  #camSnips figure { margin: 0; } #camSnips img { max-height: 160px; max-width: 420px; border: 1px solid #ddd; display: block; }
-  body.sit header { background: #1d2433; }
-  body.sit #start { gap: 18px; }
-  body.sit #start h1 { font: 600 34px Georgia, 'Times New Roman', serif; color: #1d2433; }
-  body.sit #info { font-size: 17px; color: #555; }
-  body.sit #howTo ul { text-align: left; margin: 0; padding: 18px 24px 18px 40px; background: #fff; border: 1px solid #e5ddcc; border-radius: 14px; line-height: 2; font-size: 16px; }
-  body.sit #go { background: #1f6f6b; color: #fff; border: 0; border-radius: 999px; padding: 12px 40px; font-weight: 700; font-size: 17px; cursor: pointer; }
-  body.sit #name, body.sit #hrRow, body.sit #tabletNote, body.sit #recover, body.sit label:has(#studied), body.sit label:has(#limit) { display: none !important; }
-  body.sit #fb { max-height: 38vh; }
-  #bar #idk { border-color: #1f6f6b; color: #1f6f6b; }
-  #huionDown { position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 41; background: #fdecea; border: 1px solid #b3261e; color: #7a1c14; border-radius: 6px; padding: 8px 12px; font-size: 15px; }
-  #fsBar { position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 40; background: #fff8e1; border: 1px solid #f9a825; border-radius: 6px; padding: 8px 12px; font-size: 15px; }
-  #fsBar button { margin-left: 8px; background: #1f3864; color: #fff; border: 0; border-radius: 4px; padding: 4px 10px; }
-  #quick { max-width: 640px; width: 100%; text-align: left; display: grid; gap: 10px; }
-  #quick .qc { background: #fff; border: 1px solid #e5ddcc; border-radius: 12px; padding: 12px 16px; }
-  #quick .qc b { color: #1f6f6b; } #quick .qc button { margin-left: 8px; border: 1px solid #1f6f6b; color: #1f6f6b; background: #fff; border-radius: 999px; padding: 4px 14px; font-weight: 600; }
-  #quick ol { margin: 8px 0 0; padding-left: 22px; line-height: 1.7; } #quick .usual { color: #5b6475; font-size: 14px; margin-top: 6px; }
-  #revNow { position: fixed; inset: 0; z-index: 50; background: #fff; display: flex; flex-direction: column; }
-  #revNow .bar { display: flex; justify-content: space-between; align-items: center; padding: 8px 16px; background: #1f3864; color: #fff; }
-  #revNow .bar button { background: #fff; color: #1f3864; border: 0; border-radius: 4px; padding: 6px 12px; font-weight: 600; }
-  #revNow iframe { flex: 1; border: 0; width: 100%; }
-  #fb .why { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
-  #fb .why button { background: #fff; color: #1d2433; border: 1px solid #c9bda6; font-weight: 500; margin: 0; }
-  #fb { margin: 0 16px 8px; padding: 12px 14px; border-radius: 6px; font-size: 16px; max-height: 55vh; overflow: auto; }
-  #fb.ok { background: #e6f4ea; border: 1px solid #2e7d32; } #fb.no { background: #fdf3e7; border: 1px solid #ef6c00; }
-  #fb .vid { margin-top: 10px; width: min(560px, 100%); aspect-ratio: 16 / 9; border: 0; display: block; }
-  #fb button { margin-top: 10px; background: #1f3864; color: #fff; border: 0; border-radius: 4px; font-weight: 600; }
-  .overlay { position: fixed; inset: 0; background: #f6f4ef; display: flex; flex-direction: column;
-             align-items: center; justify-content: center; gap: 14px; padding: 16px; text-align: center; }
-  .overlay h1 { margin: 0; font-size: 28px; }
-</style>
-  <script type="module" crossorigin src="./assets/test-CRZYhz_H.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/api-CqyEOoWq.js">
-  <link rel="modulepreload" crossorigin href="./assets/heart-BSwVOcw9.js">
-  <link rel="modulepreload" crossorigin href="./assets/pen-B5J3EOKZ.js">
+<style>[hidden]{display:none!important}body{color:#222;background:#f6f4ef;flex-direction:column;height:100vh;margin:0;font:16px system-ui,sans-serif;display:flex;overflow:hidden}header{color:#fff;background:#1f3864;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 16px;display:flex}#ttl{font-weight:700}#who{opacity:.9}header button{color:#1f3864;background:#fff;border:0;border-radius:4px;padding:4px 10px;font-size:14px}header button.on{color:#000;background:#f9a825}#timer{color:#1f3864;background:#fff;border-radius:4px;margin-left:auto;padding:2px 10px;font:600 18px ui-monospace,monospace}#timer:before{content:"Time Left: ";font:500 14px system-ui}#timer:empty{display:none}#timer.low{color:#b3261e}#main{flex:1;min-height:0;display:flex}#left{background:#fff;flex-direction:column;flex:1;min-width:0;display:flex}#qhead{color:#1f3864;border-bottom:1px solid #ddd;padding:8px 16px;font-weight:700}#side{background:#f2f6fc;border-left:1px solid #ccc;flex-direction:column;gap:10px;width:250px;padding:10px;display:flex;overflow:auto}#legend{grid-template-columns:1fr 1fr;gap:6px 8px;font-size:12px;display:grid}#legend span{align-items:center;gap:6px;display:flex}#nav{grid-template-columns:repeat(5,1fr);gap:6px;display:grid}#nav button,#legend i{color:#333;background:#e9e9e9;border:1px solid #9e9e9e;border-radius:4px;width:38px;height:34px;padding:0;font:600 13px system-ui}#legend i{place-items:center;width:26px;height:22px;font-size:11px;font-style:normal;display:inline-grid}#nav .na,#legend .na{color:#fff;background:#d32f2f;border-color:#d32f2f;border-radius:4px 4px 14px 14px}#nav .ans,#legend .ans{color:#fff;background:#2e7d32;border-color:#2e7d32;border-radius:14px 14px 4px 4px}#nav .mr,#nav .amr,#legend .mr,#legend .amr{color:#fff;background:#6a1b9a;border-color:#6a1b9a;border-radius:50%}#nav .amr,#legend .amr{box-shadow:inset -6px -6px 0 -2px #43a047}#nav .cur{outline-offset:1px;outline:3px solid #f9a825}#finish{color:#fff;background:#1f3864;border:0;border-radius:4px;padding:8px;font-weight:700}#bar{background:#fff;border-top:1px solid #ccc;flex-wrap:wrap;gap:8px;padding:8px 16px;display:flex}#bar button{background:#fff;border:1px solid #bbb;border-radius:4px;padding:6px 12px;font-size:14px}#bar .save{color:#fff;background:#2e7d32;border-color:#2e7d32}#bar .smark{color:#fff;background:#ef6c00;border-color:#ef6c00}#bar .mnext{color:#fff;background:#1565c0;border-color:#1565c0}#bar .gap{margin-left:auto}#q{align-items:flex-start;gap:16px;padding:8px 16px 4px;font-size:20px;line-height:1.35;display:flex}#ans{flex-wrap:wrap;align-items:center;gap:8px;padding:4px 16px 8px;display:flex}#ans .pick{color:#fff;background:#222}#ans .subj{color:#555;font-size:14px}#ans .opt{text-align:left;background:#fff;border:1px solid #ddd;border-radius:4px;align-items:center;gap:10px;width:100%;display:flex}#ans .opt:before{content:"";border:2px solid #555;border-radius:50%;flex:none;width:16px;height:16px}#ans .opt.pick{color:#222;background:#e8f0fe;border-color:#1565c0}#ans .opt.pick:before{background:radial-gradient(#1565c0 45%,#fff 50%);border-color:#1565c0}#ans .mrow{align-items:center;gap:4px;width:100%;display:flex}#ans input{min-width:18em}#q{max-height:40vh;overflow:auto}input,button{font:inherit;padding:6px 12px}button.on{color:#fff;background:#222}canvas{touch-action:none;cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Ccircle cx='6' cy='6' r='4' fill='%23000' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E") 6 6,crosshair;background:#fff;border:1px solid #ccc;flex:1 1 0;width:calc(100% - 32px);min-height:120px;margin:0 16px 8px;display:block}body.penpad,body.penpad *{cursor:none!important}#penDot{pointer-events:none;z-index:5;background:#000;border-radius:50%;width:8px;height:8px;position:fixed;transform:translate(-50%,-50%);box-shadow:0 0 0 1.5px #fff}#penDot.erase{box-shadow:none;background:#c6282814;border:2px solid #c62828}body.penpad *{pointer-events:none!important}body.penpad #c{pointer-events:auto!important}body.penpad,body.penpad *{touch-action:none;-webkit-user-select:none;user-select:none}body.padmode #main{background:#fff;grid-template-rows:repeat(5,auto) minmax(0,1fr);grid-template-columns:minmax(0,1fr) auto;display:grid}body.padmode #left{display:contents}body.padmode #qhead{grid-area:1/1}body.padmode #q{grid-area:2/1}body.padmode #ans{grid-area:3/1}body.padmode #fb{grid-area:4/1}body.padmode #stat{grid-area:5/1}body.padmode #side{border-top:1px solid #ccc;border-left:0;grid-area:6/1;width:auto}body.padmode #c{flex:none;grid-area:1/2/-1/3;margin:8px 16px}#stat{color:#666;padding:6px 16px;font-size:13px}body.sit header{background:#1d2433}body.sit #start{gap:18px}body.sit #start h1{color:#1d2433;font:600 34px Georgia,Times New Roman,serif}body.sit #info{color:#555;font-size:17px}body.sit #howTo ul{text-align:left;background:#fff;border:1px solid #e5ddcc;border-radius:14px;margin:0;padding:18px 24px 18px 40px;font-size:16px;line-height:2}body.sit #go{color:#fff;cursor:pointer;background:#1f6f6b;border:0;border-radius:999px;padding:12px 40px;font-size:17px;font-weight:700}body.sit #name,body.sit #hrRow,body.sit #tabletNote,body.sit #recover{display:none!important}body.sit label:has(#studied){display:none!important}body.sit label:has(#limit){display:none!important}body.sit #fb{max-height:38vh}#bar #idk{color:#1f6f6b;border-color:#1f6f6b}#fsBar{z-index:40;background:#fff8e1;border:1px solid #f9a825;border-radius:6px;padding:8px 12px;font-size:15px;position:fixed;top:8px;left:50%;transform:translate(-50%)}#fsBar button{color:#fff;background:#1f3864;border:0;border-radius:4px;margin-left:8px;padding:4px 10px}#quick{text-align:left;gap:10px;width:100%;max-width:640px;display:grid}#quick .qc{background:#fff;border:1px solid #e5ddcc;border-radius:12px;padding:12px 16px}#quick .qc b{color:#1f6f6b}#quick .qc button{color:#1f6f6b;background:#fff;border:1px solid #1f6f6b;border-radius:999px;margin-left:8px;padding:4px 14px;font-weight:600}#quick ol{margin:8px 0 0;padding-left:22px;line-height:1.7}#quick .usual{color:#5b6475;margin-top:6px;font-size:14px}#revNow{z-index:50;background:#fff;flex-direction:column;display:flex;position:fixed;inset:0}#revNow .bar{color:#fff;background:#1f3864;justify-content:space-between;align-items:center;padding:8px 16px;display:flex}#revNow .bar button{color:#1f3864;background:#fff;border:0;border-radius:4px;padding:6px 12px;font-weight:600}#revNow iframe{border:0;flex:1;width:100%}#fb .why{flex-wrap:wrap;gap:8px;margin-top:10px;display:flex}#fb .why button{color:#1d2433;background:#fff;border:1px solid #c9bda6;margin:0;font-weight:500}#fb{border-radius:6px;max-height:55vh;margin:0 16px 8px;padding:12px 14px;font-size:16px;overflow:auto}#fb.ok{background:#e6f4ea;border:1px solid #2e7d32}#fb.no{background:#fdf3e7;border:1px solid #ef6c00}#fb .vid{aspect-ratio:16/9;border:0;width:min(560px,100%);margin-top:10px;display:block}#fb button{color:#fff;background:#1f3864;border:0;border-radius:4px;margin-top:10px;font-weight:600}.overlay{text-align:center;background:#f6f4ef;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:16px;display:flex;position:fixed;inset:0}.overlay h1{margin:0;font-size:28px}</style>
+  <script type="module" crossorigin src="./assets/test-CUid4Fhy.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/api-DZzDKUOL.js">
+  <link rel="modulepreload" crossorigin href="./assets/heart-ByqjhRig.js">
+  <link rel="modulepreload" crossorigin href="./assets/pen-CkcoTc-_.js">
 </head>
 <body>
 <header>
@@ -161,10 +60,8 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
     <div id="fb" hidden role="status"></div>
     <canvas id="c"></canvas>
     <div id="stat"></div>
-    <div id="camSnips" hidden></div>
   </div>
   <div id="penDot" hidden></div>
-  <div id="huionDown" hidden>The notebook lost its connection. Reconnecting… stop writing for a moment: ink written now isn't saved.</div>
   <div id="fsBar" hidden>The pen writes best in full screen: it can't click the browser's bars there. <button>Go full screen</button></div>
   <aside id="side">
     <div id="legend"></div>
@@ -194,7 +91,6 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   <label>Timer <select id="limit"><option value="">No timer</option><option>5</option><option>10</option><option>15</option><option>20</option><option>30</option><option>45</option><option>60</option><option>90</option><option>180</option></select> <span id="limitNote"></span></label>
   <label>Pen tablet covers <select id="padMode"><option value="screen">the whole screen</option><option value="area">only the rough-work pad</option></select></label>
   <div id="hrRow">Heart-rate band (optional): <button id="hrBtn">Connect</button> <span id="hrStat"></span></div>
-  <div id="huionRow">Huion Note (write in the notebook; optional): <button id="huionBtn">Connect (Bluetooth)</button> <button id="huionUsb">Use it over USB</button> <span id="huionStat"></span></div>
   <button id="go">Start</button>
   <button id="recover" hidden>Download unfinished attempt</button>
 </div>
@@ -207,6 +103,6 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   <button id="toRoad" hidden onclick="location.href='road.html'">Back to your road →</button>
   <div id="quick" hidden></div>
 </div>
-
+
 </body>
 </html>
