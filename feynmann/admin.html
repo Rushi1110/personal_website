@@ -10,7 +10,7 @@
   :root { --bg: #f6f4ef; --card: #fffdf8; --ink: #17202e; --soft: #6b6559; --line: #e4dfd3; }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 Inter, system-ui, sans-serif; }
-  main { max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; }
+  main { max-width: 1000px; margin: 0 auto; padding: 24px 16px 64px; }
   h1 { font-size: 24px; margin: 8px 0 4px; } h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); margin: 28px 0 8px; }
   a { color: var(--ink); }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
@@ -34,8 +34,12 @@
   #stats .mp li i { position: absolute; left: 0; bottom: 0; height: 3px; border-radius: 2px; background: #c9b98f; }
   #stats .md { margin-top: auto; padding-top: 10px; font-size: 12.5px; } #stats .md summary { cursor: pointer; color: var(--soft); }
   #stats .md p { margin: 6px 0 0; }
+  #stats .wide { overflow-x: auto; } .sankey { width: 100%; min-width: 640px; height: auto; font-size: 11.5px; }
+  .sankey rect { fill: var(--ink); } .sankey text { fill: var(--ink); } .sankey .n { font-weight: 650; } .sankey .soft { fill: var(--soft); }
+  .sankey .band { fill: none; stroke: #c9b98f; stroke-opacity: .45; } .sankey .band.hot { stroke: #b0563c; stroke-opacity: .5; } .sankey .band.dim { stroke: #9a9589; stroke-opacity: .3; }
+  .sankey .band:hover { stroke-opacity: .8; }
 </style>
-  <script type="module" crossorigin src="./assets/admin-BfMGul2O.js"></script>
+  <script type="module" crossorigin src="./assets/admin-CwCC9-nX.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/api-CdrMlqDB.js">
 </head>
 <body>
