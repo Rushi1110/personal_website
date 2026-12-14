@@ -158,223 +158,10 @@
       ]
     },
     {
-      "say": "Are you moving right now? It depends on <b>who is watching</b>. To your friend on the platform, you're moving with the train. To the person sitting next to you, you're at rest. Motion always needs an observer.",
-      "speak": [
-        {
-          "t": "तो चलो, शुरू से शुरू करते हैं। एक सवाल।",
-          "mood": "warm"
-        },
-        {
-          "t": "आप अभी train में बैठे हो, window seat पे। बताओ... क्या आप move कर रहे हो?",
-          "mood": "curious"
-        },
-        {
-          "t": "Platform पे खड़ा आपका दोस्त कहेगा, हाँ! बिल्कुल, train के साथ भाग रहा है।",
-          "mood": "excited"
-        }
-      ],
-      "add": [
-        {
-          "id": "tr",
-          "type": "slider",
-          "at": [
-            [
-              7,
-              6.6
-            ],
-            [
-              11,
-              6.6
-            ]
-          ],
-          "range": [
-            0,
-            0,
-            5
-          ],
-          "label": "time",
-          "step": 0.01
-        },
-        {
-          "id": "plat",
-          "type": "segment",
-          "from": [
-            -3.5,
-            3.9
-          ],
-          "to": [
-            12.5,
-            3.9
-          ],
-          "color": "black",
-          "label": "",
-          "width": 3,
-          "dash": false
-        },
-        {
-          "id": "t1",
-          "type": "point",
-          "at": [
-            0,
-            4.2
-          ],
-          "color": "blue",
-          "label": "",
-          "size": 0
-        },
-        {
-          "id": "a1",
-          "type": "point",
-          "at": [
-            "tr",
-            4.2
-          ],
-          "color": "blue",
-          "label": "",
-          "size": 0,
-          "params": {
-            "tr": "tr"
-          }
-        },
-        {
-          "id": "a2",
-          "type": "point",
-          "at": [
-            "tr+4",
-            4.2
-          ],
-          "color": "blue",
-          "label": "",
-          "size": 0,
-          "params": {
-            "tr": "tr"
-          }
-        },
-        {
-          "id": "a3",
-          "type": "point",
-          "at": [
-            "tr+4",
-            5.4
-          ],
-          "color": "blue",
-          "label": "",
-          "size": 0,
-          "params": {
-            "tr": "tr"
-          }
-        },
-        {
-          "id": "a4",
-          "type": "point",
-          "at": [
-            "tr",
-            5.4
-          ],
-          "color": "blue",
-          "label": "",
-          "size": 0,
-          "params": {
-            "tr": "tr"
-          }
-        },
-        {
-          "id": "train",
-          "type": "polygon",
-          "pts": [
-            "a1",
-            "a2",
-            "a3",
-            "a4"
-          ],
-          "color": "blue"
-        },
-        {
-          "id": "you",
-          "type": "point",
-          "at": [
-            "tr+2",
-            4.8
-          ],
-          "color": "red",
-          "label": "you",
-          "size": 5,
-          "params": {
-            "tr": "tr"
-          }
-        },
-        {
-          "id": "friend",
-          "type": "point",
-          "at": [
-            1,
-            4.3
-          ],
-          "color": "green",
-          "label": "friend on platform",
-          "size": 5
-        }
-      ],
-      "run": [
-        {
-          "slider": "tr",
-          "from": 0,
-          "to": 5,
-          "ms": 4000
-        }
-      ],
-      "hide": [
-        "t1",
-        "t2",
-        "home",
-        "school",
-        "go",
-        "back",
-        "meter",
-        "zero"
-      ]
-    },
-    {
-      "say": "And for the friend sitting <b>next to you</b> in the train — are you moving?",
-      "speak": [
-        {
-          "t": "अब ज़रा सोचो। जो दोस्त train में आपके बगल में बैठा है, उसके लिए... क्या आप move कर रहे हो?",
-          "mood": "curious"
-        }
-      ],
-      "predict": {
-        "options": [
-          "Haan, moving",
-          "Nahi, at rest"
-        ],
-        "answer": 1,
-        "right": [
-          {
-            "t": "एकदम सही! उसके लिए आप वहीं के वहीं हो।",
-            "mood": "excited"
-          },
-          {
-            "t": "तो motion अकेली चीज़ नहीं है। Motion हमेशा किसी observer के respect में होता है।",
-            "mood": "slow"
-          }
-        ],
-        "wrong": [
-          {
-            "t": "अरे, करीब था! पर देखो, वो दोस्त भी आपके साथ ही move कर रहा है।",
-            "mood": "warm"
-          },
-          {
-            "t": "उसके लिए आपकी जगह बदल ही नहीं रही, तो आप rest में हो। Motion हमेशा किसी observer के respect में होता है।",
-            "mood": "slow"
-          }
-        ]
-      }
-    },
-    {
       "say": "On a straight line, to say <b>where</b> something is, pick an origin O and call one direction positive. Position = how far from O, and on which side. This point is at $x = +3$ m, that one at $x = -2$ m.",
       "speak": [
         {
-          "t": "बढ़िया। अब इसी बात को थोड़ा physics की भाषा में लिखते हैं। घबराना नहीं, बस नाम दे रहे हैं।",
+          "t": "चलो, अब शुरू करते हैं। सबसे पहले, किसी चीज़ की position कैसे बताएँ?",
           "mood": "warm"
         },
         {
@@ -387,11 +174,14 @@
         }
       ],
       "hide": [
-        "tr",
-        "plat",
-        "train",
-        "you",
-        "friend"
+        "back",
+        "go",
+        "home",
+        "meter",
+        "school",
+        "t1",
+        "t2",
+        "zero"
       ],
       "add": [
         {
@@ -1318,10 +1108,6 @@
         {
           "t": "Distance: राम का सौ meter। और श्याम का आधा circle, radius पचास, यानी पचास pie, लगभग एक सौ सत्तावन meter।",
           "mood": "calm"
-        },
-        {
-          "t": "अगर आपके pad पे भी यही आया, शाबाश! नहीं आया, तो lecture के बाद Feynmann के साथ आपकी working देखेंगे।",
-          "mood": "warm"
         }
       ],
       "add": [
@@ -1427,5 +1213,5 @@
       }
     ]
   },
-  "v": 2
+  "v": 3
 }

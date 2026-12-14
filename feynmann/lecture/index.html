@@ -144,7 +144,7 @@ function render() {
   } catch (e) { $("err").textContent = `step ${step + 1}: ${e.message}`; }
   const st = scene.steps[step];
   showInk(st.ink);
-  $("say").innerHTML = st.say + (st.predict ? `<div class="predict">${st.predict.options.map((o, i) => `<button onclick="answer(${i})">${o}</button>`).join("")}</div>` : "") + (st.likho ? `<div class="likho">✍️ <b>Likho:</b> ${st.likho.prompt}<br><button onclick="wrote()">Likh liya ✓</button><div id="kp"></div></div>` : "");
+  $("say").innerHTML = st.say + (st.predict ? `<div class="predict">${st.predict.options.map((o, i) => `<button onclick="answer(${i})">${o}</button>`).join("")}</div>` : "") + (st.likho ? `<div class="likho">✍️ <b>Likho:</b> ${st.likho.prompt}<br><button onclick="wrote()">Likh liya ✓</button><div id="kp"></div></div>` : "") + (st.ask && EMBED ? `<div class="likho">✍️ <b>Pad pe solve karo.</b> Ho jaaye to batao.<br><button onclick="tell({ type: 'worked', step })">Ho gaya ✓</button><div id="kp"></div></div>` : "");
   const u = new URLSearchParams(location.search); u.set("scene", sceneFile); u.set("step", step + 1);
   history.replaceState(null, "", "?" + u); // a link to this exact step, to send a student back to (embed and name kept)
   if (st.likho) tell({ type: "likho", step });
@@ -184,7 +184,7 @@ function wrote(checked) {
 }
 
 // the page's tutor is reading the notes (server/lecture.mjs notesRead): wait for it, then show what it said
-function reading() { $("kp").innerHTML = "<i>Feynmann aapke notes padh raha hai…</i>"; }
+function reading() { $("kp").innerHTML = "<i>Feynmann dekh raha hai…</i>"; }
 function tutorSaid(m) {
   const st = scene.steps[step];
   $("kp").innerHTML = `<div style="margin:6px 0"><b>Feynmann:</b> ${m.reply}</div>` + (st.likho ? "Key points:<ul>" + st.likho.points.map((p, i) =>
@@ -192,7 +192,7 @@ function tutorSaid(m) {
   renderMathInElement($("kp"), { delimiters: [{ left: "$", right: "$", display: false }] });
 }
 function notWritten() {
-  $("kp").innerHTML = "<b>Pad pe abhi kuch nahi dikha.</b> Pehle notebook mein likho, phir “Likh liya” dabao.";
+  $("kp").innerHTML = "<b>Pad pe abhi kuch nahi dikha.</b> Pehle pad pe likho, phir button dabao.";
   if (voiceOn) playList(files(scene.steps[step], "-n"));
 }
 
