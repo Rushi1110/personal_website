@@ -1,0 +1,15 @@
+[
+ {
+  "chapter": "Rectilinear Motion",
+  "subject": "Physics",
+  "source": "your Resonance JEE module (theory)",
+  "lectures": [
+   {
+    "id": "rm-l1",
+    "title": "Lecture 1 · Distance vs displacement",
+    "minutes": 7,
+    "blurb": "Motion needs an observer, position, distance vs displacement, then the module's Example 1"
+   }
+  ]
+ }
+]
