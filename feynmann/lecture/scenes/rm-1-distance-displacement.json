@@ -18,10 +18,150 @@
   },
   "steps": [
     {
+      "say": "Welcome! Today: <b>Rectilinear Motion</b>, motion along a straight line. The first door into all of mechanics.",
+      "add": [
+        {
+          "id": "t1",
+          "type": "text",
+          "at": [
+            0.5,
+            5.6
+          ],
+          "text": "Rectilinear Motion",
+          "color": "yellow",
+          "size": 36
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "at": [
+            0.5,
+            4.4
+          ],
+          "text": "Lecture 1 · distance vs displacement",
+          "color": "white",
+          "size": 20
+        }
+      ],
+      "speak": [
+        {
+          "t": "नमस्ते {name}! कैसे हो?",
+          "mood": "warm"
+        },
+        {
+          "t": "चलो, आराम से बैठ जाओ, notebook और pen पास रख लो। आज हम physics की सबसे पहली और सबसे ज़रूरी chapter शुरू कर रहे हैं।",
+          "mood": "warm"
+        },
+        {
+          "t": "Rectilinear Motion। सुनने में भारी लगता है, पर मतलब बहुत simple है: सीधी line में motion। बस इतना ही।",
+          "mood": "calm"
+        },
+        {
+          "t": "और सच बताऊँ? आगे की पूरी mechanics, projectile, laws of motion, सब इसी पे खड़ी है। तो आज की foundation पक्की करते हैं।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "A puzzle to start: you take an auto from home to school and back. The meter says 8 km. Physics says you moved <b>zero</b>. Who is right?",
+      "add": [
+        {
+          "id": "home",
+          "type": "point",
+          "at": [
+            0,
+            1.2
+          ],
+          "color": "green",
+          "label": "Ghar",
+          "size": 6
+        },
+        {
+          "id": "school",
+          "type": "point",
+          "at": [
+            8,
+            1.2
+          ],
+          "color": "blue",
+          "label": "School",
+          "size": 6
+        },
+        {
+          "id": "go",
+          "type": "arrow",
+          "from": [
+            0.3,
+            1.8
+          ],
+          "to": [
+            7.7,
+            1.8
+          ],
+          "color": "orange",
+          "width": 3
+        },
+        {
+          "id": "back",
+          "type": "arrow",
+          "from": [
+            7.7,
+            0.6
+          ],
+          "to": [
+            0.3,
+            0.6
+          ],
+          "color": "orange",
+          "width": 3
+        },
+        {
+          "id": "meter",
+          "type": "text",
+          "at": [
+            1.5,
+            2.9
+          ],
+          "text": "auto meter: 8 km",
+          "color": "orange",
+          "size": 18
+        },
+        {
+          "id": "zero",
+          "type": "text",
+          "at": [
+            1.5,
+            -0.4
+          ],
+          "text": "physics: displacement = 0 ?!",
+          "color": "pink",
+          "size": 18
+        }
+      ],
+      "speak": [
+        {
+          "t": "पहले एक छोटी सी पहेली।",
+          "mood": "curious"
+        },
+        {
+          "t": "मान लो आप घर से school auto में गए, चार km, और शाम को वापस आ गए। Auto का meter बोलेगा आठ km।",
+          "mood": "calm"
+        },
+        {
+          "t": "पर physics कहती है, आपने तो कुछ move ही नहीं किया! Zero!",
+          "mood": "excited"
+        },
+        {
+          "t": "अब दोनों में से सही कौन है? meter, या physics? ... दोनों! और आज के lecture के end तक आप खुद बता पाओगे कि कैसे।",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
       "say": "Are you moving right now? It depends on <b>who is watching</b>. To your friend on the platform, you're moving with the train. To the person sitting next to you, you're at rest. Motion always needs an observer.",
       "speak": [
         {
-          "t": "{name}, चलो एक सवाल से शुरू करते हैं।",
+          "t": "तो चलो, शुरू से शुरू करते हैं। एक सवाल।",
           "mood": "warm"
         },
         {
@@ -182,6 +322,16 @@
           "to": 5,
           "ms": 4000
         }
+      ],
+      "hide": [
+        "t1",
+        "t2",
+        "home",
+        "school",
+        "go",
+        "back",
+        "meter",
+        "zero"
       ]
     },
     {
@@ -224,7 +374,7 @@
       "say": "On a straight line, to say <b>where</b> something is, pick an origin O and call one direction positive. Position = how far from O, and on which side. This point is at $x = +3$ m, that one at $x = -2$ m.",
       "speak": [
         {
-          "t": "ठीक है, अब physics वाली भाषा में बात करते हैं।",
+          "t": "बढ़िया। अब इसी बात को थोड़ा physics की भाषा में लिखते हैं। घबराना नहीं, बस नाम दे रहे हैं।",
           "mood": "warm"
         },
         {
@@ -886,6 +1036,10 @@
         {
           "t": "पर displacement? ज़ीरो। पूरे दस meter चले, और displacement ज़ीरो!",
           "mood": "excited"
+        },
+        {
+          "t": "और अब, वो auto वाली पहेली याद है? घर से school और वापस। Meter ने distance गिना, आठ km। Physics ने displacement देखा, ज़ीरो। दोनों सही थे, बस दोनों अलग चीज़ गिन रहे थे।",
+          "mood": "slow"
         }
       ]
     },
@@ -947,11 +1101,15 @@
       "say": "Pause the lecture and write it in your own words.",
       "speak": [
         {
-          "t": "{name}, अब pen उठाओ!",
-          "mood": "excited"
+          "t": "चलो, यहाँ एक minute रुकते हैं। बहुत कुछ हो गया।",
+          "mood": "warm"
         },
         {
-          "t": "Lecture यहीं रुका है। अपनी notebook में, अपने words में लिखो, distance और displacement में क्या फ़र्क है। और एक अपना example भी।",
+          "t": "Distance मतलब पूरा रास्ता। Displacement मतलब बस start से end, direction के साथ।",
+          "mood": "slow"
+        },
+        {
+          "t": "{name}, अब pen उठाओ! अपने words में लिखो, distance और displacement में क्या फ़र्क है, और एक अपना example। मैं wait कर रहा हूँ।",
           "mood": "warm"
         }
       ],
@@ -1203,19 +1361,23 @@
       "say": "So distance is always at least as big as the size of the displacement. They are equal only when you move in a straight line <b>without turning back</b>.",
       "speak": [
         {
-          "t": "तो आज की बात याद रखो।",
+          "t": "तो आज की बात समेटते हैं।",
           "mood": "warm"
         },
         {
-          "t": "Distance हमेशा displacement के size के बराबर या उससे ज़्यादा होता है।",
+          "t": "Distance हमेशा displacement के size के बराबर या उससे ज़्यादा होता है। बराबर तभी, जब आप सीधी line में, बिना वापस मुड़े चलो।",
           "mood": "slow"
         },
         {
-          "t": "दोनों बराबर तभी होते हैं, जब आप सीधी line में, बिना वापस मुड़े चलते हो।",
-          "mood": "slow"
+          "t": "{name}, आज आपने बहुत अच्छा काम किया। Notes बनाए, पहेली solve की, और module का पहला example भी किया।",
+          "mood": "excited"
         },
         {
-          "t": "{name}, अगले lecture में देखेंगे कि ये चीज़ कितनी तेज़ी से बदलती है। मिलते हैं!",
+          "t": "आज रात बस एक बार अपने notes पढ़ लेना, पाँच minute। अगले lecture में देखेंगे, ये सब कितनी तेज़ी से होता है, यानी speed और velocity।",
+          "mood": "warm"
+        },
+        {
+          "t": "मिलते हैं next class में। Bye!",
           "mood": "excited"
         }
       ],
@@ -1264,5 +1426,6 @@
         "mood": "warm"
       }
     ]
-  }
+  },
+  "v": 2
 }

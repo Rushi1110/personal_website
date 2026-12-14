@@ -177,12 +177,20 @@ function showInk(ink) {
 
 function wrote(checked) {
   const st = scene.steps[step];
-  if (EMBED && !checked) return tell({ type: "wrote", step });
+  if (EMBED && !checked) return tell({ type: "wrote", step, points: st.likho.points, topic: scene.title });
   $("kp").innerHTML = "Check your notes. Did you write:<ul>" + st.likho.points.map((p) => `<li>${p}</li>`).join("") + "</ul>";
   renderMathInElement($("kp"), { delimiters: [{ left: "$", right: "$", display: false }] });
   if (auto && step < scene.steps.length - 1) setTimeout(() => { if (scene.steps[step] === st) { step++; render(); } }, 6000);
 }
 
+// the page's tutor is reading the notes (server/lecture.mjs notesRead): wait for it, then show what it said
+function reading() { $("kp").innerHTML = "<i>Feynmann aapke notes padh raha hai…</i>"; }
+function tutorSaid(m) {
+  const st = scene.steps[step];
+  $("kp").innerHTML = `<div style="margin:6px 0"><b>Feynmann:</b> ${m.reply}</div>` + (st.likho ? "Key points:<ul>" + st.likho.points.map((p, i) =>
+    `<li>${(m.covered || []).includes(i + 1) ? "✅ " : (m.missing || []).includes(i + 1) ? "➕ " : ""}${p}</li>`).join("") + "</ul>" : "");
+  renderMathInElement($("kp"), { delimiters: [{ left: "$", right: "$", display: false }] });
+}
 function notWritten() {
   $("kp").innerHTML = "<b>Pad pe abhi kuch nahi dikha.</b> Pehle notebook mein likho, phir “Likh liya” dabao.";
   if (voiceOn) playList(files(scene.steps[step], "-n"));
@@ -282,7 +290,8 @@ addEventListener("message", (e) => {
   if (m.lecture === "start") { auto = true; voiceOn = true; $("play").textContent = "⏸ Pause"; $("voice").textContent = "🔊 Voice on"; render(); }
   if (m.lecture === "names") nameClips = m.clips || {};
   if (m.lecture === "resume" && step < scene.steps.length - 1) { step++; render(); }
-  if (m.lecture === "notes") m.ok ? wrote(true) : notWritten();
+  if (m.lecture === "notes") m.ok ? (m.reading ? reading() : wrote(true)) : notWritten();
+  if (m.lecture === "tutor") tutorSaid(m);
   if (m.lecture === "nudge" && voiceOn) {   // kind: none = the writing pause's own; "notes" / "blank" / "stuck" = the scene's
     if (m.kind === "notes") pending = "notes";   // never over the teaching: said when this step's voice ends
     else playList(m.kind ? files(null, "-" + m.kind) : st.likho ? files(st, "-n") : []);
