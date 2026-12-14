@@ -17,6 +17,7 @@
     background: radial-gradient(ellipse at 30% 20%, #ffffff0d, transparent 60%), radial-gradient(ellipse at 80% 90%, #ffffff0a, transparent 50%), #24453a; }
   #board svg { filter: url(#chalk); }
   #board .JXGtext { font-family: Kalam, cursive !important; color: #f4f1e8; }
+  .nudge { margin-top: 10px; padding: 8px 12px; background: #eef6ff; border-left: 4px solid #2b6cd9; font-size: 16px; }
   .predict { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; }
   .predict button.right { background: #d8f5d8; border-color: #2e9d4f; } .predict button.wrong { background: #fde2dc; border-color: #d9472b; }
   #say { font-size: 19px; min-height: 3em; }
@@ -132,50 +133,63 @@ function render() {
   const b = scene.board;
   board = JXG.JSXGraph.initBoard("board", { boundingbox: b.box || [-1, 6, 8, -1], axis: b.axis !== false, grid: !!b.grid, showCopyright: false, showNavigation: false, keepAspectRatio: !!b.square });
   els = {};
-  const fresh = [];   // this step's new objects: written on the board one after another (chalkIn), not just shown
+  const fresh = [];   // this step's new objects: written on the board as the voice says them (chalkUpTo), not just shown
   try {
     scene.steps.slice(0, step + 1).forEach((st, i) => {
       const last = i === step;
       (st.add || []).forEach((e) => { const el = MAKE[e.type](e); if (e.id) els[e.id] = el; if (last) fresh.push([e, el]); });
       (st.hide || []).forEach((id) => ref(id).setAttribute({ visible: false }));
-      (st.move || []).forEach((m) => ref(m.id).moveTo(m.to, last ? m.ms ?? 800 : 0));
+      (st.move || []).forEach((m) => last && m.beat ? fresh.push([{ type: "move", beat: m.beat }, m]) : ref(m.id).moveTo(m.to, last ? m.ms ?? 800 : 0));
       (st.run || []).forEach((r) => run(ref(r.slider), r.from ?? ref(r.slider).Value(), r.to, last ? r.ms ?? 2000 : 0));
       if (last) (st.highlight || []).forEach((id) => flash(ref(id)));
     });
-    chalkIn(fresh);
+    chalk = { list: fresh.map(([e, el]) => ({ e, el, beat: e.beat || 1, done: false })) };
+    chalk.list.forEach((x) => x.e.type !== "move" && hideForChalk(x));
   } catch (e) { $("err").textContent = `step ${step + 1}: ${e.message}`; }
   const st = scene.steps[step];
+  answered = false;
   showInk(st.ink);
   $("say").innerHTML = st.say + (st.predict ? `<div class="predict">${st.predict.options.map((o, i) => `<button onclick="answer(${i})">${o}</button>`).join("")}</div>` : "") + (st.likho ? `<div class="likho">✍️ <b>Likho:</b> ${st.likho.prompt}<br><button onclick="wrote()">Likh liya ✓</button><div id="kp"></div></div>` : "") + (st.ask && EMBED ? `<div class="likho">✍️ <b>Pad pe solve karo.</b> Ho jaaye to batao.<br><button onclick="tell({ type: 'worked', step })">Ho gaya ✓</button><div id="kp"></div></div>` : "");
   const u = new URLSearchParams(location.search); u.set("scene", sceneFile); u.set("step", step + 1);
   history.replaceState(null, "", "?" + u); // a link to this exact step, to send a student back to (embed and name kept)
   if (st.likho) tell({ type: "likho", step });
+  tell({ type: "wait", kind: null });   // a new step: nothing to wait on until its voice ends
   speak(st);
   renderMathInElement($("say"), { delimiters: [{ left: "$", right: "$", display: false }] });
   $("pos").textContent = `${step + 1} / ${scene.steps.length}`;
   $("back").disabled = step === 0; $("next").disabled = step === scene.steps.length - 1;
 }
 
-// Chalk: each new line is drawn from its start, each text is written left to right, points dot in, in the order the
-// step adds them, so the board fills the way a teacher writes it. Sliders and live readouts just appear.
-function chalkIn(list) {
-  let at = 150;
-  for (const [e, el] of list) {
-    if (e.type === "slider" || e.type === "readout") continue;
-    const nodes = [el.rendNode, el.label?.rendNode].filter(Boolean);
-    const text = e.type === "text" ? String(e.text) : "";
-    const ms = e.type === "text" ? Math.min(1800, Math.max(text.length <= 3 ? 150 : 400, text.length * 55)) : e.type === "point" ? 180 : 650;
-    for (const n of nodes) {
-      const len = n.getTotalLength && e.type !== "text" && e.type !== "point" ? n.getTotalLength() : 0;
-      if (len) { n.style.strokeDasharray = len; n.style.strokeDashoffset = len; n.style.markerStart = n.style.markerEnd = "none"; }   // arrowheads once the line is there
-      else if (n.tagName === "DIV" || e.type === "text") n.style.clipPath = "inset(0 100% 0 0)";
-      else n.style.opacity = 0;
-      setTimeout(() => {
-        n.style.transition = `stroke-dashoffset ${ms}ms ease-in-out, clip-path ${ms}ms linear, opacity ${ms}ms`;
-        if (len) { n.style.strokeDashoffset = 0; setTimeout(() => { n.style.markerStart = n.style.markerEnd = ""; }, ms); } else { n.style.clipPath = "inset(0 0 0 0)"; n.style.opacity = 1; }
-      }, at);
-    }
-    at += ms + 80;
+// Chalk: the step's new objects are written in as the voice says them. Each object can carry "beat": the spoken beat
+// (1-based) during which it is written; untagged ones go with the first beat. Lines draw from their start, text is
+// written left to right, points dot in. With the voice off, everything is written straight away, one after another.
+let chalk = { list: [] };
+const chalkMs = (e) => e.type === "text" ? Math.min(1800, Math.max(String(e.text).length <= 3 ? 150 : 400, String(e.text).length * 55)) : e.type === "point" ? 180 : 650;
+function hideForChalk(x) {
+  if (x.e.type === "slider" || x.e.type === "readout") return void (x.done = true);
+  x.nodes = [x.el.rendNode, x.el.label?.rendNode].filter(Boolean).map((n) => {
+    const len = n.getTotalLength && x.e.type !== "text" && x.e.type !== "point" ? n.getTotalLength() : 0;
+    if (len) { n.style.strokeDasharray = len; n.style.strokeDashoffset = len; n.style.markerStart = n.style.markerEnd = "none"; }   // arrowheads once the line is there
+    else if (n.tagName === "DIV" || x.e.type === "text") n.style.clipPath = "inset(0 100% 0 0)";
+    else n.style.opacity = 0;
+    return { n, len };
+  });
+}
+// write the objects of beats up to `beat`, spread over `within` ms (the beat's audio), at natural speed or faster
+function chalkUpTo(beat, within = Infinity) {
+  const todo = chalk.list.filter((x) => !x.done && x.beat <= beat);
+  const total = todo.reduce((t, x) => t + (x.e.type === "move" ? 0 : chalkMs(x.e) + 80), 0), k = Math.min(1, (0.85 * within) / (total || 1));
+  let at = 0;
+  for (const x of todo) {
+    x.done = true;
+    if (x.e.type === "move") { ref(x.el.id).moveTo(x.el.to, x.el.ms ?? 800); continue; }
+    const ms = chalkMs(x.e) * k;
+    for (const { n, len } of x.nodes || []) setTimeout(() => {
+      n.style.transition = `stroke-dashoffset ${ms}ms ease-in-out, clip-path ${ms}ms linear, opacity ${ms}ms`;
+      if (len) { n.style.strokeDashoffset = 0; setTimeout(() => { n.style.markerStart = n.style.markerEnd = ""; }, ms); }
+      else { n.style.clipPath = "inset(0 0 0 0)"; n.style.opacity = 1; }
+    }, at);
+    at += (chalkMs(x.e) + 80) * k;
   }
 }
 
@@ -247,31 +261,36 @@ function files(st, part = "") {
   const n = st ? scene.steps.indexOf(st) + 1 : 0, dir = `audio/${sceneFile.replace(".json", "")}`;
   const list = !st ? beats(scene.nudges?.[part.slice(1)]) : part ? beats(part === "-n" ? st.likho?.nudge : st.predict[part === "-r" ? "right" : "wrong"]) : beats(st.speak).length ? beats(st.speak) : [{ t: spoken(st) }];
   return list.map((x, k) => x.t.includes("{name}")   // a name line: the page's clip for this student, else one made here, else skipped
-    ? (student() ? { src: nameClips[`${n}${part}-${k + 1}`] || `${dir}/name-${student().toLowerCase()}/${n}${part}-${k + 1}.${EXT}`, t: x.t.replaceAll("{name}", student()), name: true } : null)
-    : { src: `${dir}/${n}${part}-${k + 1}.${EXT}`, t: x.t }).filter(Boolean);
+    ? (student() ? { src: nameClips[`${n}${part}-${k + 1}`] || `${dir}/name-${student().toLowerCase()}/${n}${part}-${k + 1}.${EXT}`, t: x.t.replaceAll("{name}", student()), name: true, beat: k + 1 } : null)
+    : { src: `${dir}/${n}${part}-${k + 1}.${EXT}`, t: x.t, beat: k + 1 }).filter(Boolean);
 }
-let seq = 0, pending = null, nameClips = {};   // nameClips: "<step><part>-<beat>" → audio URL, sent by the page (made on the server)
+let seq = 0, pending = null, nameClips = {}, answered = false;   // nameClips: "<step><part>-<beat>" → audio URL, sent by the page (made on the server)
 const EXT = "mp3";
-function playList(list, done) {
+function playList(list, done, onBeat) {
+  if (!onBeat) chalkUpTo(Infinity);   // another voice cuts in (a reaction, a nudge): the board is finished first
   const my = ++seq;
   const go = (i) => {
     if (my !== seq) return;
     if (i >= list.length) return done && done();
     const after = () => setTimeout(() => go(i + 1), 350);
-    clip.src = list[i].src; clip.onended = after; clip.onerror = () => list[i].name ? after() : browserVoice(list[i].t, after);
+    clip.onloadedmetadata = () => onBeat && my === seq && onBeat(list[i].beat, clip.duration * 1000);
+    clip.src = list[i].src; clip.onended = after; clip.onerror = () => { onBeat?.(list[i].beat, list[i].t.length * 70); list[i].name ? after() : browserVoice(list[i].t, after); };
     clip.play().catch(() => {});
   };
   go(0);
 }
 function speak(st) {
   speechSynthesis.cancel(); clip.pause(); seq++;
-  if (!voiceOn) return;
+  if (!voiceOn) return chalkUpTo(Infinity);
   playList(files(st), () => {
     if (scene.steps[step] !== st) return;
+    chalkUpTo(Infinity);
     if (pending) { const k = pending; pending = null; return playList(files(null, "-" + k), () => scene.steps[step] === st && done()); }
     done();
-  });
+  }, (beat, ms) => scene.steps[step] === st && chalkUpTo(beat, ms));
   function done() {
+    const waitOn = st.predict && !answered ? "predict" : st.likho ? "likho" : st.ask ? "ask" : null;
+    if (waitOn) tell({ type: "wait", kind: waitOn });   // the page's tutor nudges while it waits (test.html nudgeCheck)
     if (st.ask) return tell({ type: "ask", q: st.ask });
     if (auto && step === scene.steps.length - 1) return tell({ type: "end" });
     if (auto && !st.likho && !st.predict) setTimeout(() => { step++; render(); }, 700);
@@ -279,6 +298,7 @@ function speak(st) {
 }
 function answer(i) {
   const st = scene.steps[step], ok = i === st.predict.answer;
+  answered = true; tell({ type: "wait", kind: null });
   document.querySelectorAll(".predict button").forEach((b, k) => { b.disabled = true; if (k === st.predict.answer) b.className = "right"; else if (k === i) b.className = "wrong"; });
   const go = () => { if (auto && scene.steps[step] === st && step < scene.steps.length - 1) setTimeout(() => { step++; render(); }, 700); };
   speechSynthesis.cancel(); clip.pause();
@@ -317,9 +337,13 @@ addEventListener("message", (e) => {
   if (m.lecture === "resume" && step < scene.steps.length - 1) { step++; render(); }
   if (m.lecture === "notes") m.ok ? (m.reading ? reading() : wrote(true)) : notWritten();
   if (m.lecture === "tutor") tutorSaid(m);
-  if (m.lecture === "nudge" && voiceOn) {   // kind: none = the writing pause's own; "notes" / "blank" / "stuck" = the scene's
+  if (m.lecture === "nudge") {   // kind: "likho" = the writing pause's own; "notes" / "blank" / "stuck" / "predict" / "press" = the scene's
+    const list = m.kind === "likho" ? files(st, "-n") : files(null, "-" + m.kind);
+    $("nt")?.remove();
+    $("say").insertAdjacentHTML("beforeend", `<div id="nt" class="nudge">💬 ${list.map((x) => x.t).join(" ")}</div>`);
+    if (!voiceOn) return;
     if (m.kind === "notes") pending = "notes";   // never over the teaching: said when this step's voice ends
-    else playList(m.kind ? files(null, "-" + m.kind) : st.likho ? files(st, "-n") : []);
+    else playList(list);
   }
 });
 $("name").value = url.get("name") || localStorage.getItem("lab-name") || ""; localStorage.setItem("lab-name", student());

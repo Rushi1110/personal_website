@@ -29,7 +29,8 @@
           ],
           "text": "Rectilinear Motion",
           "color": "yellow",
-          "size": 36
+          "size": 36,
+          "beat": 3
         },
         {
           "id": "t2",
@@ -40,7 +41,8 @@
           ],
           "text": "Lecture 1 · distance vs displacement",
           "color": "white",
-          "size": 20
+          "size": 20,
+          "beat": 3
         }
       ],
       "speak": [
@@ -74,7 +76,8 @@
           ],
           "color": "green",
           "label": "Ghar",
-          "size": 6
+          "size": 6,
+          "beat": 2
         },
         {
           "id": "school",
@@ -85,7 +88,8 @@
           ],
           "color": "blue",
           "label": "School",
-          "size": 6
+          "size": 6,
+          "beat": 2
         },
         {
           "id": "go",
@@ -99,7 +103,8 @@
             1.8
           ],
           "color": "orange",
-          "width": 3
+          "width": 3,
+          "beat": 2
         },
         {
           "id": "back",
@@ -113,7 +118,8 @@
             0.6
           ],
           "color": "orange",
-          "width": 3
+          "width": 3,
+          "beat": 2
         },
         {
           "id": "meter",
@@ -124,7 +130,8 @@
           ],
           "text": "auto meter: 8 km",
           "color": "orange",
-          "size": 18
+          "size": 18,
+          "beat": 2
         },
         {
           "id": "zero",
@@ -135,7 +142,8 @@
           ],
           "text": "physics: displacement = 0 ?!",
           "color": "pink",
-          "size": 18
+          "size": 18,
+          "beat": 3
         }
       ],
       "speak": [
@@ -179,7 +187,8 @@
           ],
           "text": "Mechanics",
           "color": "yellow",
-          "size": 28
+          "size": 28,
+          "beat": 1
         },
         {
           "id": "m1",
@@ -193,7 +202,8 @@
             4.4
           ],
           "color": "white",
-          "width": 2
+          "width": 2,
+          "beat": 3
         },
         {
           "id": "m2",
@@ -207,7 +217,8 @@
             4.4
           ],
           "color": "white",
-          "width": 2
+          "width": 2,
+          "beat": 3
         },
         {
           "id": "m3",
@@ -218,7 +229,8 @@
           ],
           "text": "Statics",
           "color": "white",
-          "size": 18
+          "size": 18,
+          "beat": 3
         },
         {
           "id": "m4",
@@ -229,7 +241,8 @@
           ],
           "text": "Dynamics",
           "color": "white",
-          "size": 18
+          "size": 18,
+          "beat": 3
         },
         {
           "id": "m5",
@@ -243,7 +256,8 @@
             2.3
           ],
           "color": "white",
-          "width": 2
+          "width": 2,
+          "beat": 4
         },
         {
           "id": "m6",
@@ -257,7 +271,8 @@
             2.3
           ],
           "color": "white",
-          "width": 2
+          "width": 2,
+          "beat": 4
         },
         {
           "id": "m7",
@@ -268,7 +283,8 @@
           ],
           "text": "Kinematics",
           "color": "green",
-          "size": 22
+          "size": 22,
+          "beat": 4
         },
         {
           "id": "m8",
@@ -279,7 +295,8 @@
           ],
           "text": "Kinetics",
           "color": "white",
-          "size": 18
+          "size": 18,
+          "beat": 4
         },
         {
           "id": "m9",
@@ -290,7 +307,8 @@
           ],
           "text": "how it moves ← this chapter",
           "color": "green",
-          "size": 15
+          "size": 15,
+          "beat": 5
         },
         {
           "id": "m10",
@@ -301,7 +319,8 @@
           ],
           "text": "why it moves (forces)",
           "color": "white",
-          "size": 15
+          "size": 15,
+          "beat": 5
         }
       ],
       "highlight": [
@@ -355,7 +374,8 @@
           ],
           "text": "Motion = object + observer",
           "color": "yellow",
-          "size": 24
+          "size": 24,
+          "beat": 2
         },
         {
           "id": "r1",
@@ -369,7 +389,8 @@
             3.2
           ],
           "color": "orange",
-          "width": 14
+          "width": 14,
+          "beat": 3
         },
         {
           "id": "r2",
@@ -380,7 +401,8 @@
           ],
           "text": "train",
           "color": "orange",
-          "size": 16
+          "size": 16,
+          "beat": 3
         },
         {
           "id": "r3",
@@ -394,7 +416,8 @@
             3.2
           ],
           "color": "orange",
-          "width": 2
+          "width": 2,
+          "beat": 3
         },
         {
           "id": "r4",
@@ -405,7 +428,8 @@
           ],
           "color": "white",
           "label": "you",
-          "size": 6
+          "size": 6,
+          "beat": 3
         },
         {
           "id": "r5",
@@ -419,7 +443,8 @@
             1.9
           ],
           "color": "gray",
-          "width": 3
+          "width": 3,
+          "beat": 3
         },
         {
           "id": "r6",
@@ -430,7 +455,8 @@
           ],
           "text": "platform",
           "color": "gray",
-          "size": 15
+          "size": 15,
+          "beat": 3
         },
         {
           "id": "r7",
@@ -441,7 +467,8 @@
           ],
           "color": "blue",
           "label": "friend on platform",
-          "size": 6
+          "size": 6,
+          "beat": 3
         }
       ],
       "speak": [
@@ -535,7 +562,8 @@
           ],
           "text": "Rectilinear = along a straight line (1-D)",
           "color": "yellow",
-          "size": 22
+          "size": 22,
+          "beat": 2
         }
       ],
       "speak": [
@@ -583,7 +611,8 @@
           "color": "black",
           "label": "",
           "width": 2,
-          "dash": false
+          "dash": false,
+          "beat": 2
         },
         {
           "id": "tk-3",
@@ -594,7 +623,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl-3",
@@ -605,7 +635,8 @@
           ],
           "text": "-3",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk-2",
@@ -616,7 +647,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl-2",
@@ -627,7 +659,8 @@
           ],
           "text": "-2",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk-1",
@@ -638,7 +671,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl-1",
@@ -649,7 +683,8 @@
           ],
           "text": "-1",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk0",
@@ -660,7 +695,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl0",
@@ -671,7 +707,8 @@
           ],
           "text": "0",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk1",
@@ -682,7 +719,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl1",
@@ -693,7 +731,8 @@
           ],
           "text": "1",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk2",
@@ -704,7 +743,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl2",
@@ -715,7 +755,8 @@
           ],
           "text": "2",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk3",
@@ -726,7 +767,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl3",
@@ -737,7 +779,8 @@
           ],
           "text": "3",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk4",
@@ -748,7 +791,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl4",
@@ -759,7 +803,8 @@
           ],
           "text": "4",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk5",
@@ -770,7 +815,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl5",
@@ -781,7 +827,8 @@
           ],
           "text": "5",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk6",
@@ -792,7 +839,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl6",
@@ -803,7 +851,8 @@
           ],
           "text": "6",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk7",
@@ -814,7 +863,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl7",
@@ -825,7 +875,8 @@
           ],
           "text": "7",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk8",
@@ -836,7 +887,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl8",
@@ -847,7 +899,8 @@
           ],
           "text": "8",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk9",
@@ -858,7 +911,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl9",
@@ -869,7 +923,8 @@
           ],
           "text": "9",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk10",
@@ -880,7 +935,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl10",
@@ -891,7 +947,8 @@
           ],
           "text": "10",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "tk11",
@@ -902,7 +959,8 @@
           ],
           "size": 1,
           "color": "gray",
-          "label": ""
+          "label": "",
+          "beat": 2
         },
         {
           "id": "tl11",
@@ -913,7 +971,8 @@
           ],
           "text": "11",
           "size": 13,
-          "color": "gray"
+          "color": "gray",
+          "beat": 2
         },
         {
           "id": "O",
@@ -924,7 +983,8 @@
           ],
           "color": "black",
           "label": "O",
-          "size": 4
+          "size": 4,
+          "beat": 2
         },
         {
           "id": "A",
@@ -935,7 +995,8 @@
           ],
           "color": "blue",
           "label": "x = +3 m",
-          "size": 5
+          "size": 5,
+          "beat": 3
         },
         {
           "id": "B",
@@ -946,7 +1007,8 @@
           ],
           "color": "red",
           "label": "x = −2 m",
-          "size": 5
+          "size": 5,
+          "beat": 3
         }
       ]
     },
@@ -984,7 +1046,8 @@
           ],
           "color": "orange",
           "label": "you",
-          "size": 6
+          "size": 6,
+          "beat": 2
         },
         {
           "id": "p1",
@@ -1000,7 +1063,8 @@
           "color": "orange",
           "label": "",
           "width": 3,
-          "dash": false
+          "dash": false,
+          "beat": 2
         }
       ],
       "move": [
@@ -1010,7 +1074,8 @@
             7,
             0
           ],
-          "ms": 1500
+          "ms": 1500,
+          "beat": 2
         }
       ],
       "highlight": [
@@ -1037,7 +1102,8 @@
           "color": "red",
           "label": "displacement −3 m",
           "width": 4,
-          "dash": false
+          "dash": false,
+          "beat": 2
         },
         {
           "id": "p2",
@@ -1053,7 +1119,8 @@
           "color": "orange",
           "label": "",
           "width": 3,
-          "dash": false
+          "dash": false,
+          "beat": 1
         }
       ],
       "move": [
@@ -1063,7 +1130,8 @@
             4,
             0
           ],
-          "ms": 1200
+          "ms": 1200,
+          "beat": 1
         }
       ],
       "highlight": [
@@ -1104,7 +1172,8 @@
           "color": "orange",
           "label": "",
           "width": 3,
-          "dash": false
+          "dash": false,
+          "beat": 2
         }
       ],
       "speak": [
@@ -1159,7 +1228,8 @@
           "color": "green",
           "label": "displacement +2 m",
           "width": 4,
-          "dash": false
+          "dash": false,
+          "beat": 1
         },
         {
           "id": "lbl1",
@@ -1170,7 +1240,8 @@
           ],
           "text": "distance = 5 + 3 = 8 m",
           "color": "orange",
-          "size": 15
+          "size": 15,
+          "beat": 2
         }
       ],
       "highlight": [
@@ -1212,7 +1283,8 @@
           "color": "orange",
           "label": "",
           "width": 3,
-          "dash": false
+          "dash": false,
+          "beat": 2
         }
       ],
       "move": [
@@ -1222,7 +1294,8 @@
             2,
             0
           ],
-          "ms": 1000
+          "ms": 1000,
+          "beat": 2
         }
       ],
       "speak": [
@@ -1272,7 +1345,8 @@
           ],
           "text": "distance = 10 m,  displacement = 0",
           "color": "orange",
-          "size": 15
+          "size": 15,
+          "beat": 2
         }
       ],
       "speak": [
@@ -1393,7 +1467,8 @@
             1
           ],
           "label": "walk",
-          "step": 0.01
+          "step": 0.01,
+          "beat": 2
         },
         {
           "id": "P",
@@ -1404,7 +1479,8 @@
           ],
           "color": "black",
           "label": "P",
-          "size": 4
+          "size": 4,
+          "beat": 2
         },
         {
           "id": "Q",
@@ -1415,7 +1491,8 @@
           ],
           "color": "black",
           "label": "Q",
-          "size": 4
+          "size": 4,
+          "beat": 2
         },
         {
           "id": "straight",
@@ -1431,7 +1508,8 @@
           "color": "blue",
           "label": "",
           "width": 2,
-          "dash": true
+          "dash": true,
+          "beat": 2
         },
         {
           "id": "arc",
@@ -1443,7 +1521,8 @@
           ],
           "color": "purple",
           "dash": true,
-          "width": 2
+          "width": 2,
+          "beat": 2
         },
         {
           "id": "riya",
@@ -1457,7 +1536,8 @@
           "size": 6,
           "params": {
             "s": "s"
-          }
+          },
+          "beat": 2
         },
         {
           "id": "aman",
@@ -1471,7 +1551,8 @@
           "size": 6,
           "params": {
             "s": "s"
-          }
+          },
+          "beat": 2
         }
       ],
       "run": [
@@ -1528,7 +1609,8 @@
           "color": "green",
           "label": "displacement = 100 m (both)",
           "width": 4,
-          "dash": false
+          "dash": false,
+          "beat": 2
         },
         {
           "id": "lblA",
@@ -1539,7 +1621,8 @@
           ],
           "text": "Shyam's distance = 50π ≈ 157 m",
           "color": "purple",
-          "size": 15
+          "size": 15,
+          "beat": 3
         }
       ],
       "highlight": [
@@ -1614,7 +1697,27 @@
         "t": "Hint: displacement सिर्फ़ start और end देखता है। Distance पूरा रास्ता गिनता है।",
         "mood": "warm"
       }
+    ],
+    "predict": [
+      {
+        "t": "{name}, कोई भी एक चुन लो।",
+        "mood": "warm"
+      },
+      {
+        "t": "यहाँ गलत होना बिल्कुल ठीक है। अंदाज़ा लगाना ही तो सीखने का पहला कदम है।",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, लिख लिया? तो नीचे वाला button दबा दो।",
+        "mood": "warm"
+      },
+      {
+        "t": "अटके हो तो भी कोई बात नहीं। जितना आता है उतना लिखो, button दबाओ, मैं देख लूँगा।",
+        "mood": "calm"
+      }
     ]
   },
-  "v": 4
+  "v": 5
 }
