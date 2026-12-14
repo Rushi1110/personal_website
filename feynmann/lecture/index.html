@@ -132,15 +132,17 @@ function render() {
   const b = scene.board;
   board = JXG.JSXGraph.initBoard("board", { boundingbox: b.box || [-1, 6, 8, -1], axis: b.axis !== false, grid: !!b.grid, showCopyright: false, showNavigation: false, keepAspectRatio: !!b.square });
   els = {};
+  const fresh = [];   // this step's new objects: written on the board one after another (chalkIn), not just shown
   try {
     scene.steps.slice(0, step + 1).forEach((st, i) => {
       const last = i === step;
-      (st.add || []).forEach((e) => { const el = MAKE[e.type](e); if (e.id) els[e.id] = el; });
+      (st.add || []).forEach((e) => { const el = MAKE[e.type](e); if (e.id) els[e.id] = el; if (last) fresh.push([e, el]); });
       (st.hide || []).forEach((id) => ref(id).setAttribute({ visible: false }));
       (st.move || []).forEach((m) => ref(m.id).moveTo(m.to, last ? m.ms ?? 800 : 0));
       (st.run || []).forEach((r) => run(ref(r.slider), r.from ?? ref(r.slider).Value(), r.to, last ? r.ms ?? 2000 : 0));
       if (last) (st.highlight || []).forEach((id) => flash(ref(id)));
     });
+    chalkIn(fresh);
   } catch (e) { $("err").textContent = `step ${step + 1}: ${e.message}`; }
   const st = scene.steps[step];
   showInk(st.ink);
@@ -152,6 +154,29 @@ function render() {
   renderMathInElement($("say"), { delimiters: [{ left: "$", right: "$", display: false }] });
   $("pos").textContent = `${step + 1} / ${scene.steps.length}`;
   $("back").disabled = step === 0; $("next").disabled = step === scene.steps.length - 1;
+}
+
+// Chalk: each new line is drawn from its start, each text is written left to right, points dot in, in the order the
+// step adds them, so the board fills the way a teacher writes it. Sliders and live readouts just appear.
+function chalkIn(list) {
+  let at = 150;
+  for (const [e, el] of list) {
+    if (e.type === "slider" || e.type === "readout") continue;
+    const nodes = [el.rendNode, el.label?.rendNode].filter(Boolean);
+    const text = e.type === "text" ? String(e.text) : "";
+    const ms = e.type === "text" ? Math.min(1800, Math.max(text.length <= 3 ? 150 : 400, text.length * 55)) : e.type === "point" ? 180 : 650;
+    for (const n of nodes) {
+      const len = n.getTotalLength && e.type !== "text" && e.type !== "point" ? n.getTotalLength() : 0;
+      if (len) { n.style.strokeDasharray = len; n.style.strokeDashoffset = len; n.style.markerStart = n.style.markerEnd = "none"; }   // arrowheads once the line is there
+      else if (n.tagName === "DIV" || e.type === "text") n.style.clipPath = "inset(0 100% 0 0)";
+      else n.style.opacity = 0;
+      setTimeout(() => {
+        n.style.transition = `stroke-dashoffset ${ms}ms ease-in-out, clip-path ${ms}ms linear, opacity ${ms}ms`;
+        if (len) { n.style.strokeDashoffset = 0; setTimeout(() => { n.style.markerStart = n.style.markerEnd = ""; }, ms); } else { n.style.clipPath = "inset(0 0 0 0)"; n.style.opacity = 1; }
+      }, at);
+    }
+    at += ms + 80;
+  }
 }
 
 // "run": [{ slider, from, to, ms }]: play a slider like a video (time going forward); past steps jump to the end
