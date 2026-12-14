@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Explain lab</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/jsxgraph@1.10.1/distrib/jsxgraph.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/jsxgraph@1.10.1/distrib/jsxgraphcore.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap">
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; display: grid; grid-template-columns: 340px 1fr; height: 100vh; color: #222; }
+  aside { padding: 16px; border-right: 1px solid #ddd; overflow: auto; background: #fafaf7; }
+  main { display: grid; grid-template-rows: auto 1fr auto; padding: 16px; gap: 12px; min-height: 0; }
+  #board { min-height: 0; border: 14px solid #6b4a2b; border-radius: 6px; box-shadow: inset 0 0 60px #0008, 0 4px 14px #0005;
+    background: radial-gradient(ellipse at 30% 20%, #ffffff0d, transparent 60%), radial-gradient(ellipse at 80% 90%, #ffffff0a, transparent 50%), #24453a; }
+  #board svg { filter: url(#chalk); }
+  #board .JXGtext { font-family: Kalam, cursive !important; color: #f4f1e8; }
+  .predict { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; }
+  .predict button.right { background: #d8f5d8; border-color: #2e9d4f; } .predict button.wrong { background: #fde2dc; border-color: #d9472b; }
+  #say { font-size: 19px; min-height: 3em; }
+  .mistake { background: #fff3f0; border-left: 4px solid #d9472b; padding: 8px 10px; margin: 8px 0; font-size: 14px; }
+  textarea { width: 100%; height: 220px; font: 12px monospace; box-sizing: border-box; }
+  button { font: inherit; padding: 6px 14px; border-radius: 6px; border: 1px solid #aaa; background: #fff; cursor: pointer; }
+  .nav { display: flex; gap: 8px; align-items: center; }
+  #stage { display: grid; min-height: 0; }
+  #stage > * { grid-area: 1 / 1; min-height: 0; }
+  #ink { background: #fff; border: 1px solid #ddd; border-radius: 8px; display: none; align-items: center; justify-content: center; }
+  #ink .pg { position: relative; width: min(100%, 900px); }
+  #ink img { width: 100%; display: block; }
+  .mark { position: absolute; border: 3px solid; border-radius: 12px; animation: pop .5s; }
+  .mark span { position: absolute; top: 100%; left: 0; margin-top: 4px; white-space: nowrap; font-size: 15px; background: #fff; padding: 2px 6px; border-radius: 4px; }
+  @keyframes pop { from { transform: scale(1.3); opacity: 0 } }
+  .likho { margin-top: 10px; padding: 10px 12px; background: #fff8e6; border-left: 4px solid #e08a00; font-size: 17px; }
+  body.embed { grid-template-columns: 1fr; } body.embed aside { display: none; } body.embed main { padding: 8px; }
+  body.embed #say { font-size: 17px; }
+  #err { color: #d9472b; white-space: pre-wrap; font-size: 13px; }
+</style>
+</head>
+<body>
+<aside>
+  <label>Sample <select id="pick"></select></label>
+  <label style="display:block;margin-top:8px">Student's name <input id="name" size="14"></label>
+  <h3 id="title"></h3>
+  <div id="q"></div>
+  <div class="mistake" id="m"></div>
+  <details><summary>Scene JSON (paste one to play it)</summary>
+    <textarea id="json"></textarea><button id="load">Play this JSON</button>
+  </details>
+  <div id="err"></div>
+</aside>
+<main>
+  <div id="say"></div>
+  <svg width="0" height="0" style="position:absolute"><filter id="chalk"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter></svg>
+  <div id="stage"><div id="board" class="jxgbox"></div><div id="ink"></div></div>
+  <div class="nav"><button id="back">← Back</button><button id="next">Next →</button><span id="pos"></span><button id="play" style="margin-left:auto">▶ Play as lecture</button><button id="voice">🔇 Voice off</button></div>
+</main>
+<script>
+const SAMPLES = ["rm-1-distance-displacement.json", "lecture-projectile.json", "real-chase-q5.json", "real-normal-work-q3.json", "real-diode-q1.json", "quad-sign.json", "boat-vectors.json"];
+// Chalk colours on the board; INK keeps strong colours for marks on the student's white page.
+const COLORS = { blue: "#9fd3f5", red: "#f59a8b", green: "#a8e6a1", orange: "#f7c46a", purple: "#d2b0f5", gray: "#b8c2bb", black: "#f4f1e8", white: "#f4f1e8", yellow: "#f7e27a", pink: "#f4a6c8" };
+const INK = { blue: "#2b6cd9", red: "#d9472b", green: "#2e9d4f", orange: "#e08a00" };
+const col = (c) => COLORS[c] || c || COLORS.blue;
+const inkCol = (c) => INK[c] || c;
+Object.assign(JXG.Options.axis, { strokeColor: "#cfd8d2", highlightStrokeColor: "#cfd8d2" });
+JXG.Options.axis.ticks.strokeColor = "#cfd8d2"; JXG.Options.text.color = "#f4f1e8"; JXG.Options.label.strokeColor = "#f4f1e8";
+const $ = (id) => document.getElementById(id);
+let scene, sceneFile = "", step = 0, board, els;
+
+// Every element type the scene format allows. A model's scene is checked against this before it plays (no eval).
+const MAKE = {
+  point: (e) => board.create("point", e.at.map((v) => typeof v === "string" ? expr(v, e.params) : v), { name: e.label || "", fixed: !e.drag, color: col(e.color), size: e.size ?? 3 }),
+  glider: (e) => board.create("glider", [...e.at, ref(e.on)], { name: e.label || "", color: col(e.color), size: 4 }),
+  segment: (e) => board.create("segment", [ref(e.from), ref(e.to)], line(e)),
+  line: (e) => board.create("line", [ref(e.from), ref(e.to)], line(e)),
+  arrow: (e) => board.create("arrow", [ref(e.from), ref(e.to)], line(e)),
+  circle: (e) => board.create("circle", [ref(e.center), e.radius ?? ref(e.through)], line(e)),
+  polygon: (e) => board.create("polygon", e.pts.map(ref), { fillColor: col(e.color), fillOpacity: 0.2, borders: { strokeColor: col(e.color) }, vertices: { visible: false } }),
+  angle: (e) => board.create("angle", e.pts.map(ref), { name: e.label || "", color: col(e.color), radius: e.radius ?? 0.6 }),
+  text: (e) => board.create("text", [...e.at, e.text], { fontSize: e.size ?? 16, color: col(e.color), fixed: true }),
+  slider: (e) => board.create("slider", [e.at[0], e.at[1], e.range], { name: e.label || e.id, snapWidth: e.step ?? 0.1 }),
+  curve: (e) => {
+    const names = Object.keys(e.params || {});
+    const f = board.jc.snippet(e.fn, true, ["x", ...names].join(","), false); // JessieCode: sandboxed maths, not JS
+    const args = () => names.map((n) => ref(e.params[n]).Value());
+    return board.create("functiongraph", [(x) => f(x, ...args()), ...(e.domain || [])], line(e));
+  },
+  shade: (e) => board.create("integral", [[e.from, e.to], ref(e.curve)], { fillColor: col(e.color), fillOpacity: 0.25, label: { visible: false }, curveLeft: { visible: false }, curveRight: { visible: false } }),
+  readout: (e) => board.create("text", [...e.at, () => e.text.replace(/\{(\w+)\.(x|y|value)\}/g, (_, id, k) =>
+    (k === "value" ? ref(id).Value() : k === "x" ? ref(id).X() : ref(id).Y()).toFixed(e.digits ?? 2))], { fontSize: 16, color: col(e.color) }),
+};
+// "4*t" with params { t: "sliderId" }: a coordinate that follows a slider (JessieCode, sandboxed)
+const expr = (s, params = {}) => {
+  const names = Object.keys(params), f = board.jc.snippet(s, true, names.join(","), false);
+  return () => f(...names.map((n) => ref(params[n]).Value()));
+};
+const line = (e) => ({ name: e.label || "", withLabel: !!e.label, strokeColor: col(e.color), strokeWidth: e.width ?? 3, dash: e.dash ? 2 : 0, fixed: true });
+const ref = (v) => {
+  if (typeof v !== "string") return v;
+  if (!els[v]) throw new Error(`"${v}" is used before it is added`);
+  return els[v];
+};
+
+function check(s) {
+  const bad = [];
+  if (!s.board || !Array.isArray(s.steps) || !s.steps.length) bad.push("needs board and steps[]");
+  (s.steps || []).forEach((st, i) => {
+    if (!st.say) bad.push(`step ${i + 1}: no "say"`);
+    (st.add || []).forEach((e) => MAKE[e.type] || bad.push(`step ${i + 1}: unknown type "${e.type}"`));
+  });
+  if (bad.length) throw new Error(bad.join("\n"));
+}
+
+function play(s) {
+  $("err").textContent = "";
+  try { check(s); } catch (e) { $("err").textContent = e.message; return; }
+  scene = s; step = 0;
+  $("title").textContent = s.title || "";
+  const img = (src, alt) => src ? `<img src="${src}" alt="${alt}" style="width:100%;border:1px solid #ddd;border-radius:6px;margin:6px 0">` : "";
+  $("q").innerHTML = (s.question || "") + img(s.figure, "question figure");
+  $("m").innerHTML = `<b>Student's working</b> ${s.mistake?.who ? `(${s.mistake.who})` : ""}${img(s.mistake?.working, "student's working")}`
+    + `<b>Wrote:</b> ${s.mistake?.student_wrote || ""}<br><b>Where it broke:</b> ${s.mistake?.why || ""}`;
+  renderMathInElement($("q"), { delimiters: [{ left: "$", right: "$", display: false }] });
+  $("json").value = JSON.stringify(s, null, 2);
+  render();
+}
+
+// Rebuild the board up to the current step: Back is a replay, so steps never have to be undone.
+function render() {
+  if (board) JXG.JSXGraph.freeBoard(board);
+  const b = scene.board;
+  board = JXG.JSXGraph.initBoard("board", { boundingbox: b.box || [-1, 6, 8, -1], axis: b.axis !== false, grid: !!b.grid, showCopyright: false, showNavigation: false, keepAspectRatio: !!b.square });
+  els = {};
+  try {
+    scene.steps.slice(0, step + 1).forEach((st, i) => {
+      const last = i === step;
+      (st.add || []).forEach((e) => { const el = MAKE[e.type](e); if (e.id) els[e.id] = el; });
+      (st.hide || []).forEach((id) => ref(id).setAttribute({ visible: false }));
+      (st.move || []).forEach((m) => ref(m.id).moveTo(m.to, last ? m.ms ?? 800 : 0));
+      (st.run || []).forEach((r) => run(ref(r.slider), r.from ?? ref(r.slider).Value(), r.to, last ? r.ms ?? 2000 : 0));
+      if (last) (st.highlight || []).forEach((id) => flash(ref(id)));
+    });
+  } catch (e) { $("err").textContent = `step ${step + 1}: ${e.message}`; }
+  const st = scene.steps[step];
+  showInk(st.ink);
+  $("say").innerHTML = st.say + (st.predict ? `<div class="predict">${st.predict.options.map((o, i) => `<button onclick="answer(${i})">${o}</button>`).join("")}</div>` : "") + (st.likho ? `<div class="likho">✍️ <b>Likho:</b> ${st.likho.prompt}<br><button onclick="wrote()">Likh liya ✓</button><div id="kp"></div></div>` : "");
+  const u = new URLSearchParams(location.search); u.set("scene", sceneFile); u.set("step", step + 1);
+  history.replaceState(null, "", "?" + u); // a link to this exact step, to send a student back to (embed and name kept)
+  if (st.likho) tell({ type: "likho", step });
+  speak(st);
+  renderMathInElement($("say"), { delimiters: [{ left: "$", right: "$", display: false }] });
+  $("pos").textContent = `${step + 1} / ${scene.steps.length}`;
+  $("back").disabled = step === 0; $("next").disabled = step === scene.steps.length - 1;
+}
+
+// "run": [{ slider, from, to, ms }]: play a slider like a video (time going forward); past steps jump to the end
+function run(sl, from, to, ms) {
+  const t0 = performance.now(), b = board;
+  const tick = (now) => {
+    if (b !== board) return; // the board was rebuilt (Next/Back): stop
+    const k = ms ? Math.min(1, (now - t0) / ms) : 1;
+    sl.setValue(from + (to - from) * k); board.update();
+    if (k < 1) requestAnimationFrame(tick);
+  };
+  tick(t0);
+}
+
+// "ink": { src, marks: [{ box: [x%, y%, w%, h%], note, color }] }: circle lines on the student's own page
+function showInk(ink) {
+  $("ink").style.display = ink ? "flex" : "none";
+  if (!ink) return;
+  $("ink").innerHTML = `<div class="pg"><img src="${ink.src}">${(ink.marks || []).map((m) =>
+    `<div class="mark" style="left:${m.box[0]}%;top:${m.box[1]}%;width:${m.box[2]}%;height:${m.box[3]}%;border-color:${inkCol(m.color || "red")}">
+     ${m.note ? `<span style="color:${inkCol(m.color || "red")}">${m.note}</span>` : ""}</div>`).join("")}</div>`;
+}
+
+function wrote(checked) {
+  const st = scene.steps[step];
+  if (EMBED && !checked) return tell({ type: "wrote", step });
+  $("kp").innerHTML = "Check your notes. Did you write:<ul>" + st.likho.points.map((p) => `<li>${p}</li>`).join("") + "</ul>";
+  renderMathInElement($("kp"), { delimiters: [{ left: "$", right: "$", display: false }] });
+  if (auto && step < scene.steps.length - 1) setTimeout(() => { if (scene.steps[step] === st) { step++; render(); } }, 6000);
+}
+
+function notWritten() {
+  $("kp").innerHTML = "<b>Pad pe abhi kuch nahi dikha.</b> Pehle notebook mein likho, phir “Likh liya” dabao.";
+  if (voiceOn) playList(files(scene.steps[step], "-n"));
+}
+
+function flash(el) {
+  const w = el.getAttribute("strokeWidth") || 3;
+  el.setAttribute({ strokeWidth: w * 2.5 });
+  setTimeout(() => el.setAttribute({ strokeWidth: w }), 900);
+}
+
+// Voice: the browser's own speech (free, offline-capable). A step may give "speak" to override how "say" is read out.
+let voiceOn = false, auto = false; // auto: a lecture that plays itself, step after step, like a video
+const spokenMath = (m) => m
+  .replace(/\\[dt]?frac\{([^}]*)\}\{([^}]*)\}/g, " $1 over $2 ").replace(/\\tfrac12/g, " half ")
+  .replace(/\\sqrt\{([^}]*)\}/g, " root of $1 ").replace(/\^2/g, " squared ").replace(/\^\{?(\w+)\}?/g, " to the power $1 ")
+  .replace(/_\{?(\w+)\}?/g, " $1 ").replace(/\\cdot|\\times|×/g, " times ").replace(/[−-]/g, " minus ").replace(/\+/g, " plus ")
+  .replace(/=/g, " equals ").replace(/</g, " is less than ").replace(/>/g, " is greater than ").replace(/\//g, " over ")
+  .replace(/\\[a-zA-Z]+/g, " ").replace(/[{}]/g, " ");
+const spoken = (st) => st.speak || st.say.replace(/<[^>]+>/g, "").replace(/\$([^$]+)\$/g, (_, m) => spokenMath(m)).replace(/\s+/g, " ");
+// Sarvam audio from voice.py. A step's "speak" is a string or a list of beats: "text" or { t, mood }.
+// Beats with {name} are voiced per student (audio/<scene>/name-<name>/...). Missing audio falls back to the browser voice.
+const clip = new Audio();
+const beats = (b) => (Array.isArray(b) ? b : b ? [b] : []).map((x) => typeof x === "string" ? { t: x } : x);
+const student = () => $("name").value.trim();
+// part: "" for the step, "-r" / "-w" the reaction to a right / wrong prediction, "-n" the writing pause's nudge;
+// st = null with part "-notes" / "-blank" / "-stuck": the scene's own nudges (step 0)
+function files(st, part = "") {
+  const n = st ? scene.steps.indexOf(st) + 1 : 0, dir = `audio/${sceneFile.replace(".json", "")}`;
+  const list = !st ? beats(scene.nudges?.[part.slice(1)]) : part ? beats(part === "-n" ? st.likho?.nudge : st.predict[part === "-r" ? "right" : "wrong"]) : beats(st.speak).length ? beats(st.speak) : [{ t: spoken(st) }];
+  return list.map((x, k) => x.t.includes("{name}")   // a name line: the page's clip for this student, else one made here, else skipped
+    ? (student() ? { src: nameClips[`${n}${part}-${k + 1}`] || `${dir}/name-${student().toLowerCase()}/${n}${part}-${k + 1}.${EXT}`, t: x.t.replaceAll("{name}", student()), name: true } : null)
+    : { src: `${dir}/${n}${part}-${k + 1}.${EXT}`, t: x.t }).filter(Boolean);
+}
+let seq = 0, pending = null, nameClips = {};   // nameClips: "<step><part>-<beat>" → audio URL, sent by the page (made on the server)
+const EXT = "mp3";
+function playList(list, done) {
+  const my = ++seq;
+  const go = (i) => {
+    if (my !== seq) return;
+    if (i >= list.length) return done && done();
+    const after = () => setTimeout(() => go(i + 1), 350);
+    clip.src = list[i].src; clip.onended = after; clip.onerror = () => list[i].name ? after() : browserVoice(list[i].t, after);
+    clip.play().catch(() => {});
+  };
+  go(0);
+}
+function speak(st) {
+  speechSynthesis.cancel(); clip.pause(); seq++;
+  if (!voiceOn) return;
+  playList(files(st), () => {
+    if (scene.steps[step] !== st) return;
+    if (pending) { const k = pending; pending = null; return playList(files(null, "-" + k), () => scene.steps[step] === st && done()); }
+    done();
+  });
+  function done() {
+    if (st.ask) return tell({ type: "ask", q: st.ask });
+    if (auto && step === scene.steps.length - 1) return tell({ type: "end" });
+    if (auto && !st.likho && !st.predict) setTimeout(() => { step++; render(); }, 700);
+  }
+}
+function answer(i) {
+  const st = scene.steps[step], ok = i === st.predict.answer;
+  document.querySelectorAll(".predict button").forEach((b, k) => { b.disabled = true; if (k === st.predict.answer) b.className = "right"; else if (k === i) b.className = "wrong"; });
+  const go = () => { if (auto && scene.steps[step] === st && step < scene.steps.length - 1) setTimeout(() => { step++; render(); }, 700); };
+  speechSynthesis.cancel(); clip.pause();
+  if (voiceOn) playList(files(st, ok ? "-r" : "-w"), go); else go();
+}
+function browserVoice(text, next) {
+  const u = new SpeechSynthesisUtterance(text);
+  const vs = speechSynthesis.getVoices();
+  u.voice = vs.find((v) => v.lang === "hi-IN") || vs.find((v) => v.lang === "en-IN") || null;
+  u.rate = 0.95;
+  u.onend = next;
+  speechSynthesis.speak(u);
+}
+$("play").onclick = () => {
+  auto = !auto; $("play").textContent = auto ? "⏸ Pause" : "▶ Play as lecture";
+  if (auto) { voiceOn = true; $("voice").textContent = "🔊 Voice on"; render(); } else { speechSynthesis.cancel(); clip.pause(); seq++; }
+};
+$("voice").onclick = () => { voiceOn = !voiceOn; $("voice").textContent = voiceOn ? "🔊 Voice on" : "🔇 Voice off"; speak(scene.steps[step]); };
+
+$("next").onclick = () => { step++; render(); };
+$("back").onclick = () => { step--; render(); };
+$("load").onclick = () => { try { play(JSON.parse($("json").value)); } catch (e) { $("err").textContent = e.message; } };
+$("pick").innerHTML = SAMPLES.map((s) => `<option>${s}</option>`).join("");
+const load = (at = 0) => { sceneFile = $("pick").value; return fetch("scenes/" + sceneFile).then((r) => r.json()).then((s) => { play(s); if (at) { step = Math.min(at, s.steps.length) - 1; render(); } }); };
+$("pick").onchange = () => load();
+const url = new URLSearchParams(location.search); // ?scene=real-chase-q5.json&step=4 opens that step
+// ?embed=1: inside the pilot's test page. The page owns the pad: it starts the lecture, says whether notes were written,
+// nudges when they aren't, and takes over at an "ask" step (a question from the PDF, worked on the pad), then resumes.
+const EMBED = url.has("embed"), tell = (m) => EMBED && parent.postMessage({ lecture: m.type, ...m }, location.origin);
+if (EMBED) document.body.classList.add("embed");
+addEventListener("message", (e) => {
+  if (e.origin !== location.origin || !e.data?.lecture) return;
+  const m = e.data, st = scene.steps[step];
+  if (m.lecture === "start") { auto = true; voiceOn = true; $("play").textContent = "⏸ Pause"; $("voice").textContent = "🔊 Voice on"; render(); }
+  if (m.lecture === "names") nameClips = m.clips || {};
+  if (m.lecture === "resume" && step < scene.steps.length - 1) { step++; render(); }
+  if (m.lecture === "notes") m.ok ? wrote(true) : notWritten();
+  if (m.lecture === "nudge" && voiceOn) {   // kind: none = the writing pause's own; "notes" / "blank" / "stuck" = the scene's
+    if (m.kind === "notes") pending = "notes";   // never over the teaching: said when this step's voice ends
+    else playList(m.kind ? files(null, "-" + m.kind) : st.likho ? files(st, "-n") : []);
+  }
+});
+$("name").value = url.get("name") || localStorage.getItem("lab-name") || ""; localStorage.setItem("lab-name", student());
+$("name").onchange = () => localStorage.setItem("lab-name", student());
+if (/^[\w-]+\.json$/.test(url.get("scene") || "")) { if (!SAMPLES.includes(url.get("scene"))) $("pick").append(new Option(url.get("scene"))); $("pick").value = url.get("scene"); }
+load(+url.get("step") || 0).then(() => tell({ type: "ready" }));   // the page starts the lecture once the scene is in
+</script>
+</body>
+</html>

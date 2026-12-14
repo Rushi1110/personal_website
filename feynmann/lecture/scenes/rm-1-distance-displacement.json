@@ -1,0 +1,1268 @@
+{
+  "title": "Rectilinear Motion · Lecture 1: distance vs displacement",
+  "question": "JEE Physics · Rectilinear Motion (Resonance theory, sections 2–3.3, Example 1). Concept lecture, Hinglish voice.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture. It stops at the ✍️ step for you to write in your notebook."
+  },
+  "board": {
+    "box": [
+      -3.5,
+      7,
+      12.5,
+      -2.2
+    ],
+    "square": true,
+    "axis": false
+  },
+  "steps": [
+    {
+      "say": "Are you moving right now? It depends on <b>who is watching</b>. To your friend on the platform, you're moving with the train. To the person sitting next to you, you're at rest. Motion always needs an observer.",
+      "speak": [
+        {
+          "t": "{name}, चलो एक सवाल से शुरू करते हैं।",
+          "mood": "warm"
+        },
+        {
+          "t": "आप अभी train में बैठे हो, window seat पे। बताओ... क्या आप move कर रहे हो?",
+          "mood": "curious"
+        },
+        {
+          "t": "Platform पे खड़ा आपका दोस्त कहेगा, हाँ! बिल्कुल, train के साथ भाग रहा है।",
+          "mood": "excited"
+        }
+      ],
+      "add": [
+        {
+          "id": "tr",
+          "type": "slider",
+          "at": [
+            [
+              7,
+              6.6
+            ],
+            [
+              11,
+              6.6
+            ]
+          ],
+          "range": [
+            0,
+            0,
+            5
+          ],
+          "label": "time",
+          "step": 0.01
+        },
+        {
+          "id": "plat",
+          "type": "segment",
+          "from": [
+            -3.5,
+            3.9
+          ],
+          "to": [
+            12.5,
+            3.9
+          ],
+          "color": "black",
+          "label": "",
+          "width": 3,
+          "dash": false
+        },
+        {
+          "id": "t1",
+          "type": "point",
+          "at": [
+            0,
+            4.2
+          ],
+          "color": "blue",
+          "label": "",
+          "size": 0
+        },
+        {
+          "id": "a1",
+          "type": "point",
+          "at": [
+            "tr",
+            4.2
+          ],
+          "color": "blue",
+          "label": "",
+          "size": 0,
+          "params": {
+            "tr": "tr"
+          }
+        },
+        {
+          "id": "a2",
+          "type": "point",
+          "at": [
+            "tr+4",
+            4.2
+          ],
+          "color": "blue",
+          "label": "",
+          "size": 0,
+          "params": {
+            "tr": "tr"
+          }
+        },
+        {
+          "id": "a3",
+          "type": "point",
+          "at": [
+            "tr+4",
+            5.4
+          ],
+          "color": "blue",
+          "label": "",
+          "size": 0,
+          "params": {
+            "tr": "tr"
+          }
+        },
+        {
+          "id": "a4",
+          "type": "point",
+          "at": [
+            "tr",
+            5.4
+          ],
+          "color": "blue",
+          "label": "",
+          "size": 0,
+          "params": {
+            "tr": "tr"
+          }
+        },
+        {
+          "id": "train",
+          "type": "polygon",
+          "pts": [
+            "a1",
+            "a2",
+            "a3",
+            "a4"
+          ],
+          "color": "blue"
+        },
+        {
+          "id": "you",
+          "type": "point",
+          "at": [
+            "tr+2",
+            4.8
+          ],
+          "color": "red",
+          "label": "you",
+          "size": 5,
+          "params": {
+            "tr": "tr"
+          }
+        },
+        {
+          "id": "friend",
+          "type": "point",
+          "at": [
+            1,
+            4.3
+          ],
+          "color": "green",
+          "label": "friend on platform",
+          "size": 5
+        }
+      ],
+      "run": [
+        {
+          "slider": "tr",
+          "from": 0,
+          "to": 5,
+          "ms": 4000
+        }
+      ]
+    },
+    {
+      "say": "And for the friend sitting <b>next to you</b> in the train — are you moving?",
+      "speak": [
+        {
+          "t": "अब ज़रा सोचो। जो दोस्त train में आपके बगल में बैठा है, उसके लिए... क्या आप move कर रहे हो?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Haan, moving",
+          "Nahi, at rest"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "एकदम सही! उसके लिए आप वहीं के वहीं हो।",
+            "mood": "excited"
+          },
+          {
+            "t": "तो motion अकेली चीज़ नहीं है। Motion हमेशा किसी observer के respect में होता है।",
+            "mood": "slow"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "अरे, करीब था! पर देखो, वो दोस्त भी आपके साथ ही move कर रहा है।",
+            "mood": "warm"
+          },
+          {
+            "t": "उसके लिए आपकी जगह बदल ही नहीं रही, तो आप rest में हो। Motion हमेशा किसी observer के respect में होता है।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "On a straight line, to say <b>where</b> something is, pick an origin O and call one direction positive. Position = how far from O, and on which side. This point is at $x = +3$ m, that one at $x = -2$ m.",
+      "speak": [
+        {
+          "t": "ठीक है, अब physics वाली भाषा में बात करते हैं।",
+          "mood": "warm"
+        },
+        {
+          "t": "सीधी line पे कोई चीज़ कहाँ है, ये बताने के लिए हम एक origin O चुनते हैं, और एक direction को positive मान लेते हैं। Right positive, left negative।",
+          "mood": "calm"
+        },
+        {
+          "t": "Position का मतलब: O से कितनी दूर, और किस तरफ़। ये point plus तीन meter पे है... और ये, minus दो meter पे।",
+          "mood": "slow"
+        }
+      ],
+      "hide": [
+        "tr",
+        "plat",
+        "train",
+        "you",
+        "friend"
+      ],
+      "add": [
+        {
+          "id": "line",
+          "type": "arrow",
+          "from": [
+            -3.5,
+            0
+          ],
+          "to": [
+            12,
+            0
+          ],
+          "color": "black",
+          "label": "",
+          "width": 2,
+          "dash": false
+        },
+        {
+          "id": "tk-3",
+          "type": "point",
+          "at": [
+            -3,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl-3",
+          "type": "text",
+          "at": [
+            -3.15,
+            -0.55
+          ],
+          "text": "-3",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk-2",
+          "type": "point",
+          "at": [
+            -2,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl-2",
+          "type": "text",
+          "at": [
+            -2.15,
+            -0.55
+          ],
+          "text": "-2",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk-1",
+          "type": "point",
+          "at": [
+            -1,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl-1",
+          "type": "text",
+          "at": [
+            -1.15,
+            -0.55
+          ],
+          "text": "-1",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk0",
+          "type": "point",
+          "at": [
+            0,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl0",
+          "type": "text",
+          "at": [
+            -0.15,
+            -0.55
+          ],
+          "text": "0",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk1",
+          "type": "point",
+          "at": [
+            1,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl1",
+          "type": "text",
+          "at": [
+            0.85,
+            -0.55
+          ],
+          "text": "1",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk2",
+          "type": "point",
+          "at": [
+            2,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl2",
+          "type": "text",
+          "at": [
+            1.85,
+            -0.55
+          ],
+          "text": "2",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk3",
+          "type": "point",
+          "at": [
+            3,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl3",
+          "type": "text",
+          "at": [
+            2.85,
+            -0.55
+          ],
+          "text": "3",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk4",
+          "type": "point",
+          "at": [
+            4,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl4",
+          "type": "text",
+          "at": [
+            3.85,
+            -0.55
+          ],
+          "text": "4",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk5",
+          "type": "point",
+          "at": [
+            5,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl5",
+          "type": "text",
+          "at": [
+            4.85,
+            -0.55
+          ],
+          "text": "5",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk6",
+          "type": "point",
+          "at": [
+            6,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl6",
+          "type": "text",
+          "at": [
+            5.85,
+            -0.55
+          ],
+          "text": "6",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk7",
+          "type": "point",
+          "at": [
+            7,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl7",
+          "type": "text",
+          "at": [
+            6.85,
+            -0.55
+          ],
+          "text": "7",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk8",
+          "type": "point",
+          "at": [
+            8,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl8",
+          "type": "text",
+          "at": [
+            7.85,
+            -0.55
+          ],
+          "text": "8",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk9",
+          "type": "point",
+          "at": [
+            9,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl9",
+          "type": "text",
+          "at": [
+            8.85,
+            -0.55
+          ],
+          "text": "9",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk10",
+          "type": "point",
+          "at": [
+            10,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl10",
+          "type": "text",
+          "at": [
+            9.85,
+            -0.55
+          ],
+          "text": "10",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "tk11",
+          "type": "point",
+          "at": [
+            11,
+            0
+          ],
+          "size": 1,
+          "color": "gray",
+          "label": ""
+        },
+        {
+          "id": "tl11",
+          "type": "text",
+          "at": [
+            10.85,
+            -0.55
+          ],
+          "text": "11",
+          "size": 13,
+          "color": "gray"
+        },
+        {
+          "id": "O",
+          "type": "point",
+          "at": [
+            0,
+            0
+          ],
+          "color": "black",
+          "label": "O",
+          "size": 4
+        },
+        {
+          "id": "A",
+          "type": "point",
+          "at": [
+            3,
+            0
+          ],
+          "color": "blue",
+          "label": "x = +3 m",
+          "size": 5
+        },
+        {
+          "id": "B",
+          "type": "point",
+          "at": [
+            -2,
+            0
+          ],
+          "color": "red",
+          "label": "x = −2 m",
+          "size": 5
+        }
+      ]
+    },
+    {
+      "say": "Now you walk from $x = 2$ to $x = 7$. <b>Displacement</b> = final position − initial position = $7 - 2 = +5$ m. It only cares where you started and where you ended.",
+      "speak": [
+        {
+          "t": "अब आप चलना शुरू करते हो, x बराबर दो से x बराबर सात तक।",
+          "mood": "calm"
+        },
+        {
+          "t": "Displacement मतलब final position minus initial position। सात minus दो... plus पाँच meter।",
+          "mood": "slow"
+        }
+      ],
+      "hide": [
+        "A",
+        "B"
+      ],
+      "add": [
+        {
+          "id": "C",
+          "type": "point",
+          "at": [
+            2,
+            0
+          ],
+          "color": "orange",
+          "label": "you",
+          "size": 6
+        },
+        {
+          "id": "p1",
+          "type": "segment",
+          "from": [
+            2,
+            1.4
+          ],
+          "to": [
+            7,
+            1.4
+          ],
+          "color": "orange",
+          "label": "",
+          "width": 3,
+          "dash": false
+        }
+      ],
+      "move": [
+        {
+          "id": "C",
+          "to": [
+            7,
+            0
+          ],
+          "ms": 1500
+        }
+      ],
+      "highlight": [
+        "p1"
+      ]
+    },
+    {
+      "say": "You turn back and stop at $x = 4$. How much <b>distance</b> have you walked in total?",
+      "add": [
+        {
+          "id": "p2",
+          "type": "segment",
+          "from": [
+            7,
+            1.9
+          ],
+          "to": [
+            4,
+            1.9
+          ],
+          "color": "orange",
+          "label": "",
+          "width": 3,
+          "dash": false
+        }
+      ],
+      "move": [
+        {
+          "id": "C",
+          "to": [
+            4,
+            0
+          ],
+          "ms": 1200
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब twist आता है! आप वापस मुड़ते हो और x बराबर चार पे रुक जाते हो।",
+          "mood": "excited"
+        },
+        {
+          "t": "बताओ, अब तक total कितना distance चले?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "2 m",
+          "5 m",
+          "8 m"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "शाबाश! पाँच आगे, तीन पीछे, total आठ meter।",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "हम्म, यहीं सब फँसते हैं। Distance में आपके सारे कदम गिने जाते हैं।",
+            "mood": "warm"
+          },
+          {
+            "t": "पाँच meter आगे, फिर तीन meter पीछे। Total आठ meter।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Then you turn back and stop at $x = 4$. <b>Distance</b> is the actual path walked: $5 + 3 = 8$ m. But displacement is just $4 - 2 = +2$ m.",
+      "add": [
+        {
+          "id": "d1",
+          "type": "arrow",
+          "from": [
+            2,
+            0.7
+          ],
+          "to": [
+            4,
+            0.7
+          ],
+          "color": "green",
+          "label": "displacement +2 m",
+          "width": 4,
+          "dash": false
+        },
+        {
+          "id": "lbl1",
+          "type": "text",
+          "at": [
+            7.6,
+            1.9
+          ],
+          "text": "distance = 5 + 3 = 8 m",
+          "color": "orange",
+          "size": 15
+        }
+      ],
+      "highlight": [
+        "d1"
+      ],
+      "speak": [
+        {
+          "t": "लेकिन displacement? वो तो सिर्फ़ start और end देखता है। चार minus दो, plus दो meter।",
+          "mood": "slow"
+        },
+        {
+          "t": "आठ meter चले, पर displacement सिर्फ़ दो। दिलचस्प है ना?",
+          "mood": "curious"
+        }
+      ]
+    },
+    {
+      "say": "Now walk back to where you started. What is your <b>displacement</b> now?",
+      "hide": [
+        "d1",
+        "lbl1"
+      ],
+      "add": [
+        {
+          "id": "p3",
+          "type": "segment",
+          "from": [
+            4,
+            2.4
+          ],
+          "to": [
+            2,
+            2.4
+          ],
+          "color": "orange",
+          "label": "",
+          "width": 3,
+          "dash": false
+        }
+      ],
+      "move": [
+        {
+          "id": "C",
+          "to": [
+            2,
+            0
+          ],
+          "ms": 1000
+        }
+      ],
+      "speak": [
+        {
+          "t": "{name}, ये वाला ध्यान से।",
+          "mood": "warm"
+        },
+        {
+          "t": "अब आप वापस वहीं चलते हो, जहाँ से शुरू किया था। बताओ, अब displacement कितना है?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "10 m",
+          "0 m",
+          "2 m"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "वाह! बिल्कुल ज़ीरो। आप वहीं खत्म हुए जहाँ से शुरू किया।",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "कोई बात नहीं, ये बहुत common गलती है।",
+            "mood": "warm"
+          },
+          {
+            "t": "Start भी x बराबर दो, end भी x बराबर दो। दो minus दो, ज़ीरो।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Walk back to where you started. Distance keeps growing: $5 + 3 + 2 = 10$ m. Displacement is <b>zero</b>: you ended where you began.",
+      "add": [
+        {
+          "id": "lbl2",
+          "type": "text",
+          "at": [
+            7.6,
+            2.4
+          ],
+          "text": "distance = 10 m,  displacement = 0",
+          "color": "orange",
+          "size": 15
+        }
+      ],
+      "speak": [
+        {
+          "t": "तो distance बढ़ता रहा, पाँच, तीन, दो, total दस meter।",
+          "mood": "calm"
+        },
+        {
+          "t": "पर displacement? ज़ीरो। पूरे दस meter चले, और displacement ज़ीरो!",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "Now walk from $x = 2$ to $x = -1$. Displacement $= -1 - 2 = -3$ m. The minus sign just means <b>left</b>. Displacement has a direction, so it can be negative. Distance never is.",
+      "speak": [
+        {
+          "t": "एक आख़िरी बात। अब x बराबर दो से x बराबर minus एक तक चलो।",
+          "mood": "calm"
+        },
+        {
+          "t": "Displacement: minus एक minus दो, यानी minus तीन meter।",
+          "mood": "slow"
+        },
+        {
+          "t": "ये minus sign डरने वाली चीज़ नहीं है। बस बता रहा है कि आप left गए। Displacement negative हो सकता है, distance कभी नहीं।",
+          "mood": "warm"
+        }
+      ],
+      "hide": [
+        "p1",
+        "p2",
+        "p3",
+        "lbl2"
+      ],
+      "add": [
+        {
+          "id": "d2",
+          "type": "arrow",
+          "from": [
+            2,
+            0.7
+          ],
+          "to": [
+            -1,
+            0.7
+          ],
+          "color": "red",
+          "label": "displacement −3 m",
+          "width": 4,
+          "dash": false
+        }
+      ],
+      "move": [
+        {
+          "id": "C",
+          "to": [
+            -1,
+            0
+          ],
+          "ms": 1200
+        }
+      ],
+      "highlight": [
+        "d2"
+      ]
+    },
+    {
+      "say": "Pause the lecture and write it in your own words.",
+      "speak": [
+        {
+          "t": "{name}, अब pen उठाओ!",
+          "mood": "excited"
+        },
+        {
+          "t": "Lecture यहीं रुका है। अपनी notebook में, अपने words में लिखो, distance और displacement में क्या फ़र्क है। और एक अपना example भी।",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Distance aur displacement mein kya fark hai? Apna ek example bhi likho.",
+        "points": [
+          "Distance = the whole path walked, never negative",
+          "Displacement = final position − initial position, so it has a sign (direction)",
+          "A round trip: distance > 0 but displacement = 0"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, notebook खाली दिख रही है।",
+            "mood": "warm"
+          },
+          {
+            "t": "दो line ही सही, अपने words में लिख लो। मैं रुका हूँ।",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Example 1 from your module. Ram takes path 1, the straight line, from P to Q (100 m). Shyam takes path 2, the semicircle.",
+      "speak": [
+        {
+          "t": "अब आपके module का Example 1।",
+          "mood": "warm"
+        },
+        {
+          "t": "राम P से Q तक सीधे रास्ते से जाता है, path one, सौ meter। और श्याम? वो semicircle वाले path two से जाता है।",
+          "mood": "calm"
+        }
+      ],
+      "hide": [
+        "tk-3",
+        "tl-3",
+        "tk-2",
+        "tl-2",
+        "tk-1",
+        "tl-1",
+        "tk0",
+        "tl0",
+        "tk1",
+        "tl1",
+        "tk2",
+        "tl2",
+        "tk3",
+        "tl3",
+        "tk4",
+        "tl4",
+        "tk5",
+        "tl5",
+        "tk6",
+        "tl6",
+        "tk7",
+        "tl7",
+        "tk8",
+        "tl8",
+        "tk9",
+        "tl9",
+        "tk10",
+        "tl10",
+        "tk11",
+        "tl11",
+        "line",
+        "O",
+        "C",
+        "d2"
+      ],
+      "add": [
+        {
+          "id": "s",
+          "type": "slider",
+          "at": [
+            [
+              7,
+              6.6
+            ],
+            [
+              11,
+              6.6
+            ]
+          ],
+          "range": [
+            0,
+            0,
+            1
+          ],
+          "label": "walk",
+          "step": 0.01
+        },
+        {
+          "id": "P",
+          "type": "point",
+          "at": [
+            0,
+            0
+          ],
+          "color": "black",
+          "label": "P",
+          "size": 4
+        },
+        {
+          "id": "Q",
+          "type": "point",
+          "at": [
+            10,
+            0
+          ],
+          "color": "black",
+          "label": "Q",
+          "size": 4
+        },
+        {
+          "id": "straight",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            10,
+            0
+          ],
+          "color": "blue",
+          "label": "",
+          "width": 2,
+          "dash": true
+        },
+        {
+          "id": "arc",
+          "type": "curve",
+          "fn": "sqrt(25-(x-5)^2)",
+          "domain": [
+            0,
+            10
+          ],
+          "color": "purple",
+          "dash": true,
+          "width": 2
+        },
+        {
+          "id": "riya",
+          "type": "point",
+          "at": [
+            "10*s",
+            0
+          ],
+          "color": "blue",
+          "label": "Ram",
+          "size": 6,
+          "params": {
+            "s": "s"
+          }
+        },
+        {
+          "id": "aman",
+          "type": "point",
+          "at": [
+            "5-5*cos(3.14159*s)",
+            "5*sin(3.14159*s)"
+          ],
+          "color": "purple",
+          "label": "Shyam",
+          "size": 6,
+          "params": {
+            "s": "s"
+          }
+        }
+      ],
+      "run": [
+        {
+          "slider": "s",
+          "from": 0,
+          "to": 1,
+          "ms": 4000
+        }
+      ]
+    },
+    {
+      "say": "Your turn: solve <b>Example 1</b> on the pad. (a) Distance travelled by Ram and Shyam? (b) Displacement of Ram and Shyam?",
+      "speak": [
+        {
+          "t": "{name}, अब आपकी बारी!",
+          "mood": "excited"
+        },
+        {
+          "t": "Pad पे solve करो: राम और श्याम, दोनों का distance कितना, और displacement कितना? आराम से, अपनी working लिखो।",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "Let's check. Displacement: both went P → Q, so <b>100 m</b> each. Distance: Ram 100 m; Shyam half a circle of radius 50 m $= 50\\pi \\approx 157$ m.",
+      "speak": [
+        {
+          "t": "चलो, साथ में check करते हैं।",
+          "mood": "warm"
+        },
+        {
+          "t": "Displacement: दोनों P से Q गए, तो दोनों का सौ meter।",
+          "mood": "slow"
+        },
+        {
+          "t": "Distance: राम का सौ meter। और श्याम का आधा circle, radius पचास, यानी पचास pie, लगभग एक सौ सत्तावन meter।",
+          "mood": "calm"
+        },
+        {
+          "t": "अगर आपके pad पे भी यही आया, शाबाश! नहीं आया, तो lecture के बाद Feynmann के साथ आपकी working देखेंगे।",
+          "mood": "warm"
+        }
+      ],
+      "add": [
+        {
+          "id": "dPQ",
+          "type": "arrow",
+          "from": [
+            0,
+            -0.8
+          ],
+          "to": [
+            10,
+            -0.8
+          ],
+          "color": "green",
+          "label": "displacement = 100 m (both)",
+          "width": 4,
+          "dash": false
+        },
+        {
+          "id": "lblA",
+          "type": "text",
+          "at": [
+            6.3,
+            5.6
+          ],
+          "text": "Shyam's distance = 50π ≈ 157 m",
+          "color": "purple",
+          "size": 15
+        }
+      ],
+      "highlight": [
+        "dPQ"
+      ]
+    },
+    {
+      "say": "So distance is always at least as big as the size of the displacement. They are equal only when you move in a straight line <b>without turning back</b>.",
+      "speak": [
+        {
+          "t": "तो आज की बात याद रखो।",
+          "mood": "warm"
+        },
+        {
+          "t": "Distance हमेशा displacement के size के बराबर या उससे ज़्यादा होता है।",
+          "mood": "slow"
+        },
+        {
+          "t": "दोनों बराबर तभी होते हैं, जब आप सीधी line में, बिना वापस मुड़े चलते हो।",
+          "mood": "slow"
+        },
+        {
+          "t": "{name}, अगले lecture में देखेंगे कि ये चीज़ कितनी तेज़ी से बदलती है। मिलते हैं!",
+          "mood": "excited"
+        }
+      ],
+      "add": [
+        {
+          "type": "text",
+          "at": [
+            -3,
+            -1.6
+          ],
+          "text": "distance ≥ |displacement|   (equal only on a straight line, no turning back)",
+          "color": "black",
+          "size": 16
+        }
+      ]
+    }
+  ],
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, एक second।",
+        "mood": "warm"
+      },
+      {
+        "t": "जो अभी board पे आया, उसकी एक line अपने pad पे लिख लो। लिखोगे तो याद रहेगा।",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, pad अभी खाली है।",
+        "mood": "warm"
+      },
+      {
+        "t": "शुरू करो, जो पता है वहीं से। Diagram बनाओ, P और Q mark करो।",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, अटक गए क्या?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: displacement सिर्फ़ start और end देखता है। Distance पूरा रास्ता गिनता है।",
+        "mood": "warm"
+      }
+    ]
+  }
+}
