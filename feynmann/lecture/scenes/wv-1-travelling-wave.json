@@ -1,0 +1,1718 @@
+{
+  "title": "Wave on a string · Lecture 1: what moves, and what doesn't",
+  "question": "JEE Physics · Wave on a string. Follows the Resonance module in order: Waves, Types of mechanical waves, Describing waves, Wavelength–frequency–speed, Travelling wave, Example 1.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, एक second।",
+        "mood": "warm"
+      },
+      {
+        "t": "जो अभी board पे आया, उसकी एक line अपने pad पे लिख लो। लिखोगे तो याद रहेगा।",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, pad अभी खाली है।",
+        "mood": "warm"
+      },
+      {
+        "t": "शुरू करो: y of zero comma t लिखो, फिर t की जगह t minus x by v रखो।",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, अटक गए क्या?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: P पे अभी वही हो रहा है जो left end पे x by v पहले हुआ था। तो t की जगह t minus x by two रखो।",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, कोई भी एक चुन लो।",
+        "mood": "warm"
+      },
+      {
+        "t": "यहाँ गलत होना बिल्कुल ठीक है। अंदाज़ा लगाना ही तो सीखने का पहला कदम है।",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, लिख लिया? तो नीचे वाला button दबा दो।",
+        "mood": "warm"
+      },
+      {
+        "t": "अटके हो तो भी कोई बात नहीं। जितना आता है उतना लिखो, button दबाओ, मैं देख लूँगा।",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Wave on a string · Lecture 1</div>A stadium wave: every person only stands up and sits down. Yet the wave runs around the whole stadium.",
+      "add": [
+        {
+          "id": "t",
+          "type": "slider",
+          "at": [
+            [
+              100,
+              100
+            ],
+            [
+              101,
+              100
+            ]
+          ],
+          "range": [
+            -3,
+            -3,
+            16
+          ],
+          "hidden": true
+        },
+        {
+          "id": "rope",
+          "type": "curve",
+          "fn": "2.2+1.4*exp(-(x-t)^2/1.5)",
+          "domain": [
+            0,
+            12
+          ],
+          "color": "gray",
+          "width": 1,
+          "beat": 2,
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p0",
+          "type": "point",
+          "at": [
+            0,
+            "2.2+1.4*exp(-(0-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p1",
+          "type": "point",
+          "at": [
+            1,
+            "2.2+1.4*exp(-(1-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p2",
+          "type": "point",
+          "at": [
+            2,
+            "2.2+1.4*exp(-(2-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p3",
+          "type": "point",
+          "at": [
+            3,
+            "2.2+1.4*exp(-(3-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p4",
+          "type": "point",
+          "at": [
+            4,
+            "2.2+1.4*exp(-(4-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p5",
+          "type": "point",
+          "at": [
+            5,
+            "2.2+1.4*exp(-(5-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p6",
+          "type": "point",
+          "at": [
+            6,
+            "2.2+1.4*exp(-(6-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p7",
+          "type": "point",
+          "at": [
+            7,
+            "2.2+1.4*exp(-(7-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p8",
+          "type": "point",
+          "at": [
+            8,
+            "2.2+1.4*exp(-(8-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p9",
+          "type": "point",
+          "at": [
+            9,
+            "2.2+1.4*exp(-(9-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p10",
+          "type": "point",
+          "at": [
+            10,
+            "2.2+1.4*exp(-(10-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p11",
+          "type": "point",
+          "at": [
+            11,
+            "2.2+1.4*exp(-(11-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "p12",
+          "type": "point",
+          "at": [
+            12,
+            "2.2+1.4*exp(-(12-t)^2/1.5)"
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        }
+      ],
+      "run": [
+        {
+          "slider": "t",
+          "from": -3,
+          "to": 15,
+          "ms": 9000,
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "नमस्ते {name}! कैसे हो? चलो, आराम से बैठ जाओ, notebook और pen पास रख लो। आज एक नया chapter: Waves।",
+          "mood": "warm"
+        },
+        {
+          "t": "कभी stadium में Mexican wave देखी है? हर इंसान बस अपनी seat पे खड़ा होता है, और बैठ जाता है।",
+          "mood": "curious"
+        },
+        {
+          "t": "कोई अपनी seat छोड़ के नहीं भागता... फिर भी wave पूरे stadium में घूम जाती है! ये देखो।",
+          "mood": "excited"
+        },
+        {
+          "t": "आज का पूरा lecture इसी एक बात पे है: wave में क्या आगे बढ़ता है, और क्या नहीं।",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Waves</div><i>“Mechanical waves require a medium to travel through.”</i> … <i>“The atoms in the medium do not, however, experience any net displacement. As the wave passes, the atoms simply move back and forth.”</i>",
+      "add": [
+        {
+          "id": "red",
+          "type": "point",
+          "at": [
+            6,
+            "2.2+1.4*exp(-(6-t)^2/1.5)"
+          ],
+          "color": "red",
+          "size": 6,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        }
+      ],
+      "run": [
+        {
+          "slider": "t",
+          "from": -3,
+          "to": 15,
+          "ms": 8000,
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "Module यहीं से शुरू होता है। String waves, sound, पानी की waves, ये सब mechanical waves हैं। इन्हें चलने के लिए medium चाहिए। Light अलग है, वो electromagnetic wave है, उसे medium नहीं चाहिए।",
+          "mood": "calm"
+        },
+        {
+          "t": "Medium के atoms एक दूसरे पे force लगाते हैं। एक हिला, तो उसने पड़ोसी को हिलाया, उसने अगले को। ऐसे disturbance आगे बढ़ता है।",
+          "mood": "calm"
+        },
+        {
+          "t": "अब इस लाल particle को ध्यान से देखो।",
+          "mood": "slow"
+        },
+        {
+          "t": "Module की सबसे ज़रूरी line: atoms का कोई net displacement नहीं होता। Wave गुज़रती है, और atoms बस आगे पीछे होते हैं, अपनी जगह पे।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "The wave went from left to right. Where is the red particle at the end?",
+      "speak": [
+        {
+          "t": "तो बताओ: wave तो बाएँ से दाएँ चली गई। लाल particle आख़िर में कहाँ है?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Carried to the right with the wave",
+          "Back where it started",
+          "A little to the left"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "बिल्कुल! वो वहीं वापस आ गया जहाँ से चला था। आगे बढ़ा disturbance, particle नहीं।",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "यहीं सब फँसते हैं। दोबारा याद करो, वो बस ऊपर गया और नीचे आ गया।",
+            "mood": "warm"
+          },
+          {
+            "t": "Wave के साथ shape और energy आगे जाती है, particle नहीं।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Types of mechanical waves · 1. Direction of particle motion</div><i>“If the disturbance travels in the x direction but the particles move in a direction perpendicular to the x axis as the wave passes it is called a transverse wave. If the motion of the particles were parallel to the x axis then it is called a longitudinal wave.”</i>",
+      "hide": [
+        "red"
+      ],
+      "add": [
+        {
+          "id": "tr",
+          "type": "text",
+          "at": [
+            -1.4,
+            4.6
+          ],
+          "text": "Transverse: particles ⟂ wave (guitar string)",
+          "size": 17,
+          "color": "yellow",
+          "beat": 2
+        },
+        {
+          "id": "l0",
+          "type": "point",
+          "at": [
+            "0+0.45*exp(-(0-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l1",
+          "type": "point",
+          "at": [
+            "1+0.45*exp(-(1-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l2",
+          "type": "point",
+          "at": [
+            "2+0.45*exp(-(2-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l3",
+          "type": "point",
+          "at": [
+            "3+0.45*exp(-(3-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l4",
+          "type": "point",
+          "at": [
+            "4+0.45*exp(-(4-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l5",
+          "type": "point",
+          "at": [
+            "5+0.45*exp(-(5-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l6",
+          "type": "point",
+          "at": [
+            "6+0.45*exp(-(6-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l7",
+          "type": "point",
+          "at": [
+            "7+0.45*exp(-(7-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l8",
+          "type": "point",
+          "at": [
+            "8+0.45*exp(-(8-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l9",
+          "type": "point",
+          "at": [
+            "9+0.45*exp(-(9-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l10",
+          "type": "point",
+          "at": [
+            "10+0.45*exp(-(10-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l11",
+          "type": "point",
+          "at": [
+            "11+0.45*exp(-(11-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "l12",
+          "type": "point",
+          "at": [
+            "12+0.45*exp(-(12-t)^2/1.5)",
+            -1.6
+          ],
+          "color": "white",
+          "size": 3,
+          "beat": 3,
+          "label": "",
+          "params": {
+            "t": "t"
+          }
+        },
+        {
+          "id": "lo",
+          "type": "text",
+          "at": [
+            -1.4,
+            -2.6
+          ],
+          "text": "Longitudinal: particles ∥ wave (sound)",
+          "size": 17,
+          "color": "yellow",
+          "beat": 3
+        }
+      ],
+      "run": [
+        {
+          "slider": "t",
+          "from": -3,
+          "to": 15,
+          "ms": 8000,
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "Module का पहला classification: particles किस direction में हिलते हैं।",
+          "mood": "calm"
+        },
+        {
+          "t": "Wave x direction में चली, और particle उसके perpendicular हिला, ऊपर नीचे। इसे कहते हैं transverse wave। Guitar की string पे pulse, transverse है।",
+          "mood": "calm"
+        },
+        {
+          "t": "और अगर particles wave की ही direction में, आगे पीछे हिलें, तो longitudinal wave। Sound, longitudinal wave है।",
+          "mood": "calm"
+        },
+        {
+          "t": "दोनों को साथ में देखो। ऊपर वाले ऊपर नीचे, नीचे वाले आगे पीछे। और किसी में भी, कोई particle भाग नहीं जाता।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Types · 2. Dimensions · 3. Periodicity · 4. Wave fronts</div>String: 1-D · ripples on a pond: 2-D · sound of a gunshot: 3-D.<br>One stone: a <b>pulse</b>. Stones at even intervals: a <b>periodic</b> wave.<br>Ripples: circular · sound from a point: spherical · far away: plane.<br><i>“A solid can sustain transverse as well as longitudinal wave”</i>; a fluid, only longitudinal.",
+      "hide": [
+        "rope",
+        "tr",
+        "lo",
+        "p0",
+        "p1",
+        "p2",
+        "p3",
+        "p4",
+        "p5",
+        "p6",
+        "p7",
+        "p8",
+        "p9",
+        "p10",
+        "p11",
+        "p12",
+        "l0",
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6",
+        "l7",
+        "l8",
+        "l9",
+        "l10",
+        "l11",
+        "l12"
+      ],
+      "add": [
+        {
+          "id": "d1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.2
+          ],
+          "text": "1-D: string   ·   2-D: pond   ·   3-D: sound",
+          "size": 18,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "d2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.9
+          ],
+          "text": "one stone → pulse   ·   stones at even gaps → periodic",
+          "size": 18,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "d3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.6
+          ],
+          "text": "wave fronts: circular · spherical · plane (far away)",
+          "size": 18,
+          "color": "white",
+          "beat": 3
+        },
+        {
+          "id": "d4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.0
+          ],
+          "text": "solid: transverse + longitudinal   ·   fluid: only longitudinal",
+          "size": 18,
+          "color": "yellow",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "Module तीन और तरीक़े बताता है waves को बाँटने के। एक: dimensions। String पे wave one D, तालाब में ripples two D, और gunshot की आवाज़ three D।",
+          "mood": "calm"
+        },
+        {
+          "t": "दो: periodicity। एक पत्थर फेंका, तो एक pulse। बराबर gaps पे पत्थर फेंकते रहो, तो periodic wave।",
+          "mood": "calm"
+        },
+        {
+          "t": "तीन: wave front की shape। तालाब में circular, point source से sound spherical, और बहुत दूर जाके वो plane लगने लगती है।",
+          "mood": "calm"
+        },
+        {
+          "t": "और एक बात: solid में transverse और longitudinal दोनों चल सकती हैं। Fluid में सिर्फ़ longitudinal, क्योंकि fluid shear को रोक नहीं पाता।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Describing waves</div><i>“A displacement - distance graph … is like a photograph showing shape of the wave at that particular instant.”</i><br>The maximum displacement of a particle is the <b>amplitude</b>. Crest to the next crest: one <b>wavelength</b> λ.",
+      "hide": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "add": [
+        {
+          "id": "ax",
+          "type": "arrow",
+          "from": [
+            -0.5,
+            0
+          ],
+          "to": [
+            13,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "ay",
+          "type": "arrow",
+          "from": [
+            0,
+            -2.6
+          ],
+          "to": [
+            0,
+            3.2
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "axl",
+          "type": "text",
+          "at": [
+            12.3,
+            -0.55
+          ],
+          "text": "x",
+          "size": 16,
+          "color": "gray",
+          "beat": 2
+        },
+        {
+          "id": "ayl",
+          "type": "text",
+          "at": [
+            0.2,
+            3.3
+          ],
+          "text": "y",
+          "size": 16,
+          "color": "gray",
+          "beat": 2
+        },
+        {
+          "id": "sn",
+          "type": "curve",
+          "fn": "1.8*sin(1.5708*x)",
+          "domain": [
+            0,
+            12.5
+          ],
+          "color": "white",
+          "width": 3,
+          "beat": 2
+        },
+        {
+          "id": "cr",
+          "type": "text",
+          "at": [
+            0.4,
+            2.3
+          ],
+          "text": "Crest",
+          "size": 16,
+          "color": "yellow",
+          "beat": 3
+        },
+        {
+          "id": "tg",
+          "type": "text",
+          "at": [
+            2.3,
+            -2.5
+          ],
+          "text": "Trough",
+          "size": 16,
+          "color": "yellow",
+          "beat": 3
+        },
+        {
+          "id": "am",
+          "type": "arrow",
+          "from": [
+            5,
+            0
+          ],
+          "to": [
+            5,
+            1.75
+          ],
+          "color": "orange",
+          "width": 2,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "aml",
+          "type": "text",
+          "at": [
+            5.2,
+            0.7
+          ],
+          "text": "A",
+          "size": 20,
+          "color": "orange",
+          "beat": 3
+        },
+        {
+          "id": "wl",
+          "type": "arrow",
+          "from": [
+            1,
+            2.55
+          ],
+          "to": [
+            5,
+            2.55
+          ],
+          "color": "green",
+          "width": 2,
+          "beat": 4,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "wll",
+          "type": "text",
+          "at": [
+            2.8,
+            3.1
+          ],
+          "text": "λ",
+          "size": 22,
+          "color": "green",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब module बताता है: wave को describe कैसे करें। दो तरह के graph बनते हैं।",
+          "mood": "calm"
+        },
+        {
+          "t": "पहला: displacement-distance graph। एक instant पे सारे particles कहाँ हैं, जैसे wave की एक photograph खींच ली हो।",
+          "mood": "calm"
+        },
+        {
+          "t": "सबसे ऊपर crest, सबसे नीचे trough। Particle अपनी जगह से ज़्यादा से ज़्यादा जितना हटता है, वो amplitude, A।",
+          "mood": "calm"
+        },
+        {
+          "t": "और दो लगातार crests के बीच की दूरी, wavelength, lambda।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Describing waves</div><i>“To be more specific, it is the distance between two consecutive points on the wave which have same phase.”</i><br>A <b>displacement–time</b> graph follows <b>one</b> particle in time.",
+      "add": [
+        {
+          "id": "ph1",
+          "type": "point",
+          "at": [
+            1.5,
+            1.27
+          ],
+          "color": "green",
+          "size": 5,
+          "beat": 2,
+          "label": ""
+        },
+        {
+          "id": "ph2",
+          "type": "point",
+          "at": [
+            5.5,
+            1.27
+          ],
+          "color": "green",
+          "size": 5,
+          "beat": 2,
+          "label": ""
+        },
+        {
+          "id": "phl",
+          "type": "segment",
+          "from": [
+            1.5,
+            1.27
+          ],
+          "to": [
+            5.5,
+            1.27
+          ],
+          "color": "green",
+          "width": 2,
+          "beat": 2,
+          "dash": true,
+          "label": ""
+        }
+      ],
+      "speak": [
+        {
+          "t": "Module इसे और precise बनाता है: wavelength मतलब दो लगातार ऐसे points की दूरी जो same phase में हैं।",
+          "mood": "calm"
+        },
+        {
+          "t": "Same phase मतलब: same height पे, और same direction में जा रहे। जैसे ये दो points। Crest से crest तो बस एक example है।",
+          "mood": "calm"
+        },
+        {
+          "t": "दूसरा graph है displacement-time। उसमें हम एक ही particle को पकड़ते हैं, और देखते हैं उसका y time के साथ कैसे बदलता है।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Wavelength, frequency, speed</div><i>“When the source makes one complete vibration, one wave is generated and the disturbance spreads out a distance λ from the source.”</i> So $f$ waves a second carry it $f\\lambda$ a second: $v = f\\lambda$. <i>“This relationship holds for all wave motions.”</i>",
+      "hide": [
+        "ax",
+        "ay",
+        "axl",
+        "ayl",
+        "sn",
+        "cr",
+        "tg",
+        "am",
+        "aml",
+        "wl",
+        "wll",
+        "ph1",
+        "ph2",
+        "phl"
+      ],
+      "add": [
+        {
+          "id": "f1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.2
+          ],
+          "text": "source: f vibrations every second",
+          "size": 19,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "f2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.9
+          ],
+          "text": "1 vibration → 1 wave → spreads λ",
+          "size": 19,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "f3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.6
+          ],
+          "text": "f vibrations → f waves → f·λ in 1 s",
+          "size": 19,
+          "color": "white",
+          "beat": 3
+        },
+        {
+          "id": "f4",
+          "type": "text",
+          "at": [
+            -1.2,
+            -0.2
+          ],
+          "text": "v = f λ",
+          "size": 34,
+          "color": "yellow",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब wavelength, frequency और speed का रिश्ता। Source एक second में f बार vibrate करता है, तो medium के particles भी f बार। Wave की frequency, source की frequency।",
+          "mood": "calm"
+        },
+        {
+          "t": "Source ने एक पूरी vibration की, तो एक wave बनी, और disturbance lambda दूरी तक फैल गया।",
+          "mood": "calm"
+        },
+        {
+          "t": "एक second में f vibrations, तो f waves, और wave आगे बढ़ी f गुणा lambda।",
+          "mood": "calm"
+        },
+        {
+          "t": "तो speed v बराबर f lambda। Module कहता है: ये हर wave motion के लिए सच है।",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Travelling wave</div><i>“Imagine a horizontal string stretched in the x direction. … If the string is plucked on the left end, a pulse will travel to the right.”</i> The left end moves as $y(x = 0, t) = f(t)$.",
+      "hide": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "add": [
+        {
+          "id": "u",
+          "type": "slider",
+          "at": [
+            [
+              100,
+              100
+            ],
+            [
+              101,
+              100
+            ]
+          ],
+          "range": [
+            -2,
+            -2,
+            12
+          ],
+          "hidden": true
+        },
+        {
+          "id": "str",
+          "type": "curve",
+          "fn": "1.6*exp(-(x-u)^2)",
+          "domain": [
+            0,
+            12.5
+          ],
+          "color": "white",
+          "width": 3,
+          "beat": 1,
+          "params": {
+            "u": "u"
+          }
+        },
+        {
+          "id": "le",
+          "type": "text",
+          "at": [
+            -1.4,
+            -0.7
+          ],
+          "text": "x = 0",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "y0",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "y(0, t) = f(t)",
+          "size": 22,
+          "color": "yellow",
+          "beat": 3
+        }
+      ],
+      "run": [
+        {
+          "slider": "u",
+          "from": -2,
+          "to": 10,
+          "ms": 5000,
+          "beat": 2
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब module का सबसे important हिस्सा: travelling wave का equation। एक horizontal string लो, x direction में खिंची हुई।",
+          "mood": "calm"
+        },
+        {
+          "t": "इसके left end को झटका दो। एक pulse बनता है और right की तरफ़ चल पड़ता है, speed v से।",
+          "mood": "calm"
+        },
+        {
+          "t": "Left end, यानी x बराबर zero, का displacement time का function है। Module इसे लिखता है: y of zero comma t, बराबर f of t।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Travelling wave</div><i>“the displacement of the particle at point x at time t was originated at the left end at time t – x/v.”</i> Therefore $y(x, t) = f\\left(t - \\frac{x}{v}\\right)$.",
+      "add": [
+        {
+          "id": "P",
+          "type": "point",
+          "at": [
+            7,
+            0
+          ],
+          "color": "orange",
+          "size": 5,
+          "beat": 1,
+          "label": "P"
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.9
+          ],
+          "text": "reaching x takes time x / v",
+          "size": 19,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.2
+          ],
+          "text": "P now does what x = 0 did at t − x/v",
+          "size": 19,
+          "color": "white",
+          "beat": 3
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.3
+          ],
+          "text": "y(x, t) = f(t − x/v)",
+          "size": 28,
+          "color": "yellow",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब string पे x दूरी पे एक point P लो।",
+          "mood": "calm"
+        },
+        {
+          "t": "Left end से P तक पहुँचने में disturbance को कितना time लगेगा? दूरी x, speed v, तो x by v।",
+          "mood": "calm"
+        },
+        {
+          "t": "मतलब P अभी, time t पे, वही कर रहा है जो left end ने x by v पहले किया था। यानी time t minus x by v पे।",
+          "mood": "slow"
+        },
+        {
+          "t": "तो y of x comma t बराबर f of t minus x by v। यही travelling wave का equation है!",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Travelling wave</div>$y = f\\left(t - \\frac{x}{v}\\right) = g(x - vt)$; travelling along −x: $f\\left(t + \\frac{x}{v}\\right)$.<br><i>“the three quantities x, v and t must appear in the combination (x + vt) or (x – vt). Thus (x – vt)² is acceptable but x² – v²t² is not.”</i><br>A fixed phase: $x - vt = $ const $\\Rightarrow \\frac{dx}{dt} = v$.",
+      "hide": [
+        "P",
+        "e1",
+        "e2"
+      ],
+      "add": [
+        {
+          "id": "g1",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.5
+          ],
+          "text": "= g(x − vt)      along −x:  f(t + x/v)",
+          "size": 19,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "g2",
+          "type": "text",
+          "at": [
+            -1.2,
+            -1.5
+          ],
+          "text": "(x − vt)² ✓      x² − v²t² ✗",
+          "size": 20,
+          "color": "orange",
+          "beat": 3
+        },
+        {
+          "id": "g3",
+          "type": "text",
+          "at": [
+            -1.2,
+            -2.5
+          ],
+          "text": "x − vt = const  ⇒  dx/dt = v",
+          "size": 19,
+          "color": "green",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "इसे ऐसे भी लिख सकते हैं: g of x minus v t। और अगर wave minus x direction में जाए, तो sign बदल जाता है: f of t plus x by v।",
+          "mood": "calm"
+        },
+        {
+          "t": "अब module का एक rule, जो exam में पूछा जाता है।",
+          "mood": "curious"
+        },
+        {
+          "t": "x और t हमेशा x minus v t, या x plus v t, की जोड़ी में आने चाहिए। x minus v t का square चलेगा, x square minus v square t square नहीं।",
+          "mood": "calm"
+        },
+        {
+          "t": "क्यों? Pulse का कोई एक हिस्सा पकड़ो। उसके लिए x minus v t constant रहता है। Differentiate करो, dx by dt बराबर v। यही phase velocity है।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Which one can be a wave travelling along x?",
+      "speak": [
+        {
+          "t": "Quick check। इन तीन में से कौन सा, x axis पे चलती wave हो सकता है?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "y = x² − 4t²",
+          "y = 1 / (1 + (x − 2t)²)",
+          "y = x − t²"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "सही! x और t, x minus two t की जोड़ी में हैं। ये wave है, speed two।",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "नहीं। देखो, वहाँ x और t अलग अलग बैठे हैं, जोड़ी नहीं बनी।",
+            "mood": "warm"
+          },
+          {
+            "t": "सिर्फ़ दूसरे वाले में x minus two t साथ में है। वही wave है, speed two।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Pause the lecture and write it in your own words.",
+      "speak": [
+        {
+          "t": "चलो, यहाँ एक minute रुकते हैं। बहुत कुछ हो गया।",
+          "mood": "warm"
+        },
+        {
+          "t": "{name}, pen उठाओ। अपने words में लिखो: wave में क्या आगे जाता है और क्या नहीं, v बराबर f lambda कहाँ से आया, और travelling wave का equation। मैं wait कर रहा हूँ।",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Wave mein kya aage badhta hai aur kya nahi? v = fλ kahan se aaya? Travelling wave ka equation likho.",
+        "points": [
+          "The particles of the medium only oscillate about their own place; the disturbance (shape, energy) travels",
+          "Transverse: particles move ⟂ to the wave; longitudinal: parallel to it",
+          "v = fλ: one vibration of the source sends the wave one λ ahead",
+          "y(x, t) = f(t − x/v) for a wave going along +x; f(t + x/v) along −x"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, notebook खाली दिख रही है।",
+            "mood": "warm"
+          },
+          {
+            "t": "तीन line ही सही। लाल particle याद करो, वहीं से शुरू करो।",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Example 1</div><i>“A wave pulse is travelling on a string at 2 m/s. Displacement y of the particle at x = 0 at any time t is given by</i> $y = \\dfrac{2}{t^2 + 1}$. <i>Find: (i) Expression of the function y = (x, t) … (ii) Shape of the pulse at t = 0 and t = 1 s.”</i>",
+      "hide": [
+        "str",
+        "le",
+        "y0",
+        "e3",
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "add": [
+        {
+          "id": "x1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.0
+          ],
+          "text": "v = 2 m/s",
+          "size": 24,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "x2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.6
+          ],
+          "text": "y(0, t) = 2 / (t² + 1)",
+          "size": 24,
+          "color": "yellow",
+          "beat": 2
+        },
+        {
+          "id": "x3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.0
+          ],
+          "text": "(i) y(x, t) = ?     (ii) shape at t = 0 and t = 1 s",
+          "size": 19,
+          "color": "white",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब module का Example one। एक pulse string पे two meter per second से चल रहा है।",
+          "mood": "calm"
+        },
+        {
+          "t": "x बराबर zero वाले particle का displacement दिया है: two upon, t square plus one।",
+          "mood": "calm"
+        },
+        {
+          "t": "Find करो: y of x comma t। और t बराबर zero, और t बराबर one second पे, pulse की shape।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Your turn: solve <b>Example 1</b> on the pad. (i) $y(x, t)$? (ii) The shape at $t = 0$ and $t = 1$ s: a few values and a rough sketch.",
+      "speak": [
+        {
+          "t": "{name}, अब आपकी बारी!",
+          "mood": "excited"
+        },
+        {
+          "t": "Pad पे solve करो। अभी जो equation बनाया, उसी में डालना है। फिर t बराबर zero और one पे कुछ points निकालो, और shape sketch करो।",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Example 1 · Solution</div>(i) Replace $t$ by $t - \\frac{x}{v}$: $y = \\dfrac{2}{\\left(t - \\frac{x}{2}\\right)^2 + 1}$.<br>(ii) $t = 0$: $y = 2$ at $x = 0$, $1$ at $x = \\pm 2$, $0.4$ at $x = \\pm 4$.<br>$t = 1$ s: the peak is at $x = 2$. <i>“The pulse has moved to the right by 2 units in 1s interval.”</i>",
+      "hide": [
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "add": [
+        {
+          "id": "tt",
+          "type": "slider",
+          "at": [
+            [
+              100,
+              100
+            ],
+            [
+              101,
+              100
+            ]
+          ],
+          "range": [
+            0,
+            0,
+            1
+          ],
+          "hidden": true
+        },
+        {
+          "id": "bx",
+          "type": "arrow",
+          "from": [
+            -1.2,
+            0
+          ],
+          "to": [
+            13,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "by",
+          "type": "arrow",
+          "from": [
+            4,
+            -0.5
+          ],
+          "to": [
+            4,
+            3.4
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "k-4",
+          "type": "text",
+          "at": [
+            -0.25,
+            -0.6
+          ],
+          "text": "-4",
+          "size": 14,
+          "color": "gray",
+          "beat": 3
+        },
+        {
+          "id": "k-2",
+          "type": "text",
+          "at": [
+            1.75,
+            -0.6
+          ],
+          "text": "-2",
+          "size": 14,
+          "color": "gray",
+          "beat": 3
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "at": [
+            5.75,
+            -0.6
+          ],
+          "text": "2",
+          "size": 14,
+          "color": "gray",
+          "beat": 3
+        },
+        {
+          "id": "k4",
+          "type": "text",
+          "at": [
+            7.75,
+            -0.6
+          ],
+          "text": "4",
+          "size": 14,
+          "color": "gray",
+          "beat": 3
+        },
+        {
+          "id": "k6",
+          "type": "text",
+          "at": [
+            9.75,
+            -0.6
+          ],
+          "text": "6",
+          "size": 14,
+          "color": "gray",
+          "beat": 3
+        },
+        {
+          "id": "k8",
+          "type": "text",
+          "at": [
+            11.75,
+            -0.6
+          ],
+          "text": "8",
+          "size": 14,
+          "color": "gray",
+          "beat": 3
+        },
+        {
+          "id": "k0",
+          "type": "text",
+          "at": [
+            3.75,
+            -0.6
+          ],
+          "text": "0",
+          "size": 14,
+          "color": "gray",
+          "beat": 3
+        },
+        {
+          "id": "c0",
+          "type": "curve",
+          "fn": "2/(((x-4)/2)^2+1)",
+          "domain": [
+            -1.2,
+            13
+          ],
+          "color": "white",
+          "width": 3,
+          "beat": 3
+        },
+        {
+          "id": "c1",
+          "type": "curve",
+          "fn": "2/((tt-(x-4)/2)^2+1)",
+          "domain": [
+            -1.2,
+            13
+          ],
+          "color": "orange",
+          "width": 3,
+          "beat": 4,
+          "params": {
+            "tt": "tt"
+          }
+        },
+        {
+          "id": "t0l",
+          "type": "text",
+          "at": [
+            2.6,
+            2.6
+          ],
+          "text": "t = 0",
+          "size": 16,
+          "color": "white",
+          "beat": 3
+        },
+        {
+          "id": "t1l",
+          "type": "text",
+          "at": [
+            6.2,
+            2.6
+          ],
+          "text": "t = 1 s",
+          "size": 16,
+          "color": "orange",
+          "beat": 4
+        }
+      ],
+      "run": [
+        {
+          "slider": "tt",
+          "from": 0,
+          "to": 1,
+          "ms": 2500,
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब module का solution देखते हैं।",
+          "mood": "calm"
+        },
+        {
+          "t": "पहला part: बस t की जगह t minus x by v रखो, v बराबर two। y बराबर two upon, t minus x by two का square, plus one।",
+          "mood": "calm"
+        },
+        {
+          "t": "t बराबर zero पे: x zero पे y two, x plus minus two पे y one, plus minus four पे zero point four। ये रही shape।",
+          "mood": "calm"
+        },
+        {
+          "t": "और t बराबर one second पे... peak x बराबर two पे पहुँच गया! Pulse एक second में two meter आगे गया। यही तो wave speed है।",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "Today: the particles oscillate, the disturbance travels · transverse vs longitudinal · $v = f\\lambda$ · $y(x, t) = f\\left(t - \\frac{x}{v}\\right)$.<br>Next: the travelling <b>sine</b> wave, $y = A\\sin(\\omega t - kx)$, and particle velocity vs wave velocity.",
+      "speak": [
+        {
+          "t": "तो आज क्या सीखा? Wave में particles अपनी जगह पे हिलते हैं, आगे बढ़ता है disturbance।",
+          "mood": "warm"
+        },
+        {
+          "t": "Transverse और longitudinal का फ़र्क, v बराबर f lambda, और travelling wave का equation, f of t minus x by v।",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, बहुत बढ़िया काम किया आज। Homework: आज रात पाँच minute अपने notes दोबारा पढ़ना।",
+          "mood": "warm"
+        },
+        {
+          "t": "अगले lecture में: जब source SHM करता है, तो wave sine बन जाती है। y बराबर A sine omega t minus k x। और वहाँ particle velocity और wave velocity का असली फ़र्क दिखेगा। मिलते हैं!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

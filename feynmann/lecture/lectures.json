@@ -11,5 +11,44 @@
     "blurb": "Motion needs an observer, position, distance vs displacement, then the module's Example 1"
    }
   ]
+ },
+ {
+  "chapter": "Wave on a string",
+  "subject": "Physics",
+  "source": "your Resonance JEE module (theory)",
+  "lectures": [
+   {
+    "id": "wv-l1",
+    "title": "Lecture 1 · What moves, and what doesn't",
+    "minutes": 9,
+    "blurb": "Waves, transverse vs longitudinal, v = fλ, the travelling-wave equation y = f(t − x/v), then the module's Example 1"
+   }
+  ]
+ },
+ {
+  "chapter": "General Organic Chemistry (GOC)-I",
+  "subject": "Chemistry",
+  "source": "your Resonance JEE module (theory)",
+  "lectures": [
+   {
+    "id": "goc-l1",
+    "title": "Lecture 1 · Electronic effects and the inductive effect",
+    "minutes": 8,
+    "blurb": "Electron displacement effects, the inductive effect in 1-chlorobutane, −I and +I series, then the module's COOH vs COO⁻ example"
+   }
+  ]
+ },
+ {
+  "chapter": "Complex Numbers",
+  "subject": "Maths",
+  "source": "your Resonance JEE module (theory)",
+  "lectures": [
+   {
+    "id": "cn-l1",
+    "title": "Lecture 1 · From i² = −1 to the Argand plane",
+    "minutes": 9,
+    "blurb": "z = a + ib, the √a√b trap, dividing with the conjugate, Example 1, then z as a point: modulus, argument and × i as a 90° turn"
+   }
+  ]
  }
 ]

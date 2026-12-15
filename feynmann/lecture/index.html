@@ -80,7 +80,7 @@ const MAKE = {
   polygon: (e) => board.create("polygon", e.pts.map(ref), { fillColor: col(e.color), fillOpacity: 0.2, borders: { strokeColor: col(e.color) }, vertices: { visible: false } }),
   angle: (e) => board.create("angle", e.pts.map(ref), { name: e.label || "", color: col(e.color), radius: e.radius ?? 0.6 }),
   text: (e) => board.create("text", [...e.at, e.text], { fontSize: e.size ?? 16, color: col(e.color), fixed: true }),
-  slider: (e) => board.create("slider", [e.at[0], e.at[1], e.range], { name: e.label || e.id, snapWidth: e.step ?? 0.1 }),
+  slider: (e) => board.create("slider", [e.at[0], e.at[1], e.range], { name: e.label || e.id, snapWidth: e.step ?? 0.1, visible: !e.hidden }),
   curve: (e) => {
     const names = Object.keys(e.params || {});
     const f = board.jc.snippet(e.fn, true, ["x", ...names].join(","), false); // JessieCode: sandboxed maths, not JS
@@ -140,11 +140,11 @@ function render() {
       (st.add || []).forEach((e) => { const el = MAKE[e.type](e); if (e.id) els[e.id] = el; if (last) fresh.push([e, el]); });
       (st.hide || []).forEach((id) => ref(id).setAttribute({ visible: false }));
       (st.move || []).forEach((m) => last && m.beat ? fresh.push([{ type: "move", beat: m.beat }, m]) : ref(m.id).moveTo(m.to, last ? m.ms ?? 800 : 0));
-      (st.run || []).forEach((r) => run(ref(r.slider), r.from ?? ref(r.slider).Value(), r.to, last ? r.ms ?? 2000 : 0));
+      (st.run || []).forEach((r) => last && r.beat ? fresh.push([{ type: "run", beat: r.beat }, r]) : run(ref(r.slider), r.from ?? ref(r.slider).Value(), r.to, last ? r.ms ?? 2000 : 0));
       if (last) (st.highlight || []).forEach((id) => flash(ref(id)));
     });
     chalk = { list: fresh.map(([e, el]) => ({ e, el, beat: e.beat || 1, done: false })) };
-    chalk.list.forEach((x) => x.e.type !== "move" && hideForChalk(x));
+    chalk.list.forEach((x) => x.e.type !== "move" && x.e.type !== "run" && hideForChalk(x));
   } catch (e) { $("err").textContent = `step ${step + 1}: ${e.message}`; }
   const st = scene.steps[step];
   answered = false;
@@ -178,11 +178,12 @@ function hideForChalk(x) {
 // write the objects of beats up to `beat`, spread over `within` ms (the beat's audio), at natural speed or faster
 function chalkUpTo(beat, within = Infinity) {
   const todo = chalk.list.filter((x) => !x.done && x.beat <= beat);
-  const total = todo.reduce((t, x) => t + (x.e.type === "move" ? 0 : chalkMs(x.e) + 80), 0), k = Math.min(1, (0.85 * within) / (total || 1));
+  const total = todo.reduce((t, x) => t + (x.e.type === "move" || x.e.type === "run" ? 0 : chalkMs(x.e) + 80), 0), k = Math.min(1, (0.85 * within) / (total || 1));
   let at = 0;
   for (const x of todo) {
     x.done = true;
     if (x.e.type === "move") { ref(x.el.id).moveTo(x.el.to, x.el.ms ?? 800); continue; }
+    if (x.e.type === "run") { const r = x.el; setTimeout(() => run(ref(r.slider), r.from ?? ref(r.slider).Value(), r.to, r.ms ?? 2000), at); continue; }
     const ms = chalkMs(x.e) * k;
     for (const { n, len } of x.nodes || []) setTimeout(() => {
       n.style.transition = `stroke-dashoffset ${ms}ms ease-in-out, clip-path ${ms}ms linear, opacity ${ms}ms`;

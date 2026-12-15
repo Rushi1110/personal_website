@@ -1,0 +1,1561 @@
+{
+  "title": "GOC-I · Lecture 1: electronic effects and the inductive effect",
+  "question": "JEE Chemistry · General Organic Chemistry-I. Follows the Resonance module in order: Electronic effect (introduction, classification), Section A Th1 Inductive effect, D1, points (a)–(g), 1.1 Types D2 (−I) and D3 (+I), the module's examples.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.2,
+      6.6,
+      15,
+      -3.4
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, एक second।",
+        "mood": "warm"
+      },
+      {
+        "t": "जो अभी board पे आया, उसकी एक line अपने pad पे लिख लो। लिखोगे तो याद रहेगा।",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, pad अभी खाली है।",
+        "mood": "warm"
+      },
+      {
+        "t": "शुरू करो: दोनों chains pad पे लिखो, फिर हर bond पे सोचो, electrons किस तरफ़ खिसकेंगे।",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, अटक गए क्या?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: COOH minus I group है, electrons अपनी तरफ़ खींचता है। COO minus plus I है, electrons धक्का देता है।",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, कोई भी एक चुन लो।",
+        "mood": "warm"
+      },
+      {
+        "t": "यहाँ गलत होना बिल्कुल ठीक है। अंदाज़ा लगाना ही तो सीखने का पहला कदम है।",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, लिख लिया? तो नीचे वाला button दबा दो।",
+        "mood": "warm"
+      },
+      {
+        "t": "अटके हो तो भी कोई बात नहीं। जितना आता है उतना लिखो, button दबाओ, मैं देख लूँगा।",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">General Organic Chemistry-I · Lecture 1</div>Every reaction, every acid and base in organic chemistry comes down to one question: <b>where do the electrons want to go?</b>",
+      "add": [
+        {
+          "id": "h1",
+          "type": "text",
+          "at": [
+            0.5,
+            3.5
+          ],
+          "text": "Where do the electrons want to go?",
+          "size": 30,
+          "color": "yellow",
+          "beat": 2
+        }
+      ],
+      "speak": [
+        {
+          "t": "नमस्ते {name}! कैसे हो? Notebook और pen पास रख लो। आज Organic Chemistry की नींव रखते हैं: GOC।",
+          "mood": "warm"
+        },
+        {
+          "t": "Organic का कोई भी reaction लो, कोई भी acid या base। सबके पीछे एक ही सवाल है: electrons कहाँ जाना चाहते हैं?",
+          "mood": "curious"
+        },
+        {
+          "t": "आज से हम molecule को electrons की आँख से देखेंगे। ये आ गया, तो आगे का पूरा organic आसान लगेगा।",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Electronic effect · Introduction</div><i>“The effect which appears due to electronic distribution is called electronic effect.”</i>",
+      "hide": [
+        "h1"
+      ],
+      "add": [
+        {
+          "id": "c0",
+          "type": "text",
+          "at": [
+            3.6,
+            5.7
+          ],
+          "text": "Electron Displacement Effects",
+          "size": 22,
+          "color": "yellow",
+          "beat": 1
+        },
+        {
+          "id": "c1",
+          "type": "arrow",
+          "from": [
+            6.6,
+            5.2
+          ],
+          "to": [
+            3.2,
+            4.1
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "c2",
+          "type": "arrow",
+          "from": [
+            9,
+            5.2
+          ],
+          "to": [
+            11.6,
+            4.1
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "at": [
+            1.6,
+            3.6
+          ],
+          "text": "Permanent",
+          "size": 20,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "c4",
+          "type": "text",
+          "at": [
+            10.6,
+            3.6
+          ],
+          "text": "Temporary",
+          "size": 20,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "c5",
+          "type": "arrow",
+          "from": [
+            3,
+            3.1
+          ],
+          "to": [
+            0.8,
+            1.9
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "c6",
+          "type": "arrow",
+          "from": [
+            3,
+            3.1
+          ],
+          "to": [
+            3.6,
+            1.9
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "c7",
+          "type": "arrow",
+          "from": [
+            3,
+            3.1
+          ],
+          "to": [
+            6.6,
+            1.9
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "c8",
+          "type": "text",
+          "at": [
+            -0.8,
+            1.4
+          ],
+          "text": "Inductive (±I)",
+          "size": 17,
+          "color": "green",
+          "beat": 3
+        },
+        {
+          "id": "c9",
+          "type": "text",
+          "at": [
+            2.7,
+            1.4
+          ],
+          "text": "Mesomeric (±M) / Resonance",
+          "size": 17,
+          "color": "white",
+          "beat": 3
+        },
+        {
+          "id": "c10",
+          "type": "text",
+          "at": [
+            7.6,
+            0.6
+          ],
+          "text": "Hyperconjugative",
+          "size": 17,
+          "color": "white",
+          "beat": 3
+        },
+        {
+          "id": "c11",
+          "type": "arrow",
+          "from": [
+            11.6,
+            3.1
+          ],
+          "to": [
+            11.6,
+            1.9
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 4,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "c12",
+          "type": "text",
+          "at": [
+            10.6,
+            1.4
+          ],
+          "text": "Electromeric",
+          "size": 17,
+          "color": "white",
+          "beat": 4
+        },
+        {
+          "id": "c13",
+          "type": "text",
+          "at": [
+            -0.8,
+            0.5
+          ],
+          "text": "← today",
+          "size": 15,
+          "color": "green",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "Module की पहली line: जो effect electrons के distribution की वजह से आता है, उसे electronic effect कहते हैं।",
+          "mood": "calm"
+        },
+        {
+          "t": "ये दो तरह के होते हैं: permanent, जो molecule में हमेशा रहते हैं, और temporary।",
+          "mood": "calm"
+        },
+        {
+          "t": "Permanent में तीन: inductive effect, mesomeric यानी resonance, और hyperconjugation। आज हम पहला वाला पढ़ेंगे, inductive।",
+          "mood": "calm"
+        },
+        {
+          "t": "और temporary में electromeric effect, जो सिर्फ़ reagent आने पे होता है। वो बाद में।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Section A · Th1: Inductive effect</div><i>“The normal C–C bond has no polarity … Consider a carbon chain in 1-Chloro butane, here due to more EN of Cl atom C–Cl bond pair is slightly displaced towards Cl atom hence creating partial negative (δ–) charge over Cl atom and partial positive (δ+) charge over C1 atom.”</i>",
+      "hide": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13"
+      ],
+      "add": [
+        {
+          "id": "nb",
+          "type": "text",
+          "at": [
+            -0.8,
+            5.6
+          ],
+          "text": "C–C: same EN → bond pair in the middle → nonpolar",
+          "size": 18,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "a0",
+          "type": "text",
+          "at": [
+            1,
+            3
+          ],
+          "text": "C",
+          "size": 28,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "a1",
+          "type": "text",
+          "at": [
+            4,
+            3
+          ],
+          "text": "C",
+          "size": 28,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "at": [
+            7,
+            3
+          ],
+          "text": "C",
+          "size": 28,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "a3",
+          "type": "text",
+          "at": [
+            10,
+            3
+          ],
+          "text": "C",
+          "size": 28,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "a4",
+          "type": "text",
+          "at": [
+            13,
+            3
+          ],
+          "text": "Cl",
+          "size": 28,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "n0",
+          "type": "text",
+          "at": [
+            1.05,
+            2.1
+          ],
+          "text": "4",
+          "size": 14,
+          "color": "gray",
+          "beat": 2
+        },
+        {
+          "id": "n1",
+          "type": "text",
+          "at": [
+            4.05,
+            2.1
+          ],
+          "text": "3",
+          "size": 14,
+          "color": "gray",
+          "beat": 2
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "at": [
+            7.05,
+            2.1
+          ],
+          "text": "2",
+          "size": 14,
+          "color": "gray",
+          "beat": 2
+        },
+        {
+          "id": "n3",
+          "type": "text",
+          "at": [
+            10.05,
+            2.1
+          ],
+          "text": "1",
+          "size": 14,
+          "color": "gray",
+          "beat": 2
+        },
+        {
+          "id": "b1",
+          "type": "segment",
+          "from": [
+            1.6,
+            3.3
+          ],
+          "to": [
+            3.8,
+            3.3
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "b2",
+          "type": "segment",
+          "from": [
+            4.6,
+            3.3
+          ],
+          "to": [
+            6.8,
+            3.3
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "b3",
+          "type": "segment",
+          "from": [
+            7.6,
+            3.3
+          ],
+          "to": [
+            9.8,
+            3.3
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "b4",
+          "type": "segment",
+          "from": [
+            10.6,
+            3.3
+          ],
+          "to": [
+            12.8,
+            3.3
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "i4",
+          "type": "arrow",
+          "from": [
+            10.6,
+            3.3
+          ],
+          "to": [
+            12.8,
+            3.3
+          ],
+          "color": "orange",
+          "width": 3,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "q5",
+          "type": "text",
+          "at": [
+            13.1,
+            4.2
+          ],
+          "text": "δ−",
+          "size": 20,
+          "color": "orange",
+          "beat": 3
+        },
+        {
+          "id": "q4",
+          "type": "text",
+          "at": [
+            10.1,
+            4.2
+          ],
+          "text": "δ+",
+          "size": 20,
+          "color": "orange",
+          "beat": 3
+        },
+        {
+          "id": "i3",
+          "type": "arrow",
+          "from": [
+            7.6,
+            3.3
+          ],
+          "to": [
+            9.8,
+            3.3
+          ],
+          "color": "orange",
+          "width": 3,
+          "beat": 4,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "q3",
+          "type": "text",
+          "at": [
+            6.9,
+            4.2
+          ],
+          "text": "δδ+",
+          "size": 18,
+          "color": "orange",
+          "beat": 4
+        },
+        {
+          "id": "i2",
+          "type": "arrow",
+          "from": [
+            4.6,
+            3.3
+          ],
+          "to": [
+            6.8,
+            3.3
+          ],
+          "color": "orange",
+          "width": 2,
+          "beat": 4,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "q2",
+          "type": "text",
+          "at": [
+            3.8,
+            4.2
+          ],
+          "text": "δδδ+",
+          "size": 16,
+          "color": "orange",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "Section A: inductive effect। पहले एक simple बात: C–C bond में दोनों atoms की electronegativity same है, तो bond pair ठीक बीच में रहता है। Bond nonpolar।",
+          "mood": "calm"
+        },
+        {
+          "t": "अब one-chlorobutane लो। चार carbon की chain, और आख़िर में chlorine।",
+          "mood": "calm"
+        },
+        {
+          "t": "Chlorine ज़्यादा electronegative है। तो C1–Cl का bond pair थोड़ा chlorine की तरफ़ खिसक जाता है। Cl पे थोड़ा negative, delta minus, और C1 पे delta plus।",
+          "mood": "calm"
+        },
+        {
+          "t": "अब C1 खुद थोड़ा positive है, तो वो C1–C2 का bond pair अपनी तरफ़ खींचता है। C2 पे और छोटा positive, delta delta plus। फिर C3 पे delta delta delta plus। Charge chain में induce होता गया। इसीलिए नाम, inductive effect।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "Which carbon feels the pull of Cl the least?",
+      "speak": [
+        {
+          "t": "बताओ, chlorine का खिंचाव किस carbon को सबसे कम महसूस होता है?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "बिल्कुल! जितना दूर, उतना कमज़ोर। C3 तक आते आते effect बहुत छोटा रह जाता है।",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "नहीं। C1 तो सीधा chlorine से जुड़ा है, उस पे सबसे ज़्यादा असर।",
+            "mood": "warm"
+          },
+          {
+            "t": "हर bond के साथ effect कमज़ोर होता जाता है। सबसे कम, C3 पे।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · D1</div><b><i>“Thus inductive effect may be defined as a permanent displacement of σ bond pair electrons due to a dipole. (Polar bond)”</i></b><br>(c) a permanent effect · (e) <i>“The electrons never leave their original atomic orbital.”</i> · (f) <i>“Its magnitude decreases with distance and it is almost negligible after 3rd carbon atom.”</i> · (g) only through σ bonds, no π electrons.",
+      "hide": [
+        "nb"
+      ],
+      "add": [
+        {
+          "id": "p1",
+          "type": "text",
+          "at": [
+            -0.8,
+            0.9
+          ],
+          "text": "permanent displacement of σ-bond electrons, due to a polar bond",
+          "size": 18,
+          "color": "yellow",
+          "beat": 1
+        },
+        {
+          "id": "p2",
+          "type": "text",
+          "at": [
+            -0.8,
+            -0.2
+          ],
+          "text": "permanent · electrons never leave their orbital",
+          "size": 17,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "p3",
+          "type": "text",
+          "at": [
+            -0.8,
+            -1.2
+          ],
+          "text": "only through σ bonds · almost nil after the 3rd carbon",
+          "size": 17,
+          "color": "white",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब module की definition, ध्यान से: inductive effect, sigma bond pair electrons का permanent displacement, एक dipole, यानी polar bond, की वजह से।",
+          "mood": "slow"
+        },
+        {
+          "t": "Permanent, क्योंकि molecule में ये हमेशा रहता है। और electrons अपना orbital कभी नहीं छोड़ते, बस थोड़ा खिसकते हैं।",
+          "mood": "calm"
+        },
+        {
+          "t": "ये सिर्फ़ sigma bonds से चलता है, pi electrons इसमें शामिल नहीं। और distance के साथ घटता है: तीसरे carbon के बाद लगभग zero।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · 1.1 Types · D2</div><i>“(a) –I Effect: The group which withdraws electron cloud is known as –I group and its effect is called –I effect.”</i> In decreasing –I strength:<br>$-\\text{NR}_3^+ > -\\text{SR}_2^+ > -\\text{NH}_3^+ > -\\text{NO}_2 > -\\text{SO}_2\\text{R} > -\\text{CN} > -\\text{SO}_2\\text{Ar} > -\\text{COOH} > -\\text{F} > -\\text{Cl} > -\\text{Br} > -\\text{I} > -\\text{OAr} > -\\text{OR} > -\\text{SR} > -\\text{OH} > -\\text{C≡CR} > \\text{Ar} > -\\text{CH=CR}_2$",
+      "hide": [
+        "p1",
+        "p2",
+        "p3",
+        "a0",
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "n0",
+        "n1",
+        "n2",
+        "n3",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "i4",
+        "i3",
+        "i2",
+        "q5",
+        "q4",
+        "q3",
+        "q2"
+      ],
+      "add": [
+        {
+          "id": "m1",
+          "type": "text",
+          "at": [
+            -0.8,
+            5.5
+          ],
+          "text": "−I : pulls the electron cloud",
+          "size": 24,
+          "color": "yellow",
+          "beat": 1
+        },
+        {
+          "id": "m2",
+          "type": "text",
+          "at": [
+            -0.8,
+            4.2
+          ],
+          "text": "–NR₃⁺ > –SR₂⁺ > –NH₃⁺ > –NO₂ > –SO₂R > –CN > –SO₂Ar > –COOH",
+          "size": 18,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "m3",
+          "type": "text",
+          "at": [
+            -0.8,
+            3.2
+          ],
+          "text": "> –F > –Cl > –Br > –I > –OAr > –OR > –SR > –OH > –C≡CR > Ar > –CH=CR₂",
+          "size": 18,
+          "color": "white",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "Inductive effect दो तरह का। पहला, minus I: जो group electron cloud को अपनी तरफ़ खींचे।",
+          "mood": "calm"
+        },
+        {
+          "t": "सबसे strong वो groups जिन पे positive charge है, जैसे N R three plus। फिर nitro, sulphonyl, cyano, COOH।",
+          "mood": "calm"
+        },
+        {
+          "t": "फिर halogens: F सबसे ज़्यादा, फिर Cl, Br, I। बिल्कुल electronegativity वाला order।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · D3</div><i>“(b) +I effect: The group which release electron cloud is known as +I group and effect is +I effect.”</i><br>$-\\text{O}^- > -\\text{COO}^- > -\\text{C(CH}_3)_3 > -\\text{CH(CH}_3)_2 > -\\text{CH}_2\\text{CH}_3 > -\\text{CH}_3 > -\\text{D} > -\\text{H}$<br><i>“The hydrogen atom is reference for +I and –I series. The inductive effect of hydrogen is assumed to be zero.”</i>",
+      "add": [
+        {
+          "id": "m4",
+          "type": "text",
+          "at": [
+            -0.8,
+            1.7
+          ],
+          "text": "+I : pushes the electron cloud",
+          "size": 24,
+          "color": "green",
+          "beat": 1
+        },
+        {
+          "id": "m5",
+          "type": "text",
+          "at": [
+            -0.8,
+            0.5
+          ],
+          "text": "–O⁻ > –COO⁻ > –C(CH₃)₃ > –CH(CH₃)₂ > –CH₂CH₃ > –CH₃ > –D > –H",
+          "size": 18,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "m6",
+          "type": "text",
+          "at": [
+            -0.8,
+            -1.2
+          ],
+          "text": "H = reference: its inductive effect = 0",
+          "size": 20,
+          "color": "orange",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "दूसरा, plus I: जो group electron cloud को release करे, धक्का दे।",
+          "mood": "calm"
+        },
+        {
+          "t": "Negative charge वाले सबसे आगे: O minus, फिर COO minus। फिर alkyl groups: tertiary butyl, isopropyl, ethyl, methyl। जितना बड़ा alkyl, उतना ज़्यादा plus I।",
+          "mood": "calm"
+        },
+        {
+          "t": "और reference है hydrogen। Hydrogen का inductive effect zero मान लेते हैं। जो इससे ज़्यादा खींचे वो minus I, जो धक्का दे वो plus I।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Ex.</div><i>“Since –NO₂ is –I group it pulls or withdraws electron from cyclohexane ring making it electron deficient”</i>",
+      "hide": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6"
+      ],
+      "add": [
+        {
+          "id": "hx0",
+          "type": "segment",
+          "from": [
+            7.0,
+            2.8
+          ],
+          "to": [
+            8.386,
+            2.0
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "hx1",
+          "type": "segment",
+          "from": [
+            8.386,
+            2.0
+          ],
+          "to": [
+            8.386,
+            0.4
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "hx2",
+          "type": "segment",
+          "from": [
+            8.386,
+            0.4
+          ],
+          "to": [
+            7.0,
+            -0.4
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "hx3",
+          "type": "segment",
+          "from": [
+            7.0,
+            -0.4
+          ],
+          "to": [
+            5.614,
+            0.4
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "hx4",
+          "type": "segment",
+          "from": [
+            5.614,
+            0.4
+          ],
+          "to": [
+            5.614,
+            2.0
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "hx5",
+          "type": "segment",
+          "from": [
+            5.614,
+            2.0
+          ],
+          "to": [
+            7.0,
+            2.8
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "no",
+          "type": "arrow",
+          "from": [
+            7,
+            2.8
+          ],
+          "to": [
+            7,
+            4.4
+          ],
+          "color": "orange",
+          "width": 3,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "nol",
+          "type": "text",
+          "at": [
+            6.45,
+            4.9
+          ],
+          "text": "NO₂",
+          "size": 26,
+          "color": "yellow",
+          "beat": 2
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "at": [
+            7.25,
+            3.15
+          ],
+          "text": "δ+",
+          "size": 18,
+          "color": "orange",
+          "beat": 3
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "at": [
+            8.6,
+            2.2
+          ],
+          "text": "δδ+",
+          "size": 17,
+          "color": "orange",
+          "beat": 3
+        },
+        {
+          "id": "r3",
+          "type": "text",
+          "at": [
+            4.6,
+            2.2
+          ],
+          "text": "δδ+",
+          "size": 17,
+          "color": "orange",
+          "beat": 3
+        },
+        {
+          "id": "r4",
+          "type": "text",
+          "at": [
+            8.6,
+            0.2
+          ],
+          "text": "δδδ+",
+          "size": 16,
+          "color": "orange",
+          "beat": 4
+        },
+        {
+          "id": "r5",
+          "type": "text",
+          "at": [
+            4.3,
+            0.2
+          ],
+          "text": "δδδ+",
+          "size": 16,
+          "color": "orange",
+          "beat": 4
+        },
+        {
+          "id": "r6",
+          "type": "text",
+          "at": [
+            5.9,
+            -1.1
+          ],
+          "text": "almost no effect",
+          "size": 16,
+          "color": "gray",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "Module का example: cyclohexane ring पे nitro group।",
+          "mood": "calm"
+        },
+        {
+          "t": "NO2 strong minus I group है। वो ring से electrons अपनी तरफ़ खींचता है।",
+          "mood": "calm"
+        },
+        {
+          "t": "सबसे पास वाला carbon सबसे ज़्यादा positive, delta plus। उसके पड़ोसी delta delta plus।",
+          "mood": "calm"
+        },
+        {
+          "t": "फिर delta delta delta plus, और सबसे दूर वाले carbon पे लगभग कोई असर नहीं। फिर वही बात: distance के साथ effect ख़त्म।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Pause the lecture and write it in your own words.",
+      "speak": [
+        {
+          "t": "चलो, यहाँ एक minute रुकते हैं।",
+          "mood": "warm"
+        },
+        {
+          "t": "{name}, pen उठाओ। अपने words में लिखो: inductive effect क्या है, minus I और plus I का एक एक example, और distance के साथ क्या होता है। मैं wait कर रहा हूँ।",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Inductive effect kya hai? −I aur +I ka ek-ek example, aur distance ke saath kya hota hai?",
+        "points": [
+          "Inductive effect = permanent displacement of σ-bond electrons due to a polar bond (dipole)",
+          "−I groups pull electrons (e.g. –NO₂, –CN, –COOH, halogens); +I groups push (e.g. –O⁻, –COO⁻, alkyl groups)",
+          "H is the reference: its inductive effect is zero",
+          "It weakens with distance, almost nil after the 3rd carbon, and works only through σ bonds"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, notebook खाली दिख रही है।",
+            "mood": "warm"
+          },
+          {
+            "t": "एक chain बनाओ, chlorine लगाओ, और delta लगाओ। वहीं से शुरू करो।",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Ex.</div><i>“Let us consider effect of COOH & – COO⁻ in carbon chain”</i><br>(a) $^-\\text{OOC–CH}_2\\text{–CH}_2\\text{–CH}_3$ &nbsp; (b) $\\text{HOOC–CH}_2\\text{–CH}_3$",
+      "hide": [
+        "hx0",
+        "hx1",
+        "hx2",
+        "hx3",
+        "hx4",
+        "hx5",
+        "no",
+        "nol",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "add": [
+        {
+          "id": "ea",
+          "type": "text",
+          "at": [
+            -0.9,
+            3
+          ],
+          "text": "(a)",
+          "size": 20,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "ua0",
+          "type": "text",
+          "at": [
+            0.4,
+            3
+          ],
+          "text": "⁻OOC",
+          "size": 26,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "ua1",
+          "type": "text",
+          "at": [
+            3.4,
+            3
+          ],
+          "text": "CH₂",
+          "size": 26,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "ua2",
+          "type": "text",
+          "at": [
+            6.4,
+            3
+          ],
+          "text": "CH₂",
+          "size": 26,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "ua3",
+          "type": "text",
+          "at": [
+            9.4,
+            3
+          ],
+          "text": "CH₃",
+          "size": 26,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "ua4",
+          "type": "segment",
+          "from": [
+            2.0,
+            3.3
+          ],
+          "to": [
+            3.2,
+            3.3
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "ua5",
+          "type": "segment",
+          "from": [
+            5.0,
+            3.3
+          ],
+          "to": [
+            6.2,
+            3.3
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "ua6",
+          "type": "segment",
+          "from": [
+            8.0,
+            3.3
+          ],
+          "to": [
+            9.2,
+            3.3
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "eb",
+          "type": "text",
+          "at": [
+            -0.9,
+            0
+          ],
+          "text": "(b)",
+          "size": 20,
+          "color": "gray",
+          "beat": 2
+        },
+        {
+          "id": "ub0",
+          "type": "text",
+          "at": [
+            0.4,
+            0
+          ],
+          "text": "HOOC",
+          "size": 26,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "ub1",
+          "type": "text",
+          "at": [
+            3.4,
+            0
+          ],
+          "text": "CH₂",
+          "size": 26,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "ub2",
+          "type": "text",
+          "at": [
+            6.4,
+            0
+          ],
+          "text": "CH₃",
+          "size": 26,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "ub3",
+          "type": "segment",
+          "from": [
+            2.0,
+            0.3
+          ],
+          "to": [
+            3.2,
+            0.3
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "ub4",
+          "type": "segment",
+          "from": [
+            5.0,
+            0.3
+          ],
+          "to": [
+            6.2,
+            0.3
+          ],
+          "color": "white",
+          "width": 2,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब module का एक example। पहली chain: COO minus से जुड़ी propyl chain।",
+          "mood": "calm"
+        },
+        {
+          "t": "दूसरी: COOH से जुड़ी ethyl chain।",
+          "mood": "calm"
+        },
+        {
+          "t": "सवाल: हर bond पे electrons किस तरफ़ खिसकेंगे, और chain के carbons पे कौन सा partial charge आएगा?",
+          "mood": "curious"
+        }
+      ]
+    },
+    {
+      "say": "Your turn: on the pad, write both chains. Mark the direction of electron displacement on each bond (arrows) and the partial charges (δ+/δ−) on the carbons, for (a) and (b).",
+      "speak": [
+        {
+          "t": "{name}, अब आपकी बारी!",
+          "mood": "excited"
+        },
+        {
+          "t": "Pad पे दोनों chains लिखो। हर bond पे arrow लगाओ, electrons किधर जा रहे हैं, और carbons पे delta plus या delta minus। आराम से।",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Ex. · Solution</div><i>“Due to e⁻ donating nature of –COO⁻ carbon chain has become partially negative but –COOH is –I group therefore carbon chain has become partially positive.”</i>",
+      "add": [
+        {
+          "id": "sa1",
+          "type": "arrow",
+          "from": [
+            2.0,
+            3.3
+          ],
+          "to": [
+            3.2,
+            3.3
+          ],
+          "color": "orange",
+          "width": 3,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "sa2",
+          "type": "arrow",
+          "from": [
+            5.0,
+            3.3
+          ],
+          "to": [
+            6.2,
+            3.3
+          ],
+          "color": "orange",
+          "width": 3,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "sq1",
+          "type": "text",
+          "at": [
+            3.6,
+            4.1
+          ],
+          "text": "δ−",
+          "size": 18,
+          "color": "orange",
+          "beat": 2
+        },
+        {
+          "id": "sq2",
+          "type": "text",
+          "at": [
+            6.5,
+            4.1
+          ],
+          "text": "δδ−",
+          "size": 17,
+          "color": "orange",
+          "beat": 2
+        },
+        {
+          "id": "sb1",
+          "type": "arrow",
+          "from": [
+            3.2,
+            0.3
+          ],
+          "to": [
+            2.0,
+            0.3
+          ],
+          "color": "green",
+          "width": 3,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "sb2",
+          "type": "arrow",
+          "from": [
+            6.2,
+            0.3
+          ],
+          "to": [
+            5.0,
+            0.3
+          ],
+          "color": "green",
+          "width": 3,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "sr1",
+          "type": "text",
+          "at": [
+            3.6,
+            1.1
+          ],
+          "text": "δ+",
+          "size": 18,
+          "color": "green",
+          "beat": 3
+        },
+        {
+          "id": "sr2",
+          "type": "text",
+          "at": [
+            6.5,
+            1.1
+          ],
+          "text": "δδ+",
+          "size": 17,
+          "color": "green",
+          "beat": 3
+        },
+        {
+          "id": "sx",
+          "type": "text",
+          "at": [
+            -0.8,
+            -2.2
+          ],
+          "text": "–COO⁻ : +I → chain partly negative   ·   –COOH : −I → chain partly positive",
+          "size": 16,
+          "color": "yellow",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब module का answer।",
+          "mood": "calm"
+        },
+        {
+          "t": "पहली chain: COO minus पे negative charge है, ये plus I group है। Electrons chain में धक्का देता है। तो arrows COO minus से दूर, और carbons पे delta minus, फिर delta delta minus।",
+          "mood": "calm"
+        },
+        {
+          "t": "दूसरी chain: COOH minus I group है। Electrons अपनी तरफ़ खींचता है। Arrows COOH की तरफ़, और carbons पे delta plus, delta delta plus।",
+          "mood": "calm"
+        },
+        {
+          "t": "देखा? सिर्फ़ एक proton के फ़र्क से पूरी chain का charge उल्टा हो गया।",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "Today: electronic effects · inductive effect = permanent σ-electron displacement · −I and +I series, H = 0 · it fades with distance.<br>Next: <b>Section B · Resonance</b>: electrons that move across π bonds, and the curved arrows that show them.",
+      "speak": [
+        {
+          "t": "तो आज क्या सीखा? Electronic effects की family, और उसमें पहला: inductive effect।",
+          "mood": "warm"
+        },
+        {
+          "t": "Sigma electrons का permanent खिसकना, minus I और plus I के series, hydrogen reference, और distance के साथ effect का ख़त्म होना।",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, बढ़िया काम किया आज। Homework: आज रात minus I और plus I वाली series एक बार अपने हाथ से लिखना।",
+          "mood": "warm"
+        },
+        {
+          "t": "अगले lecture में: resonance। जहाँ electrons सिर्फ़ खिसकते नहीं, पूरे molecule में फैल जाते हैं। और हम curved arrows से उन्हें चलते हुए देखेंगे। मिलते हैं!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}
