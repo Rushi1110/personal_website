@@ -35,7 +35,11 @@
   @keyframes pop { from { transform: scale(1.3); opacity: 0 } }
   .likho { margin-top: 10px; padding: 10px 12px; background: #fff8e6; border-left: 4px solid #e08a00; font-size: 17px; }
   body.embed { grid-template-columns: 1fr; } body.embed aside { display: none; } body.embed main { padding: 8px; }
-  body.embed #say { font-size: 17px; }
+  /* inside the lecture page: the board on top as big as it gets, the words under it like subtitles, small controls */
+  body.embed main { grid-template-rows: minmax(0, 1fr) auto auto; padding: 10px 12px 8px; gap: 10px; background: #efece4; }
+  body.embed #stage { grid-row: 1; } body.embed #say { grid-row: 2; font-size: 19px; line-height: 1.45; max-height: 32vh; overflow: auto; min-height: 0;
+    background: #fff; border-radius: 8px; padding: 10px 14px; box-shadow: 0 1px 4px #0001; } body.embed .nav { grid-row: 3; }
+  body.embed .nav button { font-size: 14px; padding: 5px 12px; } body.embed #pos { color: #777; font-size: 14px; }
   #err { color: #d9472b; white-space: pre-wrap; font-size: 13px; }
 </style>
 </head>
@@ -79,7 +83,7 @@ const MAKE = {
   circle: (e) => board.create("circle", [ref(e.center), e.radius ?? ref(e.through)], line(e)),
   polygon: (e) => board.create("polygon", e.pts.map(ref), { fillColor: col(e.color), fillOpacity: 0.2, borders: { strokeColor: col(e.color) }, vertices: { visible: false } }),
   angle: (e) => board.create("angle", e.pts.map(ref), { name: e.label || "", color: col(e.color), radius: e.radius ?? 0.6 }),
-  text: (e) => board.create("text", [...e.at, e.text], { fontSize: e.size ?? 16, color: col(e.color), fixed: true }),
+  text: (e) => board.create("text", [...e.at, e.text], { fontSize: (e.size ?? 16) * textK(), color: col(e.color), fixed: true }),
   slider: (e) => board.create("slider", [e.at[0], e.at[1], e.range], { name: e.label || e.id, snapWidth: e.step ?? 0.1, visible: !e.hidden }),
   curve: (e) => {
     const names = Object.keys(e.params || {});
@@ -91,6 +95,8 @@ const MAKE = {
   readout: (e) => board.create("text", [...e.at, () => e.text.replace(/\{(\w+)\.(x|y|value)\}/g, (_, id, k) =>
     (k === "value" ? ref(id).Value() : k === "x" ? ref(id).X() : ref(id).Y()).toFixed(e.digits ?? 2))], { fontSize: 16, color: col(e.color) }),
 };
+// chalk text grows with the board (sizes in scenes are for a ~760 px wide board), so a big screen isn't mostly empty green
+const textK = () => Math.min(1.8, Math.max(1, $("board").clientWidth / 760));
 // "4*t" with params { t: "sliderId" }: a coordinate that follows a slider (JessieCode, sandboxed)
 const expr = (s, params = {}) => {
   const names = Object.keys(params), f = board.jc.snippet(s, true, names.join(","), false);
@@ -314,7 +320,7 @@ function browserVoice(text, next) {
   speechSynthesis.speak(u);
 }
 $("play").onclick = () => {
-  auto = !auto; $("play").textContent = auto ? "⏸ Pause" : "▶ Play as lecture";
+  auto = !auto; $("play").textContent = auto ? "⏸ Pause" : EMBED ? "▶ Play" : "▶ Play as lecture";
   if (auto) { voiceOn = true; $("voice").textContent = "🔊 Voice on"; render(); } else { speechSynthesis.cancel(); clip.pause(); seq++; }
 };
 $("voice").onclick = () => { voiceOn = !voiceOn; $("voice").textContent = voiceOn ? "🔊 Voice on" : "🔇 Voice off"; speak(scene.steps[step]); };
@@ -329,7 +335,7 @@ const url = new URLSearchParams(location.search); // ?scene=real-chase-q5.json&s
 // ?embed=1: inside the pilot's test page. The page owns the pad: it starts the lecture, says whether notes were written,
 // nudges when they aren't, and takes over at an "ask" step (a question from the PDF, worked on the pad), then resumes.
 const EMBED = url.has("embed"), tell = (m) => EMBED && parent.postMessage({ lecture: m.type, ...m }, location.origin);
-if (EMBED) document.body.classList.add("embed");
+if (EMBED) { document.body.classList.add("embed"); $("play").textContent = "▶ Play"; }
 addEventListener("message", (e) => {
   if (e.origin !== location.origin || !e.data?.lecture) return;
   const m = e.data, st = scene.steps[step];
