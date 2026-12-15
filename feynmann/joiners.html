@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- The team's page for mid-year NEET joiners (15 Dec). Each new joiner waits up to 48 hours: the team reads their day
+     (school and coaching hours), sets fixed lecture times around it, and marks the plan ready, which mails the student
+     (backend/pilot.js "joiner-ready"). Backfill lectures a student asked for (after missing one) are scheduled here as
+     one-off rows. Rules: lib/midyear.mjs. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feynmann · New joiners</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+  :root { --bg: #f6f1e7; --card: #fffdf8; --ink: #1d2433; --soft: #6b6559; --line: #e5ddcc; --teal: #1f6f6b; --warn: #a14a12; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 Inter, system-ui, sans-serif; }
+  header { padding: 18px 24px; border-bottom: 1px solid var(--line); font-family: Fraunces, Georgia, serif; font-size: 22px; font-weight: 600; }
+  main { max-width: 980px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-family: Fraunces, Georgia, serif; font-size: 28px; margin: 0 0 4px; }
+  .soft { color: var(--soft); } .warn { color: var(--warn); font-weight: 600; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; margin: 14px 0; }
+  .card.waiting { border: 2px solid var(--teal); }
+  .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 4px 18px; margin: 8px 0; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; } td { padding: 4px 6px 4px 0; }
+  select, input, textarea { font: inherit; font-size: 14px; padding: 6px 8px; border: 1.5px solid var(--line); border-radius: 8px; background: #fff; }
+  textarea { width: 100%; }
+  .btn { font: inherit; font-weight: 700; background: var(--teal); color: #fff; border: 0; border-radius: 999px; padding: 9px 20px; cursor: pointer; }
+  .btn.light { background: transparent; color: var(--teal); border: 1.5px solid var(--teal); }
+  .x { background: none; border: 0; color: var(--soft); cursor: pointer; font-size: 18px; }
+  .msg { font-size: 14px; margin-left: 10px; }
+</style>
+  <script type="module" crossorigin src="./assets/joiners-9rP3IOvh.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/api-DZcHm4Vz.js">
+  <link rel="modulepreload" crossorigin href="./assets/midyear-pVSHkfDi.js">
+</head>
+<body>
+<header>Feynmann · New joiners</header>
+<main>
+  <h1>NEET mid-year joiners</h1>
+  <p class="soft">Each one is promised lectures and a plan within 48 hours of joining. Set lecture times around their day, then mark ready: that mails them.
+    For reference, Allen's school-going classroom batches run 4–5 days a week, two lectures a day; weekend batches, four 1.5-hour classes.</p>
+  <div id="list"><p class="soft">Loading…</p></div>
+</main>
+</body>
+</html>

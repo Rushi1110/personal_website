@@ -1,0 +1,59 @@
+<!doctype html>
+<!-- A mid-year NEET student's Home (15 Dec): this week's plan from lib/midyear.mjs. Keeping level with the class comes
+     first; backfill gets hours only once that's covered. Once a week a check-in asks where the class moved to and how the
+     finished and backfilled chapters feel now: that's how the ratings get adjusted, and how we never lose track. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feynmann · Your week</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+  :root { --bg: #f6f1e7; --card: #fffdf8; --ink: #1d2433; --soft: #6b6559; --line: #e5ddcc; --teal: #1f6f6b; --gold: #b8832b; --warn: #a14a12; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 Inter, system-ui, sans-serif; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 24px; border-bottom: 1px solid var(--line); }
+  .brand { font-family: Fraunces, Georgia, serif; font-size: 22px; font-weight: 600; }
+  header nav { display: flex; gap: 18px; font-size: 14px; } header a { color: var(--soft); text-decoration: none; }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-family: Fraunces, Georgia, serif; font-size: 30px; font-weight: 600; margin: 0; }
+  h2 { font-family: Fraunces, Georgia, serif; font-size: 20px; font-weight: 600; margin: 0 0 4px; }
+  .soft { color: var(--soft); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 22px; margin: 16px 0; }
+  .card.due { border: 2px solid var(--teal); }
+  .line { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+  .line:first-of-type { border-top: 0; }
+  .line small { display: block; color: var(--soft); font-size: 13px; }
+  .hrs { font-weight: 700; white-space: nowrap; }
+  .bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; background: var(--line); margin: 12px 0 6px; }
+  .bar i { display: block; } .bar .k { background: var(--teal); } .bar .b { background: var(--gold); }
+  .note { font-size: 15px; margin: 8px 0 0; } .note.warn { color: var(--warn); }
+  .btn { font: inherit; font-size: 15px; font-weight: 700; background: var(--teal); color: #fff; border: 0; border-radius: 999px; padding: 12px 26px; cursor: pointer; }
+  .btn:disabled { opacity: .3; cursor: default; }
+  .opts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .opts button { font: inherit; font-size: 13px; border: 1.5px solid var(--line); background: var(--bg); color: var(--soft); border-radius: 10px; padding: 6px 12px; cursor: pointer; }
+  .opts button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; font-weight: 600; }
+  select { font: inherit; font-size: 15px; padding: 8px 10px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--card); margin-top: 8px; max-width: 100%; }
+  .q { padding: 14px 0; border-top: 1px solid var(--line); } .q:first-of-type { border-top: 0; }
+  details summary { cursor: pointer; font-weight: 600; }
+  .linkish { display: block; font: inherit; font-size: 13px; background: none; border: 0; padding: 0; margin-top: 4px; color: var(--teal); text-decoration: underline; cursor: pointer; }
+</style>
+  <script type="module" crossorigin src="./assets/week-xikdS40X.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/api-DZcHm4Vz.js">
+  <link rel="modulepreload" crossorigin href="./assets/trail-9x4eqEY-.js">
+  <link rel="modulepreload" crossorigin href="./assets/midyear-pVSHkfDi.js">
+</head>
+<body>
+<header><div class="brand">Feynmann</div><nav><a href="join.html">My chapters</a><a href="index.html?all=1">All tests</a></nav></header>
+<main>
+  <h1 id="title">Your week</h1>
+  <div class="soft" id="sub"></div>
+  <section class="card due" id="wait" hidden></section>
+  <section class="card due" id="checkin" hidden></section>
+  <section class="card" id="lectures" hidden></section>
+  <section class="card" id="plan"></section>
+  <section class="card" id="backlog" hidden></section>
+</main>
+</body>
+</html>
