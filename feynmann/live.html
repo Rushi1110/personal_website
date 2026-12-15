@@ -1,0 +1,56 @@
+<!doctype html>
+<!-- Live (admins only, 15 Dec): who is where right now, what they did, where it went wrong, papers in progress, and the
+     usage numbers (DAU / WAU / MAU, time spent). From the notes every page sends (lib/trail.mjs → server/trail.mjs). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feynmann · Live</title>
+<style>
+  :root { --bg: #f6f4ef; --card: #fffdf8; --ink: #17202e; --soft: #6b6559; --line: #e4dfd3; --red: #b3261e; --teal: #1f6f6b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 Inter, system-ui, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 24px; margin: 8px 0 4px; } h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); margin: 28px 0 8px; }
+  a { color: var(--ink); } .soft { color: var(--soft); } .red { color: var(--red); } .on { color: var(--teal); font-weight: 600; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+  .tile { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+  .tile b { display: block; font-size: 26px; font-weight: 650; line-height: 1.2; } .tile span { font-size: 13px; color: var(--soft); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+  .wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  td, th { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); font-size: 14px; vertical-align: top; white-space: nowrap; }
+  th { color: var(--soft); font-weight: 500; font-size: 13px; } td.wide { white-space: normal; min-width: 220px; }
+  tr.row { cursor: pointer; } tr.row:hover { background: #f3eee2; } tr.sel { background: #efe7d4; }
+  button { font: inherit; border: 0; border-radius: 999px; padding: 6px 14px; background: var(--ink); color: #fff; cursor: pointer; }
+  button.light { background: none; color: var(--ink); border: 1px solid var(--line); }
+  .bars { display: flex; align-items: flex-end; gap: 3px; height: 90px; } .bars i { flex: 1; background: #c9b98f; border-radius: 3px 3px 0 0; min-height: 1px; }
+  .bars i.today { background: var(--teal); }
+  .axis { display: flex; justify-content: space-between; font-size: 12px; color: var(--soft); }
+  .ev td { font-size: 13px; padding: 4px 10px; } .ev .t { color: var(--soft); } .ev code { font-size: 12px; white-space: pre-wrap; word-break: break-word; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--teal); margin-right: 6px; }
+  [hidden] { display: none !important; }
+</style>
+  <script type="module" crossorigin src="./assets/live-Bt99GCS4.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/api-DZcHm4Vz.js">
+  <link rel="modulepreload" crossorigin href="./assets/trail-9x4eqEY-.js">
+</head>
+<body>
+<main>
+  <a href="index.html">← Home</a> · <a href="admin.html">Who's in</a>
+  <h1>Live</h1>
+  <p class="soft" id="asof">Loading…</p>
+  <div class="tiles" id="tiles"></div>
+  <h2>Active people per day · last 30 days</h2>
+  <div class="card"><div class="bars" id="bars"></div><div class="axis" id="axis"></div></div>
+  <h2>People</h2>
+  <p class="soft" style="margin-top:0">Tap a person to see what they did, step by step. Time = minutes active on a visible page (touched in the last minute). Times in IST.</p>
+  <div class="wrap"><table id="people"></table></div>
+  <section id="who" hidden>
+    <h2 id="whoName"></h2>
+    <div id="drafts"></div>
+    <div class="wrap"><table class="ev" id="trail"></table></div>
+  </section>
+</main>
+</body>
+</html>
