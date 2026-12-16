@@ -1,0 +1,1181 @@
+{
+  "title": "Thermodynamics · Lecture 1: the system, internal energy and work",
+  "question": "NEET Physics · Thermodynamics. Follows the ALLEN module (Thermal Physics §5) in order: definition, 5.1 System and internal energy, thermodynamic processes, sign convention, P–V diagram, 5.2 Work done by a thermodynamic system.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, एक second।",
+        "mood": "warm"
+      },
+      {
+        "t": "जो अभी board पे आया, उसकी एक line अपने pad पे लिख लो। लिखोगे तो याद रहेगा।",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, pad अभी खाली है।",
+        "mood": "warm"
+      },
+      {
+        "t": "शुरू करो: system किसे कहते हैं, एक line में लिखो।",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, अटक गए क्या?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: P V graph के नीचे का area, यही work है। Volume बढ़ा तो work positive।",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, कोई भी एक चुन लो।",
+        "mood": "warm"
+      },
+      {
+        "t": "यहाँ गलत होना बिल्कुल ठीक है। अंदाज़ा लगाना ही तो सीखने का पहला कदम है।",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, लिख लिया? तो नीचे वाला button दबा दो।",
+        "mood": "warm"
+      },
+      {
+        "t": "अटके हो तो भी कोई बात नहीं। जितना आता है उतना लिखो, button दबाओ, मैं देख लूँगा।",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamics · Lecture 1</div>Pump air into a cycle tyre fast, and the pump gets hot. You did <b>work</b>; out came <b>heat</b>.",
+      "add": [
+        {
+          "id": "c1",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            8.5,
+            0
+          ],
+          "color": "white",
+          "width": 3,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "c2",
+          "type": "segment",
+          "from": [
+            0,
+            3
+          ],
+          "to": [
+            8.5,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "c3",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "p",
+          "type": "slider",
+          "at": [
+            [
+              100,
+              100
+            ],
+            [
+              101,
+              100
+            ]
+          ],
+          "range": [
+            0,
+            0,
+            2
+          ],
+          "hidden": true
+        },
+        {
+          "id": "pa",
+          "type": "point",
+          "at": [
+            "6+p",
+            0
+          ],
+          "color": "white",
+          "size": 0,
+          "beat": 1,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "pb",
+          "type": "point",
+          "at": [
+            "6+p",
+            3
+          ],
+          "color": "white",
+          "size": 0,
+          "beat": 1,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "pis",
+          "type": "segment",
+          "from": "pa",
+          "to": "pb",
+          "color": "yellow",
+          "width": 7,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "ra",
+          "type": "point",
+          "at": [
+            "6+p",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "beat": 1,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "rb",
+          "type": "point",
+          "at": [
+            "10+p",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "beat": 1,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "rod",
+          "type": "segment",
+          "from": "ra",
+          "to": "rb",
+          "color": "yellow",
+          "width": 4,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "g0",
+          "type": "point",
+          "at": [
+            "1*(6+p)/6",
+            0.7
+          ],
+          "color": "orange",
+          "size": 2,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "g1",
+          "type": "point",
+          "at": [
+            "2.2*(6+p)/6",
+            2.1
+          ],
+          "color": "orange",
+          "size": 2,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "g2",
+          "type": "point",
+          "at": [
+            "3.1*(6+p)/6",
+            1.0
+          ],
+          "color": "orange",
+          "size": 2,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "g3",
+          "type": "point",
+          "at": [
+            "4.3*(6+p)/6",
+            2.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "g4",
+          "type": "point",
+          "at": [
+            "5.1*(6+p)/6",
+            0.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "g5",
+          "type": "point",
+          "at": [
+            "1.6*(6+p)/6",
+            1.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "g6",
+          "type": "point",
+          "at": [
+            "3.8*(6+p)/6",
+            1.8
+          ],
+          "color": "orange",
+          "size": 2,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "g7",
+          "type": "point",
+          "at": [
+            "2.6*(6+p)/6",
+            0.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "g8",
+          "type": "point",
+          "at": [
+            "4.9*(6+p)/6",
+            1.5
+          ],
+          "color": "orange",
+          "size": 2,
+          "beat": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "hk",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "work  ⇄  heat",
+          "size": 26,
+          "color": "yellow",
+          "beat": 3
+        }
+      ],
+      "run": [
+        {
+          "slider": "p",
+          "from": 0,
+          "to": -2.5,
+          "ms": 2500,
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "नमस्ते {name}! कैसे हो? आराम से बैठ जाओ, pen पास रख लो। आज से नया chapter: Thermodynamics।",
+          "mood": "warm"
+        },
+        {
+          "t": "कभी cycle के tyre में हवा तेज़ी से भरी है? थोड़ी देर बाद pump नीचे से गरम हो जाता है। सोचो, ये गर्मी आई कहाँ से?",
+          "mood": "curious"
+        },
+        {
+          "t": "आपने piston को दबाया, यानी work किया। और बदले में निकली heat। Work, heat में बदल गया!",
+          "mood": "excited"
+        },
+        {
+          "t": "और उल्टा भी होता है: engine में heat से work बनता है। आज का chapter इसी लेन-देन के बारे में है।",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5. Thermodynamics</div><span style=\"font-size:.8em;opacity:.7\">Module §5</span> <i>“Branch of physics which deals with the inter–conversion between heat energy and any other form of energy is known as thermodynamics. In this branch of physics we deal with the processes involving heat, work and internal energy.”</i>",
+      "run": [
+        {
+          "slider": "p",
+          "from": -2.5,
+          "to": 0,
+          "ms": 1500,
+          "beat": 1
+        }
+      ],
+      "speak": [
+        {
+          "t": "तो module की definition: physics की वो branch जो heat energy और दूसरी forms of energy के बीच inter-conversion की बात करती है, उसे thermodynamics कहते हैं।",
+          "mood": "calm"
+        },
+        {
+          "t": "इसमें तीन चीज़ें बार बार आएँगी: heat, work, और internal energy। ये तीन नाम याद रखो, पूरा chapter इन्हीं पे चलता है।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.1 Thermodynamic system and internal energy</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <b>Thermodynamic System:</b> <i>“A specified portion of matter consisting of one or more substances on which the effects of thermodynamic variables such as temperature, volume and pressure are to be studied, is called a system.”</i> e.g. a gas enclosed in a cylinder fitted with a piston.<br><b>Surrounding:</b> <i>“Anything outside the system, which exchanges energy with the system and which tends to change the properties of the system.”</i>",
+      "add": [
+        {
+          "id": "sy",
+          "type": "text",
+          "at": [
+            1.4,
+            -0.7
+          ],
+          "text": "system (gas)",
+          "size": 18,
+          "color": "orange",
+          "beat": 2
+        },
+        {
+          "id": "su",
+          "type": "text",
+          "at": [
+            8.6,
+            4.4
+          ],
+          "text": "surrounding",
+          "size": 18,
+          "color": "green",
+          "beat": 3
+        },
+        {
+          "id": "sa",
+          "type": "arrow",
+          "from": [
+            9.6,
+            4.0
+          ],
+          "to": [
+            9.0,
+            3.2
+          ],
+          "color": "green",
+          "width": 2,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        }
+      ],
+      "speak": [
+        {
+          "t": "पहला शब्द: system। Matter का वो हिस्सा जिस पे हम temperature, volume, pressure का असर study कर रहे हैं।",
+          "mood": "calm"
+        },
+        {
+          "t": "Module का example: cylinder में बंद gas, जिस पे piston लगा है। ये orange वाली gas, यही हमारा system है।",
+          "mood": "calm"
+        },
+        {
+          "t": "और system के बाहर जो कुछ भी है, जो उससे energy का लेन-देन करता है, वो surrounding। Piston, cylinder की दीवार, बाहर की हवा, सब surrounding।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Types of system</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <b>Heterogeneous:</b> not uniform throughout (two or more immiscible liquids) · <b>Homogeneous:</b> completely uniform (pure solid or liquid)<br><b>Isolated:</b> <i>“no exchange of matter and energy with the surrounding”</i> · <b>Universe:</b> the system and its surrounding together.",
+      "hide": [
+        "hk",
+        "sy",
+        "su",
+        "sa",
+        "g0",
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5",
+        "g6",
+        "g7",
+        "g8",
+        "c1",
+        "c2",
+        "c3",
+        "p",
+        "pa",
+        "pb",
+        "pis",
+        "ra",
+        "rb",
+        "rod"
+      ],
+      "add": [
+        {
+          "id": "t1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.2
+          ],
+          "text": "Heterogeneous: not uniform (oil + water)",
+          "size": 19,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.9
+          ],
+          "text": "Homogeneous: uniform (pure water)",
+          "size": 19,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "t3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.6
+          ],
+          "text": "Isolated: no matter, no energy exchanged",
+          "size": 19,
+          "color": "yellow",
+          "beat": 3
+        },
+        {
+          "id": "t4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.3
+          ],
+          "text": "Universe = system + surrounding",
+          "size": 19,
+          "color": "green",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "System कई तरह के होते हैं। जो पूरा एक जैसा नहीं है, वो heterogeneous। जैसे तेल और पानी, जो आपस में मिलते नहीं।",
+          "mood": "calm"
+        },
+        {
+          "t": "जो पूरा एक जैसा है, वो homogeneous। जैसे pure पानी।",
+          "mood": "calm"
+        },
+        {
+          "t": "और isolated system: जो surrounding से न matter का लेन-देन करे, न energy का। बिल्कुल अकेला।",
+          "mood": "slow"
+        },
+        {
+          "t": "और system plus surrounding, दोनों मिला के, universe।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Hot tea in an ideal, perfectly sealed thermos flask. Which system is it?",
+      "speak": [
+        {
+          "t": "चलो, एक सवाल। एक ideal thermos flask, पूरी तरह बंद, उसमें गरम चाय। ये कौन सा system है?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Homogeneous, nothing more",
+          "Isolated",
+          "Heterogeneous"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "बिल्कुल सही! न चाय बाहर जा रही, न गर्मी। Matter भी नहीं, energy भी नहीं। Isolated।",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "सोचो, ideal flask क्या करता है? चाय बाहर नहीं जाती, और गर्मी भी नहीं।",
+            "mood": "warm"
+          },
+          {
+            "t": "Matter और energy, दोनों का लेन-देन बंद। ऐसे system को isolated कहते हैं।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Variables and state</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <b>Thermodynamic variables:</b> composition (μ), temperature (T), volume (V), pressure (P), mass.<br><b>State:</b> <i>“The thermodynamic state of the system is its condition as identified by two independent thermodynamic variables (P, V or P, T or V, T).”</i> They are related by $PV = \\mu RT$.",
+      "hide": [
+        "t1",
+        "t2",
+        "t3",
+        "t4"
+      ],
+      "add": [
+        {
+          "id": "v1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.2
+          ],
+          "text": "variables: μ, T, V, P, mass",
+          "size": 20,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "v2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.6
+          ],
+          "text": "PV = μRT",
+          "size": 32,
+          "color": "yellow",
+          "beat": 2
+        },
+        {
+          "id": "v3",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.8
+          ],
+          "text": "know any two of P, V, T  →  the state is fixed",
+          "size": 19,
+          "color": "green",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "System को describe कैसे करें? Thermodynamic variables से: composition, temperature, volume, pressure, और mass।",
+          "mood": "calm"
+        },
+        {
+          "t": "और ये आपस में जुड़े हैं, gas equation से: P V बराबर mu R T।",
+          "mood": "calm"
+        },
+        {
+          "t": "तो P, V, T में से कोई भी दो पता हों, तीसरा अपने आप निकल आता है। इसलिए system की state, दो independent variables से पूरी तय हो जाती है।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Internal energy</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <i>“Internal energy of a system is the energy possessed by the system due to molecular motion and molecular configuration.”</i> $dU = dU_k + dU_p$.<br>No intermolecular forces (ideal gas): $dU_p = 0$, so $dU = \\mu C_v\\, dT$. <i>“It is independent of path followed.”</i> $\\Delta U = U_f - U_i$",
+      "hide": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "add": [
+        {
+          "id": "u1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "U = kinetic (motion) + potential (configuration)",
+          "size": 18,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "u2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.9
+          ],
+          "text": "ideal gas: no forces → U_p = 0",
+          "size": 19,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "u3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.6
+          ],
+          "text": "dU = μ C_v dT     (only on T)",
+          "size": 22,
+          "color": "yellow",
+          "beat": 2
+        },
+        {
+          "id": "u4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.0
+          ],
+          "text": "ΔU = U_f − U_i     path doesn't matter",
+          "size": 22,
+          "color": "green",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब सबसे ज़रूरी शब्द: internal energy। Molecules हमेशा भाग रहे हैं, ये kinetic energy। और एक दूसरे से जो forces हैं, उनसे potential energy। दोनों मिला के internal energy, U।",
+          "mood": "calm"
+        },
+        {
+          "t": "Ideal gas में molecules के बीच कोई force नहीं, तो potential energy zero। बची सिर्फ़ kinetic, और वो सिर्फ़ temperature पे depend करती है। d U बराबर mu C v d T।",
+          "mood": "calm"
+        },
+        {
+          "t": "और इसका सबसे बड़ा मतलब: U का change सिर्फ़ शुरू और आख़िर की state पे depend करता है, रास्ते पे नहीं। Delta U बराबर U final minus U initial।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "An ideal gas goes from state A to state B, once by path 1 and once by path 2. A and B are the same both times. Compare ΔU.",
+      "speak": [
+        {
+          "t": "Check करते हैं। Ideal gas, state A से state B तक जाती है। एक बार path one से, एक बार path two से। तो delta U किसमें ज़्यादा?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "More along the longer path",
+          "The same both ways",
+          "Can't say without the path"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "वाह! Same। Internal energy path पे depend नहीं करती, सिर्फ़ A और B पे।",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "यहीं सब फँसते हैं।",
+            "mood": "warm"
+          },
+          {
+            "t": "U सिर्फ़ state पे depend करता है। A और B same, तो delta U same, रास्ता कोई भी हो।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamic processes · sign convention</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <i>“Thermodynamic process is said to take place if change occurs in the state of a thermodynamic system.”</i><br>Heat gained by a system: <b>+</b> · heat lost: <b>−</b> · work done <b>by</b> a system: <b>+</b> · work done <b>on</b> the system: <b>−</b> · increase in internal energy: <b>+</b> · decrease: <b>−</b>",
+      "hide": [
+        "u1",
+        "u2",
+        "u3",
+        "u4"
+      ],
+      "add": [
+        {
+          "id": "s0",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "Sign convention",
+          "size": 22,
+          "color": "yellow",
+          "beat": 1
+        },
+        {
+          "id": "s1",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.3
+          ],
+          "text": "heat gained  +        heat lost  −",
+          "size": 20,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.0
+          ],
+          "text": "work BY system  +        work ON system  −",
+          "size": 20,
+          "color": "white",
+          "beat": 3
+        },
+        {
+          "id": "s3",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.7
+          ],
+          "text": "U increases  +        U decreases  −",
+          "size": 20,
+          "color": "white",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "जब system की state बदलती है, उसे thermodynamic process कहते हैं। और process में heat और work का हिसाब रखने के लिए, signs पक्के करने होंगे।",
+          "mood": "calm"
+        },
+        {
+          "t": "System ने heat ली, तो positive। Heat दी, तो negative।",
+          "mood": "calm"
+        },
+        {
+          "t": "System ने work किया, जैसे gas ने piston को धकेला, तो positive। System पे work हुआ, जैसे हमने piston दबाया, तो negative।",
+          "mood": "slow"
+        },
+        {
+          "t": "और internal energy बढ़ी तो positive, घटी तो negative। ये table रट लो, NEET में बहुत काम आएगा।",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Indicator diagram or P–V diagram</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <i>“P–V diagram is a graph between the volume V and the pressure P of the system.”</i> A: the initial state $(P_i, V_i)$, B: the final state $(P_f, V_f)$; <i>“With the help of the indicator diagram we calculate the amount of work done by the gas or on the gas during expansion or compression.”</i>",
+      "hide": [
+        "s0",
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "add": [
+        {
+          "id": "ax",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            12,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "ay",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.9
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "axl",
+          "type": "text",
+          "at": [
+            11.5,
+            -0.5
+          ],
+          "text": "V",
+          "size": 18,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "ayl",
+          "type": "text",
+          "at": [
+            -0.7,
+            4.7
+          ],
+          "text": "P",
+          "size": 18,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "pv",
+          "type": "curve",
+          "fn": "0.6+7/(x+0.5)",
+          "domain": [
+            1.5,
+            9
+          ],
+          "color": "white",
+          "width": 3,
+          "beat": 2
+        },
+        {
+          "id": "A",
+          "type": "point",
+          "at": [
+            1.5,
+            4.1
+          ],
+          "color": "yellow",
+          "size": 5,
+          "beat": 2,
+          "label": "A (Pi, Vi)"
+        },
+        {
+          "id": "B",
+          "type": "point",
+          "at": [
+            9,
+            1.34
+          ],
+          "color": "yellow",
+          "size": 5,
+          "beat": 3,
+          "label": "B (Pf, Vf)"
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब एक graph, जो पूरे chapter में साथ रहेगा: P V diagram, या indicator diagram। X axis पे volume, Y axis पे pressure।",
+          "mood": "calm"
+        },
+        {
+          "t": "Point A, शुरुआत की state: P i, V i।",
+          "mood": "calm"
+        },
+        {
+          "t": "Point B, आख़िर की state: P f, V f। और बीच की curve, बीच की सारी states। इसी graph से हम निकालेंगे कि gas ने कितना work किया।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.2 Work done by thermodynamic system</div><span style=\"font-size:.8em;opacity:.7\">Module §5.2</span> Force on the piston $F = PA$. Pushed out a small $dx$: $dW = F\\,dx = PA\\,dx$, and $dV = A\\,dx$, so $dW = P\\,dV$.<br>$W = \\int_{V_i}^{V_f} P\\,dV$. <i>“Hence the work done by a gas is equal to the area under P–V graph.”</i>",
+      "add": [
+        {
+          "id": "ar",
+          "type": "shade",
+          "from": 1.5,
+          "to": 9,
+          "curve": "pv",
+          "color": "orange",
+          "beat": 3
+        },
+        {
+          "id": "w1",
+          "type": "text",
+          "at": [
+            3.0,
+            4.6
+          ],
+          "text": "dW = P dV",
+          "size": 22,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "w2",
+          "type": "text",
+          "at": [
+            3.0,
+            3.6
+          ],
+          "text": "W = area under P–V",
+          "size": 22,
+          "color": "orange",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "तो work कितना? Gas piston पे pressure P डालती है। Piston का area A, तो force P A। Piston थोड़ा सा dx बाहर खिसका, तो work d W बराबर P A d x।",
+          "mood": "calm"
+        },
+        {
+          "t": "और A गुणा d x क्या है? Volume का बढ़ना, d V। तो d W बराबर P d V।",
+          "mood": "calm"
+        },
+        {
+          "t": "सारे छोटे छोटे टुकड़े जोड़ो, V i से V f तक। ये क्या है? P V graph के नीचे का पूरा area!",
+          "mood": "excited"
+        },
+        {
+          "t": "तो याद रखो: gas का किया work, P V graph के नीचे का area।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Cases</div><span style=\"font-size:.8em;opacity:.7\">Module §5.2</span> (i) Volume constant: $W = 0$ · (ii) volume increasing: $W_{AB} > 0$, the shaded area · (iii) volume decreasing: $W_{AB} < 0$, minus the shaded area.",
+      "hide": [
+        "w1",
+        "w2"
+      ],
+      "add": [
+        {
+          "id": "k1",
+          "type": "text",
+          "at": [
+            4.0,
+            4.6
+          ],
+          "text": "V same → W = 0",
+          "size": 20,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "at": [
+            4.0,
+            3.8
+          ],
+          "text": "V ↑ → W > 0 (by the gas)",
+          "size": 20,
+          "color": "green",
+          "beat": 2
+        },
+        {
+          "id": "k3",
+          "type": "text",
+          "at": [
+            4.0,
+            3.0
+          ],
+          "text": "V ↓ → W < 0 (on the gas)",
+          "size": 20,
+          "color": "red",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "तीन cases। Volume बदला ही नहीं, तो graph के नीचे कोई चौड़ाई नहीं, area zero। Work zero।",
+          "mood": "calm"
+        },
+        {
+          "t": "Volume बढ़ा, gas फैली, piston को धकेला। Work positive, बराबर shaded area।",
+          "mood": "calm"
+        },
+        {
+          "t": "Volume घटा, यानी gas को दबाया। Work negative, minus shaded area। ये वही sign convention है जो अभी पढ़ा।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "A gas is squeezed from 3 L to 1 L at a constant pressure. The work done BY the gas is…",
+      "speak": [
+        {
+          "t": "Quick check। Constant pressure पे gas को three litre से one litre तक दबाया गया। Gas का किया work कैसा होगा?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Positive",
+          "Zero",
+          "Negative"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "सही! Volume घटा, तो gas पे work हुआ। Gas का work negative।",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Volume देखो: तीन से एक, घटा।",
+            "mood": "warm"
+          },
+          {
+            "t": "Volume घटे तो work gas पे होता है, यानी gas का work negative।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Pause the lecture and write it in your own words.",
+      "speak": [
+        {
+          "t": "चलो, यहाँ एक minute रुकते हैं। बहुत कुछ हो गया।",
+          "mood": "warm"
+        },
+        {
+          "t": "{name}, pen उठाओ। अपने words में लिखो: system और surrounding, internal energy किस पे depend करती है, sign convention, और P V graph से work कैसे निकालते हैं। मैं wait कर रहा हूँ।",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "System aur surrounding, internal energy kis par depend karti hai, sign convention, aur P–V graph se work: apne words mein likho.",
+        "points": [
+          "System: the part of matter we study (e.g. the gas in the cylinder); surrounding: everything outside that exchanges energy with it",
+          "Isolated system: no exchange of matter or energy with the surrounding",
+          "Internal energy = molecular KE + PE; for an ideal gas it depends only on T, and ΔU = U_f − U_i does not depend on the path",
+          "Signs: heat gained +, lost −; work by the system +, on it −",
+          "dW = P dV, so the work by a gas = the area under the P–V graph; V constant → W = 0, V decreasing → W < 0"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, notebook खाली दिख रही है।",
+            "mood": "warm"
+          },
+          {
+            "t": "Cylinder वाली gas से शुरू करो: system क्या, surrounding क्या।",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Today: system and surrounding · isolated system · internal energy depends only on the state · signs of Q and W · $W$ = area under the P–V graph.<br>Next: cyclic and reversible processes, and the <b>first law</b>: $Q = \\Delta U + W$.",
+      "speak": [
+        {
+          "t": "तो आज क्या सीखा? System, surrounding, और isolated system।",
+          "mood": "warm"
+        },
+        {
+          "t": "Internal energy, जो ideal gas में सिर्फ़ temperature पे depend करती है, रास्ते पे नहीं। Heat और work के signs। और P V graph के नीचे का area, यानी work।",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, बहुत बढ़िया काम किया। Homework: आज रात sign convention वाली table बिना देखे एक बार लिखना।",
+          "mood": "warm"
+        },
+        {
+          "t": "अगले lecture में: cyclic process, reversible process, और thermodynamics का first law, Q बराबर delta U plus W। Tyre pump वाली गर्मी का पूरा हिसाब वहीं मिलेगा। मिलते हैं!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

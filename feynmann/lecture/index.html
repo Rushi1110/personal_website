@@ -353,13 +353,30 @@ $("doubt").onclick = () => {
   doubting = { auto }; auto = false; speechSynthesis.cancel(); clip.pause(); seq++; $("play").textContent = "▶ Play";
   $("say").insertAdjacentHTML("beforeend", `<div class="likho" id="dbt">✋ <b>Doubt poochho.</b> Pad pe likho, ya yahan type karo.<br>
     <input id="dq" placeholder="e.g. Heat aur temperature mein kya fark hai?" style="width:70%;font:inherit;font-size:16px;padding:6px 8px;margin:6px 0">
-    <button onclick="askDoubt()">Poochho</button> <button onclick="endDoubt()">Rehne do</button><div id="da"></div></div>`);
+    <button onclick="askDoubt()">Poochho</button> <button id="mic" onclick="micDoubt()">🎤 Bolke poochho</button> <button onclick="endDoubt()">Rehne do</button><div id="da"></div></div>`);
   $("dbt").scrollIntoView({ block: "nearest" }); $("dq").focus();
   tell({ type: "doubt", on: true });
 };
-window.askDoubt = () => {
+window.askDoubt = (audio) => {
   $("da").innerHTML = "<i>Sir soch rahe hain…</i>";
-  tell({ type: "doubt-ask", step, text: $("dq").value.trim(), topic: scene.title, taught: scene.steps.slice(0, step + 1).map(spoken).join("\n") });
+  tell({ type: "doubt-ask", step, text: $("dq").value.trim(), audio, topic: scene.title, taught: scene.steps.slice(0, step + 1).map(spoken).join("\n") });
+};
+// a spoken doubt: press to start, press again to stop (30 s at most); the recording goes with the doubt, heard on the server
+let rec = null;
+window.micDoubt = async () => {
+  if (rec) return rec.stop();
+  let stream;
+  try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+  catch { $("da").innerHTML = "<b>Mic nahi mila.</b> Browser mein mic ki permission do, ya pad pe likho / type karo."; return; }
+  const parts = []; rec = new MediaRecorder(stream);
+  rec.ondataavailable = (e) => parts.push(e.data);
+  rec.onstop = () => {
+    stream.getTracks().forEach((t) => t.stop()); clearTimeout(rec.cap); const type = rec.mimeType || "audio/webm"; rec = null;
+    $("mic").textContent = "🎤 Bolke poochho";
+    const fr = new FileReader(); fr.onload = () => askDoubt(fr.result); fr.readAsDataURL(new Blob(parts, { type }));
+  };
+  rec.start(); rec.cap = setTimeout(() => rec?.stop(), 30000);
+  $("mic").textContent = "⏹ Bas, poochho"; $("da").innerHTML = "<i>🔴 Bolo, sun raha hoon… ho jaaye to button dabao.</i>";
 };
 window.endDoubt = () => {
   $("dbt")?.remove(); tell({ type: "doubt", on: false });
@@ -369,8 +386,8 @@ window.endDoubt = () => {
 };
 function doubtAnswered(m) {
   if (!$("da")) return;
-  $("da").innerHTML = m.error === "empty" ? "<b>Pehle doubt likho</b>, pad pe ya upar type karke." : m.error ? `<b>Sir:</b> Abhi jawab nahi aa paaya. Ek baar phir "Poochho" dabao.`
-    : `<div style="margin:6px 0"><b>Sir:</b> ${m.reply}</div>${m.board ? `<div style="font-size:15px;color:#555">📌 ${m.board}</div>` : ""}
+  $("da").innerHTML = m.error === "empty" ? "<b>Pehle doubt likho</b>, pad pe ya upar type karke." : /hear/.test(m.error || "") ? "<b>Awaaz saaf nahi aayi.</b> Ek baar phir bolo, ya likh do." : m.error ? `<b>Sir:</b> Abhi jawab nahi aa paaya. Ek baar phir "Poochho" dabao.`
+    : `${m.heard ? `<div style="font-size:15px;color:#555">Aapne poochha: “${m.heard}”</div>` : ""}<div style="margin:6px 0"><b>Sir:</b> ${m.reply}</div>${m.board ? `<div style="font-size:15px;color:#555">📌 ${m.board}</div>` : ""}
       <button onclick="endDoubt()">Samajh aa gaya, aage chalo ✓</button> <button onclick="$('dq').value='';$('da').innerHTML='';$('dq').focus()">Ek aur doubt</button>`;
   renderMathInElement($("da"), { delimiters: [{ left: "$", right: "$", display: false }] });
 }

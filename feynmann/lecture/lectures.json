@@ -50,5 +50,19 @@
     "blurb": "z = a + ib, the √a√b trap, dividing with the conjugate, Example 1, then z as a point: modulus, argument and × i as a 90° turn"
    }
   ]
+ },
+ {
+  "chapter": "Thermodynamics",
+  "subject": "Physics",
+  "course": "neet",
+  "source": "your ALLEN NEET module (Thermal Physics)",
+  "lectures": [
+   {
+    "id": "th-l1",
+    "title": "Lecture 1 · The system, internal energy and work",
+    "minutes": 11,
+    "blurb": "System and surrounding, internal energy (path doesn't matter), the sign convention, the P–V diagram, and work = area under it"
+   }
+  ]
  }
 ]
