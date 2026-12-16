@@ -64,5 +64,33 @@
     "blurb": "System and surrounding, internal energy (path doesn't matter), the sign convention, the P–V diagram, and work = area under it"
    }
   ]
+ },
+ {
+  "chapter": "Chemical Thermodynamics",
+  "subject": "Chemistry",
+  "course": "neet",
+  "source": "your ALLEN NEET module (Chemical Thermodynamics & Energetics)",
+  "lectures": [
+   {
+    "id": "ct-l1",
+    "title": "Lecture 1 · System, types of system and state functions",
+    "minutes": 10,
+    "blurb": "System, surrounding and boundary; open, closed and isolated; state vs path functions; intensive vs extensive"
+   }
+  ]
+ },
+ {
+  "chapter": "Structural Organisation in Animals",
+  "subject": "Biology",
+  "course": "neet",
+  "source": "your ALLEN NEET module (Animal Tissues)",
+  "lectures": [
+   {
+    "id": "an-l1",
+    "title": "Lecture 1 · Tissues and the epithelium",
+    "minutes": 10,
+    "blurb": "Tissue to organ system, the four basic tissues, the names NEET asks, and the epithelium with its basement membrane"
+   }
+  ]
  }
 ]

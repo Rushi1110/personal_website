@@ -1,0 +1,1308 @@
+{
+  "title": "Structural Organisation in Animals · Lecture 1: tissues and the epithelium",
+  "question": "NEET Biology · Structural Organisation in Animals (Animal Tissues). Follows the ALLEN module in order: 01 Introduction, 02 Organ and organ system, the four tissues, historical background, 03 Epithelial tissue (points 1–7, basement membrane).",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, एक second।",
+        "mood": "warm"
+      },
+      {
+        "t": "जो अभी board पे आया, उसकी एक line अपने pad पे लिख लो। लिखोगे तो याद रहेगा।",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, pad अभी खाली है।",
+        "mood": "warm"
+      },
+      {
+        "t": "शुरू करो: tissue की definition एक line में, फिर चार types।",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, अटक गए क्या?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: epithelium में blood vessels नहीं होतीं, तो खाना नीचे वाले connective tissue से आता है।",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, कोई भी एक चुन लो।",
+        "mood": "warm"
+      },
+      {
+        "t": "यहाँ गलत होना बिल्कुल ठीक है। अंदाज़ा लगाना ही तो सीखने का पहला कदम है।",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, लिख लिया? तो नीचे वाला button दबा दो।",
+        "mood": "warm"
+      },
+      {
+        "t": "अटके हो तो भी कोई बात नहीं। जितना आता है उतना लिखो, button दबाओ, मैं देख लूँगा।",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Structural Organisation in Animals · Lecture 1</div>An Amoeba is one cell that does everything. You are billions of cells. <i>“How do these cells in the body work together?”</i>",
+      "add": [
+        {
+          "id": "am",
+          "type": "point",
+          "at": [
+            2,
+            2.5
+          ],
+          "color": "lightgreen",
+          "size": 30,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "aml",
+          "type": "text",
+          "at": [
+            0.6,
+            0.6
+          ],
+          "text": "Amoeba: 1 cell, all jobs",
+          "size": 18,
+          "color": "lightgreen",
+          "beat": 1
+        },
+        {
+          "id": "hu",
+          "type": "text",
+          "at": [
+            6.5,
+            2.6
+          ],
+          "text": "you: billions of cells",
+          "size": 22,
+          "color": "yellow",
+          "beat": 2
+        },
+        {
+          "id": "q",
+          "type": "text",
+          "at": [
+            6.5,
+            1.4
+          ],
+          "text": "how do they work together?",
+          "size": 20,
+          "color": "white",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "नमस्ते {name}! आज biology में नया chapter: animal tissues।",
+          "mood": "warm"
+        },
+        {
+          "t": "Amoeba, बस एक cell। खाना, साँस, बच्चे पैदा करना, सब वही एक cell करती है।",
+          "mood": "calm"
+        },
+        {
+          "t": "और आप? अरबों cells। तो इतनी सारी cells मिलके काम कैसे करती हैं? आज का पूरा chapter इसी सवाल का जवाब है।",
+          "mood": "curious"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">01. Introduction</div><span style=\"font-size:.8em;opacity:.7\">Module §01</span> <b>Tissue:</b> <i>“A group of cells in which cells are similar in structure, function and origin is called tissue.”</i><br><i>“But in a tissue, cells may be dissimilar in structure and function but they are always similar in origin.”</i>",
+      "hide": [
+        "am",
+        "aml",
+        "hu",
+        "q"
+      ],
+      "add": [
+        {
+          "id": "e0",
+          "type": "segment",
+          "from": [
+            0.4,
+            1.2
+          ],
+          "to": [
+            0.4,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e1",
+          "type": "segment",
+          "from": [
+            2.0,
+            1.2
+          ],
+          "to": [
+            2.0,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e2",
+          "type": "segment",
+          "from": [
+            3.6,
+            1.2
+          ],
+          "to": [
+            3.6,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e3",
+          "type": "segment",
+          "from": [
+            5.200000000000001,
+            1.2
+          ],
+          "to": [
+            5.200000000000001,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e4",
+          "type": "segment",
+          "from": [
+            6.800000000000001,
+            1.2
+          ],
+          "to": [
+            6.800000000000001,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e5",
+          "type": "segment",
+          "from": [
+            8.4,
+            1.2
+          ],
+          "to": [
+            8.4,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e6",
+          "type": "segment",
+          "from": [
+            10.000000000000002,
+            1.2
+          ],
+          "to": [
+            10.000000000000002,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "et",
+          "type": "segment",
+          "from": [
+            0.4,
+            3.0
+          ],
+          "to": [
+            10.0,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "eb",
+          "type": "segment",
+          "from": [
+            0.4,
+            1.2
+          ],
+          "to": [
+            10.0,
+            1.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "n0",
+          "type": "point",
+          "at": [
+            1.2,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "n1",
+          "type": "point",
+          "at": [
+            2.8,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "n2",
+          "type": "point",
+          "at": [
+            4.4,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "n3",
+          "type": "point",
+          "at": [
+            6.000000000000001,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "n4",
+          "type": "point",
+          "at": [
+            7.6000000000000005,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "n5",
+          "type": "point",
+          "at": [
+            9.2,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "tl",
+          "type": "text",
+          "at": [
+            0.4,
+            4.2
+          ],
+          "text": "tissue: similar cells, one job",
+          "size": 20,
+          "color": "yellow",
+          "beat": 2
+        },
+        {
+          "id": "tor",
+          "type": "text",
+          "at": [
+            0.4,
+            0.2
+          ],
+          "text": "always: same ORIGIN",
+          "size": 20,
+          "color": "green",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "तो जवाब: cells groups बनाती हैं। Module की definition: cells का ऐसा group, जो structure, function और origin में similar हों, उसे tissue कहते हैं।",
+          "mood": "calm"
+        },
+        {
+          "t": "एक बारीक बात, NEET वाली: tissue में cells structure और function में थोड़ी अलग भी हो सकती हैं, पर origin हमेशा same होता है।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">02. Organ and organ system</div><span style=\"font-size:.8em;opacity:.7\">Module §02</span> <b>Organ:</b> <i>“Tissues are organised in specific proportion and pattern to form an organ.”</i><br><b>Organ system:</b> <i>“When two or more organs perform a common function by their physical &/or chemical interaction, they together form organ system.”</i><br><b>Division of labour:</b> cells, tissues, organs and organ systems split up the work.",
+      "hide": [
+        "tl",
+        "tor"
+      ],
+      "add": [
+        {
+          "id": "l1",
+          "type": "text",
+          "at": [
+            10.6,
+            4.6
+          ],
+          "text": "cell",
+          "size": 20,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "la1",
+          "type": "arrow",
+          "from": [
+            11.0,
+            4.2
+          ],
+          "to": [
+            11.0,
+            3.6
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "l2",
+          "type": "text",
+          "at": [
+            10.6,
+            3.3
+          ],
+          "text": "tissue",
+          "size": 20,
+          "color": "pink",
+          "beat": 1
+        },
+        {
+          "id": "la2",
+          "type": "arrow",
+          "from": [
+            11.0,
+            2.9
+          ],
+          "to": [
+            11.0,
+            2.3
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "l3",
+          "type": "text",
+          "at": [
+            10.6,
+            2.0
+          ],
+          "text": "organ",
+          "size": 20,
+          "color": "orange",
+          "beat": 2
+        },
+        {
+          "id": "la3",
+          "type": "arrow",
+          "from": [
+            11.0,
+            1.6
+          ],
+          "to": [
+            11.0,
+            1.0
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "l4",
+          "type": "text",
+          "at": [
+            10.2,
+            0.7
+          ],
+          "text": "organ system",
+          "size": 20,
+          "color": "yellow",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "Tissues एक खास proportion और pattern में मिलें, तो organ बनता है। जैसे stomach, heart, lungs।",
+          "mood": "calm"
+        },
+        {
+          "t": "दो या ज़्यादा organs मिलके एक common काम करें, तो organ system। जैसे digestive system, respiratory system।",
+          "mood": "calm"
+        },
+        {
+          "t": "Cell से tissue, tissue से organ, organ से organ system। सब अपना अपना काम बाँट लेते हैं। इसे कहते हैं division of labour।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Four basic tissues</div><span style=\"font-size:.8em;opacity:.7\">Module §02</span> 1. <b>Epithelial</b>: covering & protective · 2. <b>Connective</b>: connect structures, support, transport · 3. <b>Muscular</b>: contraction & locomotion · 4. <b>Nervous</b>: generate and conduct nerve impulses.",
+      "hide": [
+        "e0",
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "et",
+        "eb",
+        "n0",
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "la1",
+        "la2",
+        "la3"
+      ],
+      "add": [
+        {
+          "id": "f1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "1. Epithelial: cover & protect",
+          "size": 21,
+          "color": "pink",
+          "beat": 1
+        },
+        {
+          "id": "f2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.2
+          ],
+          "text": "2. Connective: connect, support, transport",
+          "size": 21,
+          "color": "orange",
+          "beat": 2
+        },
+        {
+          "id": "f3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.0
+          ],
+          "text": "3. Muscular: contraction, locomotion",
+          "size": 21,
+          "color": "red",
+          "beat": 3
+        },
+        {
+          "id": "f4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.8
+          ],
+          "text": "4. Nervous: nerve impulses",
+          "size": 21,
+          "color": "lightblue",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "और मज़े की बात: इतने complex जानवर, पर tissues सिर्फ़ चार तरह के।",
+          "mood": "calm"
+        },
+        {
+          "t": "Epithelial: ढकने और बचाने वाला, जैसे skin की ऊपरी परत।",
+          "mood": "calm"
+        },
+        {
+          "t": "Connective: जोड़ने, सहारा देने, और चीज़ें पहुँचाने वाला। Bone और blood दोनों इसी में आते हैं।",
+          "mood": "calm"
+        },
+        {
+          "t": "Muscular: सिकुड़ने और हिलने के लिए। और nervous: nerve impulses बनाने और भेजने के लिए।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Your heart is one organ. How many of the four basic tissues does it have?",
+      "speak": [
+        {
+          "t": "एक सवाल। आपका heart एक organ है। उसमें चार में से कितने tissues हैं?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Only muscular",
+          "Muscular and nervous",
+          "All four"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "बिल्कुल सही! Module खुद यही कहता है: heart में चारों tissues हैं।",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Heart सिर्फ़ muscle नहीं है।",
+            "mood": "warm"
+          },
+          {
+            "t": "ऊपर covering, epithelium। Blood, connective। Pumping, muscle। और beat को control करती nerves। चारों।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Historical background</div><span style=\"font-size:.8em;opacity:.7\">Module §02</span> Epithelium (word): <b>Ruysch</b> · animal tissue (word): <b>Bichat</b> (plant tissue: Grew) · study of tissue: <b>Histology</b> · histology (word): <b>Mayer</b> · father of histology: <b>Bichat</b> · founder of microscopic anatomy: <b>Marcello Malpighi</b>.",
+      "hide": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "add": [
+        {
+          "id": "h1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "Histology = study of tissues (word: Mayer)",
+          "size": 20,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.4
+          ],
+          "text": "Father of histology: Bichat",
+          "size": 22,
+          "color": "yellow",
+          "beat": 2
+        },
+        {
+          "id": "h3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.2
+          ],
+          "text": "Microscopic anatomy: Malpighi",
+          "size": 20,
+          "color": "white",
+          "beat": 3
+        },
+        {
+          "id": "h4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.0
+          ],
+          "text": "'Epithelium': Ruysch · 'tissue' (plant): Grew",
+          "size": 20,
+          "color": "white",
+          "beat": 4
+        }
+      ],
+      "speak": [
+        {
+          "t": "NEET में नाम भी पूछे जाते हैं, तो ये list ध्यान से। Tissues की study को histology कहते हैं, और ये शब्द Mayer ने दिया।",
+          "mood": "calm"
+        },
+        {
+          "t": "Father of histology: Bichat। मज़े की बात, उन्होंने बिना microscope के tissues को पहचाना। Animal tissue शब्द भी उन्हीं का।",
+          "mood": "warm"
+        },
+        {
+          "t": "Microscopic anatomy के founder: Marcello Malpighi।",
+          "mood": "calm"
+        },
+        {
+          "t": "Epithelium शब्द Ruysch का, और plant tissue शब्द Grew का।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Who is called the father of histology?",
+      "speak": [
+        {
+          "t": "जल्दी बताओ: father of histology कौन?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Malpighi",
+          "Bichat",
+          "Mayer"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "सही! Bichat।",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "ये तीनों नाम मिलते जुलते लगते हैं, इसलिए पूछा।",
+            "mood": "warm"
+          },
+          {
+            "t": "Father of histology, Bichat। Malpighi microscopic anatomy के, और Mayer ने histology शब्द दिया।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">03. Epithelial tissue</div><span style=\"font-size:.8em;opacity:.7\">Module §03</span> 1. During embryonic development epithelium originates first. · 2. Power of regeneration is present (absent or least in nervous tissue). · 3. <i>“faces either a body fluid or outside environment and thus provides a covering or a lining.”</i>",
+      "hide": [
+        "h1",
+        "h2",
+        "h3",
+        "h4"
+      ],
+      "add": [
+        {
+          "id": "e0",
+          "type": "segment",
+          "from": [
+            0.4,
+            1.2
+          ],
+          "to": [
+            0.4,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e1",
+          "type": "segment",
+          "from": [
+            2.0,
+            1.2
+          ],
+          "to": [
+            2.0,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e2",
+          "type": "segment",
+          "from": [
+            3.6,
+            1.2
+          ],
+          "to": [
+            3.6,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e3",
+          "type": "segment",
+          "from": [
+            5.200000000000001,
+            1.2
+          ],
+          "to": [
+            5.200000000000001,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e4",
+          "type": "segment",
+          "from": [
+            6.800000000000001,
+            1.2
+          ],
+          "to": [
+            6.800000000000001,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e5",
+          "type": "segment",
+          "from": [
+            8.4,
+            1.2
+          ],
+          "to": [
+            8.4,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "e6",
+          "type": "segment",
+          "from": [
+            10.000000000000002,
+            1.2
+          ],
+          "to": [
+            10.000000000000002,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "et",
+          "type": "segment",
+          "from": [
+            0.4,
+            3.0
+          ],
+          "to": [
+            10.0,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "eb",
+          "type": "segment",
+          "from": [
+            0.4,
+            1.2
+          ],
+          "to": [
+            10.0,
+            1.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "n0",
+          "type": "point",
+          "at": [
+            1.2,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "n1",
+          "type": "point",
+          "at": [
+            2.8,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "n2",
+          "type": "point",
+          "at": [
+            4.4,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "n3",
+          "type": "point",
+          "at": [
+            6.000000000000001,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "n4",
+          "type": "point",
+          "at": [
+            7.6000000000000005,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "n5",
+          "type": "point",
+          "at": [
+            9.2,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "bm",
+          "type": "segment",
+          "from": [
+            0.4,
+            1.0
+          ],
+          "to": [
+            10.0,
+            1.0
+          ],
+          "color": "white",
+          "width": 4,
+          "beat": 2,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "bml",
+          "type": "text",
+          "at": [
+            10.3,
+            1.0
+          ],
+          "text": "basement membrane",
+          "size": 17,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "ctl",
+          "type": "text",
+          "at": [
+            3.0,
+            -0.2
+          ],
+          "text": "connective tissue",
+          "size": 19,
+          "color": "orange",
+          "beat": 2
+        },
+        {
+          "id": "ou",
+          "type": "text",
+          "at": [
+            3.0,
+            4.0
+          ],
+          "text": "outside / body fluid",
+          "size": 18,
+          "color": "lightblue",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब पहला tissue, epithelium। Embryo में सबसे पहले यही बनता है।",
+          "mood": "calm"
+        },
+        {
+          "t": "इसमें regeneration की ताक़त है। चोट लगी, skin फिर से बन गई। Nervous tissue में ये ताक़त सबसे कम, या नहीं।",
+          "mood": "calm"
+        },
+        {
+          "t": "और ये हमेशा एक तरफ़ बाहर की दुनिया या body fluid को face करता है। इसलिए ये covering या lining बनाता है।",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Epithelium · points 4–6</div><span style=\"font-size:.8em;opacity:.7\">Module §03</span> Epi – upon, thelia – growth: <i>“A tissue which grows upon another tissue.”</i> It always rests upon connective tissue; cells compactly packed with little intercellular matrix.<br><i>“blood circulation is absent in epithelium. Hence cells depend for their nutrients on underlying connective tissue.”</i>",
+      "add": [
+        {
+          "id": "ep1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "epi = upon · thelia = growth",
+          "size": 20,
+          "color": "yellow",
+          "beat": 1
+        },
+        {
+          "id": "nu",
+          "type": "arrow",
+          "from": [
+            6.0,
+            -0.6
+          ],
+          "to": [
+            6.0,
+            1.1
+          ],
+          "color": "green",
+          "width": 3,
+          "beat": 3,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "nul",
+          "type": "text",
+          "at": [
+            6.4,
+            -0.6
+          ],
+          "text": "nutrients come up from below",
+          "size": 18,
+          "color": "green",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "Epithelium शब्द दो हिस्सों से: epi मतलब ऊपर, thelia मतलब growth। यानी जो tissue किसी दूसरे tissue के ऊपर उगे।",
+          "mood": "calm"
+        },
+        {
+          "t": "ये हमेशा connective tissue के ऊपर टिका रहता है। Cells एकदम पास पास, बीच में matrix बहुत कम।",
+          "mood": "calm"
+        },
+        {
+          "t": "अब ध्यान से: cells इतनी चिपकी हैं कि blood vessels अंदर घुस ही नहीं सकतीं। तो epithelium में blood circulation नहीं। खाना नीचे वाले connective tissue से आता है।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "Epithelium has no blood vessels. Its cells get their nutrients from…",
+      "speak": [
+        {
+          "t": "Check करते हैं। Epithelium में blood vessels नहीं। तो उसकी cells को खाना कहाँ से मिलता है?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Their own blood vessels",
+          "The underlying connective tissue",
+          "Directly from the air"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "बढ़िया! नीचे वाला connective tissue।",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Blood vessels तो हैं ही नहीं।",
+            "mood": "warm"
+          },
+          {
+            "t": "Epithelium connective tissue के ऊपर टिका है, खाना वहीं से ऊपर आता है।",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Basement membrane</div><span style=\"font-size:.8em;opacity:.7\">Module §03</span> <i>“Between epithelium and connective tissue, a thin non living acellular basement membrane is present which is highly permeable.”</i> Two layers:<br><b>Basal lamina</b> (towards epithelium): glycoproteins, secreted by epithelium cells.<br><b>Fibrous lamina</b> (towards connective tissue): collagen and reticular fibres in mucopolysaccharide (hyaluronic acid).<br><b>So basement membrane is secreted by both epithelium and connective tissue.</b>",
+      "hide": [
+        "ep1",
+        "nu",
+        "nul",
+        "ou"
+      ],
+      "add": [
+        {
+          "id": "bl",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "basal lamina: glycoproteins ← epithelium",
+          "size": 19,
+          "color": "pink",
+          "beat": 1
+        },
+        {
+          "id": "fl",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.8
+          ],
+          "text": "fibrous lamina: collagen, reticular ← connective",
+          "size": 19,
+          "color": "orange",
+          "beat": 2
+        },
+        {
+          "id": "both",
+          "type": "text",
+          "at": [
+            -1.2,
+            -1.4
+          ],
+          "text": "basement membrane = made by BOTH",
+          "size": 21,
+          "color": "yellow",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "Epithelium और connective tissue के बीच एक पतली परत, basement membrane। ये non living है, इसमें कोई cell नहीं, और ये बहुत permeable है।",
+          "mood": "calm"
+        },
+        {
+          "t": "इसकी दो परतें। ऊपर वाली, epithelium की तरफ़: basal lamina, glycoproteins की, epithelium cells बनाती हैं।",
+          "mood": "calm"
+        },
+        {
+          "t": "नीचे वाली, connective tissue की तरफ़: fibrous lamina, collagen और reticular fibres, hyaluronic acid में।",
+          "mood": "calm"
+        },
+        {
+          "t": "तो NEET का favourite सवाल: basement membrane कौन बनाता है? दोनों मिलके, epithelium और connective tissue।",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "Pause the lecture and write it in your own words.",
+      "hide": [
+        "bl",
+        "fl",
+        "both"
+      ],
+      "speak": [
+        {
+          "t": "चलो, एक minute रुकते हैं।",
+          "mood": "warm"
+        },
+        {
+          "t": "{name}, pen उठाओ। अपने words में लिखो: tissue की definition, चार types, father of histology, epithelium को खाना कहाँ से मिलता है, और basement membrane कौन बनाता है। मैं wait कर रहा हूँ।",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Tissue ki definition, chaar types, father of histology, epithelium ko nutrients kahan se, aur basement membrane kaun banata hai: apne words mein likho.",
+        "points": [
+          "Tissue: cells similar in structure, function and origin (always similar in origin)",
+          "Tissue → organ → organ system; division of labour",
+          "Four tissues: epithelial, connective, muscular, nervous",
+          "Father of histology: Bichat; microscopic anatomy: Malpighi; histology word: Mayer",
+          "Epithelium has no blood vessels; nutrients from the underlying connective tissue",
+          "Basement membrane: basal lamina (by epithelium) + fibrous lamina (by connective tissue)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, notebook खाली दिख रही है।",
+            "mood": "warm"
+          },
+          {
+            "t": "Tissue की definition से शुरू करो।",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Today: tissue → organ → organ system · four basic tissues · the names (Bichat, Malpighi, Mayer, Ruysch) · epithelium: grows upon connective tissue, no blood vessels, basement membrane made by both.<br>Next: <b>cell junctions</b> (tight, gap, desmosomes) and the types of epithelium.",
+      "hide": [
+        "e0",
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "et",
+        "eb",
+        "n0",
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "bm",
+        "bml",
+        "ctl"
+      ],
+      "speak": [
+        {
+          "t": "तो आज: cell से organ system तक, चार tissues, histology के नाम, और epithelium की basic बातें।",
+          "mood": "warm"
+        },
+        {
+          "t": "{name}, बहुत अच्छे। Homework: historical background वाले छः नाम, बिना देखे एक बार लिखना।",
+          "mood": "warm"
+        },
+        {
+          "t": "अगले lecture में: cells आपस में चिपकती कैसे हैं, यानी cell junctions, और epithelium के types। मिलते हैं!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}
