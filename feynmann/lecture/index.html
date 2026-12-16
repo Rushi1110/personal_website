@@ -96,7 +96,14 @@ const MAKE = {
     (k === "value" ? ref(id).Value() : k === "x" ? ref(id).X() : ref(id).Y()).toFixed(e.digits ?? 2))], { fontSize: 16, color: col(e.color) }),
 };
 // chalk text grows with the board (sizes in scenes are for a ~760 px wide board), so a big screen isn't mostly empty green
-const textK = () => Math.min(1.8, Math.max(1, Math.min($("board").clientWidth / 760, $("board").clientHeight / 440)));
+// text grows and shrinks with the board's own scale (its box drawn 760 px wide = size as written), so words and drawings
+// always keep the same proportions, however the board is resized (the pad sliding in, a phone, a big monitor)
+const textK = () => { const [l, t, r, b] = scene?.board?.box || [-1, 6, 8, -1];
+  return board ? Math.min(board.unitX * (r - l) / 760, board.unitY * (t - b) / 440) : Math.min($("board").clientWidth / 760, $("board").clientHeight / 440); };
+function refont() {   // after a resize: every text on the board takes the new scale
+  const k = textK();
+  scene.steps.slice(0, step + 1).forEach((st) => (st.add || []).forEach((e) => e.type === "text" && e.id && els[e.id]?.setAttribute({ fontSize: (e.size ?? 16) * k })));
+}
 // "4*t" with params { t: "sliderId" }: a coordinate that follows a slider (JessieCode, sandboxed)
 const expr = (s, params = {}) => {
   const names = Object.keys(params), f = board.jc.snippet(s, true, names.join(","), false);
@@ -219,6 +226,7 @@ addEventListener("resize", () => { clearTimeout(refit); refit = setTimeout(() =>
     const k = Math.max((r - l) / w, (t - b) / h), cx = (l + r) / 2, cy = (t + b) / 2;
     board.setBoundingBox([cx - k * w / 2, cy + k * h / 2, cx + k * w / 2, cy - k * h / 2], false);
   }
+  refont();
   board.fullUpdate();
 }, 120); });
 // "run": [{ slider, from, to, ms }]: play a slider like a video (time going forward); past steps jump to the end
