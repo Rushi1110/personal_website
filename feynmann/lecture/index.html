@@ -149,7 +149,10 @@ function render() {
       (st.run || []).forEach((r) => last && r.beat ? fresh.push([{ type: "run", beat: r.beat }, r]) : run(ref(r.slider), r.from ?? ref(r.slider).Value(), r.to, last ? r.ms ?? 2000 : 0));
       if (last) (st.highlight || []).forEach((id) => flash(ref(id)));
     });
-    chalk = { list: fresh.map(([e, el]) => ({ e, el, beat: e.beat || 1, done: false })) };
+    // cue: [beat, share of that beat's audio] where the voice says this item (lectures.py, from markers in the script)
+    const cue = (e) => (EN ? e.cue?.en : e.cue?.hi) || null;
+    chalk = { list: fresh.map(([e, el]) => ({ e, el, beat: cue(e)?.[0] ?? e.beat ?? 1, frac: cue(e)?.[1] ?? null, done: false }))
+      .sort((a, b) => a.beat - b.beat || (a.frac ?? 0) - (b.frac ?? 0)) };
     chalk.list.forEach((x) => x.e.type !== "move" && x.e.type !== "run" && hideForChalk(x));
   } catch (e) { $("err").textContent = `step ${step + 1}: ${e.message}`; }
   const st = scene.steps[step];
@@ -168,8 +171,8 @@ function render() {
   $("back").disabled = step === 0; $("next").disabled = step === scene.steps.length - 1;
 }
 
-// Chalk: the step's new objects are written in as the voice says them. Each object can carry "beat": the spoken beat
-// (1-based) during which it is written; untagged ones go with the first beat. Lines draw from their start, text is
+// Chalk: the step's new objects are written in as the voice says them. Each object carries "cue" (lectures.py): the
+// beat and the point in that beat's audio where its word is said; older scenes carry only "beat" (written at its start). Lines draw from their start, text is
 // written left to right, points dot in. With the voice off, everything is written straight away, one after another.
 let chalk = { list: [] };
 const chalkMs = (e) => e.type === "text" ? Math.min(1800, Math.max(String(e.text).length <= 3 ? 150 : 400, String(e.text).length * 55)) : e.type === "point" ? 180 : 650;
@@ -189,6 +192,8 @@ function chalkUpTo(beat, within = Infinity) {
   const total = todo.reduce((t, x) => t + (x.e.type === "move" || x.e.type === "run" ? 0 : chalkMs(x.e) + 80), 0), k = Math.min(1, (0.85 * within) / (total || 1));
   let at = 0;
   for (const x of todo) {
+    // an item with a cue waits for its word in this beat's audio; never earlier than the item before it finishes
+    if (Number.isFinite(within) && x.beat === beat && x.frac != null) at = Math.max(at, x.frac * within);
     x.done = true;
     if (x.e.type === "move") { ref(x.el.id).moveTo(x.el.to, x.el.ms ?? 800); continue; }
     if (x.e.type === "run") { const r = x.el; setTimeout(() => run(ref(r.slider), r.from ?? ref(r.slider).Value(), r.to, r.ms ?? 2000), at); continue; }
@@ -239,7 +244,7 @@ function showInk(ink) {
 
 function wrote(checked) {
   const st = scene.steps[step];
-  if (EMBED && !checked) return tell({ type: "wrote", step, points: st.likho.points, topic: scene.title });
+  if (EMBED && !checked) return tell({ type: "wrote", step, points: st.likho.points, copy: st.likho.copy || null, topic: scene.title });
   $("kp").innerHTML = W.check + "<ul>" + st.likho.points.map((p) => `<li>${p}</li>`).join("") + "</ul>";
   renderMathInElement($("kp"), { delimiters: [{ left: "$", right: "$", display: false }] });
   if (auto && step < scene.steps.length - 1) setTimeout(() => { if (scene.steps[step] === st) { step++; render(); } }, 6000);
@@ -249,7 +254,7 @@ function wrote(checked) {
 function reading() { $("kp").innerHTML = "<i>Sir dekh rahe hain…</i>"; }
 function tutorSaid(m) {
   const st = scene.steps[step];
-  $("kp").innerHTML = `<div style="margin:6px 0"><b>Sir:</b> ${m.reply}</div>` + (st.likho ? W.key + "<ul>" + st.likho.points.map((p, i) =>
+  $("kp").innerHTML = `<div style="margin:6px 0"><b>Sir:</b> ${m.reply}</div>` + (st.likho && !st.likho.copy ? W.key + "<ul>" + st.likho.points.map((p, i) =>
     `<li>${(m.covered || []).includes(i + 1) ? "✅ " : (m.missing || []).includes(i + 1) ? "➕ " : ""}${p}</li>`).join("") + "</ul>" : "");
   renderMathInElement($("kp"), { delimiters: [{ left: "$", right: "$", display: false }] });
 }

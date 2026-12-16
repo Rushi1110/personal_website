@@ -78,7 +78,7 @@
       }
     ]
   },
-  "v": 2,
+  "v": 3,
   "steps": [
     {
       "say": "<div style=\"font-size:.85em;opacity:.8\">Complex Numbers · Lecture 1</div>Warm-up: solve $x^2 - 4 = 0$.",
@@ -93,7 +93,16 @@
           "text": "x² − 4 = 0",
           "size": 40,
           "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.141
+            ],
+            "en": [
+              2,
+              0.177
+            ]
+          }
         },
         {
           "id": "w2",
@@ -105,7 +114,16 @@
           "text": "x = ?",
           "size": 34,
           "color": "gray",
-          "beat": 3
+          "cue": {
+            "hi": [
+              2,
+              0.844
+            ],
+            "en": [
+              2,
+              0.873
+            ]
+          }
         }
       ],
       "speak": [
@@ -143,7 +161,16 @@
           "text": "x² + 1 = 0",
           "size": 44,
           "color": "yellow",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.475
+            ],
+            "en": [
+              1,
+              0.485
+            ]
+          }
         },
         {
           "id": "h2",
@@ -155,13 +182,22 @@
           "text": "x = ?",
           "size": 34,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.967
+            ],
+            "en": [
+              1,
+              0.97
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "अब सिर्फ़ एक sign बदलते हैं। x square plus one बराबर zero।",
-          "en": "Now let's change just one sign. x squared plus one equals zero.",
+          "t": "अब सिर्फ़ एक sign बदलते हैं। x square plus one बराबर zero। x?",
+          "en": "Now let's change just one sign. x squared plus one equals zero. x?",
           "mood": "curious"
         },
         {
@@ -186,7 +222,16 @@
           "text": "x² = −1",
           "size": 34,
           "color": "orange",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.41
+            ],
+            "en": [
+              1,
+              0.365
+            ]
+          }
         },
         {
           "id": "nl",
@@ -201,9 +246,18 @@
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nt0",
@@ -215,7 +269,16 @@
           "text": "-4",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nt1",
@@ -227,7 +290,16 @@
           "text": "-2",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nt2",
@@ -239,7 +311,16 @@
           "text": "0",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nt3",
@@ -251,7 +332,16 @@
           "text": "2",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nt4",
@@ -263,7 +353,16 @@
           "text": "4",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nt5",
@@ -275,7 +374,16 @@
           "text": "6",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nk0",
@@ -290,9 +398,18 @@
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nk1",
@@ -307,9 +424,18 @@
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nk2",
@@ -324,9 +450,18 @@
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nk3",
@@ -341,9 +476,18 @@
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nk4",
@@ -358,9 +502,18 @@
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "nk5",
@@ -375,9 +528,18 @@
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "sq",
@@ -389,7 +551,16 @@
           "text": "1² = 1  ·  (−1)² = 1  ·  0² = 0  ·  3² = 9",
           "size": 17,
           "color": "white",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.25
+            ],
+            "en": [
+              3,
+              0.27
+            ]
+          }
         }
       ],
       "speak": [
@@ -453,7 +624,7 @@
       }
     },
     {
-      "say": "Mathematicians were stuck right here for centuries. Their way out: <b>name it</b>. Let $i$ be a number with $i^2 = -1$.",
+      "say": "People were stuck right here for centuries. Their way out: <b>give it a name</b>. Let $i$ be a number with $i^2 = -1$.",
       "hide": [
         "sq"
       ],
@@ -468,7 +639,16 @@
           "text": "3 − 5 = ?  ·  (no answer… until −2)",
           "size": 18,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              2,
+              0.237
+            ],
+            "en": [
+              2,
+              0.267
+            ]
+          }
         },
         {
           "id": "n2",
@@ -480,7 +660,16 @@
           "text": "let  i² = −1  ·  →  ·  x = ± i",
           "size": 26,
           "color": "yellow",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.37
+            ],
+            "en": [
+              3,
+              0.436
+            ]
+          }
         }
       ],
       "speak": [
@@ -544,7 +733,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">The complex number system</div><span style=\"font-size:.8em;opacity:.7\">Module · The complex number system</span> <i>“A complex number (z) is a number that can be expressed in the form z = a + ib where a and b are real numbers and i² = –1. Here ‘a’ is called as real part of z which is denoted by (Re z) and ‘b’ is called as imaginary part of z, which is denoted by (Im z).”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">The complex number system</div><i>“A complex number (z) is a number that can be expressed in the form z = a + ib where a and b are real numbers and i² = –1. Here ‘a’ is called as real part of z which is denoted by (Re z) and ‘b’ is called as imaginary part of z, which is denoted by (Im z).”</i>",
       "hide": [
         "h1",
         "h2",
@@ -576,7 +765,16 @@
           "text": "z = a + ib",
           "size": 44,
           "color": "yellow",
-          "beat": 1
+          "cue": {
+            "hi": [
+              2,
+              0.142
+            ],
+            "en": [
+              2,
+              0.095
+            ]
+          }
         },
         {
           "id": "z2",
@@ -591,9 +789,18 @@
           ],
           "color": "white",
           "width": 2,
-          "beat": 2,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.75
+            ],
+            "en": [
+              2,
+              0.738
+            ]
+          }
         },
         {
           "id": "z3",
@@ -605,7 +812,16 @@
           "text": "Re z = a",
           "size": 22,
           "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.75
+            ],
+            "en": [
+              2,
+              0.738
+            ]
+          }
         },
         {
           "id": "z4",
@@ -620,9 +836,18 @@
           ],
           "color": "white",
           "width": 2,
-          "beat": 3,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "z5",
@@ -634,18 +859,27 @@
           "text": "Im z = b",
           "size": 22,
           "color": "white",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "अब जब i मिल गया, तो उसे real numbers के साथ मिला भी सकते हैं। Three plus two i। Ek real हिस्सा, एक i वाला हिस्सा। इसी को कहते हैं complex number। अब इसी बात को module की भाषा में पढ़ते हैं।",
-          "en": "Now that we have i, we can mix it with real numbers. Three plus two i. One real part, one i part. That's a complex number. Let's read the same idea in the module's words.",
+          "t": "अब जब i मिल गया, तो उसे real numbers के साथ मिला भी सकते हैं। जैसे three plus two i। एक real हिस्सा, एक i वाला हिस्सा। इसे कहते हैं complex number।",
+          "en": "Now that we have i, we can mix it with real numbers. Like three plus two i. One real part, one i part. That's called a complex number.",
           "mood": "calm"
         },
         {
-          "t": "z बराबर a plus i b, जहाँ a और b real हैं। a को real part कहते हैं, Re z।",
-          "en": "z equals a plus i b, where a and b are real. a is the real part, written Re z.",
+          "t": "General रूप में: z बराबर a plus i b, जहाँ a और b real numbers हैं, और i square minus one। a को real part कहते हैं, Re z।",
+          "en": "In general: z equals a plus i b, where a and b are real numbers, and i squared is minus one. a is the real part, written Re z.",
           "mood": "calm"
         },
         {
@@ -656,7 +890,32 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Three names</div>$b = 0$: <b>purely real</b> · $b \\ne 0$: <b>imaginary</b> · $a = 0$: <b>purely imaginary</b>.<br>So what is $0 = 0 + 0i$?",
+      "say": "<b>z = a + ib, a and b real, i² = −1;  Re z = a,  Im z = b</b>",
+      "speak": [
+        {
+          "t": "ये definition अपनी notebook में लिखो, बिल्कुल board जैसा। z बराबर a plus i b, a b real, i square minus one, और Re z, Im z। लिख लो, फिर button दबाना, मैं देखता हूँ।",
+          "en": "Write this definition into your notes, just as it is on the board. z equals a plus i b, a and b real, i squared minus one, and Re z, Im z. Write it, then press the button and I'll take a look.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Board se apne notes mein likho:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "z = a + ib, a and b real, i² = −1;  Re z = a,  Im z = b",
+        "points": [
+          "z = a + ib, a and b real, i² = −1;  Re z = a,  Im z = b"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, definition लिख लो, बस दो lines।",
+            "en": "{name}, copy the definition in, just two lines.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Three names</div>$b = 0$: <b>purely real</b> · $b \\ne 0$: <b>imaginary</b> · $a = 0$: <b>purely imaginary</b>.",
       "hide": [
         "z2",
         "z3",
@@ -674,7 +933,16 @@
           "text": "b = 0 → purely real",
           "size": 22,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.24
+            ],
+            "en": [
+              1,
+              0.183
+            ]
+          }
         },
         {
           "id": "k2",
@@ -686,7 +954,16 @@
           "text": "b ≠ 0 → imaginary",
           "size": 22,
           "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "k3",
@@ -698,7 +975,16 @@
           "text": "a = 0 → purely imaginary",
           "size": 22,
           "color": "white",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
@@ -737,8 +1023,8 @@
         "answer": 1,
         "right": [
           {
-            "t": "वाह, बहुत बढ़िया सोचा! b zero है, तो purely real। a भी zero है, तो purely imaginary। पर b zero है, इसलिए imaginary नहीं। Module यही कहता है।",
-            "en": "Lovely thinking! b is zero, so it's purely real. a is zero too, so it's purely imaginary. But since b is zero, it's not imaginary. That's exactly what the module says.",
+            "t": "वाह, बहुत बढ़िया सोचा! b zero है, तो purely real। a भी zero है, तो purely imaginary। पर b zero है, इसलिए imaginary नहीं।",
+            "en": "Lovely thinking! b is zero, so it's purely real. a is zero too, so it's purely imaginary. But since b is zero, it's not imaginary.",
             "mood": "excited"
           }
         ],
@@ -757,7 +1043,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Note (c)</div>$i^2 = -1$. Then $i^3 = ?$",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Powers of i</div>$i^2 = -1$. Then $i^3 = ?$",
       "hide": [
         "z0",
         "k1",
@@ -775,7 +1061,16 @@
           "text": "i² = −1",
           "size": 28,
           "color": "yellow",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "p2",
@@ -787,7 +1082,16 @@
           "text": "i³ = i² · i = ?",
           "size": 28,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.394
+            ],
+            "en": [
+              1,
+              0.36
+            ]
+          }
         }
       ],
       "speak": [
@@ -838,7 +1142,16 @@
           "text": "i³ = −i  ·  i⁴ = i² · i² = 1",
           "size": 26,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "p4",
@@ -850,7 +1163,16 @@
           "text": "i, −1, −i, 1, i, −1, …  ·  repeats every 4",
           "size": 22,
           "color": "green",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
@@ -867,7 +1189,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Note (d) · spot the mistake</div>$-1 = i \\cdot i = \\sqrt{-1}\\,\\sqrt{-1} = \\sqrt{(-1)(-1)} = \\sqrt{1} = 1$<br>So $-1 = 1$?!",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Spot the mistake</div>$-1 = i \\cdot i = \\sqrt{-1}\\,\\sqrt{-1} = \\sqrt{(-1)(-1)} = \\sqrt{1} = 1$<br>So $-1 = 1$?!",
       "hide": [
         "p1",
         "p2",
@@ -885,7 +1207,16 @@
           "text": "−1 = i · i",
           "size": 24,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "f2",
@@ -897,7 +1228,16 @@
           "text": "= √−1 · √−1",
           "size": 24,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              2,
+              0.276
+            ],
+            "en": [
+              2,
+              0.284
+            ]
+          }
         },
         {
           "id": "f3",
@@ -909,7 +1249,16 @@
           "text": "= √((−1)(−1))",
           "size": 24,
           "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.644
+            ],
+            "en": [
+              2,
+              0.615
+            ]
+          }
         },
         {
           "id": "f4",
@@ -921,7 +1270,16 @@
           "text": "= √1 = 1",
           "size": 24,
           "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.853
+            ],
+            "en": [
+              2,
+              0.822
+            ]
+          }
         },
         {
           "id": "f5",
@@ -933,7 +1291,16 @@
           "text": "so −1 = 1 ?!",
           "size": 30,
           "color": "red",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
@@ -982,7 +1349,7 @@
       }
     },
     {
-      "say": "<span style=\"font-size:.8em;opacity:.7\">Module · Note (d)</span> <i>“√a √b = √(ab) only if atleast one of a or b is non-negative.”</i>",
+      "say": "<i>“√a √b = √(ab) only if atleast one of a or b is non-negative.”</i>",
       "hide": [
         "f3",
         "f4",
@@ -999,7 +1366,16 @@
           "text": "= i · i = i² = −1  ✓",
           "size": 24,
           "color": "green",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.539
+            ],
+            "en": [
+              1,
+              0.535
+            ]
+          }
         },
         {
           "id": "f7",
@@ -1011,7 +1387,16 @@
           "text": "√a·√b = √(ab) only if a ≥ 0 or b ≥ 0",
           "size": 22,
           "color": "yellow",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.061
+            ],
+            "en": [
+              2,
+              0.087
+            ]
+          }
         }
       ],
       "speak": [
@@ -1021,14 +1406,39 @@
           "mood": "calm"
         },
         {
-          "t": "Toppers भी इस trap में गिरते हैं। तुम अब नहीं गिरोगे।",
-          "en": "Even toppers fall into this trap. You won't anymore.",
+          "t": "तो rule: root a गुणा root b बराबर root a b, तभी जब a या b में से कम से कम एक non-negative हो। Toppers भी इस trap में गिरते हैं। तुम अब नहीं गिरोगे।",
+          "en": "So the rule: root a times root b equals root a b only when at least one of a, b is non-negative. Even toppers fall into this trap. You won't anymore.",
           "mood": "warm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Notes (e), (f)</div><i>“If z = a + ib, then a – ib is called complex conjugate of z”</i>, $\\bar z = a - ib$.<br>Is $i > 0$?",
+      "say": "<b>√a · √b = √(ab) only if at least one of a, b is non-negative</b>",
+      "speak": [
+        {
+          "t": "ये rule अपनी notes में लिखो। यही वो line है जो exam में तुम्हें trap से बचाएगी।",
+          "en": "Put this rule in your notes. This is the line that saves you from the trap in the exam.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Board se apne notes mein likho:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "√a · √b = √(ab) only if at least one of a, b is non-negative",
+        "points": [
+          "√a · √b = √(ab) only if at least one of a, b is non-negative"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, root वाला rule लिख लो।",
+            "en": "{name}, copy the root rule in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Conjugate, and no ordering</div><i>“If z = a + ib, then a – ib is called complex conjugate of z”</i>, $\\bar z = a - ib$.<br>Is $i > 0$?",
       "hide": [
         "f1",
         "f2",
@@ -1046,7 +1456,16 @@
           "text": "z = a + ib  →  z̄ = a − ib",
           "size": 26,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.11
+            ],
+            "en": [
+              1,
+              0.126
+            ]
+          }
         }
       ],
       "speak": [
@@ -1090,7 +1509,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Algebraic operations</div><span style=\"font-size:.8em;opacity:.7\">Module · Algebraic operations</span> <i>“we can proceed as in the algebra of real numbers, replacing i² by – 1 when it occurs.”</i><br>$(a + bi)(c + di) = (ac - bd) + (ad + bc)i$",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Algebraic operations</div><i>“we can proceed as in the algebra of real numbers, replacing i² by – 1 when it occurs.”</i><br>$(a + bi)(c + di) = (ac - bd) + (ad + bc)i$",
       "hide": [
         "c1"
       ],
@@ -1105,7 +1524,16 @@
           "text": "add: real + real, i-part + i-part",
           "size": 19,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.739
+            ],
+            "en": [
+              1,
+              0.747
+            ]
+          }
         },
         {
           "id": "o2",
@@ -1117,13 +1545,22 @@
           "text": "(a + bi)(c + di) = (ac − bd) + (ad + bc) i",
           "size": 20,
           "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "अब जोड़ना, गुणा करना। अच्छी खबर: कुछ नया नहीं सीखना। Normal algebra करो, और जहाँ i square दिखे, minus one रख दो।",
-          "en": "Now adding and multiplying. Good news: nothing new to learn. Do normal algebra, and wherever you see i squared, put minus one.",
+          "t": "अब जोड़ना, गुणा करना। अच्छी खबर: कुछ नया नहीं सीखना। Normal algebra करो, और जहाँ i square दिखे, minus one रख दो। जोड़ो तो real से real, i वाले से i वाला।",
+          "en": "Now adding and multiplying. Good news: nothing new to learn. Do normal algebra, and wherever you see i squared, put minus one. Adding: real with real, i part with i part.",
           "mood": "warm"
         },
         {
@@ -1146,7 +1583,16 @@
           "text": "1 / (4 + 3i)  →  ?",
           "size": 26,
           "color": "yellow",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.231
+            ],
+            "en": [
+              1,
+              0.212
+            ]
+          }
         },
         {
           "id": "o4",
@@ -1158,7 +1604,16 @@
           "text": "1/√2 = √2 / 2  ·  (rationalise)",
           "size": 20,
           "color": "gray",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.16
+            ],
+            "en": [
+              2,
+              0.144
+            ]
+          }
         }
       ],
       "speak": [
@@ -1192,7 +1647,16 @@
           "text": "(4 + 3i)(4 − 3i) = 16 + 9 = 25  ·  real!",
           "size": 20,
           "color": "green",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.092
+            ],
+            "en": [
+              1,
+              0.116
+            ]
+          }
         }
       ],
       "speak": [
@@ -1209,6 +1673,31 @@
       ]
     },
     {
+      "say": "<b>To divide: multiply top and bottom by the conjugate of the bottom;  (c + di)(c − di) = c² + d²</b>",
+      "speak": [
+        {
+          "t": "Division का ये तरीका notes में लिखो: ऊपर नीचे, नीचे वाले के conjugate से गुणा, और c plus d i गुणा c minus d i बराबर c square plus d square।",
+          "en": "Note down how to divide: multiply top and bottom by the conjugate of the bottom, and c plus d i times c minus d i equals c squared plus d squared.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Board se apne notes mein likho:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "To divide: multiply top and bottom by the conjugate of the bottom;  (c + di)(c − di) = c² + d²",
+        "points": [
+          "To divide: multiply top and bottom by the conjugate of the bottom;  (c + di)(c − di) = c² + d²"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, division वाली line लिख लो।",
+            "en": "{name}, write the division line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
       "say": "<div style=\"font-size:.85em;opacity:.8\">Example # 1</div><i>“Find the multiplicative inverse of 4 + 3i.”</i> Your turn, on the pad.",
       "hide": [
         "o1",
@@ -1218,8 +1707,8 @@
       ],
       "speak": [
         {
-          "t": "अब module का पहला example, और ये तुम करोगे। Four plus three i का multiplicative inverse। मतलब वो z, जिसे four plus three i से गुणा करो तो one आए।",
-          "en": "Now the module's first example, and you're doing it. The multiplicative inverse of four plus three i. That means the z which, multiplied by four plus three i, gives one.",
+          "t": "अब पहला example, और ये तुम करोगे। Four plus three i का multiplicative inverse। मतलब वो z, जिसे four plus three i से गुणा करो तो one आए।",
+          "en": "Now the first example, and you're doing it. The multiplicative inverse of four plus three i. That means the z which, multiplied by four plus three i, gives one.",
           "mood": "curious"
         },
         {
@@ -1246,7 +1735,16 @@
           "text": "z = 1 / (4 + 3i)",
           "size": 24,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.209
+            ],
+            "en": [
+              1,
+              0.275
+            ]
+          }
         },
         {
           "id": "s2",
@@ -1258,7 +1756,16 @@
           "text": "= (4 − 3i) / ((4 + 3i)(4 − 3i))",
           "size": 22,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.604
+            ],
+            "en": [
+              1,
+              0.578
+            ]
+          }
         },
         {
           "id": "s3",
@@ -1270,7 +1777,16 @@
           "text": "= (4 − 3i) / 25",
           "size": 26,
           "color": "yellow",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.122
+            ],
+            "en": [
+              2,
+              0.18
+            ]
+          }
         }
       ],
       "speak": [
@@ -1287,7 +1803,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Equality in complex number</div><span style=\"font-size:.8em;opacity:.7\">Module · Equality</span> <i>“Two complex numbers z₁ = a₁ + ib₁ & z₂ = a₂ + ib₂ are equal if and only if their real and imaginary parts are equal respectively”</i>.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Equality in complex number</div><i>“Two complex numbers z₁ = a₁ + ib₁ & z₂ = a₂ + ib₂ are equal if and only if their real and imaginary parts are equal respectively”</i>.",
       "hide": [
         "s1",
         "s2",
@@ -1304,7 +1820,16 @@
           "text": "z₁ = z₂  ⇔  a₁ = a₂  and  b₁ = b₂",
           "size": 22,
           "color": "yellow",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.437
+            ],
+            "en": [
+              1,
+              0.371
+            ]
+          }
         }
       ],
       "speak": [
@@ -1314,8 +1839,8 @@
           "mood": "calm"
         },
         {
-          "t": "इसका फ़ायदा: एक equation लिखो, दो equations मिलती हैं। Module के अगले तीन examples इसी पे हैं, आज रात try करना।",
-          "en": "The bonus: write one equation, get two. The module's next three examples use this. Try them tonight.",
+          "t": "इसका फ़ायदा: एक equation लिखो, दो equations मिलती हैं। इस पे तीन examples और हैं, आज रात try करना।",
+          "en": "The bonus: write one equation, get two. There are three more examples on this. Try them tonight.",
           "mood": "warm"
         }
       ]
@@ -1339,9 +1864,18 @@
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.255
+            ],
+            "en": [
+              1,
+              0.219
+            ]
+          }
         },
         {
           "id": "rt0",
@@ -1353,7 +1887,16 @@
           "text": "-4",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.255
+            ],
+            "en": [
+              1,
+              0.219
+            ]
+          }
         },
         {
           "id": "rt1",
@@ -1365,7 +1908,16 @@
           "text": "-2",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.255
+            ],
+            "en": [
+              1,
+              0.219
+            ]
+          }
         },
         {
           "id": "rt2",
@@ -1377,7 +1929,16 @@
           "text": "0",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.255
+            ],
+            "en": [
+              1,
+              0.219
+            ]
+          }
         },
         {
           "id": "rt3",
@@ -1389,7 +1950,16 @@
           "text": "2",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.255
+            ],
+            "en": [
+              1,
+              0.219
+            ]
+          }
         },
         {
           "id": "rt4",
@@ -1401,7 +1971,16 @@
           "text": "4",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.255
+            ],
+            "en": [
+              1,
+              0.219
+            ]
+          }
         },
         {
           "id": "rt5",
@@ -1413,7 +1992,16 @@
           "text": "6",
           "size": 15,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.255
+            ],
+            "en": [
+              1,
+              0.219
+            ]
+          }
         },
         {
           "id": "rq",
@@ -1425,7 +2013,16 @@
           "text": "i = ?",
           "size": 30,
           "color": "yellow",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
@@ -1447,7 +2044,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Representation of a complex number</div><span style=\"font-size:.8em;opacity:.7\">Module · Representation</span> <i>“To each complex number there corresponds one and only one point in plane”</i>: $z = x + iy$ is the point $(x, y)$ on the <b>Argand plane</b>.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Representation of a complex number</div><i>“To each complex number there corresponds one and only one point in plane”</i>: $z = x + iy$ is the point $(x, y)$ on the <b>Argand plane</b>.",
       "hide": [
         "rq",
         "rt0",
@@ -1471,9 +2068,18 @@
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.036
+            ],
+            "en": [
+              1,
+              0.034
+            ]
+          }
         },
         {
           "id": "rxl",
@@ -1485,7 +2091,16 @@
           "text": "Re",
           "size": 16,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.036
+            ],
+            "en": [
+              1,
+              0.034
+            ]
+          }
         },
         {
           "id": "ryl",
@@ -1497,7 +2112,16 @@
           "text": "Im",
           "size": 16,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.036
+            ],
+            "en": [
+              1,
+              0.034
+            ]
+          }
         },
         {
           "id": "O",
@@ -1508,8 +2132,17 @@
           ],
           "color": "white",
           "size": 2,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.036
+            ],
+            "en": [
+              1,
+              0.034
+            ]
+          }
         },
         {
           "id": "I",
@@ -1520,8 +2153,17 @@
           ],
           "color": "orange",
           "size": 4,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.602
+            ],
+            "en": [
+              1,
+              0.625
+            ]
+          }
         },
         {
           "id": "il",
@@ -1533,7 +2175,16 @@
           "text": "i",
           "size": 18,
           "color": "orange",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.602
+            ],
+            "en": [
+              1,
+              0.625
+            ]
+          }
         },
         {
           "id": "Z",
@@ -1544,8 +2195,17 @@
           ],
           "color": "yellow",
           "size": 5,
-          "beat": 2,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.457
+            ],
+            "en": [
+              2,
+              0.446
+            ]
+          }
         },
         {
           "id": "zl",
@@ -1557,7 +2217,16 @@
           "text": "z = 3 + 2i",
           "size": 20,
           "color": "yellow",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.457
+            ],
+            "en": [
+              2,
+              0.446
+            ]
+          }
         },
         {
           "id": "zx",
@@ -1572,9 +2241,18 @@
           ],
           "color": "gray",
           "width": 1,
-          "beat": 2,
           "dash": true,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.229
+            ],
+            "en": [
+              2,
+              0.22
+            ]
+          }
         },
         {
           "id": "zy",
@@ -1589,9 +2267,18 @@
           ],
           "color": "gray",
           "width": 1,
-          "beat": 2,
           "dash": true,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.389
+            ],
+            "en": [
+              2,
+              0.384
+            ]
+          }
         }
       ],
       "speak": [
@@ -1608,7 +2295,7 @@
       ]
     },
     {
-      "say": "<span style=\"font-size:.8em;opacity:.7\">Module · Cartesian form</span> <i>“Length OP is called modulus of the complex number which is denoted by |z| & θ is called argument or amplitude.”</i><br>$|z| = \\sqrt{x^2 + y^2}$, $\\tan\\theta = \\dfrac{y}{x}$, principal value $-\\pi < \\theta \\le \\pi$.",
+      "say": "<i>“Length OP is called modulus of the complex number which is denoted by |z| & θ is called argument or amplitude.”</i><br>$|z| = \\sqrt{x^2 + y^2}$, $\\tan\\theta = \\dfrac{y}{x}$, principal value $-\\pi < \\theta \\le \\pi$.",
       "add": [
         {
           "id": "oz",
@@ -1617,9 +2304,18 @@
           "to": "Z",
           "color": "orange",
           "width": 3,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.333
+            ],
+            "en": [
+              1,
+              0.293
+            ]
+          }
         },
         {
           "id": "ml",
@@ -1631,7 +2327,16 @@
           "text": "|z| = √13",
           "size": 18,
           "color": "orange",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.91
+            ],
+            "en": [
+              1,
+              0.916
+            ]
+          }
         },
         {
           "id": "X1",
@@ -1642,7 +2347,7 @@
           ],
           "color": "white",
           "size": 0,
-          "beat": 2,
+          "beat": 1,
           "label": ""
         },
         {
@@ -1656,7 +2361,16 @@
           "color": "green",
           "radius": 0.9,
           "label": "θ",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.172
+            ],
+            "en": [
+              2,
+              0.157
+            ]
+          }
         }
       ],
       "speak": [
@@ -1671,6 +2385,31 @@
           "mood": "calm"
         }
       ]
+    },
+    {
+      "say": "<b>|z| = √(x² + y²),   tan θ = y/x,   −π < θ ≤ π</b>",
+      "speak": [
+        {
+          "t": "Modulus और argument, दोनों notes में लिखो: mod z बराबर root x square plus y square, tan theta बराबर y by x, और principal value की range।",
+          "en": "Write modulus and argument into your notes: mod z equals root of x squared plus y squared, tan theta equals y over x, and the range of the principal value.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Board se apne notes mein likho:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "|z| = √(x² + y²),   tan θ = y/x,   −π < θ ≤ π",
+        "points": [
+          "|z| = √(x² + y²),   tan θ = y/x,   −π < θ ≤ π"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, modulus वाली line लिख लो।",
+            "en": "{name}, copy the modulus line in.",
+            "mood": "warm"
+          }
+        ]
+      }
     },
     {
       "say": "$z = 3 + 2i$. Guess first: where is $iz$?",
@@ -1744,10 +2483,19 @@
           ],
           "color": "orange",
           "size": 5,
-          "beat": 2,
           "label": "",
           "params": {
             "w": "w"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
           }
         },
         {
@@ -1757,9 +2505,18 @@
           "to": "W",
           "color": "orange",
           "width": 3,
-          "beat": 2,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "wl",
@@ -1771,7 +2528,16 @@
           "text": "iz = −2 + 3i",
           "size": 20,
           "color": "orange",
-          "beat": 2
+          "cue": {
+            "hi": [
+              1,
+              0.735
+            ],
+            "en": [
+              1,
+              0.743
+            ]
+          }
         },
         {
           "id": "rl",
@@ -1783,7 +2549,16 @@
           "text": "× i  =  turn 90°",
           "size": 24,
           "color": "green",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.594
+            ],
+            "en": [
+              3,
+              0.578
+            ]
+          }
         },
         {
           "id": "one",
@@ -1794,8 +2569,17 @@
           ],
           "color": "white",
           "size": 4,
-          "beat": 4,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              4,
+              0.308
+            ],
+            "en": [
+              4,
+              0.315
+            ]
+          }
         },
         {
           "id": "mone",
@@ -1806,8 +2590,17 @@
           ],
           "color": "red",
           "size": 4,
-          "beat": 4,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              4,
+              0.35
+            ],
+            "en": [
+              4,
+              0.357
+            ]
+          }
         },
         {
           "id": "tw",
@@ -1819,7 +2612,16 @@
           "text": "1 → i → −1 : two turns = i²",
           "size": 20,
           "color": "yellow",
-          "beat": 4
+          "cue": {
+            "hi": [
+              4,
+              0.5
+            ],
+            "en": [
+              4,
+              0.553
+            ]
+          }
         }
       ],
       "run": [
@@ -1828,7 +2630,7 @@
           "from": 0,
           "to": 1.5708,
           "ms": 3000,
-          "beat": 2
+          "beat": 3
         }
       ],
       "speak": [
@@ -1855,7 +2657,32 @@
       ]
     },
     {
-      "say": "Pause the lecture and write it in your own words.",
+      "say": "<b>× i = a 90° turn about O (same |z|);  i² = two turns = −1</b>",
+      "speak": [
+        {
+          "t": "आख़िरी line, सबसे खूबसूरत वाली: i से गुणा मतलब नब्बे degree का turn, और i square मतलब दो turns, minus one। लिख लो।",
+          "en": "The last line, and the most beautiful one: multiplying by i is a ninety degree turn, and i squared is two turns, minus one. Write it in.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Board se apne notes mein likho:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "× i = a 90° turn about O (same |z|);  i² = two turns = −1",
+        "points": [
+          "× i = a 90° turn about O (same |z|);  i² = two turns = −1"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, ये आख़िरी line लिख लो।",
+            "en": "{name}, copy this last line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Today: $x^2 + 1 = 0$ has no real answer, so $i^2 = -1$ · $z = a + ib$ · the √a√b trap · divide with the conjugate · $z$ as a point, $|z|$ and $\\arg z$ · × i = a 90° turn, so $i^2 = -1$.<br>Next: arguments in every quadrant, the polar form $r(\\cos\\theta + i\\sin\\theta)$, and Euler's $e^{i\\theta}$.",
       "hide": [
         "W",
         "ow",
@@ -1873,44 +2700,6 @@
         "I",
         "il"
       ],
-      "speak": [
-        {
-          "t": "चलो, यहाँ एक minute रुकते हैं।",
-          "en": "Let's pause here for a minute.",
-          "mood": "warm"
-        },
-        {
-          "t": "{name}, pen उठाओ। अपने words में लिखो: x square plus one वाली कहानी, i क्यों चाहिए था, conjugate से divide, root a root b वाला trap, और i से गुणा का असली मतलब।",
-          "en": "{name}, pick up the pen. In your own words: the x squared plus one story, why we needed i, dividing with the conjugate, the root a root b trap, and what multiplying by i really means.",
-          "mood": "warm"
-        }
-      ],
-      "likho": {
-        "prompt": "x² + 1 = 0 ki kahani, i kyun chahiye tha, conjugate se divide, √a√b trap, aur i se multiply ka matlab: apne words mein likho.",
-        "prompt_en": "The x² + 1 = 0 story, why we needed i, dividing with the conjugate, the √a√b trap, and what multiplying by i means: in your own words.",
-        "points": [
-          "x² + 1 = 0 has no real answer: a real square is never negative; so we name i with i² = −1",
-          "z = a + ib with a, b real; Re z = a, Im z = b (not ib); 0 is purely real and purely imaginary, not imaginary",
-          "√a·√b = √(ab) only if at least one of a, b is non-negative",
-          "Divide by multiplying top and bottom by the conjugate: 1/(4 + 3i) = (4 − 3i)/25",
-          "z is the point (x, y); |z| = √(x² + y²), tan θ = y/x; multiplying by i turns z through 90°, so i² (two turns) = −1"
-        ],
-        "nudge": [
-          {
-            "t": "{name}, notebook खाली दिख रही है।",
-            "en": "{name}, the notebook looks empty.",
-            "mood": "warm"
-          },
-          {
-            "t": "x square plus one से शुरू करो। कहाँ अटके थे?",
-            "en": "Start with x squared plus one. Where did you get stuck?",
-            "mood": "warm"
-          }
-        ]
-      }
-    },
-    {
-      "say": "Today: $x^2 + 1 = 0$ has no real answer, so $i^2 = -1$ · $z = a + ib$ · the √a√b trap · divide with the conjugate · $z$ as a point, $|z|$ and $\\arg z$ · × i = a 90° turn, so $i^2 = -1$.<br>Next: arguments in every quadrant, the polar form $r(\\cos\\theta + i\\sin\\theta)$, and Euler's $e^{i\\theta}$.",
       "speak": [
         {
           "t": "तो आज हमने क्या किया? एक equation से शुरू किया जिसका जवाब ही नहीं था। उसके लिए i बनाया। फिर पता चला कि i असल में एक घुमाव है।",
