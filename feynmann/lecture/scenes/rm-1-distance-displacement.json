@@ -1719,16 +1719,5 @@
       }
     ]
   },
-  "v": 6,
-  "teacher": {
-    "name": "Raman Sir",
-    "initials": "CVR",
-    "img": "teachers/raman.jpg",
-    "mouth": {
-      "x": 0.475,
-      "y": 0.725,
-      "w": 0.15,
-      "h": 0.13
-    }
-  }
+  "v": 6
 }
