@@ -166,7 +166,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module §1 · Mechanics</div><i>“Mechanics is the branch of physics which deals with the cause and effects of motion of a particle, rigid objects and deformable bodies etc. Mechanics is classified under two streams namely Statics and Dynamics. Dynamics is further divided into Kinematics and Kinetics.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Mechanics</div><i>Mechanics is the branch of physics which deals with the cause and effects of motion of a particle, rigid objects and deformable bodies etc. Mechanics is classified under two streams namely Statics and Dynamics. Dynamics is further divided into Kinematics and Kinetics.</i>",
       "hide": [
         "back",
         "go",
@@ -328,7 +328,7 @@
       ],
       "speak": [
         {
-          "t": "तो शुरू करते हैं, आपके module के पहले section से: Mechanics।",
+          "t": "तो शुरू करते हैं, बिल्कुल शुरुआत से: Mechanics।",
           "mood": "warm"
         },
         {
@@ -350,7 +350,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module §2 · Motion and Rest</div><i>“Motion is a combined property of the object and the observer. There is no meaning of rest or motion without the observer. Nothing is in absolute rest or in absolute motion. An object is said to be in motion with respect to a observer, if its position changes with respect to that observer. It may happen by both ways either observer moves or object moves.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Motion and Rest</div><i>Motion is a combined property of the object and the observer. There is no meaning of rest or motion without the observer. Nothing is in absolute rest or in absolute motion. An object is said to be in motion with respect to a observer, if its position changes with respect to that observer. It may happen by both ways either observer moves or object moves.</i>",
       "hide": [
         "m0",
         "m1",
@@ -477,7 +477,7 @@
           "mood": "curious"
         },
         {
-          "t": "Module कहता है: motion, object और observer, दोनों की combined property है। बिना observer के, rest या motion का कोई मतलब ही नहीं।",
+          "t": "एक ज़रूरी बात: motion, object और observer, दोनों की combined property है। बिना observer के, rest या motion का कोई मतलब ही नहीं।",
           "mood": "slow"
         },
         {
@@ -485,7 +485,7 @@
           "mood": "calm"
         },
         {
-          "t": "Module की definition भी यही है: अगर observer के हिसाब से position बदल रही है, तो object motion में है। और ये दोनों तरीके से हो सकता है, या object चले, या observer चले।",
+          "t": "तो definition ये हुई: अगर observer के हिसाब से position बदल रही है, तो object motion में है। और ये दोनों तरीके से हो सकता है, या object चले, या observer चले।",
           "mood": "slow"
         }
       ]
@@ -523,7 +523,7 @@
             "mood": "excited"
           },
           {
-            "t": "एक ही समय पे, एक के लिए moving, दूसरे के लिए rest। इसीलिए module कहता है: nothing is in absolute rest or absolute motion।",
+            "t": "एक ही समय पे, एक के लिए moving, दूसरे के लिए rest। इसीलिए कहते हैं: nothing is in absolute rest or absolute motion।",
             "mood": "slow"
           }
         ],
@@ -533,14 +533,14 @@
             "mood": "warm"
           },
           {
-            "t": "तो उसके लिए आप rest में हो। इसीलिए module कहता है: nothing is in absolute rest or absolute motion।",
+            "t": "तो उसके लिए आप rest में हो। इसीलिए कहते हैं: nothing is in absolute rest or absolute motion।",
             "mood": "slow"
           }
         ]
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module §3 · Rectilinear Motion</div><i>“Rectilinear motion is motion, along a straight line or in one dimension. It deals with the kinematics of a particle in one dimension.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Rectilinear Motion</div><i>Rectilinear motion is motion, along a straight line or in one dimension. It deals with the kinematics of a particle in one dimension.</i>",
       "hide": [
         "r0",
         "r1",
@@ -578,10 +578,10 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module §3.1 · Position</div><i>“The position of a particle refers to its location in the space at a certain moment of time. It is concerned with the question “where is the particle at a particular moment of time?””</i><br>On a line: pick an origin O, call one side positive. This point is at $x = +3$ m, that one at $x = -2$ m.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Position</div><i>The position of a particle refers to its location in the space at a certain moment of time. It is concerned with the question where is the particle at a particular moment of time?</i><br>On a line: pick an origin O, call one side positive. This point is at $x = +3$ m, that one at $x = -2$ m.",
       "speak": [
         {
-          "t": "Section three point one: Position। Module का सवाल है: particle किसी एक moment पे कहाँ है?",
+          "t": "अब Position। सवाल सीधा है: particle किसी एक moment पे कहाँ है?",
           "mood": "warm"
         },
         {
@@ -1013,10 +1013,10 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module §3.2 · Displacement</div><i>“The change in the position of a moving object is known as displacement. It is the vector joining the initial position of the particle to its final position during an interval of time. Displacement can be negative positive or zero.”</i><br>You walk from $x = 2$ to $x = 7$: displacement $= 7 - 2 = +5$ m.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Displacement</div><i>The change in the position of a moving object is known as displacement. It is the vector joining the initial position of the particle to its final position during an interval of time. Displacement can be negative positive or zero.</i><br>You walk from $x = 2$ to $x = 7$: displacement $= 7 - 2 = +5$ m.",
       "speak": [
         {
-          "t": "Three point two: Displacement। Module कहता है: position में जो change आया, वो displacement है। Initial position से final position तक का vector।",
+          "t": "अब Displacement। Position में जो change आया, वो displacement है। Initial position से final position तक का vector।",
           "mood": "slow"
         },
         {
@@ -1028,7 +1028,7 @@
           "mood": "slow"
         },
         {
-          "t": "और module आगे कहता है, displacement positive, negative, या zero भी हो सकता है। Positive अभी देखा। अब negative देखते हैं।",
+          "t": "और ध्यान रखना, displacement positive, negative, या zero भी हो सकता है। Positive अभी देखा। अब negative देखते हैं।",
           "mood": "curious"
         }
       ],
@@ -1153,7 +1153,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module §3.3 · Distance</div><i>“The length of the actual path travelled by a particle during a given time interval is called as distance.”</i><br>From $x = 2$ you went to $7$, then back to $4$. How much <b>distance</b> in total?",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Distance</div><i>The length of the actual path travelled by a particle during a given time interval is called as distance.</i><br>From $x = 2$ you went to $7$, then back to $4$. How much <b>distance</b> in total?",
       "hide": [
         "d2"
       ],
@@ -1178,7 +1178,7 @@
       ],
       "speak": [
         {
-          "t": "अब three point three: Distance। Module कहता है: actual path की length, जितना असल में चले।",
+          "t": "अब Distance। मतलब actual path की length, जितना असल में चले।",
           "mood": "slow"
         },
         {
@@ -1212,7 +1212,7 @@
       }
     },
     {
-      "say": "Distance = actual path $= 5 + 3 = 8$ m. Displacement $= 4 - 2 = +2$ m. <div style=\"font-size:.85em;opacity:.8\">Module §3.3</div><i>“The distance travelled is a scalar quantity which is quite different from displacement. In general, the distance travelled between two points may not be equal to the magnitude of the displacement between the same points.”</i>",
+      "say": "Distance = actual path $= 5 + 3 = 8$ m. Displacement $= 4 - 2 = +2$ m. <div style=\"font-size:.85em;opacity:.8\">§3.3</div><i>The distance travelled is a scalar quantity which is quite different from displacement. In general, the distance travelled between two points may not be equal to the magnitude of the displacement between the same points.</i>",
       "add": [
         {
           "id": "d1",
@@ -1257,7 +1257,7 @@
           "mood": "curious"
         },
         {
-          "t": "और यही module की line है: distance एक scalar है, displacement से बिल्कुल अलग। Distance और displacement का size, ज़रूरी नहीं कि बराबर हों।",
+          "t": "और यही याद रखना है: distance एक scalar है, displacement से बिल्कुल अलग। Distance और displacement का size, ज़रूरी नहीं कि बराबर हों।",
           "mood": "slow"
         }
       ]
@@ -1355,7 +1355,7 @@
           "mood": "calm"
         },
         {
-          "t": "पर displacement? ज़ीरो। पूरे दस meter चले, और displacement ज़ीरो! तो module की तीनों बातें हो गईं: positive, negative, और zero।",
+          "t": "पर displacement? ज़ीरो। पूरे दस meter चले, और displacement ज़ीरो! तो तीनों cases हो गए: positive, negative, और zero।",
           "mood": "excited"
         },
         {
@@ -1403,7 +1403,7 @@
       "say": "Example 1 from your module. Ram takes path 1, the straight line, from P to Q (100 m). Shyam takes path 2, the semicircle.",
       "speak": [
         {
-          "t": "अब आपके module का Example 1।",
+          "t": "अब एक example।",
           "mood": "warm"
         },
         {
@@ -1579,7 +1579,7 @@
       "ask": 1
     },
     {
-      "say": "Module's solution:<br>(a) Distance travelled by Ram $= 100$ m; by Shyam $= \\pi(50\\text{ m}) = 50\\pi$ m $\\approx 157$ m.<br>(b) Displacement of Ram $= 100$ m; of Shyam $= 100$ m (P to Q).",
+      "say": "solution:<br>(a) Distance travelled by Ram $= 100$ m; by Shyam $= \\pi(50\\text{ m}) = 50\\pi$ m $\\approx 157$ m.<br>(b) Displacement of Ram $= 100$ m; of Shyam $= 100$ m (P to Q).",
       "speak": [
         {
           "t": "चलो, साथ में check करते हैं।",
@@ -1630,7 +1630,7 @@
       ]
     },
     {
-      "say": "Distance $\\ge$ |displacement|. Equal only for motion along a straight line <b>without turning back</b>. Next lecture: Module §3.4, <b>Average velocity</b>.",
+      "say": "Distance $\\ge$ |displacement|. Equal only for motion along a straight line <b>without turning back</b>. Next lecture: §3.4, <b>Average velocity</b>.",
       "speak": [
         {
           "t": "तो आज की बात समेटते हैं।",
@@ -1641,11 +1641,11 @@
           "mood": "slow"
         },
         {
-          "t": "{name}, आज आपने बहुत अच्छा काम किया। Notes बनाए, पहेली solve की, और module का पहला example भी किया।",
+          "t": "{name}, आज आपने बहुत अच्छा काम किया। Notes बनाए, पहेली solve की, और पहला example भी किया।",
           "mood": "excited"
         },
         {
-          "t": "आज रात बस एक बार अपने notes पढ़ लेना, पाँच minute। अगले lecture में module का section three point four, average velocity, यानी displacement कितनी तेज़ी से होता है।",
+          "t": "आज रात बस एक बार अपने notes पढ़ लेना, पाँच minute। अगले lecture में average velocity, यानी displacement कितनी तेज़ी से होता है।",
           "mood": "warm"
         },
         {
@@ -1719,5 +1719,9 @@
       }
     ]
   },
-  "v": 5
+  "v": 6,
+  "teacher": {
+    "name": "Raman Sir",
+    "initials": "CVR"
+  }
 }

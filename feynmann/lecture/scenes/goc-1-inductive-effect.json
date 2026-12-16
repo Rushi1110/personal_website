@@ -68,7 +68,7 @@
       }
     ]
   },
-  "v": 1,
+  "v": 2,
   "steps": [
     {
       "say": "<div style=\"font-size:.85em;opacity:.8\">General Organic Chemistry-I · Lecture 1</div>Every reaction, every acid and base in organic chemistry comes down to one question: <b>where do the electrons want to go?</b>",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Electronic effect · Introduction</div><i>“The effect which appears due to electronic distribution is called electronic effect.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Electronic effect · Introduction</div><i>The effect which appears due to electronic distribution is called electronic effect.</i>",
       "hide": [
         "h1"
       ],
@@ -316,7 +316,7 @@
       ],
       "speak": [
         {
-          "t": "Module की पहली line: जो effect electrons के distribution की वजह से आता है, उसे electronic effect कहते हैं।",
+          "t": "पहले definition: जो effect electrons के distribution की वजह से आता है, उसे electronic effect कहते हैं।",
           "mood": "calm"
         },
         {
@@ -334,7 +334,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Section A · Th1: Inductive effect</div><i>“The normal C–C bond has no polarity … Consider a carbon chain in 1-Chloro butane, here due to more EN of Cl atom C–Cl bond pair is slightly displaced towards Cl atom hence creating partial negative (δ–) charge over Cl atom and partial positive (δ+) charge over C1 atom.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Section A · Th1: Inductive effect</div><i>The normal C–C bond has no polarity … Consider a carbon chain in 1-Chloro butane, here due to more EN of Cl atom C–Cl bond pair is slightly displaced towards Cl atom hence creating partial negative (δ–) charge over Cl atom and partial positive (δ+) charge over C1 atom.</i>",
       "hide": [
         "c0",
         "c1",
@@ -693,7 +693,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · D1</div><b><i>“Thus inductive effect may be defined as a permanent displacement of σ bond pair electrons due to a dipole. (Polar bond)”</i></b><br>(c) a permanent effect · (e) <i>“The electrons never leave their original atomic orbital.”</i> · (f) <i>“Its magnitude decreases with distance and it is almost negligible after 3rd carbon atom.”</i> · (g) only through σ bonds, no π electrons.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">D1</div><b><i>Thus inductive effect may be defined as a permanent displacement of σ bond pair electrons due to a dipole. (Polar bond)</i></b><br>(c) a permanent effect · (e) <i>The electrons never leave their original atomic orbital.</i> · (f) <i>Its magnitude decreases with distance and it is almost negligible after 3rd carbon atom.</i> · (g) only through σ bonds, no π electrons.",
       "hide": [
         "nb"
       ],
@@ -737,7 +737,7 @@
       ],
       "speak": [
         {
-          "t": "अब module की definition, ध्यान से: inductive effect, sigma bond pair electrons का permanent displacement, एक dipole, यानी polar bond, की वजह से।",
+          "t": "अब definition, ध्यान से: inductive effect, sigma bond pair electrons का permanent displacement, एक dipole, यानी polar bond, की वजह से।",
           "mood": "slow"
         },
         {
@@ -751,7 +751,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · 1.1 Types · D2</div><i>“(a) –I Effect: The group which withdraws electron cloud is known as –I group and its effect is called –I effect.”</i> In decreasing –I strength:<br>$-\\text{NR}_3^+ > -\\text{SR}_2^+ > -\\text{NH}_3^+ > -\\text{NO}_2 > -\\text{SO}_2\\text{R} > -\\text{CN} > -\\text{SO}_2\\text{Ar} > -\\text{COOH} > -\\text{F} > -\\text{Cl} > -\\text{Br} > -\\text{I} > -\\text{OAr} > -\\text{OR} > -\\text{SR} > -\\text{OH} > -\\text{C≡CR} > \\text{Ar} > -\\text{CH=CR}_2$",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">1.1 Types · D2</div><i>(a) –I Effect: The group which withdraws electron cloud is known as –I group and its effect is called –I effect.</i> In decreasing –I strength:<br>$-\\text{NR}_3^+ > -\\text{SR}_2^+ > -\\text{NH}_3^+ > -\\text{NO}_2 > -\\text{SO}_2\\text{R} > -\\text{CN} > -\\text{SO}_2\\text{Ar} > -\\text{COOH} > -\\text{F} > -\\text{Cl} > -\\text{Br} > -\\text{I} > -\\text{OAr} > -\\text{OR} > -\\text{SR} > -\\text{OH} > -\\text{C≡CR} > \\text{Ar} > -\\text{CH=CR}_2$",
       "hide": [
         "p1",
         "p2",
@@ -831,7 +831,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · D3</div><i>“(b) +I effect: The group which release electron cloud is known as +I group and effect is +I effect.”</i><br>$-\\text{O}^- > -\\text{COO}^- > -\\text{C(CH}_3)_3 > -\\text{CH(CH}_3)_2 > -\\text{CH}_2\\text{CH}_3 > -\\text{CH}_3 > -\\text{D} > -\\text{H}$<br><i>“The hydrogen atom is reference for +I and –I series. The inductive effect of hydrogen is assumed to be zero.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">D3</div><i>(b) +I effect: The group which release electron cloud is known as +I group and effect is +I effect.</i><br>$-\\text{O}^- > -\\text{COO}^- > -\\text{C(CH}_3)_3 > -\\text{CH(CH}_3)_2 > -\\text{CH}_2\\text{CH}_3 > -\\text{CH}_3 > -\\text{D} > -\\text{H}$<br><i>The hydrogen atom is reference for +I and –I series. The inductive effect of hydrogen is assumed to be zero.</i>",
       "add": [
         {
           "id": "m4",
@@ -886,7 +886,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Ex.</div><i>“Since –NO₂ is –I group it pulls or withdraws electron from cyclohexane ring making it electron deficient”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Ex.</div><i>Since –NO₂ is –I group it pulls or withdraws electron from cyclohexane ring making it electron deficient</i>",
       "hide": [
         "m1",
         "m2",
@@ -1102,7 +1102,7 @@
       ],
       "speak": [
         {
-          "t": "Module का example: cyclohexane ring पे nitro group।",
+          "t": "एक example देखो: cyclohexane ring पे nitro group।",
           "mood": "calm"
         },
         {
@@ -1152,7 +1152,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Ex.</div><i>“Let us consider effect of COOH & – COO⁻ in carbon chain”</i><br>(a) $^-\\text{OOC–CH}_2\\text{–CH}_2\\text{–CH}_3$ &nbsp; (b) $\\text{HOOC–CH}_2\\text{–CH}_3$",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Ex.</div><i>Let us consider effect of COOH & – COO⁻ in carbon chain</i><br>(a) $^-\\text{OOC–CH}_2\\text{–CH}_2\\text{–CH}_3$ &nbsp; (b) $\\text{HOOC–CH}_2\\text{–CH}_3$",
       "hide": [
         "hx0",
         "hx1",
@@ -1366,7 +1366,7 @@
       ],
       "speak": [
         {
-          "t": "अब module का एक example। पहली chain: COO minus से जुड़ी propyl chain।",
+          "t": "अब एक example। पहली chain: COO minus से जुड़ी propyl chain।",
           "mood": "calm"
         },
         {
@@ -1394,7 +1394,7 @@
       "ask": 1
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Ex. · Solution</div><i>“Due to e⁻ donating nature of –COO⁻ carbon chain has become partially negative but –COOH is –I group therefore carbon chain has become partially positive.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Ex. · Solution</div><i>Due to e⁻ donating nature of –COO⁻ carbon chain has become partially negative but –COOH is –I group therefore carbon chain has become partially positive.</i>",
       "add": [
         {
           "id": "sa1",
@@ -1527,7 +1527,7 @@
       ],
       "speak": [
         {
-          "t": "अब module का answer।",
+          "t": "अब answer देखते हैं।",
           "mood": "calm"
         },
         {
@@ -1565,5 +1565,9 @@
         }
       ]
     }
-  ]
+  ],
+  "teacher": {
+    "name": "Ray Sir",
+    "initials": "PCR"
+  }
 }

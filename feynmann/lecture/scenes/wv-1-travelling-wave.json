@@ -68,7 +68,7 @@
       }
     ]
   },
-  "v": 1,
+  "v": 2,
   "steps": [
     {
       "say": "<div style=\"font-size:.85em;opacity:.8\">Wave on a string · Lecture 1</div>A stadium wave: every person only stands up and sits down. Yet the wave runs around the whole stadium.",
@@ -333,7 +333,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Waves</div><i>“Mechanical waves require a medium to travel through.”</i> … <i>“The atoms in the medium do not, however, experience any net displacement. As the wave passes, the atoms simply move back and forth.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Waves</div><i>Mechanical waves require a medium to travel through.</i> … <i>The atoms in the medium do not, however, experience any net displacement. As the wave passes, the atoms simply move back and forth.</i>",
       "add": [
         {
           "id": "red",
@@ -362,7 +362,7 @@
       ],
       "speak": [
         {
-          "t": "Module यहीं से शुरू होता है। String waves, sound, पानी की waves, ये सब mechanical waves हैं। इन्हें चलने के लिए medium चाहिए। Light अलग है, वो electromagnetic wave है, उसे medium नहीं चाहिए।",
+          "t": "शुरुआत यहीं से। String waves, sound, पानी की waves, ये सब mechanical waves हैं। इन्हें चलने के लिए medium चाहिए। Light अलग है, वो electromagnetic wave है, उसे medium नहीं चाहिए।",
           "mood": "calm"
         },
         {
@@ -374,7 +374,7 @@
           "mood": "slow"
         },
         {
-          "t": "Module की सबसे ज़रूरी line: atoms का कोई net displacement नहीं होता। Wave गुज़रती है, और atoms बस आगे पीछे होते हैं, अपनी जगह पे।",
+          "t": "और अब सबसे ज़रूरी बात: atoms का कोई net displacement नहीं होता। Wave गुज़रती है, और atoms बस आगे पीछे होते हैं, अपनी जगह पे।",
           "mood": "slow"
         }
       ]
@@ -413,7 +413,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Types of mechanical waves · 1. Direction of particle motion</div><i>“If the disturbance travels in the x direction but the particles move in a direction perpendicular to the x axis as the wave passes it is called a transverse wave. If the motion of the particles were parallel to the x axis then it is called a longitudinal wave.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Types of mechanical waves · 1. Direction of particle motion</div><i>If the disturbance travels in the x direction but the particles move in a direction perpendicular to the x axis as the wave passes it is called a transverse wave. If the motion of the particles were parallel to the x axis then it is called a longitudinal wave.</i>",
       "hide": [
         "red"
       ],
@@ -649,7 +649,7 @@
       ],
       "speak": [
         {
-          "t": "Module का पहला classification: particles किस direction में हिलते हैं।",
+          "t": "Waves को बाँटने का पहला तरीका: particles किस direction में हिलते हैं।",
           "mood": "calm"
         },
         {
@@ -667,7 +667,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Types · 2. Dimensions · 3. Periodicity · 4. Wave fronts</div>String: 1-D · ripples on a pond: 2-D · sound of a gunshot: 3-D.<br>One stone: a <b>pulse</b>. Stones at even intervals: a <b>periodic</b> wave.<br>Ripples: circular · sound from a point: spherical · far away: plane.<br><i>“A solid can sustain transverse as well as longitudinal wave”</i>; a fluid, only longitudinal.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Types · 2. Dimensions · 3. Periodicity · 4. Wave fronts</div>String: 1-D · ripples on a pond: 2-D · sound of a gunshot: 3-D.<br>One stone: a <b>pulse</b>. Stones at even intervals: a <b>periodic</b> wave.<br>Ripples: circular · sound from a point: spherical · far away: plane.<br><i>A solid can sustain transverse as well as longitudinal wave</i>; a fluid, only longitudinal.",
       "hide": [
         "rope",
         "tr",
@@ -751,7 +751,7 @@
       ],
       "speak": [
         {
-          "t": "Module तीन और तरीक़े बताता है waves को बाँटने के। एक: dimensions। String पे wave one D, तालाब में ripples two D, और gunshot की आवाज़ three D।",
+          "t": "Waves को तीन और तरीक़ों से बाँटते हैं। एक: dimensions। String पे wave one D, तालाब में ripples two D, और gunshot की आवाज़ three D।",
           "mood": "calm"
         },
         {
@@ -769,7 +769,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Describing waves</div><i>“A displacement - distance graph … is like a photograph showing shape of the wave at that particular instant.”</i><br>The maximum displacement of a particle is the <b>amplitude</b>. Crest to the next crest: one <b>wavelength</b> λ.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Describing waves</div><i>A displacement - distance graph … is like a photograph showing shape of the wave at that particular instant.</i><br>The maximum displacement of a particle is the <b>amplitude</b>. Crest to the next crest: one <b>wavelength</b> λ.",
       "hide": [
         "d1",
         "d2",
@@ -932,7 +932,7 @@
       ],
       "speak": [
         {
-          "t": "अब module बताता है: wave को describe कैसे करें। दो तरह के graph बनते हैं।",
+          "t": "अब देखते हैं कि wave को describe कैसे करें। दो तरह के graph बनते हैं।",
           "mood": "calm"
         },
         {
@@ -950,7 +950,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Describing waves</div><i>“To be more specific, it is the distance between two consecutive points on the wave which have same phase.”</i><br>A <b>displacement–time</b> graph follows <b>one</b> particle in time.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Describing waves</div><i>To be more specific, it is the distance between two consecutive points on the wave which have same phase.</i><br>A <b>displacement–time</b> graph follows <b>one</b> particle in time.",
       "add": [
         {
           "id": "ph1",
@@ -996,7 +996,7 @@
       ],
       "speak": [
         {
-          "t": "Module इसे और precise बनाता है: wavelength मतलब दो लगातार ऐसे points की दूरी जो same phase में हैं।",
+          "t": "इसे थोड़ा और precise बनाते हैं: wavelength मतलब दो लगातार ऐसे points की दूरी जो same phase में हैं।",
           "mood": "calm"
         },
         {
@@ -1010,7 +1010,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Wavelength, frequency, speed</div><i>“When the source makes one complete vibration, one wave is generated and the disturbance spreads out a distance λ from the source.”</i> So $f$ waves a second carry it $f\\lambda$ a second: $v = f\\lambda$. <i>“This relationship holds for all wave motions.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Wavelength, frequency, speed</div><i>When the source makes one complete vibration, one wave is generated and the disturbance spreads out a distance λ from the source.</i> So $f$ waves a second carry it $f\\lambda$ a second: $v = f\\lambda$. <i>This relationship holds for all wave motions.</i>",
       "hide": [
         "ax",
         "ay",
@@ -1091,13 +1091,13 @@
           "mood": "calm"
         },
         {
-          "t": "तो speed v बराबर f lambda। Module कहता है: ये हर wave motion के लिए सच है।",
+          "t": "तो speed v बराबर f lambda। और ये हर wave motion के लिए सच है।",
           "mood": "excited"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Travelling wave</div><i>“Imagine a horizontal string stretched in the x direction. … If the string is plucked on the left end, a pulse will travel to the right.”</i> The left end moves as $y(x = 0, t) = f(t)$.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Travelling wave</div><i>Imagine a horizontal string stretched in the x direction. … If the string is plucked on the left end, a pulse will travel to the right.</i> The left end moves as $y(x = 0, t) = f(t)$.",
       "hide": [
         "f1",
         "f2",
@@ -1176,7 +1176,7 @@
       ],
       "speak": [
         {
-          "t": "अब module का सबसे important हिस्सा: travelling wave का equation। एक horizontal string लो, x direction में खिंची हुई।",
+          "t": "अब आज का सबसे important हिस्सा: travelling wave का equation। एक horizontal string लो, x direction में खिंची हुई।",
           "mood": "calm"
         },
         {
@@ -1184,13 +1184,13 @@
           "mood": "calm"
         },
         {
-          "t": "Left end, यानी x बराबर zero, का displacement time का function है। Module इसे लिखता है: y of zero comma t, बराबर f of t।",
+          "t": "Left end, यानी x बराबर zero, का displacement time का function है। इसे लिखते हैं: y of zero comma t, बराबर f of t।",
           "mood": "calm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Travelling wave</div><i>“the displacement of the particle at point x at time t was originated at the left end at time t – x/v.”</i> Therefore $y(x, t) = f\\left(t - \\frac{x}{v}\\right)$.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Travelling wave</div><i>the displacement of the particle at point x at time t was originated at the left end at time t – x/v.</i> Therefore $y(x, t) = f\\left(t - \\frac{x}{v}\\right)$.",
       "add": [
         {
           "id": "P",
@@ -1261,7 +1261,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Travelling wave</div>$y = f\\left(t - \\frac{x}{v}\\right) = g(x - vt)$; travelling along −x: $f\\left(t + \\frac{x}{v}\\right)$.<br><i>“the three quantities x, v and t must appear in the combination (x + vt) or (x – vt). Thus (x – vt)² is acceptable but x² – v²t² is not.”</i><br>A fixed phase: $x - vt = $ const $\\Rightarrow \\frac{dx}{dt} = v$.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Travelling wave</div>$y = f\\left(t - \\frac{x}{v}\\right) = g(x - vt)$; travelling along −x: $f\\left(t + \\frac{x}{v}\\right)$.<br><i>the three quantities x, v and t must appear in the combination (x + vt) or (x – vt). Thus (x – vt)² is acceptable but x² – v²t² is not.</i><br>A fixed phase: $x - vt = $ const $\\Rightarrow \\frac{dx}{dt} = v$.",
       "hide": [
         "P",
         "e1",
@@ -1311,7 +1311,7 @@
           "mood": "calm"
         },
         {
-          "t": "अब module का एक rule, जो exam में पूछा जाता है।",
+          "t": "अब एक rule, जो exam में पूछा जाता है।",
           "mood": "curious"
         },
         {
@@ -1390,7 +1390,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Example 1</div><i>“A wave pulse is travelling on a string at 2 m/s. Displacement y of the particle at x = 0 at any time t is given by</i> $y = \\dfrac{2}{t^2 + 1}$. <i>Find: (i) Expression of the function y = (x, t) … (ii) Shape of the pulse at t = 0 and t = 1 s.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Example 1</div><i>A wave pulse is travelling on a string at 2 m/s. Displacement y of the particle at x = 0 at any time t is given by</i> $y = \\dfrac{2}{t^2 + 1}$. <i>Find: (i) Expression of the function y = (x, t) … (ii) Shape of the pulse at t = 0 and t = 1 s.</i>",
       "hide": [
         "str",
         "le",
@@ -1440,7 +1440,7 @@
       ],
       "speak": [
         {
-          "t": "अब module का Example one। एक pulse string पे two meter per second से चल रहा है।",
+          "t": "अब एक example। एक pulse string पे two meter per second से चल रहा है।",
           "mood": "calm"
         },
         {
@@ -1468,7 +1468,7 @@
       "ask": 1
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Example 1 · Solution</div>(i) Replace $t$ by $t - \\frac{x}{v}$: $y = \\dfrac{2}{\\left(t - \\frac{x}{2}\\right)^2 + 1}$.<br>(ii) $t = 0$: $y = 2$ at $x = 0$, $1$ at $x = \\pm 2$, $0.4$ at $x = \\pm 4$.<br>$t = 1$ s: the peak is at $x = 2$. <i>“The pulse has moved to the right by 2 units in 1s interval.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Example 1 · Solution</div>(i) Replace $t$ by $t - \\frac{x}{v}$: $y = \\dfrac{2}{\\left(t - \\frac{x}{2}\\right)^2 + 1}$.<br>(ii) $t = 0$: $y = 2$ at $x = 0$, $1$ at $x = \\pm 2$, $0.4$ at $x = \\pm 4$.<br>$t = 1$ s: the peak is at $x = 2$. <i>The pulse has moved to the right by 2 units in 1s interval.</i>",
       "hide": [
         "x1",
         "x2",
@@ -1676,7 +1676,7 @@
       ],
       "speak": [
         {
-          "t": "अब module का solution देखते हैं।",
+          "t": "अब solution साथ में देखते हैं।",
           "mood": "calm"
         },
         {
@@ -1714,5 +1714,9 @@
         }
       ]
     }
-  ]
+  ],
+  "teacher": {
+    "name": "Raman Sir",
+    "initials": "CVR"
+  }
 }

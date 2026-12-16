@@ -36,6 +36,18 @@
   .likho { margin-top: 10px; padding: 10px 12px; background: #fff8e6; border-left: 4px solid #e08a00; font-size: 17px; }
   body.embed { grid-template-columns: 1fr; } body.embed aside { display: none; } body.embed main { padding: 8px; }
   /* inside the lecture page: the board on top as big as it gets, the words under it like subtitles, small controls */
+  /* the teacher: a portrait in the corner of the board while teaching (a ring glows while they speak); for the personal
+     parts (welcome, your turn, a nudge, the sign-off) it comes to the middle and the board dims. No lip-sync, no extra cost. */
+  #stage { position: relative; } #board { transition: filter .45s; } #board.dim { filter: brightness(.35) blur(1.5px); }
+  #tutor { position: absolute; right: 24px; bottom: 24px; width: clamp(84px, 11%, 132px); z-index: 5; pointer-events: none;
+    display: flex; flex-direction: column; align-items: center; gap: 6px; transition: all .55s cubic-bezier(.3,.7,.3,1); }
+  #tutor .face { width: 100%; aspect-ratio: 1; border-radius: 50%; background: #d8ccb6 center 20% / cover; border: 4px solid #f4f1e8;
+    box-shadow: 0 6px 20px #0008; display: grid; place-items: center; font: 600 clamp(20px, 2.4vw, 44px) Georgia, serif; color: #4a3b2a; filter: sepia(.25) contrast(1.05); }
+  #tutor .nm { background: #000b; color: #f4f1e8; padding: 3px 12px; border-radius: 99px; font: 600 13px system-ui; white-space: nowrap; }
+  #tutor.talking .face { animation: talk 1.4s ease-in-out infinite; }
+  @keyframes talk { 0%, 100% { box-shadow: 0 0 0 4px #f9c74f55, 0 6px 20px #0008; } 50% { box-shadow: 0 0 0 12px #f9c74f22, 0 6px 20px #0008; } }
+  #tutor.big { width: min(42%, 46vh); right: 50%; bottom: 50%; transform: translate(50%, 56%); }
+  #tutor.big .nm { font-size: 18px; padding: 5px 18px; }
   body.embed main { grid-template-rows: minmax(0, 1fr) auto auto; padding: 10px 12px 8px; gap: 10px; background: #efece4; }
   body.embed #stage { grid-row: 1; } body.embed #say { grid-row: 2; font-size: 19px; line-height: 1.45; max-height: 32vh; overflow: auto; min-height: 0;
     background: #fff; border-radius: 8px; padding: 10px 14px; box-shadow: 0 1px 4px #0001; } body.embed .nav { grid-row: 3; }
@@ -58,7 +70,7 @@
 <main>
   <div id="say"></div>
   <svg width="0" height="0" style="position:absolute"><filter id="chalk"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter></svg>
-  <div id="stage"><div id="board" class="jxgbox"></div><div id="ink"></div></div>
+  <div id="stage"><div id="board" class="jxgbox"></div><div id="ink"></div><div id="tutor" hidden><div class="face"></div><div class="nm"></div></div></div>
   <div class="nav"><button id="back">← Back</button><button id="next">Next →</button><span id="pos"></span><button id="play" style="margin-left:auto">▶ Play as lecture</button><button id="voice">🔇 Voice off</button></div>
 </main>
 <script>
@@ -123,6 +135,9 @@ function play(s) {
   $("err").textContent = "";
   try { check(s); } catch (e) { $("err").textContent = e.message; return; }
   scene = s; step = 0;
+  const T = s.teacher, t = tutorEl(); t.hidden = !T;   // { name, img, initials }: the subject's teacher, a portrait only
+  if (T) { t.querySelector(".nm").textContent = T.name; const f = t.querySelector(".face");
+    f.textContent = T.img ? "" : T.initials || T.name[0]; f.style.backgroundImage = T.img ? `url(${T.img})` : ""; }
   $("title").textContent = s.title || "";
   const img = (src, alt) => src ? `<img src="${src}" alt="${alt}" style="width:100%;border:1px solid #ddd;border-radius:6px;margin:6px 0">` : "";
   $("q").innerHTML = (s.question || "") + img(s.figure, "question figure");
@@ -136,6 +151,7 @@ function play(s) {
 // Rebuild the board up to the current step: Back is a replay, so steps never have to be undone.
 function render() {
   if (board) JXG.JSXGraph.freeBoard(board);
+  setBig(false);
   const b = scene.board;
   board = JXG.JSXGraph.initBoard("board", { boundingbox: b.box || [-1, 6, 8, -1], axis: b.axis !== false, grid: !!b.grid, showCopyright: false, showNavigation: false, keepAspectRatio: !!b.square });
   els = {};
@@ -239,10 +255,12 @@ function wrote(checked) {
 }
 
 // the page's tutor is reading the notes (server/lecture.mjs notesRead): wait for it, then show what it said
-function reading() { $("kp").innerHTML = "<i>Feynmann dekh raha hai…</i>"; }
+const teacher = () => scene.teacher?.name || "Teacher";
+function reading() { $("kp").innerHTML = `<i>${teacher()} dekh rahe hain…</i>`; setBig(true); }
 function tutorSaid(m) {
   const st = scene.steps[step];
-  $("kp").innerHTML = `<div style="margin:6px 0"><b>Feynmann:</b> ${m.reply}</div>` + (st.likho ? "Key points:<ul>" + st.likho.points.map((p, i) =>
+  setBig(true); setTimeout(() => scene.steps[step] === st && setBig(false), 1500 + String(m.reply).length * 75);   // said out loud by the page
+  $("kp").innerHTML = `<div style="margin:6px 0"><b>${teacher()}:</b> ${m.reply}</div>` + (st.likho ? "Key points:<ul>" + st.likho.points.map((p, i) =>
     `<li>${(m.covered || []).includes(i + 1) ? "✅ " : (m.missing || []).includes(i + 1) ? "➕ " : ""}${p}</li>`).join("") + "</ul>" : "");
   renderMathInElement($("kp"), { delimiters: [{ left: "$", right: "$", display: false }] });
 }
@@ -282,7 +300,12 @@ function files(st, part = "") {
 }
 let seq = 0, pending = null, nameClips = {}, answered = false;   // nameClips: "<step><part>-<beat>" → audio URL, sent by the page (made on the server)
 const EXT = "mp3";
-function playList(list, done, onBeat) {
+// the teacher's portrait: big for personal talk (no board writing on that beat), back in the corner while teaching
+const tutorEl = () => $("tutor");
+function setBig(on) { const t = tutorEl(); if (t.hidden) return; t.classList.toggle("big", on); $("board").classList.toggle("dim", on); }
+const personal = (st) => step === 0 || step === scene.steps.length - 1 || !!(st.likho || st.ask || st.face);
+clip.onplay = () => tutorEl().classList.add("talking"); clip.onpause = clip.onended = () => tutorEl().classList.remove("talking");
+function playList(list, done, onBeat, big = () => !onBeat) {
   if (!onBeat) chalkUpTo(Infinity);   // another voice cuts in (a reaction, a nudge): the board is finished first
   const my = ++seq;
   const go = (i) => {
@@ -290,7 +313,8 @@ function playList(list, done, onBeat) {
     if (i >= list.length) return done && done();
     const after = () => setTimeout(() => go(i + 1), 350);
     clip.onloadedmetadata = () => onBeat && my === seq && onBeat(list[i].beat, clip.duration * 1000);
-    clip.src = list[i].src; clip.onended = after; clip.onerror = () => { onBeat?.(list[i].beat, list[i].t.length * 70); list[i].name ? after() : browserVoice(list[i].t, after); };
+    setBig(big(list[i]));
+    clip.src = list[i].src; clip.onended = () => { tutorEl().classList.remove("talking"); after(); }; clip.onerror = () => { onBeat?.(list[i].beat, list[i].t.length * 70); list[i].name ? after() : browserVoice(list[i].t, after); };
     clip.play().catch(() => {});
   };
   go(0);
@@ -302,8 +326,8 @@ function speak(st) {
     if (scene.steps[step] !== st) return;
     chalkUpTo(Infinity);
     if (pending) { const k = pending; pending = null; return playList(files(null, "-" + k), () => scene.steps[step] === st && done()); }
-    done();
-  }, (beat, ms) => scene.steps[step] === st && chalkUpTo(beat, ms));
+    setBig(false); done();
+  }, (beat, ms) => scene.steps[step] === st && chalkUpTo(beat, ms), (x) => personal(st) && !chalk.list.some((c) => c.beat === x.beat && c.e.type !== "run"));
   function done() {
     const waitOn = st.predict && !answered ? "predict" : st.likho ? "likho" : st.ask ? "ask" : null;
     if (waitOn) tell({ type: "wait", kind: waitOn });   // the page's tutor nudges while it waits (test.html nudgeCheck)

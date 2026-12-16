@@ -68,10 +68,10 @@
       }
     ]
   },
-  "v": 1,
+  "v": 2,
   "steps": [
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Complex Numbers · Lecture 1</div><i>“The shortest path between two truths in the real domain passes through the complex domain.”</i> — Hadamard<br>$x^2 + 1 = 0$: no real number solves it.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Complex Numbers · Lecture 1</div><i>The shortest path between two truths in the real domain passes through the complex domain.</i> — Hadamard<br>$x^2 + 1 = 0$: no real number solves it.",
       "add": [
         {
           "id": "h0",
@@ -126,7 +126,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · The complex number system</div><i>“A complex number (z) is a number that can be expressed in the form z = a + ib where a and b are real numbers and i² = –1. Here ‘a’ is called as real part of z which is denoted by (Re z) and ‘b’ is called as imaginary part of z, which is denoted by (Im z).”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">The complex number system</div><i>A complex number (z) is a number that can be expressed in the form z = a + ib where a and b are real numbers and i² = –1. Here ‘a’ is called as real part of z which is denoted by (Re z) and ‘b’ is called as imaginary part of z, which is denoted by (Im z).</i>",
       "hide": [
         "h0",
         "h1",
@@ -218,7 +218,7 @@
       ],
       "speak": [
         {
-          "t": "Module की definition: complex number z वो number है जिसे a plus i b लिख सकें, जहाँ a और b real numbers हैं, और i square बराबर minus one।",
+          "t": "Definition: complex number z वो number है जिसे a plus i b लिख सकें, जहाँ a और b real numbers हैं, और i square बराबर minus one।",
           "mood": "calm"
         },
         {
@@ -232,7 +232,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · The complex number system</div>Any complex number is (i) <b>purely real</b>, if $b = 0$; (ii) <b>imaginary</b>, if $b \\ne 0$; (iii) <b>purely imaginary</b>, if $a = 0$.<br><i>“Zero is purely real as well as purely imaginary but not imaginary.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">The complex number system</div>Any complex number is (i) <b>purely real</b>, if $b = 0$; (ii) <b>imaginary</b>, if $b \\ne 0$; (iii) <b>purely imaginary</b>, if $a = 0$.<br><i>Zero is purely real as well as purely imaginary but not imaginary.</i>",
       "hide": [
         "z2",
         "z3",
@@ -291,7 +291,7 @@
       ],
       "speak": [
         {
-          "t": "Module तीन नाम देता है। b zero हो, तो purely real। b zero न हो, तो imaginary।",
+          "t": "इनके तीन नाम हैं। b zero हो, तो purely real। b zero न हो, तो imaginary।",
           "mood": "calm"
         },
         {
@@ -338,7 +338,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Note</div>(a) $N \\subset W \\subset I \\subset Q \\subset R \\subset C$.<br>(c) $i = \\sqrt{-1}$ … $i^2 = -1;\\ i^3 = -i;\\ i^4 = 1$.<br>(d) <i>“√a √b = √(ab) only if atleast one of a or b is non-negative.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Note</div>(a) $N \\subset W \\subset I \\subset Q \\subset R \\subset C$.<br>(c) $i = \\sqrt{-1}$ … $i^2 = -1;\\ i^3 = -i;\\ i^4 = 1$.<br>(d) <i>√a √b = √(ab) only if atleast one of a or b is non-negative.</i>",
       "hide": [
         "z0",
         "z1",
@@ -399,7 +399,7 @@
       ],
       "speak": [
         {
-          "t": "Module के notes। पहला: real numbers, complex numbers का एक हिस्सा हैं। Natural से real तक सब, complex के अंदर।",
+          "t": "कुछ ज़रूरी बातें। पहली: real numbers, complex numbers का एक हिस्सा हैं। Natural से real तक सब, complex के अंदर।",
           "mood": "calm"
         },
         {
@@ -417,7 +417,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Note</div>(e) <i>“If z = a + ib, then a – ib is called complex conjugate of z”</i>, $\\bar z = a - ib$.<br>(f) <i>“Real numbers satisfy order relations where as imaginary numbers do not”</i>: $i > 0$, $3 + i < 2$ are meaningless.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Note</div>(e) <i>If z = a + ib, then a – ib is called complex conjugate of z</i>, $\\bar z = a - ib$.<br>(f) <i>Real numbers satisfy order relations where as imaginary numbers do not</i>: $i > 0$, $3 + i < 2$ are meaningless.",
       "hide": [
         "n3",
         "n4"
@@ -460,7 +460,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Algebraic operations</div><i>“we can proceed as in the algebra of real numbers, replacing i² by – 1 when it occurs.”</i><br>$(a + bi)(c + di) = (ac - bd) + (ad + bc)i$<br>$\\dfrac{a + bi}{c + di} = \\dfrac{a + bi}{c + di}\\cdot\\dfrac{c - di}{c - di} = \\dfrac{ac + bd}{c^2 + d^2} + \\dfrac{bc - ad}{c^2 + d^2}\\,i$",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Algebraic operations</div><i>we can proceed as in the algebra of real numbers, replacing i² by – 1 when it occurs.</i><br>$(a + bi)(c + di) = (ac - bd) + (ad + bc)i$<br>$\\dfrac{a + bi}{c + di} = \\dfrac{a + bi}{c + di}\\cdot\\dfrac{c - di}{c - di} = \\dfrac{ac + bd}{c^2 + d^2} + \\dfrac{bc - ad}{c^2 + d^2}\\,i$",
       "hide": [
         "n1",
         "n2",
@@ -519,7 +519,7 @@
       ],
       "speak": [
         {
-          "t": "अब operations। Module कहता है: बिल्कुल real numbers की तरह करो, बस जहाँ i square आए, minus one रख दो। Add, subtract: real से real, imaginary से imaginary।",
+          "t": "अब operations। बिल्कुल real numbers की तरह करो, बस जहाँ i square आए, minus one रख दो। Add, subtract: real से real, imaginary से imaginary।",
           "mood": "calm"
         },
         {
@@ -537,7 +537,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Example # 1</div><i>“Find the multiplicative inverse of 4 + 3i.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Example # 1</div><i>Find the multiplicative inverse of 4 + 3i.</i>",
       "hide": [
         "o1",
         "o2",
@@ -559,7 +559,7 @@
       ],
       "speak": [
         {
-          "t": "अब module का Example one।",
+          "t": "अब एक example।",
           "mood": "calm"
         },
         {
@@ -583,7 +583,7 @@
       "ask": 1
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Example # 1 · Solution</div>$z(4 + 3i) = 1 \\Rightarrow z = \\dfrac{1}{4 + 3i}\\times\\dfrac{4 - 3i}{4 - 3i} = \\dfrac{4 - 3i}{16 + 9} = \\dfrac{4 - 3i}{25}$",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Example # 1 · Solution</div>$z(4 + 3i) = 1 \\Rightarrow z = \\dfrac{1}{4 + 3i}\\times\\dfrac{4 - 3i}{4 - 3i} = \\dfrac{4 - 3i}{16 + 9} = \\dfrac{4 - 3i}{25}$",
       "hide": [
         "o3",
         "x1"
@@ -628,7 +628,7 @@
       ],
       "speak": [
         {
-          "t": "Module का solution। z बराबर one upon four plus three i।",
+          "t": "Solution देखते हैं। z बराबर one upon four plus three i।",
           "mood": "calm"
         },
         {
@@ -642,7 +642,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Equality in complex number</div><i>“Two complex numbers z₁ = a₁ + ib₁ & z₂ = a₂ + ib₂ are equal if and only if their real and imaginary parts are equal respectively”</i>. (Module Examples 2–4 use this: try them after the lecture.)",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Equality in complex number</div><i>Two complex numbers z₁ = a₁ + ib₁ & z₂ = a₂ + ib₂ are equal if and only if their real and imaginary parts are equal respectively</i>. (Examples 2–4 use this: try them after the lecture.)",
       "hide": [
         "s1",
         "s2",
@@ -664,17 +664,17 @@
       ],
       "speak": [
         {
-          "t": "Module का अगला हिस्सा: दो complex numbers बराबर कब होते हैं? जब real parts बराबर, और imaginary parts भी बराबर। एक equation, दो equations दे देता है।",
+          "t": "अब: दो complex numbers बराबर कब होते हैं? जब real parts बराबर, और imaginary parts भी बराबर। एक equation, दो equations दे देता है।",
           "mood": "calm"
         },
         {
-          "t": "Module के Example two, three, four इसी पे हैं। Lecture के बाद ज़रूर try करना।",
+          "t": "इस पे तीन examples और हैं। Lecture के बाद ज़रूर try करना।",
           "mood": "warm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Representation of a complex number</div><i>“To each complex number there corresponds one and only one point in plane”</i>: $z = x + iy$ is the point $(x, y)$ on the <b>Argand diagram</b>.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Representation of a complex number</div><i>To each complex number there corresponds one and only one point in plane</i>: $z = x + iy$ is the point $(x, y)$ on the <b>Argand diagram</b>.",
       "hide": [
         "q1"
       ],
@@ -810,7 +810,7 @@
       ],
       "speak": [
         {
-          "t": "अब सबसे खूबसूरत हिस्सा। Module कहता है: हर complex number के लिए plane में एक, और सिर्फ़ एक point।",
+          "t": "अब सबसे खूबसूरत हिस्सा। हर complex number के लिए plane में एक, और सिर्फ़ एक point।",
           "mood": "calm"
         },
         {
@@ -820,7 +820,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Module · Cartesian form</div><i>“Length OP is called modulus of the complex number which is denoted by |z| & θ is called argument or amplitude.”</i><br>$|z| = \\sqrt{x^2 + y^2}$, $\\tan\\theta = \\dfrac{y}{x}$. The principal value: $-\\pi < \\theta \\le \\pi$.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Cartesian form</div><i>Length OP is called modulus of the complex number which is denoted by |z| & θ is called argument or amplitude.</i><br>$|z| = \\sqrt{x^2 + y^2}$, $\\tan\\theta = \\dfrac{y}{x}$. The principal value: $-\\pi < \\theta \\le \\pi$.",
       "add": [
         {
           "id": "oz",
@@ -881,13 +881,13 @@
           "mood": "calm"
         },
         {
-          "t": "Module कहता है: argument के बहुत सारे values हो सकते हैं, two pi जोड़ते रहो। पर principal value, minus pi से pi के बीच वाला।",
+          "t": "Argument के बहुत सारे values हो सकते हैं, two pi जोड़ते रहो। पर principal value, minus pi से pi के बीच वाला।",
           "mood": "calm"
         }
       ]
     },
     {
-      "say": "A preview of the module's <b>Rotation</b> section: $z = 3 + 2i$. Where is $iz$?",
+      "say": "A preview of the <b>Rotation</b> section: $z = 3 + 2i$. Where is $iz$?",
       "speak": [
         {
           "t": "अब एक सवाल, जो आगे वाले lecture का दरवाज़ा है।",
@@ -1069,7 +1069,7 @@
           "mood": "calm"
         },
         {
-          "t": "{name}, बहुत बढ़िया। Homework: module के Example two, three, four आज रात try करना।",
+          "t": "{name}, बहुत बढ़िया। Homework: equality वाले तीन examples आज रात try करना।",
           "mood": "warm"
         },
         {
@@ -1078,5 +1078,9 @@
         }
       ]
     }
-  ]
+  ],
+  "teacher": {
+    "name": "Ramanujan Sir",
+    "initials": "SR"
+  }
 }
