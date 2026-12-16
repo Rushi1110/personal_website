@@ -756,23 +756,90 @@
       ],
       "add": [
         {
-          "id": "z0",
+          "id": "z0a",
           "type": "text",
           "at": [
-            -3.2,
+            -0.6,
             3.0
           ],
-          "text": "z = a + ib",
+          "text": "z =",
           "size": 44,
           "color": "yellow",
+          "align": "right",
           "cue": {
             "hi": [
               2,
-              0.142
+              0.103
             ],
             "en": [
               2,
-              0.095
+              0.069
+            ]
+          }
+        },
+        {
+          "id": "z0b",
+          "type": "text",
+          "at": [
+            0.0,
+            3.0
+          ],
+          "text": "a",
+          "size": 44,
+          "color": "yellow",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.103
+            ],
+            "en": [
+              2,
+              0.069
+            ]
+          }
+        },
+        {
+          "id": "z0c",
+          "type": "text",
+          "at": [
+            0.9,
+            3.0
+          ],
+          "text": "+",
+          "size": 44,
+          "color": "yellow",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.103
+            ],
+            "en": [
+              2,
+              0.069
+            ]
+          }
+        },
+        {
+          "id": "z0d",
+          "type": "text",
+          "at": [
+            1.9,
+            3.0
+          ],
+          "text": "ib",
+          "size": 44,
+          "color": "yellow",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.103
+            ],
+            "en": [
+              2,
+              0.069
             ]
           }
         },
@@ -780,12 +847,12 @@
           "id": "z2",
           "type": "arrow",
           "from": [
-            -0.3,
-            2.1
+            0.0,
+            2.3
           ],
           "to": [
-            -1.0,
-            0.9
+            -1.6,
+            1.0
           ],
           "color": "white",
           "width": 2,
@@ -794,11 +861,33 @@
           "cue": {
             "hi": [
               2,
-              0.75
+              0.545
             ],
             "en": [
               2,
-              0.738
+              0.531
+            ]
+          }
+        },
+        {
+          "id": "z3w",
+          "type": "text",
+          "at": [
+            -1.6,
+            0.6
+          ],
+          "text": "real part of z",
+          "size": 18,
+          "color": "gray",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.582
+            ],
+            "en": [
+              2,
+              0.571
             ]
           }
         },
@@ -806,20 +895,21 @@
           "id": "z3",
           "type": "text",
           "at": [
-            -2.2,
-            0.3
+            -1.6,
+            -0.4
           ],
           "text": "Re z = a",
-          "size": 22,
+          "size": 24,
           "color": "white",
+          "align": "middle",
           "cue": {
             "hi": [
               2,
-              0.75
+              0.818
             ],
             "en": [
               2,
-              0.738
+              0.84
             ]
           }
         },
@@ -827,12 +917,12 @@
           "id": "z4",
           "type": "arrow",
           "from": [
-            2.0,
-            2.1
+            1.9,
+            2.3
           ],
           "to": [
-            2.6,
-            0.9
+            3.6,
+            1.0
           ],
           "color": "white",
           "width": 2,
@@ -850,23 +940,46 @@
           }
         },
         {
-          "id": "z5",
+          "id": "z5w",
           "type": "text",
           "at": [
-            2.0,
-            0.3
+            3.6,
+            0.6
           ],
-          "text": "Im z = b",
-          "size": 22,
-          "color": "white",
+          "text": "imaginary part of z",
+          "size": 18,
+          "color": "gray",
+          "align": "middle",
           "cue": {
             "hi": [
               3,
-              0.0
+              0.129
             ],
             "en": [
               3,
-              0.0
+              0.162
+            ]
+          }
+        },
+        {
+          "id": "z5",
+          "type": "text",
+          "at": [
+            3.6,
+            -0.4
+          ],
+          "text": "Im z = b",
+          "size": 24,
+          "color": "white",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              3,
+              0.265
+            ],
+            "en": [
+              3,
+              0.324
             ]
           }
         }
@@ -878,13 +991,13 @@
           "mood": "calm"
         },
         {
-          "t": "General रूप में: z बराबर a plus i b, जहाँ a और b real numbers हैं, और i square minus one। a को real part कहते हैं, Re z।",
-          "en": "In general: z equals a plus i b, where a and b are real numbers, and i squared is minus one. a is the real part, written Re z.",
+          "t": "General रूप में: z बराबर a plus i b, जहाँ a और b real numbers हैं, और i square minus one। ये a, z का real part कहलाता है, और short में लिखते हैं Re z। Re, यानी real।",
+          "en": "In general: z equals a plus i b, where a and b are real numbers, and i squared is minus one. This a is called the real part of z, and for short we write it Re z. Re, for real.",
           "mood": "calm"
         },
         {
-          "t": "और b, imaginary part, Im z। ध्यान दो: imaginary part b है, i b नहीं। ये छोटी सी बात exam में marks खाती है।",
-          "en": "And b is the imaginary part, Im z. Careful: the imaginary part is b, not i b. That little detail costs marks in exams.",
+          "t": "और i के साथ वाला b, z का imaginary part, short में Im z, Im यानी imaginary। ध्यान दो: imaginary part b है, i b नहीं। ये छोटी सी बात exam में marks खाती है।",
+          "en": "And the b that comes with i is the imaginary part of z, Im z for short, Im for imaginary. Careful: the imaginary part is b, not i b. That little detail costs marks in exams.",
           "mood": "slow"
         }
       ]
@@ -919,8 +1032,10 @@
       "hide": [
         "z2",
         "z3",
+        "z3w",
         "z4",
-        "z5"
+        "z5",
+        "z5w"
       ],
       "add": [
         {
@@ -1045,7 +1160,10 @@
     {
       "say": "<div style=\"font-size:.85em;opacity:.8\">Powers of i</div>$i^2 = -1$. Then $i^3 = ?$",
       "hide": [
-        "z0",
+        "z0a",
+        "z0b",
+        "z0c",
+        "z0d",
         "k1",
         "k2",
         "k3"
