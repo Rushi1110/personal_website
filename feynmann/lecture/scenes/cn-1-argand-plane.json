@@ -1081,6 +1081,13 @@
   ],
   "teacher": {
     "name": "Ramanujan Sir",
-    "initials": "SR"
+    "initials": "SR",
+    "img": "teachers/ramanujan.jpg",
+    "mouth": {
+      "x": 0.44,
+      "y": 0.675,
+      "w": 0.1,
+      "h": 0.1
+    }
   }
 }

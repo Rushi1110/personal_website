@@ -1,0 +1,5 @@
+Teacher portraits: public-domain photographs from Wikimedia Commons, cropped to the face.
+raman.jpg      File:Sir_CV_Raman.JPG
+ray.jpg        File:Prafulla_Chandra_Ray_1909.jpg
+ramanujan.jpg  File:Srinivasa_Ramanujan_-_OPC_-_1.jpg
+bose.jpg       File:J.C.Bose.JPG

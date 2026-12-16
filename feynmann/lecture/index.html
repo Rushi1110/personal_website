@@ -44,8 +44,13 @@
   #tutor .face { width: 100%; aspect-ratio: 1; border-radius: 50%; background: #d8ccb6 center 20% / cover; border: 4px solid #f4f1e8;
     box-shadow: 0 6px 20px #0008; display: grid; place-items: center; font: 600 clamp(20px, 2.4vw, 44px) Georgia, serif; color: #4a3b2a; filter: sepia(.25) contrast(1.05); }
   #tutor .nm { background: #000b; color: #f4f1e8; padding: 3px 12px; border-radius: 99px; font: 600 13px system-ui; white-space: nowrap; }
-  #tutor.talking .face { animation: talk 1.4s ease-in-out infinite; }
-  @keyframes talk { 0%, 100% { box-shadow: 0 0 0 4px #f9c74f55, 0 6px 20px #0008; } 50% { box-shadow: 0 0 0 12px #f9c74f22, 0 6px 20px #0008; } }
+  /* a talking photo: the chin (below the mouth line) drops with the loudness of the voice over a dark mouth */
+  #tutor .face { position: relative; overflow: hidden; }
+  #tutor .face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+  #tutor .face img[src=""], #tutor .face:not(.photo) img, #tutor .face:not(.photo) .gap { display: none; }
+  #tutor .face.photo .ini { display: none; }
+  #tutor .gap { position: absolute; background: radial-gradient(ellipse at 50% 35%, #1c0806 40%, #3a1712cc 75%, transparent 100%); border-radius: 50%; filter: blur(1px); }
+  #tutor .jaw { will-change: transform; }
   #tutor.big { width: min(42%, 46vh); right: 50%; bottom: 50%; transform: translate(50%, 56%); }
   #tutor.big .nm { font-size: 18px; padding: 5px 18px; }
   body.embed main { grid-template-rows: minmax(0, 1fr) auto auto; padding: 10px 12px 8px; gap: 10px; background: #efece4; }
@@ -70,7 +75,7 @@
 <main>
   <div id="say"></div>
   <svg width="0" height="0" style="position:absolute"><filter id="chalk"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter></svg>
-  <div id="stage"><div id="board" class="jxgbox"></div><div id="ink"></div><div id="tutor" hidden><div class="face"></div><div class="nm"></div></div></div>
+  <div id="stage"><div id="board" class="jxgbox"></div><div id="ink"></div><div id="tutor" hidden><div class="face"><span class="ini"></span><img class="pic" alt=""><div class="gap"></div><img class="jaw" alt=""></div><div class="nm"></div></div></div>
   <div class="nav"><button id="back">← Back</button><button id="next">Next →</button><span id="pos"></span><button id="play" style="margin-left:auto">▶ Play as lecture</button><button id="voice">🔇 Voice off</button></div>
 </main>
 <script>
@@ -137,7 +142,16 @@ function play(s) {
   scene = s; step = 0;
   const T = s.teacher, t = tutorEl(); t.hidden = !T;   // { name, img, initials }: the subject's teacher, a portrait only
   if (T) { t.querySelector(".nm").textContent = T.name; const f = t.querySelector(".face");
-    f.textContent = T.img ? "" : T.initials || T.name[0]; f.style.backgroundImage = T.img ? `url(${T.img})` : ""; }
+    f.querySelector(".ini").textContent = T.initials || T.name[0]; f.classList.toggle("photo", !!T.img);
+    if (T.img) {   // mouth: {x, y, w, h} as fractions of the picture: the mouth line's centre, the chin piece's half-width and depth
+      const m = T.mouth || { x: 0.5, y: 0.7, w: 0.16, h: 0.2 }, pc = (v) => (v * 100).toFixed(1) + "%";
+      f.querySelector(".pic").src = f.querySelector(".jaw").src = T.img;
+      // the chin piece: hard edge at the mouth line, soft everywhere else, so it blends into the face as it moves
+      const jm = `linear-gradient(to bottom, transparent ${pc(m.y)}, #000 ${pc(m.y)}), radial-gradient(ellipse ${pc(m.w * 1.25)} ${pc(m.h * 1.1)} at ${pc(m.x)} ${pc(m.y + m.h * 0.25)}, #000 55%, transparent 100%)`;
+      Object.assign(f.querySelector(".jaw").style, { maskImage: jm, webkitMaskImage: jm, maskComposite: "intersect", webkitMaskComposite: "source-in" });
+      Object.assign(f.querySelector(".gap").style, { left: pc(m.x - m.w * 0.5), width: pc(m.w), top: pc(m.y - 0.006), height: pc(m.h * 0.35) });
+      f.dataset.open = m.h * 25;   // how far the chin drops at full voice, in % of the picture: a smaller face opens less
+    } }
   $("title").textContent = s.title || "";
   const img = (src, alt) => src ? `<img src="${src}" alt="${alt}" style="width:100%;border:1px solid #ddd;border-radius:6px;margin:6px 0">` : "";
   $("q").innerHTML = (s.question || "") + img(s.figure, "question figure");
@@ -259,7 +273,8 @@ const teacher = () => scene.teacher?.name || "Teacher";
 function reading() { $("kp").innerHTML = `<i>${teacher()} dekh rahe hain…</i>`; setBig(true); }
 function tutorSaid(m) {
   const st = scene.steps[step];
-  setBig(true); setTimeout(() => scene.steps[step] === st && setBig(false), 1500 + String(m.reply).length * 75);   // said out loud by the page
+  const ms = 1500 + String(m.reply).length * 75;   // said out loud by the page: the mouth moves for about as long
+  setBig(true); fakeTalk = performance.now() + ms - 1200; mouth(); setTimeout(() => scene.steps[step] === st && setBig(false), ms);
   $("kp").innerHTML = `<div style="margin:6px 0"><b>${teacher()}:</b> ${m.reply}</div>` + (st.likho ? "Key points:<ul>" + st.likho.points.map((p, i) =>
     `<li>${(m.covered || []).includes(i + 1) ? "✅ " : (m.missing || []).includes(i + 1) ? "➕ " : ""}${p}</li>`).join("") + "</ul>" : "");
   renderMathInElement($("kp"), { delimiters: [{ left: "$", right: "$", display: false }] });
@@ -304,7 +319,33 @@ const EXT = "mp3";
 const tutorEl = () => $("tutor");
 function setBig(on) { const t = tutorEl(); if (t.hidden) return; t.classList.toggle("big", on); $("board").classList.toggle("dim", on); }
 const personal = (st) => step === 0 || step === scene.steps.length - 1 || !!(st.likho || st.ask || st.face);
-clip.onplay = () => tutorEl().classList.add("talking"); clip.onpause = clip.onended = () => tutorEl().classList.remove("talking");
+clip.onplay = () => { tutorEl().classList.add("talking"); hearClip(); mouth(); }; clip.onpause = clip.onended = () => tutorEl().classList.remove("talking");
+// the mouth follows the voice: an analyser on the lecture's audio (no cost, nothing sent anywhere). If the browser won't
+// start audio processing, the mouth just opens and closes while the voice plays (and for the page's tutor replies, fakeTalk).
+let actx, hear, fakeTalk = 0, open = 0, mouthOn = false;
+function hearClip() {
+  if (actx) return;
+  try { actx = new AudioContext(); } catch { return; }
+  actx.resume().then(() => {   // only wire the clip through once audio processing runs, so the voice can never go silent
+    if (actx.state !== "running") return;
+    const src = actx.createMediaElementSource(clip); hear = actx.createAnalyser(); hear.fftSize = 512; src.connect(hear); hear.connect(actx.destination);
+  }).catch(() => {});
+}
+function mouth() {
+  if (mouthOn) return; mouthOn = true;
+  const buf = new Uint8Array(512);
+  const tick = (now) => {
+    const t = tutorEl(), talking = t.classList.contains("talking") || now < fakeTalk;
+    let want = 0;
+    if (talking && hear && !clip.paused) { hear.getByteTimeDomainData(buf); let e = 0; for (const v of buf) e += (v - 128) ** 2; want = Math.min(1, Math.sqrt(e / buf.length) / 28); }
+    else if (talking) want = 0.45 + 0.4 * Math.sin(now / 55) * Math.sin(now / 140);   // no analyser: a speaking rhythm
+    open += (want - open) * (want > open ? 0.55 : 0.3);   // opens fast, closes a little slower, like a jaw
+    const j = t.querySelector(".jaw"); if (j) j.style.transform = `translateY(${(open * (+t.querySelector(".face").dataset.open || 3)).toFixed(2)}%)`;
+    if (!talking && open < 0.01) { mouthOn = false; if (j) j.style.transform = ""; return; }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
 function playList(list, done, onBeat, big = () => !onBeat) {
   if (!onBeat) chalkUpTo(Infinity);   // another voice cuts in (a reaction, a nudge): the board is finished first
   const my = ++seq;
