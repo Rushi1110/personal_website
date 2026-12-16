@@ -59,7 +59,7 @@
   <div id="say"></div>
   <svg width="0" height="0" style="position:absolute"><filter id="chalk"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter></svg>
   <div id="stage"><div id="board" class="jxgbox"></div><div id="ink"></div></div>
-  <div class="nav"><button id="back">← Back</button><button id="next">Next →</button><span id="pos"></span><button id="play" style="margin-left:auto">▶ Play as lecture</button><button id="voice">🔇 Voice off</button></div>
+  <div class="nav"><button id="back">← Back</button><button id="next">Next →</button><span id="pos"></span><button id="play" style="margin-left:auto">▶ Play as lecture</button><button id="voice">🔇 Voice off</button><button id="doubt" hidden>✋ Doubt</button></div>
 </main>
 <script>
 const SAMPLES = ["rm-1-distance-displacement.json", "lecture-projectile.json", "real-chase-q5.json", "real-normal-work-q3.json", "real-diode-q1.json", "quad-sign.json", "boat-vectors.json"];
@@ -344,7 +344,36 @@ const url = new URLSearchParams(location.search); // ?scene=real-chase-q5.json&s
 // ?embed=1: inside the pilot's test page. The page owns the pad: it starts the lecture, says whether notes were written,
 // nudges when they aren't, and takes over at an "ask" step (a question from the PDF, worked on the pad), then resumes.
 const EMBED = url.has("embed"), tell = (m) => EMBED && parent.postMessage({ lecture: m.type, ...m }, location.origin);
-if (EMBED) { document.body.classList.add("embed"); $("play").textContent = "▶ Play"; }
+if (EMBED) { document.body.classList.add("embed"); $("play").textContent = "▶ Play"; $("doubt").hidden = false; }
+// A doubt, any time: the lecture stops, the student writes it on the pad or types it, the page's tutor answers out loud
+// (server/lecture.mjs doubtAnswer, against what was taught so far), then the lecture picks up the same step again.
+let doubting = null;
+$("doubt").onclick = () => {
+  if (doubting) return;
+  doubting = { auto }; auto = false; speechSynthesis.cancel(); clip.pause(); seq++; $("play").textContent = "▶ Play";
+  $("say").insertAdjacentHTML("beforeend", `<div class="likho" id="dbt">✋ <b>Doubt poochho.</b> Pad pe likho, ya yahan type karo.<br>
+    <input id="dq" placeholder="e.g. Heat aur temperature mein kya fark hai?" style="width:70%;font:inherit;font-size:16px;padding:6px 8px;margin:6px 0">
+    <button onclick="askDoubt()">Poochho</button> <button onclick="endDoubt()">Rehne do</button><div id="da"></div></div>`);
+  $("dbt").scrollIntoView({ block: "nearest" }); $("dq").focus();
+  tell({ type: "doubt", on: true });
+};
+window.askDoubt = () => {
+  $("da").innerHTML = "<i>Sir soch rahe hain…</i>";
+  tell({ type: "doubt-ask", step, text: $("dq").value.trim(), topic: scene.title, taught: scene.steps.slice(0, step + 1).map(spoken).join("\n") });
+};
+window.endDoubt = () => {
+  $("dbt")?.remove(); tell({ type: "doubt", on: false });
+  const was = doubting?.auto; doubting = null;
+  if (was) { auto = true; $("play").textContent = "⏸ Pause"; }
+  render();   // the same step again, from its start
+};
+function doubtAnswered(m) {
+  if (!$("da")) return;
+  $("da").innerHTML = m.error === "empty" ? "<b>Pehle doubt likho</b>, pad pe ya upar type karke." : m.error ? `<b>Sir:</b> Abhi jawab nahi aa paaya. Ek baar phir "Poochho" dabao.`
+    : `<div style="margin:6px 0"><b>Sir:</b> ${m.reply}</div>${m.board ? `<div style="font-size:15px;color:#555">📌 ${m.board}</div>` : ""}
+      <button onclick="endDoubt()">Samajh aa gaya, aage chalo ✓</button> <button onclick="$('dq').value='';$('da').innerHTML='';$('dq').focus()">Ek aur doubt</button>`;
+  renderMathInElement($("da"), { delimiters: [{ left: "$", right: "$", display: false }] });
+}
 addEventListener("message", (e) => {
   if (e.origin !== location.origin || !e.data?.lecture) return;
   const m = e.data, st = scene.steps[step];
@@ -353,6 +382,7 @@ addEventListener("message", (e) => {
   if (m.lecture === "resume" && step < scene.steps.length - 1) { step++; render(); }
   if (m.lecture === "notes") m.ok ? (m.reading ? reading() : wrote(true)) : notWritten();
   if (m.lecture === "tutor") tutorSaid(m);
+  if (m.lecture === "doubt-answer") doubtAnswered(m);
   if (m.lecture === "nudge") {   // kind: "likho" = the writing pause's own; "notes" / "blank" / "stuck" / "predict" / "press" = the scene's
     const list = m.kind === "likho" ? files(st, "-n") : files(null, "-" + m.kind);
     $("nt")?.remove();
