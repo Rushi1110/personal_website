@@ -1,6 +1,6 @@
 {
-  "title": "Complex Numbers · Lecture 1: from i² = −1 to the Argand plane",
-  "question": "JEE Maths · Complex Numbers. Follows the Resonance module in order: The complex number system, Notes (a)–(f), Algebraic operations, Example 1, Equality, Representation (Argand plane), modulus and argument.",
+  "title": "Complex Numbers · Lecture 1: the equation that has no answer",
+  "question": "JEE Maths · Complex Numbers. Follows the Resonance module in order: the complex number system, Notes (a)–(f), algebraic operations, Example 1, equality, representation on the Argand plane, modulus and argument. The student tries first; the lecture builds on their attempt.",
   "mistake": {
     "who": "lecture",
     "student_wrote": "—",
@@ -20,50 +20,60 @@
     "notes": [
       {
         "t": "{name}, एक second।",
+        "en": "{name}, one second.",
         "mood": "warm"
       },
       {
         "t": "जो अभी board पे आया, उसकी एक line अपने pad पे लिख लो। लिखोगे तो याद रहेगा।",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
         "mood": "warm"
       }
     ],
     "blank": [
       {
         "t": "{name}, pad अभी खाली है।",
+        "en": "{name}, the pad is still empty.",
         "mood": "warm"
       },
       {
-        "t": "शुरू करो: z बराबर one upon four plus three i लिखो। अब नीचे के i को कैसे हटाओगे?",
+        "t": "कुछ भी लिखो। x square को अकेला करो, देखो कहाँ पहुँचते हो।",
+        "en": "Write anything. Get x² on its own and see where you land.",
         "mood": "warm"
       }
     ],
     "stuck": [
       {
         "t": "{name}, अटक गए क्या?",
+        "en": "{name}, stuck?",
         "mood": "curious"
       },
       {
-        "t": "Hint: ऊपर और नीचे, दोनों को conjugate से multiply करो, four minus three i। नीचे i square बराबर minus one।",
+        "t": "Hint: ऊपर और नीचे, दोनों को four minus three i से multiply करो।",
+        "en": "Hint: multiply the top and the bottom by four minus three i.",
         "mood": "warm"
       }
     ],
     "predict": [
       {
         "t": "{name}, कोई भी एक चुन लो।",
+        "en": "{name}, just pick one.",
         "mood": "warm"
       },
       {
-        "t": "यहाँ गलत होना बिल्कुल ठीक है। अंदाज़ा लगाना ही तो सीखने का पहला कदम है।",
+        "t": "गलत होने का कोई डर नहीं। अंदाज़ा लगाना ही सीखने का पहला कदम है।",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
         "mood": "warm"
       }
     ],
     "press": [
       {
-        "t": "{name}, लिख लिया? तो नीचे वाला button दबा दो।",
+        "t": "{name}, हो गया? तो नीचे वाला button दबा दो।",
+        "en": "{name}, done? Then press the button below.",
         "mood": "warm"
       },
       {
-        "t": "अटके हो तो भी कोई बात नहीं। जितना आता है उतना लिखो, button दबाओ, मैं देख लूँगा।",
+        "t": "अटके हो तो भी चलेगा। जितना आता है लिखो, button दबाओ, साथ में देखते हैं।",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
         "mood": "calm"
       }
     ]
@@ -71,66 +81,489 @@
   "v": 2,
   "steps": [
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Complex Numbers · Lecture 1</div><i>The shortest path between two truths in the real domain passes through the complex domain.</i> — Hadamard<br>$x^2 + 1 = 0$: no real number solves it.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Complex Numbers · Lecture 1</div>Warm-up: solve $x^2 - 4 = 0$.",
       "add": [
         {
-          "id": "h0",
+          "id": "w1",
           "type": "text",
           "at": [
-            -5.2,
-            -3.8
+            -4.6,
+            3.2
           ],
-          "text": "“The shortest path between two truths in the real domain passes through the complex domain.”",
-          "size": 13,
-          "color": "gray",
-          "beat": 1
+          "text": "x² − 4 = 0",
+          "size": 40,
+          "color": "white",
+          "beat": 2
         },
+        {
+          "id": "w2",
+          "type": "text",
+          "at": [
+            -4.6,
+            1.4
+          ],
+          "text": "x = ?",
+          "size": 34,
+          "color": "gray",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "नमस्ते {name}! कैसे हो? Notebook पास रख लो। आज का chapter है complex numbers, पर पहले एक छोटा सा warm-up।",
+          "en": "Hi {name}! How are you doing? Keep your notebook close. Today's chapter is complex numbers, but first, a small warm-up.",
+          "mood": "warm"
+        },
+        {
+          "t": "ये देखो: x square minus four बराबर zero। मन में बोलो, x क्या है?",
+          "en": "Look at this: x squared minus four equals zero. Say it in your head. What is x?",
+          "mood": "curious"
+        },
+        {
+          "t": "प्लस two, या minus two। आसान। Two square चार, minus two square भी चार।",
+          "en": "Plus two, or minus two. Easy. Two squared is four, and minus two squared is four too.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Now this one: $x^2 + 1 = 0$. Try it on the pad.",
+      "hide": [
+        "w1",
+        "w2"
+      ],
+      "add": [
         {
           "id": "h1",
           "type": "text",
           "at": [
-            -3.6,
-            2.6
+            -4.6,
+            3.2
           ],
           "text": "x² + 1 = 0",
-          "size": 40,
+          "size": 44,
           "color": "yellow",
-          "beat": 2
+          "beat": 1
         },
         {
           "id": "h2",
           "type": "text",
           "at": [
-            -3.6,
-            0.6
+            -4.6,
+            1.4
           ],
           "text": "x = ?",
           "size": 34,
+          "color": "white",
+          "beat": 1
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब सिर्फ़ एक sign बदलते हैं। x square plus one बराबर zero।",
+          "en": "Now let's change just one sign. x squared plus one equals zero.",
+          "mood": "curious"
+        },
+        {
+          "t": "मैं कुछ नहीं बताऊँगा। Pad पे try करो, जहाँ तक पहुँचो। अटक जाओ, तो वहीं रुक जाना, वो भी ठीक है।",
+          "en": "I won't tell you anything yet. Try it on the pad, as far as you get. If you get stuck, stop right there. That's fine.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 2,
+      "try": true
+    },
+    {
+      "say": "Almost everyone gets to $x^2 = -1$ and stops. Why?",
+      "add": [
+        {
+          "id": "h3",
+          "type": "text",
+          "at": [
+            -4.6,
+            0.0
+          ],
+          "text": "x² = −1",
+          "size": 34,
+          "color": "orange",
+          "beat": 1
+        },
+        {
+          "id": "nl",
+          "type": "segment",
+          "from": [
+            -5.2,
+            -2.6
+          ],
+          "to": [
+            7.2,
+            -2.6
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "nt0",
+          "type": "text",
+          "at": [
+            -4.15,
+            -3.2
+          ],
+          "text": "-4",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "nt1",
+          "type": "text",
+          "at": [
+            -2.15,
+            -3.2
+          ],
+          "text": "-2",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "nt2",
+          "type": "text",
+          "at": [
+            -0.15,
+            -3.2
+          ],
+          "text": "0",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "nt3",
+          "type": "text",
+          "at": [
+            1.85,
+            -3.2
+          ],
+          "text": "2",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "nt4",
+          "type": "text",
+          "at": [
+            3.85,
+            -3.2
+          ],
+          "text": "4",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "nt5",
+          "type": "text",
+          "at": [
+            5.85,
+            -3.2
+          ],
+          "text": "6",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "nk0",
+          "type": "segment",
+          "from": [
+            -4,
+            -2.75
+          ],
+          "to": [
+            -4,
+            -2.45
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "nk1",
+          "type": "segment",
+          "from": [
+            -2,
+            -2.75
+          ],
+          "to": [
+            -2,
+            -2.45
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "nk2",
+          "type": "segment",
+          "from": [
+            0,
+            -2.75
+          ],
+          "to": [
+            0,
+            -2.45
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "nk3",
+          "type": "segment",
+          "from": [
+            2,
+            -2.75
+          ],
+          "to": [
+            2,
+            -2.45
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "nk4",
+          "type": "segment",
+          "from": [
+            4,
+            -2.75
+          ],
+          "to": [
+            4,
+            -2.45
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "nk5",
+          "type": "segment",
+          "from": [
+            6,
+            -2.75
+          ],
+          "to": [
+            6,
+            -2.45
+          ],
+          "color": "gray",
+          "width": 2,
+          "beat": 1,
+          "dash": false,
+          "label": ""
+        },
+        {
+          "id": "sq",
+          "type": "text",
+          "at": [
+            -4.6,
+            -1.4
+          ],
+          "text": "1² = 1  ·  (−1)² = 1  ·  0² = 0  ·  3² = 9",
+          "size": 17,
           "color": "white",
           "beat": 3
         }
       ],
       "speak": [
         {
-          "t": "नमस्ते {name}! कैसे हो? Notebook और pen पास रख लो। आज एक ऐसा chapter जिसका नाम ही थोड़ा डराता है: Complex Numbers।",
-          "mood": "warm"
+          "t": "ज़्यादातर लोग यहाँ पहुँचते हैं: x square बराबर minus one। और फिर रुक जाते हैं।",
+          "en": "Almost everyone gets here: x squared equals minus one. And then they stop.",
+          "mood": "calm"
         },
         {
-          "t": "ये equation देखो: x square plus one बराबर zero। कोई भी real number इसे solve नहीं करता। Square हमेशा zero या positive।",
-          "mood": "curious"
+          "t": "रुकते क्यों हैं? एक second, सोचो। कौन सा number है जिसका square minus one हो?",
+          "en": "Why do they stop? Take a second. Think. Which number squares to minus one?",
+          "mood": "slow"
         },
         {
-          "t": "तो mathematicians ने एक नया number बनाया जो करता है। और lecture के end तक, ये imaginary number तुम्हें एक घूमता हुआ arrow लगेगा। चलो देखते हैं।",
-          "mood": "excited"
+          "t": "Number line पे ढूँढते हैं। One का square, one। Minus one का square, फिर से one। Zero का zero। Three का nine।",
+          "en": "Let's hunt on the number line. One squared is one. Minus one squared, one again. Zero gives zero. Three gives nine.",
+          "mood": "calm"
+        },
+        {
+          "t": "Positive को square करो, positive। Negative को square करो, minus minus plus, फिर positive। Square कभी negative होता ही नहीं।",
+          "en": "Square a positive, you get a positive. Square a negative, minus times minus, positive again. A square is never negative.",
+          "mood": "slow"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">The complex number system</div><i>A complex number (z) is a number that can be expressed in the form z = a + ib where a and b are real numbers and i² = –1. Here ‘a’ is called as real part of z which is denoted by (Re z) and ‘b’ is called as imaginary part of z, which is denoted by (Im z).</i>",
+      "say": "Is there a real number whose square is $-1$?",
+      "speak": [
+        {
+          "t": "तो बताओ: पूरी number line पे, कोई भी real number है जिसका square minus one हो?",
+          "en": "So tell me: anywhere on the number line, is there a real number whose square is minus one?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Yes, −1",
+          "Yes, a tiny fraction",
+          "No real number"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "सही पकड़ा। कोई नहीं। Equation सीधी सी है, और real numbers में इसका जवाब है ही नहीं।",
+            "en": "Exactly. None. Such a simple equation, and the real numbers have no answer for it.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Minus one को square करके देखो: minus one गुणा minus one, plus one। Minus one नहीं।",
+            "en": "Square minus one and see: minus one times minus one is plus one. Not minus one.",
+            "mood": "warm"
+          },
+          {
+            "t": "Fraction भी positive square देगा। तो जवाब: कोई real number नहीं।",
+            "en": "A fraction squares to a positive too. So the answer is: no real number at all.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mathematicians were stuck right here for centuries. Their way out: <b>name it</b>. Let $i$ be a number with $i^2 = -1$.",
       "hide": [
-        "h0",
+        "sq"
+      ],
+      "add": [
+        {
+          "id": "n1",
+          "type": "text",
+          "at": [
+            -4.6,
+            4.4
+          ],
+          "text": "3 − 5 = ?  ·  (no answer… until −2)",
+          "size": 18,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "n2",
+          "type": "text",
+          "at": [
+            -4.6,
+            -1.4
+          ],
+          "text": "let  i² = −1  ·  →  ·  x = ± i",
+          "size": 26,
+          "color": "yellow",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "मज़े की बात: दुनिया के बड़े बड़े mathematicians भी सैकड़ों साल यहीं अटके रहे। तुम अच्छी company में हो।",
+          "en": "Here's the fun part: great mathematicians were stuck right here for hundreds of years. You're in good company.",
+          "mood": "warm"
+        },
+        {
+          "t": "एक पुरानी बात याद करो। बचपन में, three minus five? जवाब नहीं था। फिर किसी ने कहा, चलो एक नया number बनाते हैं: minus two। और problem solve।",
+          "en": "Remember something older. As a kid, three minus five? No answer. Then someone said, let's make a new number: minus two. Problem solved.",
+          "mood": "curious"
+        },
+        {
+          "t": "यहाँ भी वही किया। बोले, एक number मान लो, उसका नाम i, जिसका square minus one है। तो x बराबर plus i, या minus i। तुम्हारी अटकी हुई equation, solve!",
+          "en": "Same trick here. They said: suppose there's a number, call it i, whose square is minus one. Then x is plus i or minus i. Your stuck equation, solved!",
+          "mood": "excited"
+        },
+        {
+          "t": "Cheating लग रहा है? लगना चाहिए। पर lecture के end तक मैं तुम्हें दिखाऊँगा कि i कोई जादू नहीं, बड़ी सीधी चीज़ है। ये वादा रहा।",
+          "en": "Feels like cheating? It should. But by the end of this lecture I'll show you that i is no magic at all. It's something very simple. That's a promise.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Quick: solve $x^2 + 9 = 0$.",
+      "speak": [
+        {
+          "t": "चलो, अब तुम्हारे पास नया औज़ार है। x square plus nine बराबर zero। जवाब?",
+          "en": "Now you have a new tool. x squared plus nine equals zero. Answer?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "x = ±3",
+          "x = ±3i",
+          "no answer"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "वाह! x square बराबर minus nine। Three i का square, nine गुणा i square, यानी minus nine। एकदम सही।",
+            "en": "Nice! x squared is minus nine. Three i squared is nine times i squared, which is minus nine. Spot on.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Three का square plus nine है, minus nine नहीं।",
+            "en": "Three squared is plus nine, not minus nine.",
+            "mood": "warm"
+          },
+          {
+            "t": "पर three i का square? Nine गुणा i square, nine गुणा minus one, minus nine। तो x बराबर plus minus three i।",
+            "en": "But three i squared? Nine times i squared, nine times minus one, minus nine. So x is plus or minus three i.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">The complex number system</div><span style=\"font-size:.8em;opacity:.7\">Module · The complex number system</span> <i>“A complex number (z) is a number that can be expressed in the form z = a + ib where a and b are real numbers and i² = –1. Here ‘a’ is called as real part of z which is denoted by (Re z) and ‘b’ is called as imaginary part of z, which is denoted by (Im z).”</i>",
+      "hide": [
         "h1",
-        "h2"
+        "h2",
+        "h3",
+        "n1",
+        "n2",
+        "nl",
+        "nt0",
+        "nt1",
+        "nt2",
+        "nt3",
+        "nt4",
+        "nt5",
+        "nk0",
+        "nk1",
+        "nk2",
+        "nk3",
+        "nk4",
+        "nk5"
       ],
       "add": [
         {
@@ -143,18 +576,6 @@
           "text": "z = a + ib",
           "size": 44,
           "color": "yellow",
-          "beat": 1
-        },
-        {
-          "id": "z1",
-          "type": "text",
-          "at": [
-            -3.6,
-            4.4
-          ],
-          "text": "i² = −1",
-          "size": 26,
-          "color": "orange",
           "beat": 1
         },
         {
@@ -181,7 +602,7 @@
             -2.2,
             0.3
           ],
-          "text": "Re z",
+          "text": "Re z = a",
           "size": 22,
           "color": "white",
           "beat": 2
@@ -210,7 +631,7 @@
             2.0,
             0.3
           ],
-          "text": "Im z",
+          "text": "Im z = b",
           "size": 22,
           "color": "white",
           "beat": 3
@@ -218,21 +639,24 @@
       ],
       "speak": [
         {
-          "t": "Definition: complex number z वो number है जिसे a plus i b लिख सकें, जहाँ a और b real numbers हैं, और i square बराबर minus one।",
+          "t": "अब जब i मिल गया, तो उसे real numbers के साथ मिला भी सकते हैं। Three plus two i। Ek real हिस्सा, एक i वाला हिस्सा। इसी को कहते हैं complex number। अब इसी बात को module की भाषा में पढ़ते हैं।",
+          "en": "Now that we have i, we can mix it with real numbers. Three plus two i. One real part, one i part. That's a complex number. Let's read the same idea in the module's words.",
           "mood": "calm"
         },
         {
-          "t": "a को कहते हैं real part, Re z।",
+          "t": "z बराबर a plus i b, जहाँ a और b real हैं। a को real part कहते हैं, Re z।",
+          "en": "z equals a plus i b, where a and b are real. a is the real part, written Re z.",
           "mood": "calm"
         },
         {
-          "t": "और b को imaginary part, Im z। ध्यान दो: imaginary part b है, i b नहीं। b खुद एक real number है।",
+          "t": "और b, imaginary part, Im z। ध्यान दो: imaginary part b है, i b नहीं। ये छोटी सी बात exam में marks खाती है।",
+          "en": "And b is the imaginary part, Im z. Careful: the imaginary part is b, not i b. That little detail costs marks in exams.",
           "mood": "slow"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">The complex number system</div>Any complex number is (i) <b>purely real</b>, if $b = 0$; (ii) <b>imaginary</b>, if $b \\ne 0$; (iii) <b>purely imaginary</b>, if $a = 0$.<br><i>Zero is purely real as well as purely imaginary but not imaginary.</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Three names</div>$b = 0$: <b>purely real</b> · $b \\ne 0$: <b>imaginary</b> · $a = 0$: <b>purely imaginary</b>.<br>So what is $0 = 0 + 0i$?",
       "hide": [
         "z2",
         "z3",
@@ -262,7 +686,7 @@
           "text": "b ≠ 0 → imaginary",
           "size": 22,
           "color": "white",
-          "beat": 1
+          "beat": 2
         },
         {
           "id": "k3",
@@ -274,198 +698,401 @@
           "text": "a = 0 → purely imaginary",
           "size": 22,
           "color": "white",
-          "beat": 2
-        },
-        {
-          "id": "k4",
-          "type": "text",
-          "at": [
-            -5,
-            -3.2
-          ],
-          "text": "0 : purely real and purely imaginary, not imaginary!",
-          "size": 18,
-          "color": "orange",
           "beat": 3
         }
       ],
       "speak": [
         {
-          "t": "इनके तीन नाम हैं। b zero हो, तो purely real। b zero न हो, तो imaginary।",
+          "t": "इनके तीन नाम हैं। b zero, यानी i वाला हिस्सा ग़ायब: purely real। जैसे five।",
+          "en": "Three names. If b is zero, the i part vanishes: purely real. Like five.",
           "mood": "calm"
         },
         {
-          "t": "और a zero हो, तो purely imaginary, जैसे five i।",
+          "t": "b zero नहीं, तो imaginary। जैसे two plus five i।",
+          "en": "If b isn't zero, it's imaginary. Like two plus five i.",
           "mood": "calm"
         },
         {
-          "t": "अब एक मज़ेदार बात, जो exam में आती है: zero purely real भी है और purely imaginary भी, पर imaginary नहीं। क्योंकि उसका b zero है।",
-          "mood": "curious"
+          "t": "और a zero, सिर्फ़ i वाला हिस्सा बचा: purely imaginary। जैसे five i।",
+          "en": "And if a is zero, only the i part is left: purely imaginary. Like five i.",
+          "mood": "calm"
         }
       ]
     },
     {
-      "say": "Which one is <b>purely imaginary</b>?",
+      "say": "Zero is $0 + 0i$. What is it?",
       "speak": [
         {
-          "t": "जल्दी बताओ: इनमें से purely imaginary कौन सा है?",
+          "t": "अब एक चालाक सवाल। Zero को लिखो zero plus zero i। ये किस group में आएगा?",
+          "en": "Now a sneaky one. Write zero as zero plus zero i. Which group is it in?",
           "mood": "curious"
         }
       ],
       "predict": {
         "options": [
-          "3 + 0i",
-          "0 + 5i",
-          "2 + 5i"
+          "Purely real only",
+          "Purely real and purely imaginary, not imaginary",
+          "Imaginary"
         ],
         "answer": 1,
         "right": [
           {
-            "t": "सही! Real part zero, तो purely imaginary।",
+            "t": "वाह, बहुत बढ़िया सोचा! b zero है, तो purely real। a भी zero है, तो purely imaginary। पर b zero है, इसलिए imaginary नहीं। Module यही कहता है।",
+            "en": "Lovely thinking! b is zero, so it's purely real. a is zero too, so it's purely imaginary. But since b is zero, it's not imaginary. That's exactly what the module says.",
             "mood": "excited"
           }
         ],
         "wrong": [
           {
-            "t": "नहीं। Purely imaginary का मतलब: real part zero।",
+            "t": "दोनों rules लगाओ। b zero है, तो purely real। और a भी zero है, तो purely imaginary भी।",
+            "en": "Apply both rules. b is zero, so purely real. And a is zero too, so purely imaginary as well.",
             "mood": "warm"
           },
           {
-            "t": "सिर्फ़ zero plus five i में a zero है। Two plus five i imaginary है, पर purely नहीं।",
+            "t": "पर imaginary के लिए b zero नहीं होना चाहिए। तो zero: purely real भी, purely imaginary भी, पर imaginary नहीं। ये line exam में आती है।",
+            "en": "But imaginary needs b to be non-zero. So zero is purely real and purely imaginary, but not imaginary. That line shows up in exams.",
             "mood": "slow"
           }
         ]
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Note</div>(a) $N \\subset W \\subset I \\subset Q \\subset R \\subset C$.<br>(c) $i = \\sqrt{-1}$ … $i^2 = -1;\\ i^3 = -i;\\ i^4 = 1$.<br>(d) <i>√a √b = √(ab) only if atleast one of a or b is non-negative.</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Note (c)</div>$i^2 = -1$. Then $i^3 = ?$",
       "hide": [
         "z0",
-        "z1",
         "k1",
         "k2",
-        "k3",
-        "k4"
+        "k3"
       ],
       "add": [
         {
-          "id": "n1",
+          "id": "p1",
           "type": "text",
           "at": [
             -5,
             4.0
           ],
-          "text": "N ⊂ W ⊂ I ⊂ Q ⊂ R ⊂ C",
-          "size": 24,
-          "color": "white",
+          "text": "i² = −1",
+          "size": 28,
+          "color": "yellow",
           "beat": 1
         },
         {
-          "id": "n2",
+          "id": "p2",
           "type": "text",
           "at": [
             -5,
-            2.6
+            2.8
           ],
-          "text": "i² = −1   i³ = −i   i⁴ = 1",
-          "size": 26,
-          "color": "yellow",
-          "beat": 2
-        },
-        {
-          "id": "n3",
-          "type": "text",
-          "at": [
-            -5,
-            1.0
-          ],
-          "text": "√(−1)·√(−1) = i·i = −1",
-          "size": 22,
+          "text": "i³ = i² · i = ?",
+          "size": 28,
           "color": "white",
-          "beat": 3
-        },
-        {
-          "id": "n4",
-          "type": "text",
-          "at": [
-            -5,
-            0.0
-          ],
-          "text": "not √((−1)(−1)) = √1 = 1  ✗",
-          "size": 22,
-          "color": "orange",
-          "beat": 4
+          "beat": 1
         }
       ],
       "speak": [
         {
-          "t": "कुछ ज़रूरी बातें। पहली: real numbers, complex numbers का एक हिस्सा हैं। Natural से real तक सब, complex के अंदर।",
+          "t": "i square minus one है। तो i cube क्या होगा? बताऊँ? नहीं। पहले तुम।",
+          "en": "i squared is minus one. So what's i cubed? Shall I tell you? No. You first.",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "i",
+          "−i",
+          "−1"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "बढ़िया! i square गुणा i, minus one गुणा i, minus i।",
+            "en": "Nice! i squared times i, minus one times i, minus i.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "i cube को तोड़ो: i square गुणा i।",
+            "en": "Break i cubed apart: i squared times i.",
+            "mood": "warm"
+          },
+          {
+            "t": "Minus one गुणा i, यानी minus i।",
+            "en": "Minus one times i, so minus i.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "$i^2 = -1,\\ i^3 = -i,\\ i^4 = 1$, and then it repeats.",
+      "add": [
+        {
+          "id": "p3",
+          "type": "text",
+          "at": [
+            -5,
+            1.6
+          ],
+          "text": "i³ = −i  ·  i⁴ = i² · i² = 1",
+          "size": 26,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "p4",
+          "type": "text",
+          "at": [
+            -5,
+            0.2
+          ],
+          "text": "i, −1, −i, 1, i, −1, …  ·  repeats every 4",
+          "size": 22,
+          "color": "green",
+          "beat": 2
+        }
+      ],
+      "speak": [
+        {
+          "t": "और i to the power four? i square गुणा i square, minus one गुणा minus one, one।",
+          "en": "And i to the power four? i squared times i squared, minus one times minus one, one.",
           "mood": "calm"
         },
         {
-          "t": "i की powers: i square minus one, i cube minus i, i to the power four, one। फिर ये cycle दोबारा।",
-          "mood": "calm"
-        },
-        {
-          "t": "और एक trap, जिसमें topper भी गिरते हैं: root a गुणा root b बराबर root a b, तभी जब a या b में से कम से कम एक non-negative हो।",
-          "mood": "calm"
-        },
-        {
-          "t": "देखो: root minus one गुणा root minus one, i गुणा i, minus one। इसे root of one लिख दिया तो one आएगा। गलत!",
-          "mood": "slow"
+          "t": "फिर से i, minus one, minus i, one। हर चार पे घूम के वापस। ये घूमना याद रखना, lecture के end में यही बड़ा राज़ खोलेगा।",
+          "en": "Then i, minus one, minus i, one again. Every four steps it comes back round. Remember that going round. At the end of the lecture it's the big secret.",
+          "mood": "curious"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Note</div>(e) <i>If z = a + ib, then a – ib is called complex conjugate of z</i>, $\\bar z = a - ib$.<br>(f) <i>Real numbers satisfy order relations where as imaginary numbers do not</i>: $i > 0$, $3 + i < 2$ are meaningless.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Note (d) · spot the mistake</div>$-1 = i \\cdot i = \\sqrt{-1}\\,\\sqrt{-1} = \\sqrt{(-1)(-1)} = \\sqrt{1} = 1$<br>So $-1 = 1$?!",
       "hide": [
-        "n3",
-        "n4"
+        "p1",
+        "p2",
+        "p3",
+        "p4"
       ],
       "add": [
         {
-          "id": "n5",
+          "id": "f1",
           "type": "text",
           "at": [
             -5,
-            0.9
+            3.8
           ],
-          "text": "z = a + ib  →  z̄ = a − ib",
+          "text": "−1 = i · i",
           "size": 24,
           "color": "white",
           "beat": 1
         },
         {
-          "id": "n6",
+          "id": "f2",
           "type": "text",
           "at": [
             -5,
-            -0.8
+            2.7
           ],
-          "text": "i > 0 ?   3 + i < 2 ?   meaningless",
+          "text": "= √−1 · √−1",
+          "size": 24,
+          "color": "white",
+          "beat": 1
+        },
+        {
+          "id": "f3",
+          "type": "text",
+          "at": [
+            -5,
+            1.6
+          ],
+          "text": "= √((−1)(−1))",
+          "size": 24,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "f4",
+          "type": "text",
+          "at": [
+            -5,
+            0.5
+          ],
+          "text": "= √1 = 1",
+          "size": 24,
+          "color": "white",
+          "beat": 2
+        },
+        {
+          "id": "f5",
+          "type": "text",
+          "at": [
+            -5,
+            -0.9
+          ],
+          "text": "so −1 = 1 ?!",
+          "size": 30,
+          "color": "red",
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब एक magic trick। मैं prove करता हूँ कि minus one बराबर one।",
+          "en": "Now a magic trick. I'll prove that minus one equals one.",
+          "mood": "excited"
+        },
+        {
+          "t": "Minus one, i गुणा i। i है root minus one, तो root minus one गुणा root minus one। दोनों roots को मिला दो: root of minus one गुणा minus one। यानी root one, यानी one।",
+          "en": "Minus one is i times i. i is root minus one, so root minus one times root minus one. Combine the roots: root of minus one times minus one. That's root one, which is one.",
+          "mood": "calm"
+        },
+        {
+          "t": "तो minus one बराबर one? कुछ तो गड़बड़ है। कहाँ?",
+          "en": "So minus one equals one? Something's wrong. Where?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "−1 = i · i",
+          "√−1 · √−1 = √((−1)(−1))",
+          "√1 = 1"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "पकड़ लिया! दो roots को मिलाना, यानी root a गुणा root b बराबर root a b, तभी चलता है जब a या b में से कम से कम एक negative न हो।",
+            "en": "Caught it! Combining two roots, root a times root b equals root a b, only works when at least one of a, b is not negative.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "वो line तो सही है। असली गड़बड़ बीच में है: दो roots को मिलाना।",
+            "en": "That line is fine. The real trouble is in the middle: combining the two roots.",
+            "mood": "warm"
+          },
+          {
+            "t": "Root a गुणा root b बराबर root a b, ये rule तभी चलता है जब a या b में से कम से कम एक non-negative हो। यहाँ दोनों negative।",
+            "en": "Root a times root b equals root a b only when at least one of a, b is non-negative. Here both are negative.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<span style=\"font-size:.8em;opacity:.7\">Module · Note (d)</span> <i>“√a √b = √(ab) only if atleast one of a or b is non-negative.”</i>",
+      "hide": [
+        "f3",
+        "f4",
+        "f5"
+      ],
+      "add": [
+        {
+          "id": "f6",
+          "type": "text",
+          "at": [
+            -5,
+            1.6
+          ],
+          "text": "= i · i = i² = −1  ✓",
+          "size": 24,
+          "color": "green",
+          "beat": 1
+        },
+        {
+          "id": "f7",
+          "type": "text",
+          "at": [
+            -5,
+            -0.4
+          ],
+          "text": "√a·√b = √(ab) only if a ≥ 0 or b ≥ 0",
           "size": 22,
-          "color": "orange",
+          "color": "yellow",
           "beat": 2
         }
       ],
       "speak": [
         {
-          "t": "Conjugate: z बराबर a plus i b है, तो z bar बराबर a minus i b। बस imaginary part का sign उल्टा। ये आगे division में काम आएगा।",
+          "t": "सही रास्ता: root minus one गुणा root minus one, बस i गुणा i, i square, minus one। सब ठीक।",
+          "en": "The right way: root minus one times root minus one is just i times i, i squared, minus one. All good.",
           "mood": "calm"
         },
         {
-          "t": "और complex numbers में bada-chhota नहीं होता। i greater than zero, या three plus i less than two, इनका कोई मतलब ही नहीं।",
-          "mood": "calm"
+          "t": "Toppers भी इस trap में गिरते हैं। तुम अब नहीं गिरोगे।",
+          "en": "Even toppers fall into this trap. You won't anymore.",
+          "mood": "warm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Algebraic operations</div><i>we can proceed as in the algebra of real numbers, replacing i² by – 1 when it occurs.</i><br>$(a + bi)(c + di) = (ac - bd) + (ad + bc)i$<br>$\\dfrac{a + bi}{c + di} = \\dfrac{a + bi}{c + di}\\cdot\\dfrac{c - di}{c - di} = \\dfrac{ac + bd}{c^2 + d^2} + \\dfrac{bc - ad}{c^2 + d^2}\\,i$",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Notes (e), (f)</div><i>“If z = a + ib, then a – ib is called complex conjugate of z”</i>, $\\bar z = a - ib$.<br>Is $i > 0$?",
       "hide": [
-        "n1",
-        "n2",
-        "n5",
-        "n6"
+        "f1",
+        "f2",
+        "f6",
+        "f7"
+      ],
+      "add": [
+        {
+          "id": "c1",
+          "type": "text",
+          "at": [
+            -5,
+            3.4
+          ],
+          "text": "z = a + ib  →  z̄ = a − ib",
+          "size": 26,
+          "color": "white",
+          "beat": 1
+        }
+      ],
+      "speak": [
+        {
+          "t": "दो छोटी बातें। z बराबर a plus i b, तो उसका conjugate, z bar, a minus i b। बस i वाले हिस्से का sign पलटो। ये थोड़ी देर में बड़े काम आएगा।",
+          "en": "Two small things. If z is a plus i b, its conjugate, z bar, is a minus i b. Just flip the sign of the i part. It'll be very useful in a minute.",
+          "mood": "calm"
+        },
+        {
+          "t": "और एक सवाल: i, zero से बड़ा है या छोटा?",
+          "en": "And a question: is i bigger than zero, or smaller?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "i > 0",
+          "i < 0",
+          "neither: the question has no meaning"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "एकदम सही। Complex numbers में बड़ा-छोटा होता ही नहीं। i greater than zero, इसका कोई मतलब नहीं।",
+            "en": "Exactly right. Complex numbers have no bigger or smaller. i greater than zero means nothing.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "अगर i positive होता, तो i square positive होता। पर वो minus one है।",
+            "en": "If i were positive, i squared would be positive. But it's minus one.",
+            "mood": "warm"
+          },
+          {
+            "t": "और अगर negative होता, तब भी square positive होता। तो complex numbers में बड़ा-छोटा होता ही नहीं।",
+            "en": "And if it were negative, the square would still be positive. So complex numbers simply have no bigger or smaller.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Algebraic operations</div><span style=\"font-size:.8em;opacity:.7\">Module · Algebraic operations</span> <i>“we can proceed as in the algebra of real numbers, replacing i² by – 1 when it occurs.”</i><br>$(a + bi)(c + di) = (ac - bd) + (ad + bc)i$",
+      "hide": [
+        "c1"
       ],
       "add": [
         {
@@ -475,8 +1102,8 @@
             -5,
             4.2
           ],
-          "text": "add / subtract: real with real, imaginary with imaginary",
-          "size": 17,
+          "text": "add: real + real, i-part + i-part",
+          "size": 19,
           "color": "white",
           "beat": 1
         },
@@ -491,102 +1118,122 @@
           "size": 20,
           "color": "white",
           "beat": 2
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब जोड़ना, गुणा करना। अच्छी खबर: कुछ नया नहीं सीखना। Normal algebra करो, और जहाँ i square दिखे, minus one रख दो।",
+          "en": "Now adding and multiplying. Good news: nothing new to learn. Do normal algebra, and wherever you see i squared, put minus one.",
+          "mood": "warm"
         },
+        {
+          "t": "गुणा में: a c, फिर b d i square, जो बन जाता है minus b d। तो a c minus b d, और i के साथ a d plus b c।",
+          "en": "Multiplying: a c, then b d i squared, which becomes minus b d. So a c minus b d, and with i, a d plus b c.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Division: $\\dfrac{1}{4 + 3i}$ has $i$ downstairs. How did you clean up $\\dfrac{1}{\\sqrt 2}$ in class 9?",
+      "add": [
         {
           "id": "o3",
           "type": "text",
           "at": [
             -5,
-            1.4
+            1.2
           ],
-          "text": "divide: multiply by the conjugate  c − di",
-          "size": 20,
+          "text": "1 / (4 + 3i)  →  ?",
+          "size": 26,
           "color": "yellow",
-          "beat": 3
+          "beat": 1
         },
         {
           "id": "o4",
           "type": "text",
           "at": [
             -5,
-            0.2
+            -0.2
           ],
-          "text": "denominator → (c + di)(c − di) = c² + d²  (real!)",
-          "size": 18,
-          "color": "white",
-          "beat": 4
+          "text": "1/√2 = √2 / 2  ·  (rationalise)",
+          "size": 20,
+          "color": "gray",
+          "beat": 2
         }
       ],
       "speak": [
         {
-          "t": "अब operations। बिल्कुल real numbers की तरह करो, बस जहाँ i square आए, minus one रख दो। Add, subtract: real से real, imaginary से imaginary।",
+          "t": "Divide थोड़ा tricky है। One upon four plus three i। नीचे i बैठा है, और हमें नीचे साफ़ real number चाहिए।",
+          "en": "Division is a bit trickier. One over four plus three i. There's an i sitting downstairs, and we want a clean real number down there.",
+          "mood": "curious"
+        },
+        {
+          "t": "एक पुरानी याद। One upon root two को कैसे साफ़ करते थे? ऊपर नीचे root two से गुणा। Rationalise।",
+          "en": "An old memory. How did you clean up one over root two? Multiply top and bottom by root two. Rationalise.",
           "mood": "calm"
         },
         {
-          "t": "Multiply: a c, फिर b d i square, जो बनता है minus b d। तो a c minus b d, plus a d plus b c, i।",
-          "mood": "calm"
-        },
-        {
-          "t": "Divide सबसे interesting है। नीचे i पड़ा है, उसे हटाना है। तो ऊपर नीचे, दोनों को नीचे वाले के conjugate से multiply करो।",
-          "mood": "calm"
-        },
-        {
-          "t": "क्यों? क्योंकि c plus d i गुणा c minus d i, बराबर c square plus d square। Real! नीचे से i ग़ायब।",
-          "mood": "excited"
-        }
-      ]
-    },
-    {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Example # 1</div><i>Find the multiplicative inverse of 4 + 3i.</i>",
-      "hide": [
-        "o1",
-        "o2",
-        "o4"
-      ],
-      "add": [
-        {
-          "id": "x1",
-          "type": "text",
-          "at": [
-            -5,
-            -1.6
-          ],
-          "text": "Find the multiplicative inverse of 4 + 3i",
-          "size": 22,
-          "color": "yellow",
-          "beat": 1
-        }
-      ],
-      "speak": [
-        {
-          "t": "अब एक example।",
-          "mood": "calm"
-        },
-        {
-          "t": "Four plus three i का multiplicative inverse निकालो। मतलब वो z, जिससे four plus three i को multiply करें तो one आए।",
+          "t": "यहाँ भी वही चाल। बस किससे गुणा करें? वो जिससे नीचे का i ग़ायब हो जाए। सोचो, अभी कौन सा नया दोस्त मिला था?",
+          "en": "Same move here. But multiply by what? Something that makes the i downstairs disappear. Think: which new friend did we just meet?",
           "mood": "curious"
         }
       ]
     },
     {
-      "say": "Your turn: solve <b>Example 1</b> on the pad. Find $z$ with $z(4 + 3i) = 1$, written as $a + ib$.",
+      "say": "$(4 + 3i)(4 - 3i) = 16 - 9i^2 = 16 + 9 = 25$: real!<br>$\\dfrac{a + bi}{c + di} = \\dfrac{a + bi}{c + di}\\cdot\\dfrac{c - di}{c - di}$",
+      "add": [
+        {
+          "id": "o5",
+          "type": "text",
+          "at": [
+            -5,
+            -1.6
+          ],
+          "text": "(4 + 3i)(4 − 3i) = 16 + 9 = 25  ·  real!",
+          "size": 20,
+          "color": "green",
+          "beat": 1
+        }
+      ],
       "speak": [
         {
-          "t": "{name}, अब आपकी बारी!",
+          "t": "Conjugate! Four plus three i गुणा four minus three i। Sixteen minus nine i square, यानी sixteen plus nine, twenty five।",
+          "en": "The conjugate! Four plus three i times four minus three i. Sixteen minus nine i squared, which is sixteen plus nine, twenty five.",
           "mood": "excited"
         },
         {
-          "t": "Pad पे solve करो। z गुणा four plus three i बराबर one। अभी जो division सीखा, वही लगाओ।",
+          "t": "देखा? i ग़ायब, सिर्फ़ twenty five बचा। यही division का तरीका है: ऊपर नीचे, दोनों को नीचे वाले के conjugate से गुणा।",
+          "en": "See? The i is gone, just twenty five left. That's how we divide: multiply top and bottom by the conjugate of the bottom.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Example # 1</div><i>“Find the multiplicative inverse of 4 + 3i.”</i> Your turn, on the pad.",
+      "hide": [
+        "o1",
+        "o2",
+        "o4",
+        "o5"
+      ],
+      "speak": [
+        {
+          "t": "अब module का पहला example, और ये तुम करोगे। Four plus three i का multiplicative inverse। मतलब वो z, जिसे four plus three i से गुणा करो तो one आए।",
+          "en": "Now the module's first example, and you're doing it. The multiplicative inverse of four plus three i. That means the z which, multiplied by four plus three i, gives one.",
+          "mood": "curious"
+        },
+        {
+          "t": "तरीका अभी अभी देखा। Pad पे करो, मैं देख रहा हूँ।",
+          "en": "You've just seen how. Do it on the pad. I'm watching.",
           "mood": "warm"
         }
       ],
       "ask": 1
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Example # 1 · Solution</div>$z(4 + 3i) = 1 \\Rightarrow z = \\dfrac{1}{4 + 3i}\\times\\dfrac{4 - 3i}{4 - 3i} = \\dfrac{4 - 3i}{16 + 9} = \\dfrac{4 - 3i}{25}$",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Example # 1 · Solution</div>$z = \\dfrac{1}{4 + 3i}\\times\\dfrac{4 - 3i}{4 - 3i} = \\dfrac{4 - 3i}{25}$",
       "hide": [
-        "o3",
-        "x1"
+        "o3"
       ],
       "add": [
         {
@@ -611,7 +1258,7 @@
           "text": "= (4 − 3i) / ((4 + 3i)(4 − 3i))",
           "size": 22,
           "color": "white",
-          "beat": 2
+          "beat": 1
         },
         {
           "id": "s3",
@@ -620,29 +1267,27 @@
             -5,
             1.0
           ],
-          "text": "= (4 − 3i) / (16 + 9) = (4 − 3i) / 25",
-          "size": 24,
+          "text": "= (4 − 3i) / 25",
+          "size": 26,
           "color": "yellow",
-          "beat": 3
+          "beat": 2
         }
       ],
       "speak": [
         {
-          "t": "Solution देखते हैं। z बराबर one upon four plus three i।",
+          "t": "साथ में देखते हैं। z बराबर one upon four plus three i, ऊपर नीचे four minus three i से गुणा।",
+          "en": "Let's go through it together. z is one over four plus three i; multiply top and bottom by four minus three i.",
           "mood": "calm"
         },
         {
-          "t": "ऊपर नीचे four minus three i से multiply।",
-          "mood": "calm"
-        },
-        {
-          "t": "नीचे sixteen plus nine, twenty five। तो z बराबर four minus three i, upon twenty five।",
+          "t": "नीचे twenty five। तो z बराबर four minus three i, upon twenty five। अगर तुम्हारा भी यही आया, तो complex numbers में तुम्हारा पहला सवाल solve हो गया।",
+          "en": "Downstairs, twenty five. So z is four minus three i over twenty five. If you got this too, that's your first complex numbers question done.",
           "mood": "excited"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Equality in complex number</div><i>Two complex numbers z₁ = a₁ + ib₁ & z₂ = a₂ + ib₂ are equal if and only if their real and imaginary parts are equal respectively</i>. (Examples 2–4 use this: try them after the lecture.)",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Equality in complex number</div><span style=\"font-size:.8em;opacity:.7\">Module · Equality</span> <i>“Two complex numbers z₁ = a₁ + ib₁ & z₂ = a₂ + ib₂ are equal if and only if their real and imaginary parts are equal respectively”</i>.",
       "hide": [
         "s1",
         "s2",
@@ -656,25 +1301,27 @@
             -5,
             2.6
           ],
-          "text": "z₁ = z₂  ⇔  Re z₁ = Re z₂  and  Im z₁ = Im z₂",
-          "size": 21,
+          "text": "z₁ = z₂  ⇔  a₁ = a₂  and  b₁ = b₂",
+          "size": 22,
           "color": "yellow",
           "beat": 1
         }
       ],
       "speak": [
         {
-          "t": "अब: दो complex numbers बराबर कब होते हैं? जब real parts बराबर, और imaginary parts भी बराबर। एक equation, दो equations दे देता है।",
+          "t": "दो complex numbers बराबर कब होते हैं? जब real parts बराबर, और imaginary parts भी बराबर।",
+          "en": "When are two complex numbers equal? When the real parts match, and the imaginary parts match too.",
           "mood": "calm"
         },
         {
-          "t": "इस पे तीन examples और हैं। Lecture के बाद ज़रूर try करना।",
+          "t": "इसका फ़ायदा: एक equation लिखो, दो equations मिलती हैं। Module के अगले तीन examples इसी पे हैं, आज रात try करना।",
+          "en": "The bonus: write one equation, get two. The module's next three examples use this. Try them tonight.",
           "mood": "warm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Representation of a complex number</div><i>To each complex number there corresponds one and only one point in plane</i>: $z = x + iy$ is the point $(x, y)$ on the <b>Argand diagram</b>.",
+      "say": "Every real number has a spot on the number line. Where does $i$ go?",
       "hide": [
         "q1"
       ],
@@ -696,6 +1343,121 @@
           "dash": false,
           "label": ""
         },
+        {
+          "id": "rt0",
+          "type": "text",
+          "at": [
+            -4.15,
+            -0.6
+          ],
+          "text": "-4",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "rt1",
+          "type": "text",
+          "at": [
+            -2.15,
+            -0.6
+          ],
+          "text": "-2",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "rt2",
+          "type": "text",
+          "at": [
+            -0.15,
+            -0.6
+          ],
+          "text": "0",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "rt3",
+          "type": "text",
+          "at": [
+            1.85,
+            -0.6
+          ],
+          "text": "2",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "rt4",
+          "type": "text",
+          "at": [
+            3.85,
+            -0.6
+          ],
+          "text": "4",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "rt5",
+          "type": "text",
+          "at": [
+            5.85,
+            -0.6
+          ],
+          "text": "6",
+          "size": 15,
+          "color": "gray",
+          "beat": 1
+        },
+        {
+          "id": "rq",
+          "type": "text",
+          "at": [
+            1.2,
+            3.0
+          ],
+          "text": "i = ?",
+          "size": 30,
+          "color": "yellow",
+          "beat": 2
+        }
+      ],
+      "speak": [
+        {
+          "t": "अब मेरा पसंदीदा हिस्सा। हर real number की number line पे एक जगह है। Two यहाँ, minus four यहाँ।",
+          "en": "Now my favourite part. Every real number has a place on the number line. Two is here, minus four is here.",
+          "mood": "warm"
+        },
+        {
+          "t": "तो i कहाँ बैठेगा? Line पे तो कोई जगह खाली ही नहीं, हर point पे कोई real number बैठा है। सोचो।",
+          "en": "So where does i sit? There's no free spot on the line: every point already has a real number on it. Think about it.",
+          "mood": "curious"
+        },
+        {
+          "t": "जवाब: line से बाहर निकलो। ऊपर की तरफ़। एक नई direction।",
+          "en": "The answer: step off the line. Go upwards. A brand new direction.",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Representation of a complex number</div><span style=\"font-size:.8em;opacity:.7\">Module · Representation</span> <i>“To each complex number there corresponds one and only one point in plane”</i>: $z = x + iy$ is the point $(x, y)$ on the <b>Argand plane</b>.",
+      "hide": [
+        "rq",
+        "rt0",
+        "rt1",
+        "rt2",
+        "rt3",
+        "rt4",
+        "rt5"
+      ],
+      "add": [
         {
           "id": "ry",
           "type": "arrow",
@@ -748,6 +1510,30 @@
           "size": 2,
           "beat": 1,
           "label": ""
+        },
+        {
+          "id": "I",
+          "type": "point",
+          "at": [
+            0,
+            1
+          ],
+          "color": "orange",
+          "size": 4,
+          "beat": 1,
+          "label": ""
+        },
+        {
+          "id": "il",
+          "type": "text",
+          "at": [
+            0.3,
+            1.3
+          ],
+          "text": "i",
+          "size": 18,
+          "color": "orange",
+          "beat": 1
         },
         {
           "id": "Z",
@@ -810,17 +1596,19 @@
       ],
       "speak": [
         {
-          "t": "अब सबसे खूबसूरत हिस्सा। हर complex number के लिए plane में एक, और सिर्फ़ एक point।",
+          "t": "तो एक दूसरी axis बनाओ, ऊपर की ओर, i वालों के लिए। i यहाँ बैठा, zero से एक unit ऊपर।",
+          "en": "So draw a second axis, pointing up, for the i numbers. i sits here, one unit above zero.",
           "mood": "calm"
         },
         {
-          "t": "Real part को x बना दो, imaginary part को y। Three plus two i, बस point three comma two है। इस plane को Argand plane कहते हैं।",
+          "t": "अब three plus two i? Real हिस्सा three, तो three आगे। i हिस्सा two, तो two ऊपर। Point three comma two। हर complex number, plane का एक point। इस plane को Argand plane कहते हैं।",
+          "en": "And three plus two i? Real part three, so three across. i part two, so two up. The point three comma two. Every complex number is a point in the plane. This is the Argand plane.",
           "mood": "calm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Cartesian form</div><i>Length OP is called modulus of the complex number which is denoted by |z| & θ is called argument or amplitude.</i><br>$|z| = \\sqrt{x^2 + y^2}$, $\\tan\\theta = \\dfrac{y}{x}$. The principal value: $-\\pi < \\theta \\le \\pi$.",
+      "say": "<span style=\"font-size:.8em;opacity:.7\">Module · Cartesian form</span> <i>“Length OP is called modulus of the complex number which is denoted by |z| & θ is called argument or amplitude.”</i><br>$|z| = \\sqrt{x^2 + y^2}$, $\\tan\\theta = \\dfrac{y}{x}$, principal value $-\\pi < \\theta \\le \\pi$.",
       "add": [
         {
           "id": "oz",
@@ -873,28 +1661,31 @@
       ],
       "speak": [
         {
-          "t": "Origin से उस point तक की लंबाई: modulus, mod z। Pythagoras: root of x square plus y square। यहाँ root thirteen।",
+          "t": "जब point बन गया, तो दो चीज़ें अपने आप पूछ सकते हैं। Origin से कितनी दूर? ये modulus, mod z। Pythagoras: root of three square plus two square, root thirteen।",
+          "en": "Once it's a point, two questions come naturally. How far from the origin? That's the modulus, mod z. Pythagoras: root of three squared plus two squared, root thirteen.",
           "mood": "calm"
         },
         {
-          "t": "और वो line positive x axis से जो angle बनाती है: argument, theta। tan theta बराबर y by x।",
-          "mood": "calm"
-        },
-        {
-          "t": "Argument के बहुत सारे values हो सकते हैं, two pi जोड़ते रहो। पर principal value, minus pi से pi के बीच वाला।",
+          "t": "और किस direction में? Positive x axis से angle: argument, theta। tan theta बराबर y by x। Principal value, minus pi से pi के बीच।",
+          "en": "And in which direction? The angle from the positive x axis: the argument, theta. tan theta is y over x. The principal value lies between minus pi and pi.",
           "mood": "calm"
         }
       ]
     },
     {
-      "say": "A preview of the <b>Rotation</b> section: $z = 3 + 2i$. Where is $iz$?",
+      "say": "$z = 3 + 2i$. Guess first: where is $iz$?",
+      "hide": [
+        "zl"
+      ],
       "speak": [
         {
-          "t": "अब एक सवाल, जो आगे वाले lecture का दरवाज़ा है।",
-          "mood": "curious"
+          "t": "अब याद है मेरा वादा? कि i कोई जादू नहीं। चलो पूरा करते हैं।",
+          "en": "Remember my promise? That i is no magic? Let's keep it.",
+          "mood": "warm"
         },
         {
-          "t": "z बराबर three plus two i। इसे i से multiply करें, तो i z board पे कहाँ होगा?",
+          "t": "z बराबर three plus two i। इसे i से गुणा करें, तो i z board पे कहाँ जाएगा? पहले guess करो।",
+          "en": "z is three plus two i. Multiply it by i. Where does i z land on the board? Guess first.",
           "mood": "curious"
         }
       ],
@@ -907,23 +1698,22 @@
         "answer": 1,
         "right": [
           {
-            "t": "वाह! बिल्कुल सही। चलो देखते हैं क्यों।",
+            "t": "वाह! चलो देखते हैं ऐसा क्यों।",
+            "en": "Wow! Let's see why.",
             "mood": "excited"
           }
         ],
         "wrong": [
           {
-            "t": "चलो, निकाल के देखते हैं।",
+            "t": "कोई बात नहीं, निकाल के देखते हैं।",
+            "en": "No problem, let's work it out.",
             "mood": "warm"
           }
         ]
       }
     },
     {
-      "say": "$i(3 + 2i) = 3i + 2i^2 = -2 + 3i$: the point $(-2, 3)$.<br>Same length, turned by $90^\\circ$. Multiplying by $i$ <b>rotates</b> by a right angle; $i^2 = -1$ is two turns: $1 \\to i \\to -1$.",
-      "hide": [
-        "zl"
-      ],
+      "say": "$i(3 + 2i) = 3i + 2i^2 = -2 + 3i$. Same length, turned by $90^\\circ$.<br>And $i^2 = -1$: turn twice, $1 \\to i \\to -1$.",
       "add": [
         {
           "id": "w",
@@ -981,7 +1771,7 @@
           "text": "iz = −2 + 3i",
           "size": 20,
           "color": "orange",
-          "beat": 3
+          "beat": 2
         },
         {
           "id": "rl",
@@ -993,6 +1783,42 @@
           "text": "× i  =  turn 90°",
           "size": 24,
           "color": "green",
+          "beat": 3
+        },
+        {
+          "id": "one",
+          "type": "point",
+          "at": [
+            1,
+            0
+          ],
+          "color": "white",
+          "size": 4,
+          "beat": 4,
+          "label": ""
+        },
+        {
+          "id": "mone",
+          "type": "point",
+          "at": [
+            -1,
+            0
+          ],
+          "color": "red",
+          "size": 4,
+          "beat": 4,
+          "label": ""
+        },
+        {
+          "id": "tw",
+          "type": "text",
+          "at": [
+            -4.9,
+            -3.6
+          ],
+          "text": "1 → i → −1 : two turns = i²",
+          "size": 20,
+          "color": "yellow",
           "beat": 4
         }
       ],
@@ -1007,73 +1833,103 @@
       ],
       "speak": [
         {
-          "t": "Multiply करो: i गुणा three, three i। i गुणा two i, two i square, यानी minus two। तो minus two plus three i।",
+          "t": "गुणा करो: i गुणा three, three i। i गुणा two i, two i square, minus two। तो minus two plus three i।",
+          "en": "Multiply: i times three, three i. i times two i, two i squared, minus two. So minus two plus three i.",
           "mood": "calm"
         },
         {
           "t": "अब board देखो।",
+          "en": "Now watch the board.",
           "mood": "slow"
         },
         {
-          "t": "Point minus two comma three पे पहुँचा। Length वही, root thirteen। बस पूरा arrow नब्बे degree घूम गया!",
+          "t": "पूरा arrow नब्बे degree घूम गया! Length वही, root thirteen। i से गुणा करना, मतलब नब्बे degree घुमाना।",
+          "en": "The whole arrow turned ninety degrees! Same length, root thirteen. Multiplying by i means turning by ninety degrees.",
           "mood": "excited"
         },
         {
-          "t": "i से multiply करना मतलब नब्बे degree घुमाना। और i square बराबर minus one? दो बार घुमाओ, एक सौ अस्सी degree, one से minus one। अब i imaginary लगता है?",
+          "t": "अब शुरू वाली equation याद करो, जहाँ अटके थे। i square, मतलब दो बार घुमाओ। One से i, i से minus one। एक सौ अस्सी degree। तो i square बराबर minus one! इसमें कोई जादू नहीं था, {name}। सिर्फ़ घूमना था, जो number line पे कभी दिख ही नहीं सकता था।",
+          "en": "Now remember the equation where we got stuck. i squared means turn twice. One to i, i to minus one. A hundred and eighty degrees. That's why i squared is minus one! No magic, {name}. Just a turn, which the number line could never show.",
           "mood": "warm"
         }
       ]
     },
     {
       "say": "Pause the lecture and write it in your own words.",
+      "hide": [
+        "W",
+        "ow",
+        "wl",
+        "rl",
+        "one",
+        "mone",
+        "tw",
+        "oz",
+        "ml",
+        "th",
+        "Z",
+        "zx",
+        "zy",
+        "I",
+        "il"
+      ],
       "speak": [
         {
           "t": "चलो, यहाँ एक minute रुकते हैं।",
+          "en": "Let's pause here for a minute.",
           "mood": "warm"
         },
         {
-          "t": "{name}, pen उठाओ। अपने words में लिखो: complex number क्या है, conjugate से divide कैसे करते हैं, Argand plane पे modulus और argument, और i से multiply का मतलब। मैं wait कर रहा हूँ।",
+          "t": "{name}, pen उठाओ। अपने words में लिखो: x square plus one वाली कहानी, i क्यों चाहिए था, conjugate से divide, root a root b वाला trap, और i से गुणा का असली मतलब।",
+          "en": "{name}, pick up the pen. In your own words: the x squared plus one story, why we needed i, dividing with the conjugate, the root a root b trap, and what multiplying by i really means.",
           "mood": "warm"
         }
       ],
       "likho": {
-        "prompt": "Complex number, conjugate se division, Argand plane par modulus aur argument, aur i se multiply ka matlab: apne words mein likho.",
+        "prompt": "x² + 1 = 0 ki kahani, i kyun chahiye tha, conjugate se divide, √a√b trap, aur i se multiply ka matlab: apne words mein likho.",
+        "prompt_en": "The x² + 1 = 0 story, why we needed i, dividing with the conjugate, the √a√b trap, and what multiplying by i means: in your own words.",
         "points": [
-          "z = a + ib with a, b real and i² = −1; Re z = a, Im z = b",
+          "x² + 1 = 0 has no real answer: a real square is never negative; so we name i with i² = −1",
+          "z = a + ib with a, b real; Re z = a, Im z = b (not ib); 0 is purely real and purely imaginary, not imaginary",
           "√a·√b = √(ab) only if at least one of a, b is non-negative",
           "Divide by multiplying top and bottom by the conjugate: 1/(4 + 3i) = (4 − 3i)/25",
-          "z is the point (x, y) on the Argand plane; |z| = √(x² + y²), tan θ = y/x",
-          "Multiplying by i turns z through 90° about the origin, keeping |z|"
+          "z is the point (x, y); |z| = √(x² + y²), tan θ = y/x; multiplying by i turns z through 90°, so i² (two turns) = −1"
         ],
         "nudge": [
           {
             "t": "{name}, notebook खाली दिख रही है।",
+            "en": "{name}, the notebook looks empty.",
             "mood": "warm"
           },
           {
-            "t": "z बराबर a plus i b से शुरू करो, फिर वो घूमता arrow बनाओ।",
+            "t": "x square plus one से शुरू करो। कहाँ अटके थे?",
+            "en": "Start with x squared plus one. Where did you get stuck?",
             "mood": "warm"
           }
         ]
       }
     },
     {
-      "say": "Today: $z = a + ib$, $i^2 = -1$ · the √a√b trap · dividing with the conjugate · $z$ as a point: $|z|$ and $\\arg z$ · × i = a 90° turn.<br>Next: arguments in every quadrant, the polar form $r(\\cos\\theta + i\\sin\\theta)$, and Euler's $e^{i\\theta}$.",
+      "say": "Today: $x^2 + 1 = 0$ has no real answer, so $i^2 = -1$ · $z = a + ib$ · the √a√b trap · divide with the conjugate · $z$ as a point, $|z|$ and $\\arg z$ · × i = a 90° turn, so $i^2 = -1$.<br>Next: arguments in every quadrant, the polar form $r(\\cos\\theta + i\\sin\\theta)$, and Euler's $e^{i\\theta}$.",
       "speak": [
         {
-          "t": "तो आज क्या सीखा? z बराबर a plus i b, i square minus one, और root a root b वाला trap।",
+          "t": "तो आज हमने क्या किया? एक equation से शुरू किया जिसका जवाब ही नहीं था। उसके लिए i बनाया। फिर पता चला कि i असल में एक घुमाव है।",
+          "en": "So what did we do today? We started with an equation that had no answer. We made i for it. Then we found that i is really a turn.",
           "mood": "warm"
         },
         {
-          "t": "Conjugate से division, और z एक point है: उसका modulus और argument। और i से multiply, मतलब नब्बे degree का turn।",
+          "t": "बीच में: z बराबर a plus i b, zero वाला चालाक सवाल, root वाला trap, और conjugate से division।",
+          "en": "Along the way: z equals a plus i b, the sneaky zero question, the root trap, and dividing with the conjugate.",
           "mood": "calm"
         },
         {
-          "t": "{name}, बहुत बढ़िया। Homework: equality वाले तीन examples आज रात try करना।",
+          "t": "{name}, आज तुमने सच में सोचा, बहुत अच्छा लगा। Homework: equality वाले तीन examples, और एक मज़ेदार चीज़: i to the power hundred निकालो। Hint, चार का cycle।",
+          "en": "{name}, you really thought today, and I loved it. Homework: the three equality examples, and one fun one: work out i to the power hundred. Hint: the cycle of four.",
           "mood": "warm"
         },
         {
-          "t": "अगले lecture में: हर quadrant में argument कैसे निकालें, polar form, और Euler का e to the power i theta। मिलते हैं!",
+          "t": "अगले lecture में: ये घुमाव वाला idea पूरा खुलेगा। Polar form, और Euler का e to the power i theta। मिलते हैं!",
+          "en": "Next lecture, this turning idea opens up fully. The polar form, and Euler's e to the power i theta. See you then!",
           "mood": "excited"
         }
       ]
