@@ -83,7 +83,7 @@ const MAKE = {
   circle: (e) => board.create("circle", [ref(e.center), e.radius ?? ref(e.through)], line(e)),
   polygon: (e) => board.create("polygon", e.pts.map(ref), { fillColor: col(e.color), fillOpacity: 0.2, borders: { strokeColor: col(e.color) }, vertices: { visible: false } }),
   angle: (e) => board.create("angle", e.pts.map(ref), { name: e.label || "", color: col(e.color), radius: e.radius ?? 0.6 }),
-  text: (e) => board.create("text", [...e.at, e.text], { fontSize: (e.size ?? 16) * textK(), color: col(e.color), fixed: true }),
+  text: (e) => board.create("text", [...e.at, e.text], { fontSize: (e.size ?? 16) * textK(), color: col(e.color), fixed: true, anchorX: e.align || "left" }),
   slider: (e) => board.create("slider", [e.at[0], e.at[1], e.range], { name: e.label || e.id, snapWidth: e.step ?? 0.1, visible: !e.hidden }),
   curve: (e) => {
     const names = Object.keys(e.params || {});
@@ -96,7 +96,7 @@ const MAKE = {
     (k === "value" ? ref(id).Value() : k === "x" ? ref(id).X() : ref(id).Y()).toFixed(e.digits ?? 2))], { fontSize: 16, color: col(e.color) }),
 };
 // chalk text grows with the board (sizes in scenes are for a ~760 px wide board), so a big screen isn't mostly empty green
-const textK = () => Math.min(1.8, Math.max(1, $("board").clientWidth / 760));
+const textK = () => Math.min(1.8, Math.max(1, Math.min($("board").clientWidth / 760, $("board").clientHeight / 440)));
 // "4*t" with params { t: "sliderId" }: a coordinate that follows a slider (JessieCode, sandboxed)
 const expr = (s, params = {}) => {
   const names = Object.keys(params), f = board.jc.snippet(s, true, names.join(","), false);
@@ -158,6 +158,7 @@ function render() {
   $("say").innerHTML = st.say + (st.predict ? `<div class="predict">${st.predict.options.map((o, i) => `<button onclick="answer(${i})">${o}</button>`).join("")}</div>` : "") + (st.likho ? `<div class="likho">✍️ <b>Likho:</b> ${st.likho.prompt}<br><button onclick="wrote()">Likh liya ✓</button><div id="kp"></div></div>` : "") + (st.ask && EMBED ? `<div class="likho">✍️ <b>Pad pe solve karo.</b> Ho jaaye to batao.<br><button onclick="tell({ type: 'worked', step })">Ho gaya ✓</button><div id="kp"></div></div>` : "");
   const u = new URLSearchParams(location.search); u.set("scene", sceneFile); u.set("step", step + 1);
   history.replaceState(null, "", "?" + u); // a link to this exact step, to send a student back to (embed and name kept)
+  tell({ type: "write", on: !!(st.likho || st.ask) });   // the page shows its pad only when the lecture asks to write
   if (st.likho) tell({ type: "likho", step });
   tell({ type: "wait", kind: null });   // a new step: nothing to wait on until its voice ends
   speak(st);
@@ -200,6 +201,14 @@ function chalkUpTo(beat, within = Infinity) {
   }
 }
 
+// the page slides its pad in and out beside the lecture: fit the board to its new size, same picture, no replay
+let refit;
+addEventListener("resize", () => { clearTimeout(refit); refit = setTimeout(() => {
+  if (!board || !scene) return;
+  const el = $("board"); el.style.width = el.style.height = "";   // resizeContainer pins a size: let the layout decide again
+  board.resizeContainer(el.clientWidth, el.clientHeight, false, true);
+  board.setBoundingBox(scene.board.box || [-1, 6, 8, -1], !!scene.board.square); board.fullUpdate();
+}, 120); });
 // "run": [{ slider, from, to, ms }]: play a slider like a video (time going forward); past steps jump to the end
 function run(sl, from, to, ms) {
   const t0 = performance.now(), b = board;
@@ -329,7 +338,7 @@ $("next").onclick = () => { step++; render(); };
 $("back").onclick = () => { step--; render(); };
 $("load").onclick = () => { try { play(JSON.parse($("json").value)); } catch (e) { $("err").textContent = e.message; } };
 $("pick").innerHTML = SAMPLES.map((s) => `<option>${s}</option>`).join("");
-const load = (at = 0) => { sceneFile = $("pick").value; return fetch("scenes/" + sceneFile).then((r) => r.json()).then((s) => { play(s); if (at) { step = Math.min(at, s.steps.length) - 1; render(); } }); };
+const load = (at = 0) => { sceneFile = $("pick").value; return fetch("scenes/" + sceneFile, { cache: "no-cache" }).then((r) => r.json()).then((s) => { play(s); if (at) { step = Math.min(at, s.steps.length) - 1; render(); } }); };
 $("pick").onchange = () => load();
 const url = new URLSearchParams(location.search); // ?scene=real-chase-q5.json&step=4 opens that step
 // ?embed=1: inside the pilot's test page. The page owns the pad: it starts the lecture, says whether notes were written,

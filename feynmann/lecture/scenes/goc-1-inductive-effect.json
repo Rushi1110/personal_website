@@ -111,19 +111,20 @@
           "id": "c0",
           "type": "text",
           "at": [
-            3.6,
+            7,
             5.7
           ],
           "text": "Electron Displacement Effects",
           "size": 22,
           "color": "yellow",
-          "beat": 1
+          "beat": 1,
+          "align": "middle"
         },
         {
           "id": "c1",
           "type": "arrow",
           "from": [
-            6.6,
+            6,
             5.2
           ],
           "to": [
@@ -140,7 +141,7 @@
           "id": "c2",
           "type": "arrow",
           "from": [
-            9,
+            8,
             5.2
           ],
           "to": [
@@ -157,35 +158,37 @@
           "id": "c3",
           "type": "text",
           "at": [
-            1.6,
+            3.2,
             3.6
           ],
           "text": "Permanent",
           "size": 20,
           "color": "white",
-          "beat": 2
+          "beat": 2,
+          "align": "middle"
         },
         {
           "id": "c4",
           "type": "text",
           "at": [
-            10.6,
+            11.6,
             3.6
           ],
           "text": "Temporary",
           "size": 20,
           "color": "white",
-          "beat": 2
+          "beat": 2,
+          "align": "middle"
         },
         {
           "id": "c5",
           "type": "arrow",
           "from": [
-            3,
+            3.2,
             3.1
           ],
           "to": [
-            0.8,
+            0.6,
             1.9
           ],
           "color": "white",
@@ -198,11 +201,11 @@
           "id": "c6",
           "type": "arrow",
           "from": [
-            3,
+            3.2,
             3.1
           ],
           "to": [
-            3.6,
+            4.4,
             1.9
           ],
           "color": "white",
@@ -215,11 +218,11 @@
           "id": "c7",
           "type": "arrow",
           "from": [
-            3,
+            3.2,
             3.1
           ],
           "to": [
-            6.6,
+            8.6,
             1.9
           ],
           "color": "white",
@@ -232,37 +235,40 @@
           "id": "c8",
           "type": "text",
           "at": [
-            -0.8,
+            0.6,
             1.4
           ],
           "text": "Inductive (±I)",
           "size": 17,
           "color": "green",
-          "beat": 3
+          "beat": 3,
+          "align": "middle"
         },
         {
           "id": "c9",
           "type": "text",
           "at": [
-            2.7,
+            4.4,
             1.4
           ],
           "text": "Mesomeric (±M) / Resonance",
           "size": 17,
           "color": "white",
-          "beat": 3
+          "beat": 3,
+          "align": "middle"
         },
         {
           "id": "c10",
           "type": "text",
           "at": [
-            7.6,
-            0.6
+            8.6,
+            1.4
           ],
           "text": "Hyperconjugative",
           "size": 17,
           "color": "white",
-          "beat": 3
+          "beat": 3,
+          "align": "middle"
         },
         {
           "id": "c11",
@@ -285,25 +291,27 @@
           "id": "c12",
           "type": "text",
           "at": [
-            10.6,
+            11.6,
             1.4
           ],
           "text": "Electromeric",
           "size": 17,
           "color": "white",
-          "beat": 4
+          "beat": 4,
+          "align": "middle"
         },
         {
           "id": "c13",
           "type": "text",
           "at": [
-            -0.8,
+            0.6,
             0.5
           ],
-          "text": "← today",
+          "text": "↑ today",
           "size": 15,
           "color": "green",
-          "beat": 3
+          "beat": 3,
+          "align": "middle"
         }
       ],
       "speak": [

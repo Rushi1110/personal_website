@@ -125,6 +125,8 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   body.lecture #qhead, body.lecture #stat, body.lecture #bar { display: none !important; }
   body.lecture.padmode #main { grid-template-rows: minmax(0, 1fr); background: #efece4; }
   body.lecture #lec { grid-area: 1 / 1; height: 100%; min-height: 0; }
+  /* while the teacher teaches, the board is the whole screen; the pad comes in only when the lecture asks to write */
+  body.lecture:not(.lecwrite) #c { display: none; } body.lecture.padmode:not(.lecwrite) #main { grid-template-columns: minmax(0, 1fr); }
   body.lecture #c { align-self: center; border-radius: 6px; box-shadow: 0 2px 10px #0002; }
   body.lecture #side, body.lecture #bar > button, body.lecture label:has(#limit), body.lecture label:has(#studied), body.lecture #info { display: none !important; }
   #bar #idk { border-color: #1f6f6b; color: #1f6f6b; }
@@ -149,7 +151,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
              align-items: center; justify-content: center; gap: 14px; padding: 16px; text-align: center; }
   .overlay h1 { margin: 0; font-size: 28px; }
 </style>
-  <script type="module" crossorigin src="./assets/test-CUlf4e32.js"></script>
+  <script type="module" crossorigin src="./assets/test-DaPMoW-J.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/api-DZcHm4Vz.js">
   <link rel="modulepreload" crossorigin href="./assets/heart-_8v80v8a.js">
   <link rel="modulepreload" crossorigin href="./assets/pen-B5J3EOKZ.js">
