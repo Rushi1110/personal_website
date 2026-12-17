@@ -269,9 +269,9 @@ l0,-`+(t+144)+`c-2,-159.3,-10,-310.7,-24,-454c-53.3,-528,-210,-949.7,
       <div><i>C</i><span><b>Finding the way in</b> (${r.approach}): each has a short move. See it and it takes a minute.</span></div>
       <div><i>✎</i><span>Show your working: that is what Feynmann reads. Don't guess: if you don't know, skip it. A skip tells us more than a lucky guess.</span></div>
     </div>
-    <div class="row-btns"><a class="btn" href="../test.html?test=trig10">Start with the pen</a>
-      <button class="ghost" id="go">${Object.keys(Y.answers).length?`No pen? Carry on on screen (${Object.keys(Y.answers).length} answered)`:"No pen? Answer on screen"}</button></div>
-    <p class="soft" style="font-size:15px;margin-top:12px">With the pen you sign in and write your working on the pad: Feynmann reads your steps,
+    <div class="row-btns"><a class="btn" href="../test.html?test=trig10">Start with pen or stylus</a>
+      <button class="ghost" id="go">${Object.keys(Y.answers).length?`No pen or stylus? Carry on on screen (${Object.keys(Y.answers).length} answered)`:"No pen or stylus? Answer on screen"}</button></div>
+    <p class="soft" style="font-size:15px;margin-top:12px">With a pen or a stylus (on a tablet or touch laptop) you sign in and write your working on the pad: Feynmann reads your steps,
       not just the answer. On screen you only pick answers, and they stay in this browser.</p>
     <p class="note">NCERT Class 10, chapters 8 and 9. Questions marked “foundation extra” (complementary angles) are taught in foundation
       courses but were cut from the board syllabus in 2023; they're reported on their own.</p>
