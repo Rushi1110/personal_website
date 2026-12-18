@@ -1,0 +1,2005 @@
+{
+  "title": "Structural Organisation in Animals · Lecture 2: how epithelial cells hold on, and what grows on top",
+  "question": "NEET Biology · Structural Organisation in Animals (Animal Tissues). English only. Follows the ALLEN module in order: 03 Epithelial tissue point 8 (intercellular junctions: interdigitation, desmosomes, tight junction, gap junction), point 9 (free surface: microvilli, cilia, stereocilia), and the origin of epithelium from all three germ layers. The student tries first; the lecture builds on it.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Go one at a time. Which junction is a seal? Which one is a tunnel?",
+        "en": "Go one at a time. Which junction is a seal? Which one is a tunnel?",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: tight seals, gap talks, desmosome holds. And the one that's not really a cilium lives in the epididymis.",
+        "en": "Hint: tight seals, gap talks, desmosome holds. And the one that's not really a cilium lives in the epididymis.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Animal Tissues · Lecture 2</div>Rub your arm hard. Your skin doesn't come apart. Last time we saw that epithelial cells sit packed shoulder to shoulder. What holds them together?",
+      "add": [
+        {
+          "id": "cl1",
+          "type": "segment",
+          "from": [
+            1,
+            0
+          ],
+          "to": [
+            1,
+            4.4
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.57
+            ],
+            "en": [
+              2,
+              0.57
+            ]
+          }
+        },
+        {
+          "id": "cl2",
+          "type": "segment",
+          "from": [
+            1,
+            4.4
+          ],
+          "to": [
+            5,
+            4.4
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.57
+            ],
+            "en": [
+              2,
+              0.57
+            ]
+          }
+        },
+        {
+          "id": "cl3",
+          "type": "segment",
+          "from": [
+            1,
+            0
+          ],
+          "to": [
+            5,
+            0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.57
+            ],
+            "en": [
+              2,
+              0.57
+            ]
+          }
+        },
+        {
+          "id": "cr1",
+          "type": "segment",
+          "from": [
+            9,
+            0
+          ],
+          "to": [
+            9,
+            4.4
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.57
+            ],
+            "en": [
+              2,
+              0.57
+            ]
+          }
+        },
+        {
+          "id": "cr2",
+          "type": "segment",
+          "from": [
+            5,
+            4.4
+          ],
+          "to": [
+            9,
+            4.4
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.57
+            ],
+            "en": [
+              2,
+              0.57
+            ]
+          }
+        },
+        {
+          "id": "cr3",
+          "type": "segment",
+          "from": [
+            5,
+            0
+          ],
+          "to": [
+            9,
+            0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.57
+            ],
+            "en": [
+              2,
+              0.57
+            ]
+          }
+        },
+        {
+          "id": "cmid",
+          "type": "segment",
+          "from": [
+            5,
+            0
+          ],
+          "to": [
+            5,
+            4.4
+          ],
+          "color": "pink",
+          "width": 1,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.57
+            ],
+            "en": [
+              2,
+              0.57
+            ]
+          }
+        },
+        {
+          "id": "cn1",
+          "type": "point",
+          "at": [
+            3,
+            2.2
+          ],
+          "color": "purple",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.57
+            ],
+            "en": [
+              2,
+              0.57
+            ]
+          }
+        },
+        {
+          "id": "cn2",
+          "type": "point",
+          "at": [
+            7,
+            2.2
+          ],
+          "color": "purple",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.57
+            ],
+            "en": [
+              2,
+              0.57
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Hello {name}! Last time: tissues, and the epithelium sitting on its basement membrane. Today we zoom right in, to where two epithelial cells meet.",
+          "en": "Hello {name}! Last time: tissues, and the epithelium sitting on its basement membrane. Today we zoom right in, to where two epithelial cells meet.",
+          "mood": "warm"
+        },
+        {
+          "t": "Try this. Rub your arm, hard. Your skin doesn't peel apart into loose cells. Here are two neighbouring cells. What holds them together?",
+          "en": "Try this. Rub your arm, hard. Your skin doesn't peel apart into loose cells. Here are two neighbouring cells. What holds them together?",
+          "mood": "curious"
+        }
+      ]
+    },
+    {
+      "say": "Two epithelial cells side by side. What keeps them joined?",
+      "speak": [
+        {
+          "t": "Guess.",
+          "en": "Guess.",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "A glue that fills the space between them",
+          "Special joints built into their membranes",
+          "Nothing, they just sit next to each other"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Yes! Their membranes are modified into special joints, called junctions. And there are four kinds, each with its own job.",
+            "en": "Yes! Their membranes are modified into special joints, called junctions. And there are four kinds, each with its own job.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Remember, there's hardly any space between epithelial cells, so there's nowhere for a glue to fill.",
+            "en": "Remember, there's hardly any space between epithelial cells, so there's nowhere for a glue to fill.",
+            "mood": "warm"
+          },
+          {
+            "t": "Instead, their membranes are modified into special joints, called junctions. There are four kinds.",
+            "en": "Instead, their membranes are modified into special joints, called junctions. There are four kinds.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">8. Intercellular junctions</div><i>“To provide both structural and functional link between its individual cell epithelial cells modify to form following structures”</i>: (i) interdigitation · (ii) desmosomes (macula adherens) · (iii) tight junction · (iv) gap junction",
+      "add": [
+        {
+          "id": "jt",
+          "type": "segment",
+          "from": [
+            5,
+            3.6
+          ],
+          "to": [
+            5,
+            4.35
+          ],
+          "color": "yellow",
+          "width": 8,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "jd1",
+          "type": "segment",
+          "from": [
+            4.8,
+            2.3
+          ],
+          "to": [
+            4.8,
+            3.0
+          ],
+          "color": "orange",
+          "width": 5,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "jd2",
+          "type": "segment",
+          "from": [
+            5.2,
+            2.3
+          ],
+          "to": [
+            5.2,
+            3.0
+          ],
+          "color": "orange",
+          "width": 5,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "jd3",
+          "type": "segment",
+          "from": [
+            4.8,
+            2.65
+          ],
+          "to": [
+            3.7,
+            3.2
+          ],
+          "color": "orange",
+          "width": 1,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "jd4",
+          "type": "segment",
+          "from": [
+            4.8,
+            2.65
+          ],
+          "to": [
+            3.7,
+            2.1
+          ],
+          "color": "orange",
+          "width": 1,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "jd5",
+          "type": "segment",
+          "from": [
+            5.2,
+            2.65
+          ],
+          "to": [
+            6.3,
+            3.2
+          ],
+          "color": "orange",
+          "width": 1,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "jd6",
+          "type": "segment",
+          "from": [
+            5.2,
+            2.65
+          ],
+          "to": [
+            6.3,
+            2.1
+          ],
+          "color": "orange",
+          "width": 1,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "jg0",
+          "type": "segment",
+          "from": [
+            4.6,
+            1.25
+          ],
+          "to": [
+            5.4,
+            1.25
+          ],
+          "color": "green",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              4,
+              0.0
+            ],
+            "en": [
+              4,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "jg1",
+          "type": "segment",
+          "from": [
+            4.6,
+            1.5
+          ],
+          "to": [
+            5.4,
+            1.5
+          ],
+          "color": "green",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              4,
+              0.0
+            ],
+            "en": [
+              4,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "jg2",
+          "type": "segment",
+          "from": [
+            4.6,
+            1.75
+          ],
+          "to": [
+            5.4,
+            1.75
+          ],
+          "color": "green",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              4,
+              0.0
+            ],
+            "en": [
+              4,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ji0",
+          "type": "segment",
+          "from": [
+            4.65,
+            0.9
+          ],
+          "to": [
+            5.35,
+            0.7
+          ],
+          "color": "lightblue",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              5,
+              0.0
+            ],
+            "en": [
+              5,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ji1",
+          "type": "segment",
+          "from": [
+            5.35,
+            0.7
+          ],
+          "to": [
+            4.65,
+            0.49999999999999994
+          ],
+          "color": "lightblue",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              5,
+              0.0
+            ],
+            "en": [
+              5,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ji2",
+          "type": "segment",
+          "from": [
+            4.65,
+            0.5
+          ],
+          "to": [
+            5.35,
+            0.29999999999999993
+          ],
+          "color": "lightblue",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              5,
+              0.0
+            ],
+            "en": [
+              5,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ji3",
+          "type": "segment",
+          "from": [
+            5.35,
+            0.29999999999999993
+          ],
+          "to": [
+            4.65,
+            0.09999999999999987
+          ],
+          "color": "lightblue",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              5,
+              0.0
+            ],
+            "en": [
+              5,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "lt",
+          "type": "text",
+          "at": [
+            9.6,
+            4.0
+          ],
+          "text": "tight: membranes fused, a seal",
+          "size": 18,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ld",
+          "type": "text",
+          "at": [
+            9.6,
+            2.7
+          ],
+          "text": "desmosome: plates + fibres, rivets",
+          "size": 18,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "lg",
+          "type": "text",
+          "at": [
+            9.6,
+            1.5
+          ],
+          "text": "gap: tunnels between cytoplasm",
+          "size": 18,
+          "color": "green",
+          "cue": {
+            "hi": [
+              4,
+              0.0
+            ],
+            "en": [
+              4,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "li",
+          "type": "text",
+          "at": [
+            9.6,
+            0.4
+          ],
+          "text": "interdigitation: interlocked fingers",
+          "size": 18,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              5,
+              0.0
+            ],
+            "en": [
+              5,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Junctions give the cells two kinds of link: a structural one, holding them together, and a functional one, letting them work as a team. Let's build them one by one, top to bottom.",
+          "en": "Junctions give the cells two kinds of link: a structural one, holding them together, and a functional one, letting them work as a team. Let's build them one by one, top to bottom.",
+          "mood": "calm"
+        },
+        {
+          "t": "At the top, the tight junction. The two membranes are actually fused, like a zip pulled shut. Nothing leaks through between the cells.",
+          "en": "At the top, the tight junction. The two membranes are actually fused, like a zip pulled shut. Nothing leaks through between the cells.",
+          "mood": "calm"
+        },
+        {
+          "t": "Below it, the desmosome. Two disc-like plates, one in each cell, with fibres called tonofibrils anchoring deep into the cytoplasm. Think of a rivet.",
+          "en": "Below it, the desmosome. Two disc-like plates, one in each cell, with fibres called tonofibrils anchoring deep into the cytoplasm. Think of a rivet.",
+          "mood": "calm"
+        },
+        {
+          "t": "Then the gap junction: tiny tunnels joining the cytoplasm of one cell to the next. Ions and small molecules pass straight through.",
+          "en": "Then the gap junction: tiny tunnels joining the cytoplasm of one cell to the next. Ions and small molecules pass straight through.",
+          "mood": "calm"
+        },
+        {
+          "t": "And interdigitation: finger-like folds of the membrane, interlocked with the neighbour's. Like your fingers clasped together.",
+          "en": "And interdigitation: finger-like folds of the membrane, interlocked with the neighbour's. Like your fingers clasped together.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Interdigitation</b>: finger-like processes interlocked · mainly in <b>transitional</b> epithelium · <b>Desmosome</b>: disc-like protein plate, tonofibrils of keratin-like protein · mechanical support, cementing · <b>stratified</b> epithelium · <b>Tight junction</b>: membranes fused, <i>“to stop substances from leaking across a tissue”</i> · mostly <b>columnar</b> epithelium · <b>Gap junction</b>: <i>“connecting the cytoplasm of adjoining cells”</i> for rapid transfer of ions and small molecules · e.g. <b>neural</b> and <b>muscle</b> tissue",
+      "speak": [
+        {
+          "t": "Now where each one is found, because that's what NEET asks. Interdigitations are mainly in transitional epithelium, the stretchy lining of your bladder. Interlocked fingers can slide apart a little without letting go.",
+          "en": "Now where each one is found, because that's what NEET asks. Interdigitations are mainly in transitional epithelium, the stretchy lining of your bladder. Interlocked fingers can slide apart a little without letting go.",
+          "mood": "calm"
+        },
+        {
+          "t": "Desmosomes are in stratified epithelium, like your skin. Layers that get rubbed need rivets. That's why your arm didn't come apart.",
+          "en": "Desmosomes are in stratified epithelium, like your skin. Layers that get rubbed need rivets. That's why your arm didn't come apart.",
+          "mood": "calm"
+        },
+        {
+          "t": "Tight junctions are mostly in columnar epithelium, like your gut lining, where nothing should leak between cells.",
+          "en": "Tight junctions are mostly in columnar epithelium, like your gut lining, where nothing should leak between cells.",
+          "mood": "calm"
+        },
+        {
+          "t": "And gap junctions are in nerve and muscle tissue, where cells need to pass signals to each other, fast.",
+          "en": "And gap junctions are in nerve and muscle tissue, where cells need to pass signals to each other, fast.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "Your stomach lining must never let acid seep between its cells into the tissue below. Which junction does that job?",
+      "speak": [
+        {
+          "t": "Let's test it. Your stomach is full of acid. It must never seep between the cells of the lining into the tissue underneath. Which junction does that job?",
+          "en": "Let's test it. Your stomach is full of acid. It must never seep between the cells of the lining into the tissue underneath. Which junction does that job?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Tight junction",
+          "Gap junction",
+          "Desmosome"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Tight junction. Membranes fused into a seal, so nothing leaks across.",
+            "en": "Tight junction. Membranes fused into a seal, so nothing leaks across.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "A gap junction is a tunnel, the opposite of what you want here.",
+            "en": "A gap junction is a tunnel, the opposite of what you want here.",
+            "mood": "warm"
+          },
+          {
+            "t": "You need a seal. That's the tight junction: membranes fused, nothing leaks across.",
+            "en": "You need a seal. That's the tight junction: membranes fused, nothing leaks across.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Heart muscle cells must contract together, almost at once. A signal has to pass from cell to cell very fast. Which junction?",
+      "speak": [
+        {
+          "t": "One more. Your heart muscle cells have to contract together, all at once. The signal must pass from cell to cell, very fast. Which junction?",
+          "en": "One more. Your heart muscle cells have to contract together, all at once. The signal must pass from cell to cell, very fast. Which junction?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Tight junction",
+          "Gap junction",
+          "Desmosome"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Gap junction! Tunnels straight from one cytoplasm to the next, so ions flow through and the signal spreads in a flash.",
+            "en": "Gap junction! Tunnels straight from one cytoplasm to the next, so ions flow through and the signal spreads in a flash.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "You need cells that can talk to each other directly.",
+            "en": "You need cells that can talk to each other directly.",
+            "mood": "warm"
+          },
+          {
+            "t": "That's the gap junction: tunnels joining the cytoplasm, so ions flow through and the signal spreads fast.",
+            "en": "That's the gap junction: tunnels joining the cytoplasm, so ions flow through and the signal spreads fast.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Junctions: tight = seal (columnar) · desmosome = rivet, tonofibrils (stratified) · gap = tunnels, communication (nerve, muscle) · interdigitation = interlocked fingers (transitional)</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the four junctions, the job of each, and where it's found.",
+          "en": "Into your notes: the four junctions, the job of each, and where it's found.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Junctions: tight = seal (columnar) · desmosome = rivet, tonofibrils (stratified) · gap = tunnels, communication (nerve, muscle) · interdigitation = interlocked fingers (transitional)",
+        "points": [
+          "Junctions: tight = seal (columnar) · desmosome = rivet, tonofibrils (stratified) · gap = tunnels, communication (nerve, muscle) · interdigitation = interlocked fingers (transitional)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the four junctions in.",
+            "en": "{name}, copy the four junctions in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">9. The free surface</div><i>“Plasma membrane of free end is modified in three types of functional structures”</i>: microvilli · cilia (kinocilia) · stereocilia",
+      "hide": [
+        "jt",
+        "jd1",
+        "jd2",
+        "jd3",
+        "jd4",
+        "jd5",
+        "jd6",
+        "jg0",
+        "jg1",
+        "jg2",
+        "ji0",
+        "ji1",
+        "ji2",
+        "ji3",
+        "lt",
+        "ld",
+        "lg",
+        "li",
+        "cmid"
+      ],
+      "add": [
+        {
+          "id": "mv0",
+          "type": "segment",
+          "from": [
+            1.3,
+            4.4
+          ],
+          "to": [
+            1.3,
+            4.85
+          ],
+          "color": "pink",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv1",
+          "type": "segment",
+          "from": [
+            1.65,
+            4.4
+          ],
+          "to": [
+            1.65,
+            4.85
+          ],
+          "color": "pink",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv2",
+          "type": "segment",
+          "from": [
+            2.0,
+            4.4
+          ],
+          "to": [
+            2.0,
+            4.85
+          ],
+          "color": "pink",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv3",
+          "type": "segment",
+          "from": [
+            2.3499999999999996,
+            4.4
+          ],
+          "to": [
+            2.3499999999999996,
+            4.85
+          ],
+          "color": "pink",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv4",
+          "type": "segment",
+          "from": [
+            2.7,
+            4.4
+          ],
+          "to": [
+            2.7,
+            4.85
+          ],
+          "color": "pink",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv5",
+          "type": "segment",
+          "from": [
+            3.05,
+            4.4
+          ],
+          "to": [
+            3.05,
+            4.85
+          ],
+          "color": "pink",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv6",
+          "type": "segment",
+          "from": [
+            3.3999999999999995,
+            4.4
+          ],
+          "to": [
+            3.3999999999999995,
+            4.85
+          ],
+          "color": "pink",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv7",
+          "type": "segment",
+          "from": [
+            3.75,
+            4.4
+          ],
+          "to": [
+            3.75,
+            4.85
+          ],
+          "color": "pink",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv8",
+          "type": "segment",
+          "from": [
+            4.1,
+            4.4
+          ],
+          "to": [
+            4.1,
+            4.85
+          ],
+          "color": "pink",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv9",
+          "type": "segment",
+          "from": [
+            4.45,
+            4.4
+          ],
+          "to": [
+            4.45,
+            4.85
+          ],
+          "color": "pink",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv10",
+          "type": "segment",
+          "from": [
+            4.8,
+            4.4
+          ],
+          "to": [
+            4.8,
+            4.85
+          ],
+          "color": "pink",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ci0",
+          "type": "segment",
+          "from": [
+            5.4,
+            4.4
+          ],
+          "to": [
+            5.7,
+            5.15
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.349
+            ],
+            "en": [
+              2,
+              0.349
+            ]
+          }
+        },
+        {
+          "id": "ci1",
+          "type": "segment",
+          "from": [
+            6.15,
+            4.4
+          ],
+          "to": [
+            6.45,
+            5.15
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.349
+            ],
+            "en": [
+              2,
+              0.349
+            ]
+          }
+        },
+        {
+          "id": "ci2",
+          "type": "segment",
+          "from": [
+            6.9,
+            4.4
+          ],
+          "to": [
+            7.2,
+            5.15
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.349
+            ],
+            "en": [
+              2,
+              0.349
+            ]
+          }
+        },
+        {
+          "id": "ci3",
+          "type": "segment",
+          "from": [
+            7.65,
+            4.4
+          ],
+          "to": [
+            7.95,
+            5.15
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.349
+            ],
+            "en": [
+              2,
+              0.349
+            ]
+          }
+        },
+        {
+          "id": "ci4",
+          "type": "segment",
+          "from": [
+            8.4,
+            4.4
+          ],
+          "to": [
+            8.7,
+            5.15
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.349
+            ],
+            "en": [
+              2,
+              0.349
+            ]
+          }
+        },
+        {
+          "id": "fs1",
+          "type": "text",
+          "at": [
+            3.0,
+            -0.6
+          ],
+          "text": "microvilli",
+          "size": 19,
+          "color": "pink",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "fs2",
+          "type": "text",
+          "at": [
+            7.0,
+            -0.6
+          ],
+          "text": "cilia",
+          "size": 19,
+          "color": "white",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.349
+            ],
+            "en": [
+              2,
+              0.349
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Now the top of the cell, the free surface, facing the outside or a body fluid. It can be modified in three ways.",
+          "en": "Now the top of the cell, the free surface, facing the outside or a body fluid. It can be modified in three ways.",
+          "mood": "calm"
+        },
+        {
+          "t": "Microvilli: tiny, finger-like folds, packed close. Cilia: longer hair-like threads that can beat. And a third kind we'll come to, the stereocilia.",
+          "en": "Microvilli: tiny, finger-like folds, packed close. Cilia: longer hair-like threads that can beat. And a third kind we'll come to, the stereocilia.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "The lining of your small intestine has to absorb as much digested food as possible. What would help most?",
+      "speak": [
+        {
+          "t": "Think about the intestine. Its job is to absorb as much food as possible. What would help it most?",
+          "en": "Think about the intestine. Its job is to absorb as much food as possible. What would help it most?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Microvilli, to add surface area",
+          "Cilia, to sweep food along",
+          "Nothing extra, a flat surface"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Yes! Thousands of tiny folds multiply the surface area, so there's far more membrane to absorb through.",
+            "en": "Yes! Thousands of tiny folds multiply the surface area, so there's far more membrane to absorb through.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Absorption happens across the membrane.",
+            "en": "Absorption happens across the membrane.",
+            "mood": "warm"
+          },
+          {
+            "t": "So you want more membrane. Microvilli fold it into thousands of tiny fingers and multiply the surface area.",
+            "en": "So you want more membrane. Microvilli fold it into thousands of tiny fingers and multiply the surface area.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Microvilli</b>: minute, non-motile, non-contractile · increase surface area for absorption and secretion · e.g. intestine wall, gall bladder, PCT of nephron<br><b>Cilia (kinocilia)</b>: long, cylindrical, <b>motile</b>, contractile · move particles or mucus in one direction · e.g. bronchioles, fallopian tube, uterus, trachea, ependymal epithelium (brain ventricles, central canal of spinal cord)<br><b>Stereocilia</b>: conical, <b>non-motile</b>, non-contractile · increase surface area · e.g. <b>epididymis, vasa deferens</b>",
+      "hide": [
+        "fs1",
+        "fs2"
+      ],
+      "add": [
+        {
+          "id": "fm",
+          "type": "text",
+          "at": [
+            -1.2,
+            -1.3
+          ],
+          "text": "microvilli: absorb (intestine, gall bladder, PCT)",
+          "size": 18,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "fc",
+          "type": "text",
+          "at": [
+            -1.2,
+            -2.1
+          ],
+          "text": "cilia: beat, move mucus (trachea, oviduct, brain)",
+          "size": 18,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "fx",
+          "type": "text",
+          "at": [
+            -1.2,
+            -2.9
+          ],
+          "text": "stereocilia: NOT motile (epididymis, vas deferens)",
+          "size": 18,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Microvilli are minute and don't move. They add surface area for absorption and secretion: the intestine wall, the gall bladder, and the proximal tubule of the kidney.",
+          "en": "Microvilli are minute and don't move. They add surface area for absorption and secretion: the intestine wall, the gall bladder, and the proximal tubule of the kidney.",
+          "mood": "calm"
+        },
+        {
+          "t": "Cilia beat, all in one direction, like oars, and move mucus or particles along. In your windpipe, they carry dust and mucus up and out. In the fallopian tube, they move the egg along. In the brain's ventricles and the spinal canal, they keep the cerebrospinal fluid flowing.",
+          "en": "Cilia beat, all in one direction, like oars, and move mucus or particles along. In your windpipe, they carry dust and mucus up and out. In the fallopian tube, they move the egg along. In the brain's ventricles and the spinal canal, they keep the cerebrospinal fluid flowing.",
+          "mood": "calm"
+        },
+        {
+          "t": "And the trap: stereocilia. The name says cilia, but they don't move at all. They're long and conical, more like giant microvilli, and they add surface area. They're found in the epididymis and the vas deferens. Lots of students get this one wrong.",
+          "en": "And the trap: stereocilia. The name says cilia, but they don't move at all. They're long and conical, more like giant microvilli, and they add surface area. They're found in the epididymis and the vas deferens. Lots of students get this one wrong.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "Where would you find stereocilia?",
+      "speak": [
+        {
+          "t": "Quick. Where are stereocilia found?",
+          "en": "Quick. Where are stereocilia found?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Trachea",
+          "Epididymis",
+          "Small intestine"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Epididymis. And remember, they don't move.",
+            "en": "Epididymis. And remember, they don't move.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "The trachea has true cilia that beat, and the intestine has microvilli.",
+            "en": "The trachea has true cilia that beat, and the intestine has microvilli.",
+            "mood": "warm"
+          },
+          {
+            "t": "Stereocilia are in the epididymis and the vas deferens, and they don't move.",
+            "en": "Stereocilia are in the epididymis and the vas deferens, and they don't move.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Microvilli: absorb, non-motile (intestine, PCT) · Cilia: motile, move mucus (trachea, oviduct, ependyma) · Stereocilia: non-motile (epididymis, vas deferens)</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the three free-surface structures, with where each is found.",
+          "en": "Into your notes: the three free-surface structures, with where each is found.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Microvilli: absorb, non-motile (intestine, PCT) · Cilia: motile, move mucus (trachea, oviduct, ependyma) · Stereocilia: non-motile (epididymis, vas deferens)",
+        "points": [
+          "Microvilli: absorb, non-motile (intestine, PCT) · Cilia: motile, move mucus (trachea, oviduct, ependyma) · Stereocilia: non-motile (epididymis, vas deferens)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the free surface line in.",
+            "en": "{name}, copy the free surface line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Origin of epithelium</div>An embryo has three germ layers: ectoderm, mesoderm and endoderm. Which one does epithelium come from?",
+      "speak": [
+        {
+          "t": "One last idea, and a callback. Last lecture I said epithelium is the very first tissue to form in an embryo. An embryo has three germ layers: ectoderm, mesoderm and endoderm.",
+          "en": "One last idea, and a callback. Last lecture I said epithelium is the very first tissue to form in an embryo. An embryo has three germ layers: ectoderm, mesoderm and endoderm.",
+          "mood": "calm"
+        },
+        {
+          "t": "Which one does epithelium come from?",
+          "en": "Which one does epithelium come from?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Ectoderm",
+          "Endoderm",
+          "All three"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "All three! It's the only tissue that comes from all three germ layers.",
+            "en": "All three! It's the only tissue that comes from all three germ layers.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Each guess is partly right, which is the point.",
+            "en": "Each guess is partly right, which is the point.",
+            "mood": "warm"
+          },
+          {
+            "t": "Epithelium comes from all three germ layers. It's the only tissue that does.",
+            "en": "Epithelium comes from all three germ layers. It's the only tissue that does.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "cl1",
+        "cl2",
+        "cl3",
+        "cr1",
+        "cr2",
+        "cr3",
+        "cmid",
+        "cn1",
+        "cn2",
+        "fm",
+        "fc",
+        "fx",
+        "mv0",
+        "mv1",
+        "mv2",
+        "mv3",
+        "mv4",
+        "mv5",
+        "mv6",
+        "mv7",
+        "mv8",
+        "mv9",
+        "mv10",
+        "ci0",
+        "ci1",
+        "ci2",
+        "ci3",
+        "ci4"
+      ]
+    },
+    {
+      "say": "<i>“It is the only tissue which originated from all the three primordial germinal layers.”</i> Ectodermal: epidermis (stratified squamous) · Mesodermal: mesothelium (simple squamous) · Endodermal: inner lining of gut (simple columnar)",
+      "add": [
+        {
+          "id": "o1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "ectoderm  →  epidermis of skin",
+          "size": 22,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "o2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.1
+          ],
+          "text": "mesoderm  →  mesothelium (lines body cavity)",
+          "size": 22,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              1,
+              0.36
+            ],
+            "en": [
+              1,
+              0.36
+            ]
+          }
+        },
+        {
+          "id": "o3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.9
+          ],
+          "text": "endoderm  →  inner lining of the gut",
+          "size": 22,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.73
+            ],
+            "en": [
+              1,
+              0.73
+            ]
+          }
+        },
+        {
+          "id": "o4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.4
+          ],
+          "text": "the ONLY tissue from all three",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "From the ectoderm: the epidermis, the outer layer of your skin. From the mesoderm: the mesothelium, which lines your body cavity. From the endoderm: the inner lining of your gut.",
+          "en": "From the ectoderm: the epidermis, the outer layer of your skin. From the mesoderm: the mesothelium, which lines your body cavity. From the endoderm: the inner lining of your gut.",
+          "mood": "calm"
+        },
+        {
+          "t": "Outside, inside, and in between. The only tissue that comes from all three.",
+          "en": "Outside, inside, and in between. The only tissue that comes from all three.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<b>Epithelium is the only tissue from all three germ layers: ecto → epidermis, meso → mesothelium, endo → gut lining</b>",
+      "speak": [
+        {
+          "t": "Last line for your notes: the origin of epithelium.",
+          "en": "Last line for your notes: the origin of epithelium.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Epithelium is the only tissue from all three germ layers: ecto → epidermis, meso → mesothelium, endo → gut lining",
+        "points": [
+          "Epithelium is the only tissue from all three germ layers: ecto → epidermis, meso → mesothelium, endo → gut lining"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the origin line in.",
+            "en": "{name}, copy the origin line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Name the structure: (a) stops substances leaking across a tissue (b) lets cells communicate by connecting their cytoplasm (c) cements cells of stratified epithelium (d) found in the epididymis, non-motile (e) moves mucus in the trachea (f) increases surface area in the PCT of the nephron",
+      "hide": [
+        "o1",
+        "o2",
+        "o3",
+        "o4"
+      ],
+      "speak": [
+        {
+          "t": "Your turn on the pad. Six quick ones. Name the structure that: one, stops substances leaking across a tissue. Two, lets cells communicate by connecting their cytoplasm. Three, cements the cells of stratified epithelium.",
+          "en": "Your turn on the pad. Six quick ones. Name the structure that: one, stops substances leaking across a tissue. Two, lets cells communicate by connecting their cytoplasm. Three, cements the cells of stratified epithelium.",
+          "mood": "curious"
+        },
+        {
+          "t": "Four, is found in the epididymis and doesn't move. Five, moves mucus in the trachea. And six, increases surface area in the proximal tubule of the kidney. Write a, b, c, d, e, f with your answers, then press done.",
+          "en": "Four, is found in the epididymis and doesn't move. Five, moves mucus in the trachea. And six, increases surface area in the proximal tubule of the kidney. Write a, b, c, d, e, f with your answers, then press done.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Answers</div>(a) tight junction (b) gap junction (c) desmosome (d) stereocilia (e) cilia (f) microvilli",
+      "add": [
+        {
+          "id": "a1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "(a) tight junction     (b) gap junction",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.126
+            ],
+            "en": [
+              1,
+              0.126
+            ]
+          }
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.1
+          ],
+          "text": "(c) desmosome     (d) stereocilia",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.476
+            ],
+            "en": [
+              1,
+              0.476
+            ]
+          }
+        },
+        {
+          "id": "a3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.9
+          ],
+          "text": "(e) cilia     (f) microvilli",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.767
+            ],
+            "en": [
+              1,
+              0.767
+            ]
+          }
+        },
+        {
+          "id": "a4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.4
+          ],
+          "text": "seal · talk · hold — and stereocilia don't move",
+          "size": 20,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. A, tight junction. B, gap junction. C, desmosome. D, stereocilia. E, cilia. F, microvilli.",
+          "en": "Let's check. A, tight junction. B, gap junction. C, desmosome. D, stereocilia. E, cilia. F, microvilli.",
+          "mood": "calm"
+        },
+        {
+          "t": "A way to remember the junctions: tight seals, gap talks, desmosome holds. And stereocilia, the ones that don't move. If you got five or six, that's excellent.",
+          "en": "A way to remember the junctions: tight seals, gap talks, desmosome holds. And stereocilia, the ones that don't move. If you got five or six, that's excellent.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: four junctions (tight, desmosome, gap, interdigitation) and where each is found · the free surface: microvilli, cilia, stereocilia · epithelium is the only tissue from all three germ layers.<br>Next: <b>types of epithelium</b>: simple squamous, cuboidal, columnar, and the compound ones.",
+      "hide": [
+        "a1",
+        "a2",
+        "a3",
+        "a4"
+      ],
+      "speak": [
+        {
+          "t": "Let's look back. We asked why your skin doesn't fall apart, and found four junctions. Tight seals, desmosomes hold, gap junctions let cells talk, and interdigitations interlock.",
+          "en": "Let's look back. We asked why your skin doesn't fall apart, and found four junctions. Tight seals, desmosomes hold, gap junctions let cells talk, and interdigitations interlock.",
+          "mood": "warm"
+        },
+        {
+          "t": "Then the top surface: microvilli to absorb, cilia that beat, and stereocilia that, despite the name, don't move. And epithelium comes from all three germ layers.",
+          "en": "Then the top surface: microvilli to absorb, cilia that beat, and stereocilia that, despite the name, don't move. And epithelium comes from all three germ layers.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, great work. Homework: say tight seals, gap talks, desmosome holds, out loud three times. And write one place each structure is found, from memory.",
+          "en": "{name}, great work. Homework: say tight seals, gap talks, desmosome holds, out loud three times. And write one place each structure is found, from memory.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: the types of epithelium. Flat cells, cube cells, tall cells, and the layered ones. See you there!",
+          "en": "Next lecture: the types of epithelium. Flat cells, cube cells, tall cells, and the layered ones. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2159 @@
+{
+  "title": "Thermodynamics · Lecture 2: the first law, and heating at constant volume",
+  "question": "NEET Physics · Thermodynamics. English only. Follows the ALLEN module (Thermal Physics) in order: the first law of thermodynamics, its points, applications (melting, boiling), Illustration 54 (paths a→c→b, a→d→b), then 5.4 different processes: isochoric (W = 0, Q = ΔU = μCvΔT, Cv, pressure cooker, Illustration 57). The student tries first; the lecture builds on it.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Start with path a c b. Q is 60, W is 30, so what is delta U?",
+        "en": "Start with path a c b. Q is 60, W is 30, so what is delta U?",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: delta U from a to b is the same on every path. Find it from a c b, then use it on a d b.",
+        "en": "Hint: delta U from a to b is the same on every path. Find it from a c b, then use it on a d b.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamics · Lecture 2</div>Last time: heat, work and internal energy. Today we connect them. Give a gas 100 J of heat. Where can that energy go?",
+      "add": [
+        {
+          "id": "ac1",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            8.5,
+            0
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ac2",
+          "type": "segment",
+          "from": [
+            0,
+            3
+          ],
+          "to": [
+            8.5,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ac3",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "p",
+          "type": "slider",
+          "at": [
+            [
+              100,
+              100
+            ],
+            [
+              101,
+              100
+            ]
+          ],
+          "range": [
+            0,
+            0,
+            2
+          ],
+          "hidden": true
+        },
+        {
+          "id": "apa",
+          "type": "point",
+          "at": [
+            "6+p",
+            0
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "apb",
+          "type": "point",
+          "at": [
+            "6+p",
+            3
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "apis",
+          "type": "segment",
+          "from": "apa",
+          "to": "apb",
+          "color": "yellow",
+          "width": 7,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ara",
+          "type": "point",
+          "at": [
+            "6+p",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "arb",
+          "type": "point",
+          "at": [
+            "10+p",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "arod",
+          "type": "segment",
+          "from": "ara",
+          "to": "arb",
+          "color": "yellow",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag0",
+          "type": "point",
+          "at": [
+            "1*(6+p)/6",
+            0.7
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag1",
+          "type": "point",
+          "at": [
+            "2.2*(6+p)/6",
+            2.1
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag2",
+          "type": "point",
+          "at": [
+            "3.1*(6+p)/6",
+            1.0
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag3",
+          "type": "point",
+          "at": [
+            "4.3*(6+p)/6",
+            2.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag4",
+          "type": "point",
+          "at": [
+            "5.1*(6+p)/6",
+            0.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag5",
+          "type": "point",
+          "at": [
+            "1.6*(6+p)/6",
+            1.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag6",
+          "type": "point",
+          "at": [
+            "3.8*(6+p)/6",
+            1.8
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag7",
+          "type": "point",
+          "at": [
+            "2.6*(6+p)/6",
+            0.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag8",
+          "type": "point",
+          "at": [
+            "4.9*(6+p)/6",
+            1.5
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "hq",
+          "type": "arrow",
+          "from": [
+            4.2,
+            -2.6
+          ],
+          "to": [
+            4.2,
+            -0.2
+          ],
+          "color": "red",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.464
+            ],
+            "en": [
+              2,
+              0.464
+            ]
+          }
+        },
+        {
+          "id": "hql",
+          "type": "text",
+          "at": [
+            4.6,
+            -2.4
+          ],
+          "text": "Q = 100 J in",
+          "size": 20,
+          "color": "red",
+          "cue": {
+            "hi": [
+              2,
+              0.464
+            ],
+            "en": [
+              2,
+              0.464
+            ]
+          }
+        }
+      ],
+      "run": [
+        {
+          "slider": "p",
+          "from": 0,
+          "to": 1.4,
+          "ms": 2600,
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "Hello {name}! Welcome back. Last time we met three words: heat, work and internal energy. Today we join them into one law. The most important law in this chapter.",
+          "en": "Hello {name}! Welcome back. Last time we met three words: heat, work and internal energy. Today we join them into one law. The most important law in this chapter.",
+          "mood": "warm"
+        },
+        {
+          "t": "Our old friend, a gas in a cylinder with a piston. Now I heat it from below. A hundred joules of heat goes in.",
+          "en": "Our old friend, a gas in a cylinder with a piston. Now I heat it from below. A hundred joules of heat goes in.",
+          "mood": "calm"
+        },
+        {
+          "t": "Watch the piston. It moves out. So where did those hundred joules go?",
+          "en": "Watch the piston. It moves out. So where did those hundred joules go?",
+          "mood": "curious"
+        }
+      ]
+    },
+    {
+      "say": "100 J of heat goes into the gas, and the piston moves out. Where did the energy go?",
+      "speak": [
+        {
+          "t": "Make a guess.",
+          "en": "Make a guess.",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "All of it made the gas hotter",
+          "All of it pushed the piston",
+          "Some of each"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "Yes! Some of it warmed the gas up, raising its internal energy. The rest went into pushing the piston out, as work.",
+            "en": "Yes! Some of it warmed the gas up, raising its internal energy. The rest went into pushing the piston out, as work.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Look at what happened. The gas got warmer, and the piston moved.",
+            "en": "Look at what happened. The gas got warmer, and the piston moved.",
+            "mood": "warm"
+          },
+          {
+            "t": "So the energy did both. Some went into the gas's internal energy, and the rest into work, pushing the piston.",
+            "en": "So the energy did both. Some went into the gas's internal energy, and the rest into work, pushing the piston.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">First law of thermodynamics</div><i>“If some quantity of heat is supplied to a system capable of doing external work, then the quantity of heat absorbed by the system is equal to the sum of the increase in the internal energy of the system and the external work done by the system.”</i>  $Q = \\Delta U + W$",
+      "add": [
+        {
+          "id": "s1",
+          "type": "text",
+          "at": [
+            9.4,
+            2.6
+          ],
+          "text": "ΔU: the gas gets hotter",
+          "size": 20,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "at": [
+            9.4,
+            1.6
+          ],
+          "text": "W: it pushes the piston",
+          "size": 20,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "fl",
+          "type": "text",
+          "at": [
+            9.4,
+            0.2
+          ],
+          "text": "Q = ΔU + W",
+          "size": 38,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "That's exactly what the first law says. The heat you give a system goes into two places. Raising its internal energy, and the work it does on the outside.",
+          "en": "That's exactly what the first law says. The heat you give a system goes into two places. Raising its internal energy, and the work it does on the outside.",
+          "mood": "calm"
+        },
+        {
+          "t": "Q equals delta U plus W. Heat in equals the rise in internal energy, plus the work done by the system.",
+          "en": "Q equals delta U plus W. Heat in equals the rise in internal energy, plus the work done by the system.",
+          "mood": "slow"
+        },
+        {
+          "t": "And now we can finally explain the bicycle pump from last time. You did work on the air, so W was negative. No heat had time to escape, so Q was zero. Zero equals delta U plus a negative number. So delta U had to go up. The air got hotter.",
+          "en": "And now we can finally explain the bicycle pump from last time. You did work on the air, so W was negative. No heat had time to escape, so Q was zero. Zero equals delta U plus a negative number. So delta U had to go up. The air got hotter.",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "This law: applies to every process in nature · introduces internal energy · is based on the <b>law of conservation of energy</b> · needs Q, ΔU and W in the same units · applies to solids, liquids and gases.",
+      "hide": [
+        "ac1",
+        "ac2",
+        "ac3",
+        "p",
+        "apa",
+        "apb",
+        "apis",
+        "ara",
+        "arb",
+        "arod",
+        "ag0",
+        "ag1",
+        "ag2",
+        "ag3",
+        "ag4",
+        "ag5",
+        "ag6",
+        "ag7",
+        "ag8",
+        "hq",
+        "hql",
+        "s1",
+        "s2",
+        "fl"
+      ],
+      "add": [
+        {
+          "id": "p1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.0
+          ],
+          "text": "it's just energy conservation: nothing is lost",
+          "size": 21,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "p2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.9
+          ],
+          "text": "works for every process, solid, liquid or gas",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "p3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.8
+          ],
+          "text": "Q, ΔU and W in the same units (all joules)",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Notice what this law really is. It's conservation of energy, written for heat. Energy isn't created or destroyed, it just goes somewhere.",
+          "en": "Notice what this law really is. It's conservation of energy, written for heat. Energy isn't created or destroyed, it just goes somewhere.",
+          "mood": "calm"
+        },
+        {
+          "t": "So it works for every process in nature. Solid, liquid or gas.",
+          "en": "So it works for every process in nature. Solid, liquid or gas.",
+          "mood": "calm"
+        },
+        {
+          "t": "One practical point. Q, delta U and W must all be in the same units. Don't mix calories and joules in one equation.",
+          "en": "One practical point. Q, delta U and W must all be in the same units. Don't mix calories and joules in one equation.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<b>First law:  Q = ΔU + W   (heat in = rise in internal energy + work done by the system; energy conservation)</b>",
+      "speak": [
+        {
+          "t": "Write the first law into your notes, with what each letter means.",
+          "en": "Write the first law into your notes, with what each letter means.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "First law:  Q = ΔU + W   (heat in = rise in internal energy + work done by the system; energy conservation)",
+        "points": [
+          "First law:  Q = ΔU + W   (heat in = rise in internal energy + work done by the system; energy conservation)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the first law in.",
+            "en": "{name}, copy the first law in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "A gas takes in 100 J of heat and does 30 J of work. Its internal energy rises by…",
+      "speak": [
+        {
+          "t": "Let's use it straight away. A gas takes in a hundred joules of heat, and does thirty joules of work. By how much does its internal energy rise?",
+          "en": "Let's use it straight away. A gas takes in a hundred joules of heat, and does thirty joules of work. By how much does its internal energy rise?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "130 J",
+          "70 J",
+          "30 J"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Seventy. A hundred came in, thirty left as work, seventy stayed inside as internal energy.",
+            "en": "Seventy. A hundred came in, thirty left as work, seventy stayed inside as internal energy.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Think of it as money. A hundred comes in, thirty is spent.",
+            "en": "Think of it as money. A hundred comes in, thirty is spent.",
+            "mood": "warm"
+          },
+          {
+            "t": "Seventy stays. Delta U is Q minus W, a hundred minus thirty, seventy joules.",
+            "en": "Seventy stays. Delta U is Q minus W, a hundred minus thirty, seventy joules.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "add": [
+        {
+          "id": "fl2",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "Q = ΔU + W",
+          "size": 34,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "Now a trap. A gas is squeezed: 50 J of work is done ON it, and it gives out 20 J of heat. ΔU is…",
+      "speak": [
+        {
+          "t": "Now a harder one, and this is where the signs from last time matter. A gas is squeezed, so fifty joules of work is done on it. At the same time it gives out twenty joules of heat.",
+          "en": "Now a harder one, and this is where the signs from last time matter. A gas is squeezed, so fifty joules of work is done on it. At the same time it gives out twenty joules of heat.",
+          "mood": "calm"
+        },
+        {
+          "t": "What's delta U? Careful with the signs.",
+          "en": "What's delta U? Careful with the signs.",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "+30 J",
+          "−70 J",
+          "+70 J"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Excellent! Work on the gas is minus fifty. Heat out is minus twenty. Delta U is Q minus W: minus twenty minus minus fifty, plus thirty.",
+            "en": "Excellent! Work on the gas is minus fifty. Heat out is minus twenty. Delta U is Q minus W: minus twenty minus minus fifty, plus thirty.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Put the signs in first. Work done on the gas is negative: W is minus fifty. Heat given out is negative: Q is minus twenty.",
+            "en": "Put the signs in first. Work done on the gas is negative: W is minus fifty. Heat given out is negative: Q is minus twenty.",
+            "mood": "warm"
+          },
+          {
+            "t": "Delta U is Q minus W, so minus twenty minus minus fifty, which is plus thirty. It got thirty joules richer.",
+            "en": "Delta U is Q minus W, so minus twenty minus minus fifty, which is plus thirty. It got thirty joules richer.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "add": [
+        {
+          "id": "sg1",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.0
+          ],
+          "text": "work ON the gas: W = −50 J",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "sg2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.0
+          ],
+          "text": "heat given OUT: Q = −20 J",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "$\\Delta U = Q - W = (-20) - (-50) = +30\\text{ J}$",
+      "add": [
+        {
+          "id": "sg3",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.6
+          ],
+          "text": "ΔU = Q − W = (−20) − (−50) = +30 J",
+          "size": 24,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Delta U equals Q minus W. Minus twenty, minus minus fifty. Plus thirty joules. Signs first, always. Then the arithmetic is easy.",
+          "en": "Delta U equals Q minus W. Minus twenty, minus minus fifty. Plus thirty joules. Signs first, always. Then the arithmetic is easy.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Applications</div>Water is boiling at 100 °C. Its temperature isn't changing. Is its internal energy changing?",
+      "speak": [
+        {
+          "t": "Now let's apply it to something you've seen a hundred times. Water boiling. The temperature stays at a hundred degrees the whole time.",
+          "en": "Now let's apply it to something you've seen a hundred times. Water boiling. The temperature stays at a hundred degrees the whole time.",
+          "mood": "calm"
+        },
+        {
+          "t": "So, is its internal energy changing?",
+          "en": "So, is its internal energy changing?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "No, the temperature is constant",
+          "Yes, it's increasing"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Yes! Remember, internal energy has a potential part too. Boiling pulls the molecules far apart, and that takes energy, even though they aren't moving faster.",
+            "en": "Yes! Remember, internal energy has a potential part too. Boiling pulls the molecules far apart, and that takes energy, even though they aren't moving faster.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "That would be true for an ideal gas, where U depends only on temperature.",
+            "en": "That would be true for an ideal gas, where U depends only on temperature.",
+            "mood": "warm"
+          },
+          {
+            "t": "But water is a liquid turning into vapour. Its molecules are being pulled far apart, and that raises the potential part of internal energy. So yes, U increases.",
+            "en": "But water is a liquid turning into vapour. Its molecules are being pulled far apart, and that raises the potential part of internal energy. So yes, U increases.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "fl2",
+        "sg1",
+        "sg2",
+        "sg3"
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Boiling</div>Liquid → vapour at constant T and P. Work done in expanding: $W = P(V_v - V_\\ell)$. Heat absorbed: $Q = mL$. First law: $mL = (U_v - U_\\ell) + P(V_v - V_\\ell)$<br><b>Melting:</b> the change in volume is very small, so almost all of $Q = mL$ goes into internal energy.",
+      "add": [
+        {
+          "id": "b1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "boiling:  Q = mL",
+          "size": 23,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "b2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.2
+          ],
+          "text": "mL = (U_v − U_l) + P(V_v − V_l)",
+          "size": 24,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "b3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.0
+          ],
+          "text": "pull molecules apart  +  push the air back",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              2,
+              0.721
+            ],
+            "en": [
+              2,
+              0.721
+            ]
+          }
+        },
+        {
+          "id": "b4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.5
+          ],
+          "text": "melting: volume barely changes, so Q ≈ ΔU",
+          "size": 21,
+          "color": "green",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "To boil a mass m of water, you need m times L of heat, where L is the latent heat of vaporisation.",
+          "en": "To boil a mass m of water, you need m times L of heat, where L is the latent heat of vaporisation.",
+          "mood": "calm"
+        },
+        {
+          "t": "The first law tells you where it goes. The vapour takes up far more space than the liquid, so it pushes the air back: that's P times the change in volume, the work. The rest pulls the molecules apart: the rise in internal energy.",
+          "en": "The first law tells you where it goes. The vapour takes up far more space than the liquid, so it pushes the air back: that's P times the change in volume, the work. The rest pulls the molecules apart: the rise in internal energy.",
+          "mood": "calm"
+        },
+        {
+          "t": "Melting is simpler. Ice and water take almost the same space, so there's almost no work. Nearly all the heat goes into internal energy.",
+          "en": "Melting is simpler. Ice and water take almost the same space, so there's almost no work. Nearly all the heat goes into internal energy.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Boiling: mL = (U_v − U_l) + P(V_v − V_l).  Melting: volume barely changes, so Q ≈ ΔU</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the boiling equation, and why melting is simpler.",
+          "en": "Into your notes: the boiling equation, and why melting is simpler.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Boiling: mL = (U_v − U_l) + P(V_v − V_l).  Melting: volume barely changes, so Q ≈ ΔU",
+        "points": [
+          "Boiling: mL = (U_v − U_l) + P(V_v − V_l).  Melting: volume barely changes, so Q ≈ ΔU"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the boiling line in.",
+            "en": "{name}, copy the boiling line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "A system goes from a to b by the path a→c→b, and then by a→d→b. Is ΔU the same both ways?",
+      "speak": [
+        {
+          "t": "Now a real exam-style problem. A system goes from state a to state b. Once along a, c, b. And once along a, d, b.",
+          "en": "Now a real exam-style problem. A system goes from state a to state b. Once along a, c, b. And once along a, d, b.",
+          "mood": "calm"
+        },
+        {
+          "t": "Before any numbers: is delta U the same on both paths?",
+          "en": "Before any numbers: is delta U the same on both paths?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Yes, the same",
+          "No, it depends on the path"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Yes, and you knew this from last lecture. Internal energy depends only on the state. Same a, same b, same delta U.",
+            "en": "Yes, and you knew this from last lecture. Internal energy depends only on the state. Same a, same b, same delta U.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Remember the stairs and the lift.",
+            "en": "Remember the stairs and the lift.",
+            "mood": "warm"
+          },
+          {
+            "t": "Internal energy depends only on the state. Same start a, same end b, so the same delta U on any path. Q and W can change, but not delta U.",
+            "en": "Internal energy depends only on the state. Same start a, same end b, so the same delta U on any path. Q and W can change, but not delta U.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ],
+      "add": [
+        {
+          "id": "kax",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            12,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "kay",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.9
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "kxl",
+          "type": "text",
+          "at": [
+            11.6,
+            -0.55
+          ],
+          "text": "V",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "kyl",
+          "type": "text",
+          "at": [
+            -0.75,
+            4.7
+          ],
+          "text": "P",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ka",
+          "type": "point",
+          "at": [
+            2,
+            1
+          ],
+          "color": "yellow",
+          "size": 5,
+          "label": "a",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "kc",
+          "type": "point",
+          "at": [
+            2,
+            4
+          ],
+          "color": "white",
+          "size": 4,
+          "label": "c",
+          "cue": {
+            "hi": [
+              1,
+              0.619
+            ],
+            "en": [
+              1,
+              0.619
+            ]
+          }
+        },
+        {
+          "id": "kb",
+          "type": "point",
+          "at": [
+            8,
+            4
+          ],
+          "color": "yellow",
+          "size": 5,
+          "label": "b",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "kd",
+          "type": "point",
+          "at": [
+            8,
+            1
+          ],
+          "color": "white",
+          "size": 4,
+          "label": "d",
+          "cue": {
+            "hi": [
+              1,
+              0.796
+            ],
+            "en": [
+              1,
+              0.796
+            ]
+          }
+        },
+        {
+          "id": "k1",
+          "type": "arrow",
+          "from": [
+            2,
+            1
+          ],
+          "to": [
+            2,
+            3.9
+          ],
+          "color": "orange",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.619
+            ],
+            "en": [
+              1,
+              0.619
+            ]
+          }
+        },
+        {
+          "id": "k2",
+          "type": "arrow",
+          "from": [
+            2,
+            4
+          ],
+          "to": [
+            7.9,
+            4
+          ],
+          "color": "orange",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.619
+            ],
+            "en": [
+              1,
+              0.619
+            ]
+          }
+        },
+        {
+          "id": "k3",
+          "type": "arrow",
+          "from": [
+            2,
+            1
+          ],
+          "to": [
+            7.9,
+            1
+          ],
+          "color": "green",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.796
+            ],
+            "en": [
+              1,
+              0.796
+            ]
+          }
+        },
+        {
+          "id": "k4",
+          "type": "arrow",
+          "from": [
+            8,
+            1
+          ],
+          "to": [
+            8,
+            3.9
+          ],
+          "color": "green",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.796
+            ],
+            "en": [
+              1,
+              0.796
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Along a→c→b, 60 J of heat flows into the system and 30 J of work is done by it. (i) How much heat flows in along a→d→b, if the work is 10 J? (ii) Returning from b to a along the curved path, the work done by the system is −20 J. Does it absorb or give out heat, and how much?",
+      "add": [
+        {
+          "id": "kt1",
+          "type": "text",
+          "at": [
+            8.8,
+            4.6
+          ],
+          "text": "a → c → b:  Q = 60 J,  W = 30 J",
+          "size": 19,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "kt2",
+          "type": "text",
+          "at": [
+            8.8,
+            3.8
+          ],
+          "text": "a → d → b:  W = 10 J,  Q = ?",
+          "size": 19,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.581
+            ],
+            "en": [
+              1,
+              0.581
+            ]
+          }
+        },
+        {
+          "id": "kr",
+          "type": "curve",
+          "fn": "1+3*((x-2)/6)^2",
+          "domain": [
+            2,
+            8
+          ],
+          "color": "red",
+          "width": 2,
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "krl",
+          "type": "text",
+          "at": [
+            5.6,
+            1.6
+          ],
+          "text": "back: W = −20 J",
+          "size": 18,
+          "color": "red",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Here are the numbers. Along a, c, b, sixty joules of heat flows in, and the system does thirty joules of work. Along a, d, b, the work is only ten joules. How much heat flows in on that path?",
+          "en": "Here are the numbers. Along a, c, b, sixty joules of heat flows in, and the system does thirty joules of work. Along a, d, b, the work is only ten joules. How much heat flows in on that path?",
+          "mood": "calm"
+        },
+        {
+          "t": "And part two. It comes back from b to a along this curved path, and the work done by the system is minus twenty joules. Does it take in heat or give it out, and how much?",
+          "en": "And part two. It comes back from b to a along this curved path, and the work done by the system is minus twenty joules. Does it take in heat or give it out, and how much?",
+          "mood": "calm"
+        },
+        {
+          "t": "Work it out on the pad. Use what you just told me: delta U is the same on every path. Press done when you're ready.",
+          "en": "Work it out on the pad. Use what you just told me: delta U is the same on every path. Press done when you're ready.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div>a→c→b: $\\Delta U = Q - W = 60 - 30 = 30$ J. (i) a→d→b: $Q = \\Delta U + W = 30 + 10 = 40$ J. (ii) b→a: $\\Delta U = -30$ J, so $Q = -30 + (-20) = -50$ J: the system <b>gives out</b> 50 J.",
+      "add": [
+        {
+          "id": "ks1",
+          "type": "text",
+          "at": [
+            8.8,
+            2.6
+          ],
+          "text": "ΔU(a→b) = 60 − 30 = 30 J",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.104
+            ],
+            "en": [
+              1,
+              0.104
+            ]
+          }
+        },
+        {
+          "id": "ks2",
+          "type": "text",
+          "at": [
+            8.8,
+            1.8
+          ],
+          "text": "a→d→b: Q = 30 + 10 = 40 J",
+          "size": 19,
+          "color": "green",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ks3",
+          "type": "text",
+          "at": [
+            8.8,
+            1.0
+          ],
+          "text": "b→a: ΔU = −30 J",
+          "size": 19,
+          "color": "red",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ks4",
+          "type": "text",
+          "at": [
+            8.8,
+            0.2
+          ],
+          "text": "Q = −30 + (−20) = −50 J: gives out 50 J",
+          "size": 19,
+          "color": "red",
+          "cue": {
+            "hi": [
+              3,
+              0.444
+            ],
+            "en": [
+              3,
+              0.444
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. On a, c, b: delta U is Q minus W, sixty minus thirty, thirty joules. And that's true for every path from a to b.",
+          "en": "Let's check. On a, c, b: delta U is Q minus W, sixty minus thirty, thirty joules. And that's true for every path from a to b.",
+          "mood": "calm"
+        },
+        {
+          "t": "So on a, d, b: Q is delta U plus W, thirty plus ten. Forty joules of heat flows in.",
+          "en": "So on a, d, b: Q is delta U plus W, thirty plus ten. Forty joules of heat flows in.",
+          "mood": "calm"
+        },
+        {
+          "t": "Coming back, from b to a, the system loses that thirty joules: delta U is minus thirty. Q is minus thirty plus minus twenty, minus fifty. The minus sign means heat leaves. It gives out fifty joules.",
+          "en": "Coming back, from b to a, the system loses that thirty joules: delta U is minus thirty. Q is minus thirty plus minus twenty, minus fifty. The minus sign means heat leaves. It gives out fifty joules.",
+          "mood": "calm"
+        },
+        {
+          "t": "If you found delta U first and used it on every path, that's exactly how toppers do it.",
+          "en": "If you found delta U first and used it on every path, that's exactly how toppers do it.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.4 Different processes</div>A sealed, rigid steel can of gas is heated. The walls can't move. Where does all the heat go?",
+      "speak": [
+        {
+          "t": "Now we start the special processes. The first: a gas in a sealed, rigid steel can, and we heat it. The walls can't move.",
+          "en": "Now we start the special processes. The first: a gas in a sealed, rigid steel can, and we heat it. The walls can't move.",
+          "mood": "calm"
+        },
+        {
+          "t": "Using the first law, where does all the heat go?",
+          "en": "Using the first law, where does all the heat go?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Into internal energy",
+          "Into work",
+          "Half and half"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Exactly. The walls can't move, so the gas does no work. Every joule of heat goes into internal energy.",
+            "en": "Exactly. The walls can't move, so the gas does no work. Every joule of heat goes into internal energy.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Can the gas push anything? The walls are rigid.",
+            "en": "Can the gas push anything? The walls are rigid.",
+            "mood": "warm"
+          },
+          {
+            "t": "No movement means no work, W is zero. So Q equals delta U: every joule goes into internal energy.",
+            "en": "No movement means no work, W is zero. So Q equals delta U: every joule goes into internal energy.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "kax",
+        "kay",
+        "kxl",
+        "kyl",
+        "ka",
+        "kc",
+        "kb",
+        "kd",
+        "k1",
+        "k2",
+        "k3",
+        "k4",
+        "kt1",
+        "kt2",
+        "kr",
+        "krl",
+        "ks1",
+        "ks2",
+        "ks3",
+        "ks4"
+      ],
+      "add": [
+        {
+          "id": "vax",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            12,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "vay",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.9
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "vxl",
+          "type": "text",
+          "at": [
+            11.6,
+            -0.55
+          ],
+          "text": "V",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "vyl",
+          "type": "text",
+          "at": [
+            -0.75,
+            4.7
+          ],
+          "text": "P",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Isochoric (isometric) process</div><i>“Isochoric process is a thermodynamic process that takes place at constant volume of the system, but pressure and temperature varies.”</i> $P/T$ = constant · $W = 0$ · first law: $Q = \\Delta U = \\mu C_V \\Delta T$<br><b>$C_V$:</b> the heat needed to raise 1 mole of gas through 1 °C at constant volume. e.g. heating in a pressure cooker.",
+      "add": [
+        {
+          "id": "vl",
+          "type": "arrow",
+          "from": [
+            5,
+            1
+          ],
+          "to": [
+            5,
+            4.2
+          ],
+          "color": "orange",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.47
+            ],
+            "en": [
+              1,
+              0.47
+            ]
+          }
+        },
+        {
+          "id": "vt",
+          "type": "text",
+          "at": [
+            0.4,
+            -1.0
+          ],
+          "text": "V fixed: W = 0",
+          "size": 21,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "vi1",
+          "type": "text",
+          "at": [
+            7.4,
+            4.4
+          ],
+          "text": "isochoric: V constant",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "vi2",
+          "type": "text",
+          "at": [
+            7.4,
+            3.4
+          ],
+          "text": "W = 0",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "vi3",
+          "type": "text",
+          "at": [
+            7.4,
+            2.4
+          ],
+          "text": "Q = ΔU = μ C_V ΔT",
+          "size": 22,
+          "color": "green",
+          "cue": {
+            "hi": [
+              2,
+              0.309
+            ],
+            "en": [
+              2,
+              0.309
+            ]
+          }
+        },
+        {
+          "id": "vi4",
+          "type": "text",
+          "at": [
+            7.4,
+            1.0
+          ],
+          "text": "e.g. a pressure cooker",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              4,
+              0.0
+            ],
+            "en": [
+              4,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "A process at constant volume is called isochoric. On the P V diagram, it's a straight vertical line. Pressure and temperature change, volume doesn't.",
+          "en": "A process at constant volume is called isochoric. On the P V diagram, it's a straight vertical line. Pressure and temperature change, volume doesn't.",
+          "mood": "calm"
+        },
+        {
+          "t": "No change in volume, no work. So the first law becomes Q equals delta U, which is mu C v delta T.",
+          "en": "No change in volume, no work. So the first law becomes Q equals delta U, which is mu C v delta T.",
+          "mood": "calm"
+        },
+        {
+          "t": "C v is the molar heat capacity at constant volume: the heat needed to warm one mole of gas by one degree, while its volume is kept fixed.",
+          "en": "C v is the molar heat capacity at constant volume: the heat needed to warm one mole of gas by one degree, while its volume is kept fixed.",
+          "mood": "calm"
+        },
+        {
+          "t": "Your pressure cooker, with its lid locked, heating the air and steam inside: that's close to isochoric.",
+          "en": "Your pressure cooker, with its lid locked, heating the air and steam inside: that's close to isochoric.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "5 moles of oxygen are heated at constant volume from 10 °C to 20 °C. C_V = 6 cal/mol °C. ΔU is…",
+      "speak": [
+        {
+          "t": "Quick one. Five moles of oxygen, heated at constant volume from ten to twenty degrees. C v is six calories per mole per degree. What's delta U?",
+          "en": "Quick one. Five moles of oxygen, heated at constant volume from ten to twenty degrees. C v is six calories per mole per degree. What's delta U?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "300 cal",
+          "60 cal",
+          "0, because W = 0"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Three hundred calories. Q is mu C v delta T: five times six times ten. And since W is zero, delta U equals Q.",
+            "en": "Three hundred calories. Q is mu C v delta T: five times six times ten. And since W is zero, delta U equals Q.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "W is zero, but that doesn't make delta U zero. It makes delta U equal to Q.",
+            "en": "W is zero, but that doesn't make delta U zero. It makes delta U equal to Q.",
+            "mood": "warm"
+          },
+          {
+            "t": "Q is mu C v delta T: five times six times ten, three hundred calories. So delta U is three hundred calories.",
+            "en": "Q is mu C v delta T: five times six times ten, three hundred calories. So delta U is three hundred calories.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Isochoric: V constant, W = 0, Q = ΔU = μC_VΔT  (e.g. pressure cooker)</b>",
+      "speak": [
+        {
+          "t": "Last line for your notes: the isochoric process.",
+          "en": "Last line for your notes: the isochoric process.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Isochoric: V constant, W = 0, Q = ΔU = μC_VΔT  (e.g. pressure cooker)",
+        "points": [
+          "Isochoric: V constant, W = 0, Q = ΔU = μC_VΔT  (e.g. pressure cooker)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the isochoric line in.",
+            "en": "{name}, copy the isochoric line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Today: the first law $Q = \\Delta U + W$ (energy conservation) · signs first, then arithmetic · boiling: $mL = \\Delta U + P\\Delta V$; melting: $Q \\approx \\Delta U$ · ΔU is the same on every path · isochoric: $W = 0$, $Q = \\Delta U = \\mu C_V\\Delta T$.<br>Next: <b>isobaric, isothermal and adiabatic</b> processes.",
+      "hide": [
+        "vax",
+        "vay",
+        "vxl",
+        "vyl",
+        "vl",
+        "vt",
+        "vi1",
+        "vi2",
+        "vi3",
+        "vi4"
+      ],
+      "speak": [
+        {
+          "t": "Let's look back. We started with a hundred joules of heat, and found it splits into internal energy and work. That's the first law, and it finally explained the hot bicycle pump.",
+          "en": "Let's look back. We started with a hundred joules of heat, and found it splits into internal energy and work. That's the first law, and it finally explained the hot bicycle pump.",
+          "mood": "warm"
+        },
+        {
+          "t": "We saw why boiling water gains internal energy at a steady temperature, solved a two-path problem using delta U as the anchor, and met our first special process: constant volume, where all the heat becomes internal energy.",
+          "en": "We saw why boiling water gains internal energy at a steady temperature, solved a two-path problem using delta U as the anchor, and met our first special process: constant volume, where all the heat becomes internal energy.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, you're doing really well. Homework: redo the a, c, b problem tonight without looking. And write the first law in your own words, in one line.",
+          "en": "{name}, you're doing really well. Homework: redo the a, c, b problem tonight without looking. And write the first law in your own words, in one line.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: the other three special processes. Constant pressure, constant temperature, and the one where no heat gets in or out at all: adiabatic. See you there!",
+          "en": "Next lecture: the other three special processes. Constant pressure, constant temperature, and the one where no heat gets in or out at all: adiabatic. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

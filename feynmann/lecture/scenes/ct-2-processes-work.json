@@ -1,0 +1,1834 @@
+{
+  "title": "Chemical Thermodynamics · Lecture 2: processes, and work the chemist's way",
+  "question": "NEET Chemistry · Chemical Thermodynamics. English only. Follows the ALLEN module in order: 5.4 types of thermodynamic process (isothermal, isobaric, isochoric, adiabatic, cyclic, reversible and irreversible), 5.5 work (w = −P_ext ΔV in chemistry), free expansion, units of heat and work (cal, J, L·atm, erg). The student tries first; the lecture builds on it.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Start with delta V: fifteen minus three. Then w equals minus P external times delta V.",
+        "en": "Start with delta V: fifteen minus three. Then w equals minus P external times delta V.",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: the answer in litre atmospheres times 101.3 gives joules. And in chemistry, expansion makes w negative.",
+        "en": "Hint: the answer in litre atmospheres times 101.3 gives joules. And in chemistry, expansion makes w negative.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Chemical Thermodynamics · Lecture 2</div>A reaction in an open beaker on your lab bench. As it runs, which of these stays the same: temperature, pressure or volume?",
+      "add": [
+        {
+          "id": "h1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "open beaker on the bench",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.0
+          ],
+          "text": "T ?     P ?     V ?",
+          "size": 26,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.541
+            ],
+            "en": [
+              2,
+              0.541
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Hello {name}! Last time we sorted systems: open, closed and isolated. Today we look at how a system changes. And at the end, there's a trap about signs that catches a lot of NEET students, so stay sharp.",
+          "en": "Hello {name}! Last time we sorted systems: open, closed and isolated. Today we look at how a system changes. And at the end, there's a trap about signs that catches a lot of NEET students, so stay sharp.",
+          "mood": "warm"
+        },
+        {
+          "t": "A reaction is running in an open beaker on your lab bench. It might warm up, it might fizz. As it runs, what stays the same? The temperature, the pressure, or the volume?",
+          "en": "A reaction is running in an open beaker on your lab bench. It might warm up, it might fizz. As it runs, what stays the same? The temperature, the pressure, or the volume?",
+          "mood": "curious"
+        }
+      ]
+    },
+    {
+      "say": "Reaction in an open beaker. What stays constant?",
+      "speak": [
+        {
+          "t": "Pick one.",
+          "en": "Pick one.",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Temperature",
+          "Pressure",
+          "Volume"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Yes! It's open to the air, so the pressure is always the atmosphere's. The temperature can rise, the gas can expand, but the pressure stays the same.",
+            "en": "Yes! It's open to the air, so the pressure is always the atmosphere's. The temperature can rise, the gas can expand, but the pressure stays the same.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "It can heat up, so not temperature. Gas can escape or expand, so not volume.",
+            "en": "It can heat up, so not temperature. Gas can escape or expand, so not volume.",
+            "mood": "warm"
+          },
+          {
+            "t": "But the beaker is open to the atmosphere, so the pressure on it is always one atmosphere. Pressure stays constant.",
+            "en": "But the beaker is open to the atmosphere, so the pressure on it is always one atmosphere. Pressure stays constant.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.4 Types of thermodynamic processes</div><i>“When a system changes from one state to another, the operation is called a thermodynamic process.”</i><br><b>Isothermal</b>: T constant, ΔT = 0, heat is exchanged · <b>Isobaric</b>: P constant, ΔP = 0 · <b>Isochoric</b>: V constant, ΔV = 0, w = 0 · <b>Adiabatic</b>: q = 0, the system is thermally insulated",
+      "hide": [
+        "h1",
+        "h2"
+      ],
+      "add": [
+        {
+          "id": "t0",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "process: the system goes from one state to another",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "t1",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.6
+          ],
+          "text": "isothermal:  T constant  (heat flows in or out)",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.6
+          ],
+          "text": "isobaric:  P constant  (open beaker)",
+          "size": 21,
+          "color": "green",
+          "cue": {
+            "hi": [
+              2,
+              0.533
+            ],
+            "en": [
+              2,
+              0.533
+            ]
+          }
+        },
+        {
+          "id": "t3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.6
+          ],
+          "text": "isochoric:  V constant,  so w = 0",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "t4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.6
+          ],
+          "text": "adiabatic:  q = 0,  no heat crosses (insulated)",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.503
+            ],
+            "en": [
+              3,
+              0.503
+            ]
+          }
+        },
+        {
+          "id": "t5",
+          "type": "text",
+          "at": [
+            -1.2,
+            -1.2
+          ],
+          "text": "iso = same · thermal = T · baric = P · choric = V",
+          "size": 19,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              4,
+              0.0
+            ],
+            "en": [
+              4,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "When a system goes from one state to another, we call it a process. Four special kinds have names, and each one keeps something fixed.",
+          "en": "When a system goes from one state to another, we call it a process. Four special kinds have names, and each one keeps something fixed.",
+          "mood": "calm"
+        },
+        {
+          "t": "Isothermal: the temperature stays the same. Heat can flow in or out, that's how the temperature is held steady. Isobaric: the pressure stays the same. Our open beaker. Any process in an open system is isobaric.",
+          "en": "Isothermal: the temperature stays the same. Heat can flow in or out, that's how the temperature is held steady. Isobaric: the pressure stays the same. Our open beaker. Any process in an open system is isobaric.",
+          "mood": "calm"
+        },
+        {
+          "t": "Isochoric: the volume stays the same. A sealed, rigid container. No change in volume means no work. And adiabatic: no heat crosses the boundary at all. q is zero. The system is wrapped in insulation.",
+          "en": "Isochoric: the volume stays the same. A sealed, rigid container. No change in volume means no work. And adiabatic: no heat crosses the boundary at all. q is zero. The system is wrapped in insulation.",
+          "mood": "calm"
+        },
+        {
+          "t": "If the names feel alike, break them up. Iso means same. Thermal, temperature. Baric, pressure. Choric, volume. Same temperature, same pressure, same volume.",
+          "en": "If the names feel alike, break them up. Iso means same. Thermal, temperature. Baric, pressure. Choric, volume. Same temperature, same pressure, same volume.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "For an ideal gas in an isothermal process, ΔE = 0 and ΔH = 0. <b>But</b> <i>“All phase transitions are isothermal process but ΔE ≠ 0 and ΔH ≠ 0.”</i>",
+      "add": [
+        {
+          "id": "t6",
+          "type": "text",
+          "at": [
+            -1.2,
+            -2.2
+          ],
+          "text": "ideal gas: ΔE = 0, ΔH = 0",
+          "size": 19,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "t7",
+          "type": "text",
+          "at": [
+            -1.2,
+            -3.0
+          ],
+          "text": "phase change: ΔE ≠ 0, ΔH ≠ 0",
+          "size": 19,
+          "color": "red",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "One detail. For an ideal gas, constant temperature means no change in internal energy, and no change in enthalpy either. Delta E and delta H are zero.",
+          "en": "One detail. For an ideal gas, constant temperature means no change in internal energy, and no change in enthalpy either. Delta E and delta H are zero.",
+          "mood": "calm"
+        },
+        {
+          "t": "But ice melting is also isothermal, it stays at zero degrees. And there, delta E and delta H are not zero, because the molecules are being pulled apart. NEET likes to test exactly this difference.",
+          "en": "But ice melting is also isothermal, it stays at zero degrees. And there, delta E and delta H are not zero, because the molecules are being pulled apart. NEET likes to test exactly this difference.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<b>Isothermal: T const · Isobaric: P const (open system) · Isochoric: V const, w = 0 · Adiabatic: q = 0 (insulated)</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the four processes, and what each one keeps constant.",
+          "en": "Into your notes: the four processes, and what each one keeps constant.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Isothermal: T const · Isobaric: P const (open system) · Isochoric: V const, w = 0 · Adiabatic: q = 0 (insulated)",
+        "points": [
+          "Isothermal: T const · Isobaric: P const (open system) · Isochoric: V const, w = 0 · Adiabatic: q = 0 (insulated)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the four processes in.",
+            "en": "{name}, copy the four processes in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Cyclic process</div>A system goes through several steps and comes back exactly to where it started. What is ΔH for the whole cycle?",
+      "speak": [
+        {
+          "t": "Next, a cyclic process. A system goes through several changes, and ends up exactly back where it started.",
+          "en": "Next, a cyclic process. A system goes through several changes, and ends up exactly back where it started.",
+          "mood": "calm"
+        },
+        {
+          "t": "For the whole cycle, what's delta H? Think about last lecture.",
+          "en": "For the whole cycle, what's delta H? Think about last lecture.",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Zero",
+          "Depends on the steps",
+          "Always positive"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Zero! Enthalpy is a state function. Back to the same state means back to the same H.",
+            "en": "Zero! Enthalpy is a state function. Back to the same state means back to the same H.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Remember state functions: they care only about the start and the end.",
+            "en": "Remember state functions: they care only about the start and the end.",
+            "mood": "warm"
+          },
+          {
+            "t": "In a cycle, the start and the end are the same state. So delta H is zero.",
+            "en": "In a cycle, the start and the end are the same state. So delta H is zero.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<i>“In cyclic process change in all state function will be zero.”</i> ΔE = 0, ΔH = 0, ΔP = 0, ΔT = 0. But q and w (path functions) need not be zero.",
+      "hide": [
+        "t0",
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6",
+        "t7"
+      ],
+      "add": [
+        {
+          "id": "cy1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.2
+          ],
+          "text": "cycle:  ΔE = ΔH = ΔP = ΔT = 0",
+          "size": 24,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cy2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.0
+          ],
+          "text": "but q and w need not be zero",
+          "size": 22,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "In fact, every state function changes by zero over a cycle. Delta E, delta H, delta P, delta T, all zero.",
+          "en": "In fact, every state function changes by zero over a cycle. Delta E, delta H, delta P, delta T, all zero.",
+          "mood": "calm"
+        },
+        {
+          "t": "But q and w are path functions. They don't have to be zero. That's how an engine works: it goes round a cycle and still delivers work, every turn.",
+          "en": "But q and w are path functions. They don't have to be zero. That's how an engine works: it goes round a cycle and still delivers work, every turn.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Reversible (quasi-static) process</div>Changes exactly reversed by small changes in the opposite direction · driving force only infinitesimally greater than the opposing force · infinitely many tiny steps, infinite time · an ideal process · <b>work obtained in expansion is maximum</b> · $P_{ext} = P_{int} \\pm dP$<br><b>Irreversible:</b> driving force much greater · finite time, usually one step · <i>“All natural processes are irreversible”</i> · $P_{ext} = P_{int} \\pm \\Delta P$, $P_{ext}$ constant",
+      "hide": [
+        "cy1",
+        "cy2"
+      ],
+      "add": [
+        {
+          "id": "r0",
+          "type": "text",
+          "at": [
+            1.4,
+            4.6
+          ],
+          "text": "reversible",
+          "size": 22,
+          "color": "green",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.117
+            ],
+            "en": [
+              1,
+              0.117
+            ]
+          }
+        },
+        {
+          "id": "r00",
+          "type": "text",
+          "at": [
+            8.4,
+            4.6
+          ],
+          "text": "irreversible",
+          "size": 22,
+          "color": "orange",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.6
+          ],
+          "text": "tiny steps, forever",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.468
+            ],
+            "en": [
+              1,
+              0.468
+            ]
+          }
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.8
+          ],
+          "text": "P_ext = P_int ± dP",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.636
+            ],
+            "en": [
+              1,
+              0.636
+            ]
+          }
+        },
+        {
+          "id": "r3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.0
+          ],
+          "text": "an ideal; maximum work",
+          "size": 19,
+          "color": "green",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "r4",
+          "type": "text",
+          "at": [
+            5.8,
+            3.6
+          ],
+          "text": "one quick step",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.413
+            ],
+            "en": [
+              2,
+              0.413
+            ]
+          }
+        },
+        {
+          "id": "r5",
+          "type": "text",
+          "at": [
+            5.8,
+            2.8
+          ],
+          "text": "P_ext constant",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.702
+            ],
+            "en": [
+              2,
+              0.702
+            ]
+          }
+        },
+        {
+          "id": "r6",
+          "type": "text",
+          "at": [
+            5.8,
+            2.0
+          ],
+          "text": "every real process",
+          "size": 19,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              3,
+              0.672
+            ],
+            "en": [
+              3,
+              0.672
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Two ways a gas can expand. Reversible: imagine sand on top of a piston, and you remove one grain at a time. The gas expands in endless tiny steps. The outside pressure is only ever a tiny bit less than the inside. It takes forever.",
+          "en": "Two ways a gas can expand. Reversible: imagine sand on top of a piston, and you remove one grain at a time. The gas expands in endless tiny steps. The outside pressure is only ever a tiny bit less than the inside. It takes forever.",
+          "mood": "calm"
+        },
+        {
+          "t": "Irreversible: you knock all the sand off at once. The gas expands in one quick step, against a constant outside pressure.",
+          "en": "Irreversible: you knock all the sand off at once. The gas expands in one quick step, against a constant outside pressure.",
+          "mood": "calm"
+        },
+        {
+          "t": "The reversible way is an ideal, never quite real, and it gets the most work out of the gas. Every real process in nature is irreversible.",
+          "en": "The reversible way is an ideal, never quite real, and it gets the most work out of the gas. Every real process in nature is irreversible.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "A gas expands from the same start to the same end, once reversibly and once irreversibly. Which gives more work?",
+      "speak": [
+        {
+          "t": "Quick check. Same gas, same start, same end. Once reversibly, once irreversibly. Which way gets more work out of it?",
+          "en": "Quick check. Same gas, same start, same end. Once reversibly, once irreversibly. Which way gets more work out of it?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Reversible",
+          "Irreversible",
+          "Both the same"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Reversible. Pushing against the highest possible pressure at every step squeezes the most work out.",
+            "en": "Reversible. Pushing against the highest possible pressure at every step squeezes the most work out.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Work is a path function, so the path matters.",
+            "en": "Work is a path function, so the path matters.",
+            "mood": "warm"
+          },
+          {
+            "t": "The reversible path pushes against nearly the full pressure at every step, so it gets the maximum work. Irreversible gets less.",
+            "en": "The reversible path pushes against nearly the full pressure at every step, so it gets the maximum work. Irreversible gets less.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Reversible: infinite tiny steps, ideal, maximum work.  Irreversible: one step, P_ext constant, all natural processes.  Cycle: every state function change = 0</b>",
+      "speak": [
+        {
+          "t": "Into your notes: reversible versus irreversible, and the cycle rule.",
+          "en": "Into your notes: reversible versus irreversible, and the cycle rule.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Reversible: infinite tiny steps, ideal, maximum work.  Irreversible: one step, P_ext constant, all natural processes.  Cycle: every state function change = 0",
+        "points": [
+          "Reversible: infinite tiny steps, ideal, maximum work.  Irreversible: one step, P_ext constant, all natural processes.  Cycle: every state function change = 0"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the reversible and irreversible line in.",
+            "en": "{name}, copy the reversible and irreversible line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.5 Work</div>Gas in a cylinder with a frictionless piston of area A. $F = PA$, the piston moves $\\ell$, so $w = PA\\ell = P(V_2 - V_1) = P\\Delta V$ (physics). In chemistry: $w = -P_{ext}\\Delta V$",
+      "hide": [
+        "r0",
+        "r00",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "add": [
+        {
+          "id": "wc1",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            8.5,
+            0
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wc2",
+          "type": "segment",
+          "from": [
+            0,
+            3
+          ],
+          "to": [
+            8.5,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wc3",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "q",
+          "type": "slider",
+          "at": [
+            [
+              100,
+              100
+            ],
+            [
+              101,
+              100
+            ]
+          ],
+          "range": [
+            0,
+            0,
+            2
+          ],
+          "hidden": true
+        },
+        {
+          "id": "wpa",
+          "type": "point",
+          "at": [
+            "6+q",
+            0
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "q": "q"
+          }
+        },
+        {
+          "id": "wpb",
+          "type": "point",
+          "at": [
+            "6+q",
+            3
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "q": "q"
+          }
+        },
+        {
+          "id": "wpis",
+          "type": "segment",
+          "from": "wpa",
+          "to": "wpb",
+          "color": "yellow",
+          "width": 7,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wra",
+          "type": "point",
+          "at": [
+            "6+q",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "q": "q"
+          }
+        },
+        {
+          "id": "wrb",
+          "type": "point",
+          "at": [
+            "10+q",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "q": "q"
+          }
+        },
+        {
+          "id": "wrod",
+          "type": "segment",
+          "from": "wra",
+          "to": "wrb",
+          "color": "yellow",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wg0",
+          "type": "point",
+          "at": [
+            "1*(6+q)/6",
+            0.7
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wg1",
+          "type": "point",
+          "at": [
+            "2.2*(6+q)/6",
+            2.1
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wg2",
+          "type": "point",
+          "at": [
+            "3.1*(6+q)/6",
+            1.0
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wg3",
+          "type": "point",
+          "at": [
+            "4.3*(6+q)/6",
+            2.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wg4",
+          "type": "point",
+          "at": [
+            "5.1*(6+q)/6",
+            0.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wg5",
+          "type": "point",
+          "at": [
+            "1.6*(6+q)/6",
+            1.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wg6",
+          "type": "point",
+          "at": [
+            "3.8*(6+q)/6",
+            1.8
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wg7",
+          "type": "point",
+          "at": [
+            "2.6*(6+q)/6",
+            0.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wg8",
+          "type": "point",
+          "at": [
+            "4.9*(6+q)/6",
+            1.5
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "w1",
+          "type": "text",
+          "at": [
+            9.6,
+            4.4
+          ],
+          "text": "w = P × A × ℓ",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.619
+            ],
+            "en": [
+              1,
+              0.619
+            ]
+          }
+        },
+        {
+          "id": "w2",
+          "type": "text",
+          "at": [
+            9.6,
+            3.4
+          ],
+          "text": "A × ℓ = ΔV",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "w3",
+          "type": "text",
+          "at": [
+            9.6,
+            2.4
+          ],
+          "text": "w = P ΔV",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.31
+            ],
+            "en": [
+              2,
+              0.31
+            ]
+          }
+        }
+      ],
+      "run": [
+        {
+          "slider": "q",
+          "from": 0,
+          "to": 1.8,
+          "ms": 2000,
+          "beat": 1
+        }
+      ],
+      "speak": [
+        {
+          "t": "Now work, and you've already done this in physics. A gas pushes a piston out. Work is force times distance, P times A times l.",
+          "en": "Now work, and you've already done this in physics. A gas pushes a piston out. Work is force times distance, P times A times l.",
+          "mood": "calm"
+        },
+        {
+          "t": "A times l is the change in volume. So the work done by the gas is P delta V. Exactly what you derived in physics.",
+          "en": "A times l is the change in volume. So the work done by the gas is P delta V. Exactly what you derived in physics.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "In chemistry, a gas expands from 1 L to 5 L against a constant 1 atm. Using w = −P_ext ΔV, the work w is…",
+      "speak": [
+        {
+          "t": "But chemistry writes it with a minus sign: w equals minus P external delta V. Let's see what that does.",
+          "en": "But chemistry writes it with a minus sign: w equals minus P external delta V. Let's see what that does.",
+          "mood": "calm"
+        },
+        {
+          "t": "A gas expands from one litre to five litres, against one atmosphere. What's w, the chemist's way?",
+          "en": "A gas expands from one litre to five litres, against one atmosphere. What's w, the chemist's way?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "+4 L·atm",
+          "−4 L·atm",
+          "0"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Minus four. Delta V is plus four, and the minus sign makes w negative.",
+            "en": "Minus four. Delta V is plus four, and the minus sign makes w negative.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Put it in: delta V is five minus one, plus four.",
+            "en": "Put it in: delta V is five minus one, plus four.",
+            "mood": "warm"
+          },
+          {
+            "t": "w is minus one times four, minus four litre atmospheres. The gas expanded, so in chemistry w is negative.",
+            "en": "w is minus one times four, minus four litre atmospheres. The gas expanded, so in chemistry w is negative.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "add": [
+        {
+          "id": "w4",
+          "type": "text",
+          "at": [
+            9.6,
+            1.2
+          ],
+          "text": "chemistry: w = −P_ext ΔV",
+          "size": 22,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "Why the minus? In chemistry, <b>w is the work done ON the system</b> (energy coming in is +). A gas that expands pushes energy out, so w < 0. First law, chemistry form: $\\Delta E = q + w$. Physics form: $Q = \\Delta U + W$, with W done BY the system. Same law, different sign for work.",
+      "hide": [
+        "wc1",
+        "wc2",
+        "wc3",
+        "q",
+        "wpa",
+        "wpb",
+        "wpis",
+        "wra",
+        "wrb",
+        "wrod",
+        "wg0",
+        "wg1",
+        "wg2",
+        "wg3",
+        "wg4",
+        "wg5",
+        "wg6",
+        "wg7",
+        "wg8",
+        "w1",
+        "w2",
+        "w3"
+      ],
+      "add": [
+        {
+          "id": "c1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "chemistry: everything from the system's view",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.132
+            ],
+            "en": [
+              1,
+              0.132
+            ]
+          }
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.4
+          ],
+          "text": "energy IN = +    energy OUT = −",
+          "size": 23,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.656
+            ],
+            "en": [
+              1,
+              0.656
+            ]
+          }
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.0
+          ],
+          "text": "expansion: w < 0      compression: w > 0",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.5
+          ],
+          "text": "physics: Q = ΔU + W  (W by the system)",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c5",
+          "type": "text",
+          "at": [
+            -1.2,
+            -0.4
+          ],
+          "text": "chemistry: ΔE = q + w  (w on the system)",
+          "size": 20,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              3,
+              0.516
+            ],
+            "en": [
+              3,
+              0.516
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Why the minus sign? Chemists keep accounts from the system's point of view, like its bank balance. Energy coming in is plus. Energy going out is minus.",
+          "en": "Why the minus sign? Chemists keep accounts from the system's point of view, like its bank balance. Energy coming in is plus. Energy going out is minus.",
+          "mood": "calm"
+        },
+        {
+          "t": "When a gas expands, it pushes on the outside and spends energy. So in chemistry, w is negative. When it's compressed, energy is done on it, and w is positive.",
+          "en": "When a gas expands, it pushes on the outside and spends energy. So in chemistry, w is negative. When it's compressed, energy is done on it, and w is positive.",
+          "mood": "calm"
+        },
+        {
+          "t": "In physics, you wrote Q equals delta U plus W, where W is work done by the system. In chemistry it's delta E equals q plus w, where w is work done on the system.",
+          "en": "In physics, you wrote Q equals delta U plus W, where W is work done by the system. In chemistry it's delta E equals q plus w, where w is work done on the system.",
+          "mood": "calm"
+        },
+        {
+          "t": "Same law, same energy. Only the sign of work is flipped. In a chemistry question, always use the chemistry sign. This one trap costs a lot of marks.",
+          "en": "Same law, same energy. Only the sign of work is flipped. In a chemistry question, always use the chemistry sign. This one trap costs a lot of marks.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<b>Chemistry: w = −P_ext ΔV (work done ON the system). Expansion: w < 0. First law: ΔE = q + w</b>",
+      "speak": [
+        {
+          "t": "This is important. Into your notes: the chemistry sign for work, and the chemistry first law.",
+          "en": "This is important. Into your notes: the chemistry sign for work, and the chemistry first law.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Chemistry: w = −P_ext ΔV (work done ON the system). Expansion: w < 0. First law: ΔE = q + w",
+        "points": [
+          "Chemistry: w = −P_ext ΔV (work done ON the system). Expansion: w < 0. First law: ΔE = q + w"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the chemistry work line in.",
+            "en": "{name}, copy the chemistry work line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "A gas rushes from its container into an empty, vacuum bulb. How much work does it do?",
+      "speak": [
+        {
+          "t": "One more puzzle. A gas is let into a completely empty bulb, a vacuum. It rushes in and fills it. How much work does it do?",
+          "en": "One more puzzle. A gas is let into a completely empty bulb, a vacuum. It rushes in and fills it. How much work does it do?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "A lot, it expanded a lot",
+          "Zero",
+          "Negative"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Zero! In a vacuum there's nothing to push against. P external is zero, so w is zero, however much it expands.",
+            "en": "Zero! In a vacuum there's nothing to push against. P external is zero, so w is zero, however much it expands.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "It did expand. But what did it push against?",
+            "en": "It did expand. But what did it push against?",
+            "mood": "warm"
+          },
+          {
+            "t": "A vacuum has zero pressure. w is minus P external delta V, and P external is zero. So the work is zero. This is called free expansion.",
+            "en": "A vacuum has zero pressure. w is minus P external delta V, and P external is zero. So the work is zero. This is called free expansion.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "w4",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "say": "<b>Free expansion</b> (into vacuum, $P_{ext} = 0$): <i>“Work in free expansion is always zero.”</i><br><b>Units:</b> 1 cal = 4.184 J ≈ 4.2 J · 1 L·atm = 101.3 J = 24.206 cal = 101.3 × 10⁷ erg · 1 L·atm > 1 cal > 1 J > 1 erg",
+      "add": [
+        {
+          "id": "u0",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "free expansion: P_ext = 0, so w = 0",
+          "size": 22,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "u1",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.0
+          ],
+          "text": "1 cal = 4.184 J",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.23
+            ],
+            "en": [
+              2,
+              0.23
+            ]
+          }
+        },
+        {
+          "id": "u2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.0
+          ],
+          "text": "1 L·atm = 101.3 J",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.478
+            ],
+            "en": [
+              2,
+              0.478
+            ]
+          }
+        },
+        {
+          "id": "u3",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.6
+          ],
+          "text": "L·atm  >  cal  >  J  >  erg",
+          "size": 24,
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "That's called free expansion. Work in free expansion is always zero.",
+          "en": "That's called free expansion. Work in free expansion is always zero.",
+          "mood": "calm"
+        },
+        {
+          "t": "Last, units, because questions mix them. One calorie is about four point two joules. One litre atmosphere is a hundred and one point three joules. You'll use this one constantly.",
+          "en": "Last, units, because questions mix them. One calorie is about four point two joules. One litre atmosphere is a hundred and one point three joules. You'll use this one constantly.",
+          "mood": "calm"
+        },
+        {
+          "t": "From biggest to smallest: litre atmosphere, calorie, joule, erg.",
+          "en": "From biggest to smallest: litre atmosphere, calorie, joule, erg.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>One mole of gas occupying 3 litre is expanded against a constant external pressure of 1 atm to a volume of 15 litre. Find the work, in joules.",
+      "hide": [
+        "u0",
+        "u1",
+        "u2",
+        "u3"
+      ],
+      "speak": [
+        {
+          "t": "Your turn on the pad. One mole of gas takes up three litres. It expands against a constant outside pressure of one atmosphere, to fifteen litres. Find the work, in joules, the chemist's way.",
+          "en": "Your turn on the pad. One mole of gas takes up three litres. It expands against a constant outside pressure of one atmosphere, to fifteen litres. Find the work, in joules, the chemist's way.",
+          "mood": "curious"
+        },
+        {
+          "t": "Watch the sign, and watch the units. Press done when you're ready.",
+          "en": "Watch the sign, and watch the units. Press done when you're ready.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div>$w = -P_{ext}\\Delta V = -1 \\times (15 - 3) = -12$ L·atm $= -12 \\times 101.3$ J $\\approx -1.215 \\times 10^3$ J",
+      "add": [
+        {
+          "id": "z1",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.8
+          ],
+          "text": "w = −P_ext ΔV = −1 × (15 − 3) = −12 L·atm",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.109
+            ],
+            "en": [
+              1,
+              0.109
+            ]
+          }
+        },
+        {
+          "id": "z2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.6
+          ],
+          "text": "= −12 × 101.3 J ≈ −1.215 × 10³ J",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "z3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.2
+          ],
+          "text": "negative: the gas expanded and spent energy",
+          "size": 20,
+          "color": "green",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. w is minus P external times delta V. Minus one, times fifteen minus three. Minus twelve litre atmospheres.",
+          "en": "Let's check. w is minus P external times delta V. Minus one, times fifteen minus three. Minus twelve litre atmospheres.",
+          "mood": "calm"
+        },
+        {
+          "t": "Times a hundred and one point three: about minus one thousand two hundred and fifteen joules.",
+          "en": "Times a hundred and one point three: about minus one thousand two hundred and fifteen joules.",
+          "mood": "calm"
+        },
+        {
+          "t": "Negative, because the gas expanded and spent energy. If you got the minus sign, you've beaten the trap.",
+          "en": "Negative, because the gas expanded and spent energy. If you got the minus sign, you've beaten the trap.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: isothermal, isobaric, isochoric, adiabatic · cyclic: every state function change is 0 · reversible (ideal, maximum work) vs irreversible (all natural processes) · chemistry work $w = -P_{ext}\\Delta V$, $\\Delta E = q + w$ · free expansion: $w = 0$ · 1 L·atm = 101.3 J.<br>Next: <b>5.6 Internal energy</b> and the <b>first law</b>, the chemist's way.",
+      "hide": [
+        "z1",
+        "z2",
+        "z3"
+      ],
+      "speak": [
+        {
+          "t": "Let's look back. We met the four special processes, iso this and iso that, and the adiabatic one with no heat at all.",
+          "en": "Let's look back. We met the four special processes, iso this and iso that, and the adiabatic one with no heat at all.",
+          "mood": "warm"
+        },
+        {
+          "t": "We saw that a cycle brings every state function back to zero, that reversible is the ideal that gives maximum work, and the big one: in chemistry, w is minus P external delta V.",
+          "en": "We saw that a cycle brings every state function back to zero, that reversible is the ideal that gives maximum work, and the big one: in chemistry, w is minus P external delta V.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, nicely done. Homework: write the physics first law and the chemistry first law side by side, and in one line, say why their signs differ.",
+          "en": "{name}, nicely done. Homework: write the physics first law and the chemistry first law side by side, and in one line, say why their signs differ.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: internal energy and the first law in chemistry, and how chemists actually measure energy in a lab. See you there!",
+          "en": "Next lecture: internal energy and the first law in chemistry, and how chemists actually measure energy in a lab. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

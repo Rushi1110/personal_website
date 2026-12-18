@@ -1,96 +1,114 @@
 [
- {
-  "chapter": "Rectilinear Motion",
-  "subject": "Physics",
-  "source": "your Resonance JEE module (theory)",
-  "lectures": [
-   {
-    "id": "rm-l1",
-    "title": "Lecture 1 · Distance vs displacement",
-    "minutes": 7,
-    "blurb": "Motion needs an observer, position, distance vs displacement, then the module's Example 1"
-   }
-  ]
- },
- {
-  "chapter": "Wave on a string",
-  "subject": "Physics",
-  "source": "your Resonance JEE module (theory)",
-  "lectures": [
-   {
-    "id": "wv-l1",
-    "title": "Lecture 1 · What moves, and what doesn't",
-    "minutes": 9,
-    "blurb": "Waves, transverse vs longitudinal, v = fλ, the travelling-wave equation y = f(t − x/v), then the module's Example 1"
-   }
-  ]
- },
- {
-  "chapter": "General Organic Chemistry (GOC)-I",
-  "subject": "Chemistry",
-  "source": "your Resonance JEE module (theory)",
-  "lectures": [
-   {
-    "id": "goc-l1",
-    "title": "Lecture 1 · Electronic effects and the inductive effect",
-    "minutes": 8,
-    "blurb": "Electron displacement effects, the inductive effect in 1-chlorobutane, −I and +I series, then the module's COOH vs COO⁻ example"
-   }
-  ]
- },
- {
-  "chapter": "Complex Numbers",
-  "subject": "Maths",
-  "source": "your Resonance JEE module (theory)",
-  "lectures": [
-   {
-    "id": "cn-l1",
-    "title": "Lecture 1 · From i² = −1 to the Argand plane",
-    "minutes": 9,
-    "blurb": "z = a + ib, the √a√b trap, dividing with the conjugate, Example 1, then z as a point: modulus, argument and × i as a 90° turn"
-   }
-  ]
- },
- {
-  "chapter": "Thermodynamics",
-  "subject": "Physics",
-  "course": "neet",
-  "source": "your ALLEN NEET module (Thermal Physics)",
-  "lectures": [
-   {
-    "id": "th-l1",
-    "title": "Lecture 1 · The system, internal energy and work",
-    "minutes": 11,
-    "blurb": "System and surrounding, internal energy (path doesn't matter), the sign convention, the P–V diagram, and work = area under it"
-   }
-  ]
- },
- {
-  "chapter": "Chemical Thermodynamics",
-  "subject": "Chemistry",
-  "course": "neet",
-  "source": "your ALLEN NEET module (Chemical Thermodynamics & Energetics)",
-  "lectures": [
-   {
-    "id": "ct-l1",
-    "title": "Lecture 1 · System, types of system and state functions",
-    "minutes": 10,
-    "blurb": "System, surrounding and boundary; open, closed and isolated; state vs path functions; intensive vs extensive"
-   }
-  ]
- },
- {
-  "chapter": "Structural Organisation in Animals",
-  "subject": "Biology",
-  "course": "neet",
-  "source": "your ALLEN NEET module (Animal Tissues)",
-  "lectures": [
-   {
-    "id": "an-l1",
-    "title": "Lecture 1 · Tissues and the epithelium",
-    "minutes": 10,
-    "blurb": "Tissue to organ system, the four basic tissues, the names NEET asks, and the epithelium with its basement membrane"
-   }
-  ]
- }
+  {
+    "chapter": "Rectilinear Motion",
+    "subject": "Physics",
+    "source": "your Resonance JEE module (theory)",
+    "lectures": [
+      {
+        "id": "rm-l1",
+        "title": "Lecture 1 · Distance vs displacement",
+        "minutes": 7,
+        "blurb": "Motion needs an observer, position, distance vs displacement, then the module's Example 1"
+      }
+    ]
+  },
+  {
+    "chapter": "Wave on a string",
+    "subject": "Physics",
+    "source": "your Resonance JEE module (theory)",
+    "lectures": [
+      {
+        "id": "wv-l1",
+        "title": "Lecture 1 · What moves, and what doesn't",
+        "minutes": 9,
+        "blurb": "Waves, transverse vs longitudinal, v = fλ, the travelling-wave equation y = f(t − x/v), then the module's Example 1"
+      }
+    ]
+  },
+  {
+    "chapter": "General Organic Chemistry (GOC)-I",
+    "subject": "Chemistry",
+    "source": "your Resonance JEE module (theory)",
+    "lectures": [
+      {
+        "id": "goc-l1",
+        "title": "Lecture 1 · Electronic effects and the inductive effect",
+        "minutes": 8,
+        "blurb": "Electron displacement effects, the inductive effect in 1-chlorobutane, −I and +I series, then the module's COOH vs COO⁻ example"
+      }
+    ]
+  },
+  {
+    "chapter": "Complex Numbers",
+    "subject": "Maths",
+    "source": "your Resonance JEE module (theory)",
+    "lectures": [
+      {
+        "id": "cn-l1",
+        "title": "Lecture 1 · From i² = −1 to the Argand plane",
+        "minutes": 9,
+        "blurb": "z = a + ib, the √a√b trap, dividing with the conjugate, Example 1, then z as a point: modulus, argument and × i as a 90° turn"
+      }
+    ]
+  },
+  {
+    "chapter": "Thermodynamics",
+    "subject": "Physics",
+    "course": "neet",
+    "source": "your ALLEN NEET module (Thermal Physics)",
+    "lectures": [
+      {
+        "id": "th-l1",
+        "title": "Lecture 1 · The system, internal energy and work",
+        "minutes": 15,
+        "blurb": "System and surrounding, internal energy (path doesn't matter), the sign convention, the P–V diagram, and work = area under it"
+      },
+      {
+        "id": "th-l2",
+        "title": "Lecture 2 · The first law, and constant volume",
+        "minutes": 9,
+        "blurb": "Q = ΔU + W, signs first, boiling and melting, a two-path problem, and the isochoric process"
+      }
+    ]
+  },
+  {
+    "chapter": "Chemical Thermodynamics",
+    "subject": "Chemistry",
+    "course": "neet",
+    "source": "your ALLEN NEET module (Chemical Thermodynamics & Energetics)",
+    "lectures": [
+      {
+        "id": "ct-l1",
+        "title": "Lecture 1 · System, types of system and state functions",
+        "minutes": 10,
+        "blurb": "System, surrounding and boundary; open, closed and isolated; state vs path functions; intensive vs extensive"
+      },
+      {
+        "id": "ct-l2",
+        "title": "Lecture 2 · Processes, and work the chemist's way",
+        "minutes": 8,
+        "blurb": "Isothermal, isobaric, isochoric, adiabatic; cycles; reversible vs irreversible; w = −P_ext ΔV"
+      }
+    ]
+  },
+  {
+    "chapter": "Structural Organisation in Animals",
+    "subject": "Biology",
+    "course": "neet",
+    "source": "your ALLEN NEET module (Animal Tissues)",
+    "lectures": [
+      {
+        "id": "an-l1",
+        "title": "Lecture 1 · Tissues and the epithelium",
+        "minutes": 9,
+        "blurb": "Tissue to organ system, the four basic tissues, the names NEET asks, and the epithelium with its basement membrane"
+      },
+      {
+        "id": "an-l2",
+        "title": "Lecture 2 · Cell junctions and the free surface",
+        "minutes": 7,
+        "blurb": "Tight, gap, desmosome, interdigitation; microvilli, cilia, stereocilia; origin from all three germ layers"
+      }
+    ]
+  }
 ]
