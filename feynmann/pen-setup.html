@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set up your pen · Feynmann</title>
+<!--
+  Set up your pen (3 Dec): the one page for an XP-Pen Deco (pen pad + laptop), so it writes like pen on paper.
+  Part 1 is done once, outside Feynmann (the XP-Pen app, Windows, Chrome). Part 2 fits the pen to this laptop: the
+  screen's width and where the driver puts the tablet's corners, stored for lib/pen.mjs (localStorage penMM, penCal).
+  The buttons and keys come from the 3 Dec pen lab: the XP-Pen's side buttons send one-off clicks, never a held button,
+  so the upper one is a right-click (test.html: switches pen / mouse) and the lower one is off (its click left dots).
+-->
+<style>
+  :root { --ink: #1d2433; --soft: #5b6475; --line: #e3dccd; --teal: #1f6f6b; --bg: #faf7f0; --card: #fff; --warn: #a14a12; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 860px; margin: 0 auto; padding: 28px 20px 60px; }
+  h1 { font: 600 32px Georgia, 'Times New Roman', serif; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 30px 0 10px; }
+  .sub { color: var(--soft); margin: 0 0 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; margin: 12px 0; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  ol, ul { margin: 6px 0; padding-left: 22px; } li { margin: 4px 0; }
+  .why { color: var(--soft); font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; } td, th { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; }
+  kbd { background: #f1ede4; border: 1px solid #d6cdbb; border-radius: 4px; padding: 0 6px; font: 600 14px ui-monospace, monospace; }
+  .btn { font: inherit; font-weight: 700; background: var(--teal); color: #fff; border: 0; border-radius: 999px; padding: 10px 24px; cursor: pointer; }
+  .btn.light { background: #fff; color: var(--teal); border: 1.5px solid var(--teal); }
+  select, input[type=number] { font: inherit; padding: 4px 8px; }
+  .ok { color: var(--teal); font-weight: 600; } .warn { color: var(--warn); font-weight: 600; }
+  #cardBox { height: 54px; background: #dde9e7; border: 2px solid var(--teal); border-radius: 8px; margin: 10px 0; }
+  #corner { position: fixed; inset: 0; background: #fff; z-index: 10; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; padding: 20px; touch-action: none; user-select: none; }
+  #corner h2 { font-size: 28px; margin: 0; } #corner .big { font-size: 64px; line-height: 1; }
+  @media print { .noprint { display: none; } body { background: #fff; } .card { break-inside: avoid; } }
+</style>
+  <script type="module" crossorigin src="./assets/pen-setup-CFU1xaTF.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/pen-DQhjTTnW.js">
+</head>
+<body>
+<main>
+  <h1>Set up your pen</h1>
+  <p class="sub">For an XP-Pen Deco pen pad on a Windows laptop. About 10 minutes, once. After this the whole pad is your sheet of paper.</p>
+
+  <h2>1. Once, outside Feynmann</h2>
+
+  <div class="card"><h3>The XP-Pen app</h3>
+    <ol>
+      <li><a href="https://www.xp-pen.com/download/" target="_blank" rel="noopener">Install the latest XP-Pen app</a> for your pad. Uninstall any other pen-tablet app (Wacom, Huion) first.</li>
+      <li>Tick <b>Windows Ink</b>. <span class="why">Without it the browser sees a mouse: no pressure, no eraser.</span></li>
+      <li>Work area: <b>this laptop's screen</b> (not all monitors), and the <b>full area</b> of the pad. Leave the screen-ratio option off.</li>
+      <li>Pen buttons: <b>upper button = Right click</b>, <b>lower button = Disabled</b>.
+        <span class="why">In Feynmann the upper button switches the pen between writing and clicking. A lower button left on "click" puts stray dots on your working.</span></li>
+      <li>The 8 keys on the pad: set each one to a key, as in the table below. <span class="why">Their factory settings include copy and window-switching shortcuts that can throw you out of the test.</span></li>
+      <li>Left-handed? Turn the pad round with the app's rotate (180°) setting.</li>
+    </ol>
+    <table>
+      <tr><th>Pad key</th><th>Set it to</th><th>In Feynmann</th></tr>
+      <tr><td>1</td><td><kbd>E</kbd></td><td>Eraser on / off</td></tr>
+      <tr><td>2</td><td><kbd>Ctrl</kbd> + <kbd>Z</kbd></td><td>Undo the last stroke</td></tr>
+      <tr><td>3</td><td><kbd>M</kbd></td><td>Pen writes / pen clicks (same as the upper button)</td></tr>
+      <tr><td>4</td><td><kbd>→</kbd> (Right arrow)</td><td>Next (Save &amp; Next, or Check answer)</td></tr>
+      <tr><td>5 – 8</td><td><kbd>A</kbd> <kbd>B</kbd> <kbd>C</kbd> <kbd>D</kbd></td><td>Pick option A, B, C or D</td></tr>
+    </table>
+    <p class="why">Also on the keyboard: <kbd>Ctrl</kbd>+<kbd>Y</kbd> redo, <kbd>←</kbd> back, <kbd>1</kbd>–<kbd>5</kbd> pick an option.</p>
+  </div>
+
+  <div class="card"><h3>Windows</h3>
+    <ol>
+      <li>Settings → Bluetooth &amp; devices → <b>Pen &amp; Windows Ink</b>: turn <b>off</b> "use your handwriting to enter text" and <b>off</b> "show visual effects".</li>
+      <li>Control Panel → <b>Pen and Touch</b> → Press and hold → Settings: untick <b>right-clicking</b>. <span class="why">Resting the pen while you think shouldn't open a menu.</span></li>
+      <li>Keep the laptop plugged in: battery saver can make the ink lag.</li>
+    </ol>
+  </div>
+
+  <div class="card"><h3>Chrome and your desk</h3>
+    <ol>
+      <li>Use Chrome or Edge at <b>100% zoom</b> (press <kbd>Ctrl</kbd> + <kbd>0</kbd>). Feynmann goes full screen for a test; stay in it.</li>
+      <li>Put the pad straight in front of you, the laptop behind it. The pad's top-left corner is the sheet's top-left.</li>
+      <li>For a paper feel, tape a sheet of paper (or a matte film) over the pad's writing area.</li>
+    </ol>
+  </div>
+
+  <h2 class="noprint">2. Fit the pen to this laptop</h2>
+  <div class="card noprint">
+    <h3>Your pad and screen</h3>
+    <p>Pad: <select id="pad">
+      <option value="254,158.75">Deco 01 V3 / Deco L / Deco LW (10 × 6.25 in)</option>
+      <option value="177.8,111.1">Deco mini7 (7 × 4.37 in)</option>
+      <option value="101.6,76.2">Deco mini4 (4 × 3 in)</option>
+      <option value="other">Another pad (type its writing area)</option>
+    </select>
+    <span id="padOther" hidden><input id="tw" type="number" step="0.1" style="width: 6em"> × <input id="th" type="number" step="0.1" style="width: 6em"> mm</span></p>
+    <p>Laptop screen: <select id="screen">
+      <option value="13.3">13.3 inch</option><option value="14">14 inch</option><option value="15.6" selected>15.6 inch</option>
+      <option value="16">16 inch</option><option value="17.3">17.3 inch</option><option value="card">Not sure: match a bank card</option>
+    </select></p>
+    <div id="cardRow" hidden>
+      <p class="why">Hold a bank or ID card flat against the screen and drag the slider until the box is exactly as wide as the card.</p>
+      <input id="cardPx" type="range" min="120" max="700" value="320" style="width: 100%">
+      <div id="cardBox"></div>
+    </div>
+    <h3 style="margin-top: 14px">Where the pad's corners land</h3>
+    <p>Feynmann goes full screen and asks you to touch two corners of the pad's writing area with the pen.</p>
+    <p><button class="btn" id="go">Fit my pen</button> <span id="msg" role="status"></span></p>
+    <p class="why">Then try it: <a href="pen-lab.html">open the pen lab</a> and draw a circle. It should come out round, under your pen.</p>
+  </div>
+  <p class="noprint"><button class="btn light" onclick="print()">Print this page</button> <a href="index.html" style="margin-left: 12px">Back to Feynmann</a></p>
+</main>
+<div id="corner" hidden><div class="big" id="arrow">↖</div><h2 id="cTitle"></h2><p id="cSub"></p></div>
+</body>
+</html>
