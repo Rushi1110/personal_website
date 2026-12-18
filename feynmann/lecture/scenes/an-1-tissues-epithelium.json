@@ -1,6 +1,6 @@
 {
-  "title": "Structural Organisation in Animals · Lecture 1: tissues and the epithelium",
-  "question": "NEET Biology · Structural Organisation in Animals (Animal Tissues). Follows the ALLEN module in order: 01 Introduction, 02 Organ and organ system, the four tissues, historical background, 03 Epithelial tissue (points 1–7, basement membrane).",
+  "title": "Structural Organisation in Animals · Lecture 1: tissues, and the epithelium",
+  "question": "NEET Biology · Structural Organisation in Animals (Animal Tissues). English only. Follows the ALLEN module in order: 01 Introduction, 02 Organ and organ system, the four basic tissues, historical background, 03 Epithelial tissue (points 1–7, basement membrane). The student tries first; the lecture builds on it.",
   "mistake": {
     "who": "lecture",
     "student_wrote": "—",
@@ -19,135 +19,223 @@
   "nudges": {
     "notes": [
       {
-        "t": "{name}, एक second।",
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
         "mood": "warm"
       },
       {
-        "t": "जो अभी board पे आया, उसकी एक line अपने pad पे लिख लो। लिखोगे तो याद रहेगा।",
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
         "mood": "warm"
       }
     ],
     "blank": [
       {
-        "t": "{name}, pad अभी खाली है।",
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
         "mood": "warm"
       },
       {
-        "t": "शुरू करो: tissue की definition एक line में, फिर चार types।",
+        "t": "Start with the epithelium: a row of boxes. Then the line under it, then the connective tissue at the bottom.",
+        "en": "Start with the epithelium: a row of boxes. Then the line under it, then the connective tissue at the bottom.",
         "mood": "warm"
       }
     ],
     "stuck": [
       {
-        "t": "{name}, अटक गए क्या?",
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
         "mood": "curious"
       },
       {
-        "t": "Hint: epithelium में blood vessels नहीं होतीं, तो खाना नीचे वाले connective tissue से आता है।",
+        "t": "Hint: the basement membrane sits between them. Its top layer is made by the epithelium, its bottom layer by the connective tissue.",
+        "en": "Hint: the basement membrane sits between them. Its top layer is made by the epithelium, its bottom layer by the connective tissue.",
         "mood": "warm"
       }
     ],
     "predict": [
       {
-        "t": "{name}, कोई भी एक चुन लो।",
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
         "mood": "warm"
       },
       {
-        "t": "यहाँ गलत होना बिल्कुल ठीक है। अंदाज़ा लगाना ही तो सीखने का पहला कदम है।",
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
         "mood": "warm"
       }
     ],
     "press": [
       {
-        "t": "{name}, लिख लिया? तो नीचे वाला button दबा दो।",
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
         "mood": "warm"
       },
       {
-        "t": "अटके हो तो भी कोई बात नहीं। जितना आता है उतना लिखो, button दबाओ, मैं देख लूँगा।",
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
         "mood": "calm"
       }
     ]
   },
   "v": 1,
+  "lang": "en",
   "steps": [
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Structural Organisation in Animals · Lecture 1</div>An Amoeba is one cell that does everything. You are billions of cells. <i>“How do these cells in the body work together?”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Structural Organisation in Animals · Lecture 1</div>An Amoeba is one cell that does every job. You are billions of cells. <i>“How do these cells in the body work together?”</i>",
       "add": [
         {
           "id": "am",
           "type": "point",
           "at": [
             2,
-            2.5
+            2.6
           ],
           "color": "lightgreen",
           "size": 30,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "aml",
           "type": "text",
           "at": [
-            0.6,
-            0.6
+            2,
+            0.5
           ],
-          "text": "Amoeba: 1 cell, all jobs",
-          "size": 18,
+          "text": "Amoeba: 1 cell, every job",
+          "size": 19,
           "color": "lightgreen",
-          "beat": 1
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "hu",
           "type": "text",
           "at": [
-            6.5,
-            2.6
+            6.6,
+            3.0
           ],
           "text": "you: billions of cells",
-          "size": 22,
+          "size": 24,
           "color": "yellow",
-          "beat": 2
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
-          "id": "q",
+          "id": "hq",
           "type": "text",
           "at": [
-            6.5,
-            1.4
+            6.6,
+            1.8
           ],
           "text": "how do they work together?",
-          "size": 20,
+          "size": 22,
           "color": "white",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.312
+            ],
+            "en": [
+              3,
+              0.312
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "नमस्ते {name}! आज biology में नया chapter: animal tissues।",
+          "t": "Hello {name}! Today in biology we start a new chapter: how an animal's body is organised, and the tissues it's built from.",
+          "en": "Hello {name}! Today in biology we start a new chapter: how an animal's body is organised, and the tissues it's built from.",
           "mood": "warm"
         },
         {
-          "t": "Amoeba, बस एक cell। खाना, साँस, बच्चे पैदा करना, सब वही एक cell करती है।",
+          "t": "Meet Amoeba. One single cell. It eats, it breathes, it reproduces. Every job, done by one cell.",
+          "en": "Meet Amoeba. One single cell. It eats, it breathes, it reproduces. Every job, done by one cell.",
           "mood": "calm"
         },
         {
-          "t": "और आप? अरबों cells। तो इतनी सारी cells मिलके काम कैसे करती हैं? आज का पूरा chapter इसी सवाल का जवाब है।",
+          "t": "Now think about you. Billions of cells. So here's the question this whole chapter answers: how do all these cells work together?",
+          "en": "Now think about you. Billions of cells. So here's the question this whole chapter answers: how do all these cells work together?",
           "mood": "curious"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">01. Introduction</div><span style=\"font-size:.8em;opacity:.7\">Module §01</span> <b>Tissue:</b> <i>“A group of cells in which cells are similar in structure, function and origin is called tissue.”</i><br><i>“But in a tissue, cells may be dissimilar in structure and function but they are always similar in origin.”</i>",
+      "say": "Every complex animal, an elephant, a frog, you, is built from how many basic types of tissue?",
+      "speak": [
+        {
+          "t": "Let's start with a guess. An elephant, a frog, and you. Every complex animal is built from how many basic types of tissue?",
+          "en": "Let's start with a guess. An elephant, a frog, and you. Every complex animal is built from how many basic types of tissue?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Just 4",
+          "About 50",
+          "More than 200"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Yes, just four! Surprising, isn't it? Elephants, frogs and you, all built from only four basic kinds of tissue.",
+            "en": "Yes, just four! Surprising, isn't it? Elephants, frogs and you, all built from only four basic kinds of tissue.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "It sounds like it should be a lot.",
+            "en": "It sounds like it should be a lot.",
+            "mood": "warm"
+          },
+          {
+            "t": "But every complex animal is built from only four basic types of tissue. Just four. Surprising, isn't it?",
+            "en": "But every complex animal is built from only four basic types of tissue. Just four. Surprising, isn't it?",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">01. Introduction</div><b>Tissue:</b> <i>“A group of cells in which cells are similar in structure, function and origin is called tissue.”</i><br><i>“But in a tissue, cells may be dissimilar in structure and function but they are always similar in origin.”</i>",
       "hide": [
         "am",
         "aml",
         "hu",
-        "q"
+        "hq"
       ],
       "add": [
         {
-          "id": "e0",
+          "id": "sw0",
           "type": "segment",
           "from": [
             0.4,
@@ -159,12 +247,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e1",
+          "id": "sw1",
           "type": "segment",
           "from": [
             2.0,
@@ -176,12 +273,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e2",
+          "id": "sw2",
           "type": "segment",
           "from": [
             3.6,
@@ -193,12 +299,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e3",
+          "id": "sw3",
           "type": "segment",
           "from": [
             5.200000000000001,
@@ -210,12 +325,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e4",
+          "id": "sw4",
           "type": "segment",
           "from": [
             6.800000000000001,
@@ -227,12 +351,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e5",
+          "id": "sw5",
           "type": "segment",
           "from": [
             8.4,
@@ -244,12 +377,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e6",
+          "id": "sw6",
           "type": "segment",
           "from": [
             10.000000000000002,
@@ -261,12 +403,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "et",
+          "id": "st",
           "type": "segment",
           "from": [
             0.4,
@@ -278,12 +429,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "eb",
+          "id": "sb",
           "type": "segment",
           "from": [
             0.4,
@@ -295,12 +455,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n0",
+          "id": "sn0",
           "type": "point",
           "at": [
             1.2,
@@ -308,11 +477,20 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n1",
+          "id": "sn1",
           "type": "point",
           "at": [
             2.8,
@@ -320,11 +498,20 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n2",
+          "id": "sn2",
           "type": "point",
           "at": [
             4.4,
@@ -332,11 +519,20 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n3",
+          "id": "sn3",
           "type": "point",
           "at": [
             6.000000000000001,
@@ -344,11 +540,20 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n4",
+          "id": "sn4",
           "type": "point",
           "at": [
             7.6000000000000005,
@@ -356,11 +561,20 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n5",
+          "id": "sn5",
           "type": "point",
           "at": [
             9.2,
@@ -368,48 +582,154 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "tl",
           "type": "text",
           "at": [
             0.4,
-            4.2
+            4.3
           ],
-          "text": "tissue: similar cells, one job",
-          "size": 20,
+          "text": "tissue: similar cells working together",
+          "size": 21,
           "color": "yellow",
-          "beat": 2
+          "cue": {
+            "hi": [
+              1,
+              0.841
+            ],
+            "en": [
+              1,
+              0.841
+            ]
+          }
         },
         {
           "id": "tor",
           "type": "text",
           "at": [
             0.4,
-            0.2
+            0.3
           ],
-          "text": "always: same ORIGIN",
-          "size": 20,
+          "text": "always: the same ORIGIN",
+          "size": 21,
           "color": "green",
-          "beat": 3
+          "cue": {
+            "hi": [
+              2,
+              0.797
+            ],
+            "en": [
+              2,
+              0.797
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "तो जवाब: cells groups बनाती हैं। Module की definition: cells का ऐसा group, जो structure, function और origin में similar हों, उसे tissue कहते हैं।",
+          "t": "Cells team up. A group of cells that are similar in structure, function and origin, working together, is called a tissue. Similar cells, one job.",
+          "en": "Cells team up. A group of cells that are similar in structure, function and origin, working together, is called a tissue. Similar cells, one job.",
           "mood": "calm"
         },
         {
-          "t": "एक बारीक बात, NEET वाली: tissue में cells structure और function में थोड़ी अलग भी हो सकती हैं, पर origin हमेशा same होता है।",
+          "t": "Now a detail that NEET loves. In a tissue, the cells can sometimes look a bit different, or do slightly different jobs. But one thing never changes. They always come from the same origin.",
+          "en": "Now a detail that NEET loves. In a tissue, the cells can sometimes look a bit different, or do slightly different jobs. But one thing never changes. They always come from the same origin.",
           "mood": "slow"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">02. Organ and organ system</div><span style=\"font-size:.8em;opacity:.7\">Module §02</span> <b>Organ:</b> <i>“Tissues are organised in specific proportion and pattern to form an organ.”</i><br><b>Organ system:</b> <i>“When two or more organs perform a common function by their physical &/or chemical interaction, they together form organ system.”</i><br><b>Division of labour:</b> cells, tissues, organs and organ systems split up the work.",
+      "say": "In a tissue, which must ALWAYS be similar?",
+      "speak": [
+        {
+          "t": "Let's lock that in. In a tissue, which one must always be similar?",
+          "en": "Let's lock that in. In a tissue, which one must always be similar?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Structure",
+          "Function",
+          "Origin"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "Exactly. Structure and function can vary a little. Origin, never.",
+            "en": "Exactly. Structure and function can vary a little. Origin, never.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Structure and function usually match, but not always.",
+            "en": "Structure and function usually match, but not always.",
+            "mood": "warm"
+          },
+          {
+            "t": "The one that's always the same is origin.",
+            "en": "The one that's always the same is origin.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Tissue: a group of cells similar in structure, function and origin (always similar in origin)</b>",
+      "speak": [
+        {
+          "t": "Write the definition of a tissue into your notes, with that last bit about origin.",
+          "en": "Write the definition of a tissue into your notes, with that last bit about origin.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Tissue: a group of cells similar in structure, function and origin (always similar in origin)",
+        "points": [
+          "Tissue: a group of cells similar in structure, function and origin (always similar in origin)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the tissue definition in.",
+            "en": "{name}, copy the tissue definition in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">02. Organ and organ system</div><b>Organ:</b> <i>“Tissues are organised in specific proportion and pattern to form an organ.”</i> · <b>Organ system:</b> <i>“When two or more organs perform a common function by their physical &/or chemical interaction, they together form organ system.”</i> · <b>Division of labour:</b> <i>“Cells, tissues, organs and organ systems split up the work in a way that exhibits division of labour.”</i>",
       "hide": [
+        "sw0",
+        "sw1",
+        "sw2",
+        "sw3",
+        "sw4",
+        "sw5",
+        "sw6",
+        "st",
+        "sb",
+        "sn0",
+        "sn1",
+        "sn2",
+        "sn3",
+        "sn4",
+        "sn5",
         "tl",
         "tor"
       ],
@@ -418,142 +738,241 @@
           "id": "l1",
           "type": "text",
           "at": [
-            10.6,
-            4.6
+            -0.4,
+            4.4
           ],
           "text": "cell",
-          "size": 20,
+          "size": 22,
           "color": "white",
-          "beat": 1
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "la1",
           "type": "arrow",
           "from": [
-            11.0,
-            4.2
+            -0.4,
+            4.0
           ],
           "to": [
-            11.0,
-            3.6
+            -0.4,
+            3.4
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "l2",
           "type": "text",
           "at": [
-            10.6,
-            3.3
+            -0.4,
+            3.0
           ],
           "text": "tissue",
-          "size": 20,
+          "size": 22,
           "color": "pink",
-          "beat": 1
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "la2",
           "type": "arrow",
           "from": [
-            11.0,
-            2.9
+            -0.4,
+            2.6
           ],
           "to": [
-            11.0,
-            2.3
+            -0.4,
+            2.0
           ],
           "color": "gray",
           "width": 2,
-          "beat": 2,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.146
+            ],
+            "en": [
+              1,
+              0.146
+            ]
+          }
         },
         {
           "id": "l3",
           "type": "text",
           "at": [
-            10.6,
-            2.0
+            -0.4,
+            1.6
           ],
           "text": "organ",
-          "size": 20,
+          "size": 22,
           "color": "orange",
-          "beat": 2
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.146
+            ],
+            "en": [
+              1,
+              0.146
+            ]
+          }
         },
         {
           "id": "la3",
           "type": "arrow",
           "from": [
-            11.0,
-            1.6
+            -0.4,
+            1.2
           ],
           "to": [
-            11.0,
-            1.0
+            -0.4,
+            0.6
           ],
           "color": "gray",
           "width": 2,
-          "beat": 3,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "l4",
           "type": "text",
           "at": [
-            10.2,
-            0.7
+            -0.4,
+            0.2
           ],
           "text": "organ system",
-          "size": 20,
+          "size": 22,
           "color": "yellow",
-          "beat": 3
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "dl",
+          "type": "text",
+          "at": [
+            3.4,
+            2.6
+          ],
+          "text": "division of labour",
+          "size": 26,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "dl2",
+          "type": "text",
+          "at": [
+            3.4,
+            1.6
+          ],
+          "text": "like a cricket team: everyone has one job",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              3,
+              0.269
+            ],
+            "en": [
+              3,
+              0.269
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "Tissues एक खास proportion और pattern में मिलें, तो organ बनता है। जैसे stomach, heart, lungs।",
+          "t": "Cells make tissues. Tissues, arranged in a specific proportion and pattern, make an organ. The stomach, the lungs, the heart, the kidney.",
+          "en": "Cells make tissues. Tissues, arranged in a specific proportion and pattern, make an organ. The stomach, the lungs, the heart, the kidney.",
           "mood": "calm"
         },
         {
-          "t": "दो या ज़्यादा organs मिलके एक common काम करें, तो organ system। जैसे digestive system, respiratory system।",
+          "t": "And two or more organs working together on one common job make an organ system. Your digestive system. Your respiratory system.",
+          "en": "And two or more organs working together on one common job make an organ system. Your digestive system. Your respiratory system.",
           "mood": "calm"
         },
         {
-          "t": "Cell से tissue, tissue से organ, organ से organ system। सब अपना अपना काम बाँट लेते हैं। इसे कहते हैं division of labour।",
-          "mood": "slow"
+          "t": "Think of a cricket team. A bowler, a wicketkeeper, an opening batsman. Nobody does everything. Everyone does their own job brilliantly, and the team wins. Cells, tissues, organs and organ systems split up the work in the same way. That's called division of labour.",
+          "en": "Think of a cricket team. A bowler, a wicketkeeper, an opening batsman. Nobody does everything. Everyone does their own job brilliantly, and the team wins. Cells, tissues, organs and organ systems split up the work in the same way. That's called division of labour.",
+          "mood": "warm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Four basic tissues</div><span style=\"font-size:.8em;opacity:.7\">Module §02</span> 1. <b>Epithelial</b>: covering & protective · 2. <b>Connective</b>: connect structures, support, transport · 3. <b>Muscular</b>: contraction & locomotion · 4. <b>Nervous</b>: generate and conduct nerve impulses.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Four basic tissues</div>1. <b>Epithelial</b>: covering & protective · 2. <b>Connective</b>: connect structures, support the body and transport substances · 3. <b>Muscular</b>: contraction & locomotion · 4. <b>Nervous</b>: generate and conduct nerve impulses",
       "hide": [
-        "e0",
-        "e1",
-        "e2",
-        "e3",
-        "e4",
-        "e5",
-        "e6",
-        "et",
-        "eb",
-        "n0",
-        "n1",
-        "n2",
-        "n3",
-        "n4",
-        "n5",
         "l1",
-        "l2",
-        "l3",
-        "l4",
         "la1",
+        "l2",
         "la2",
-        "la3"
+        "l3",
+        "la3",
+        "l4",
+        "dl",
+        "dl2"
       ],
       "add": [
         {
@@ -563,10 +982,19 @@
             -1.2,
             4.4
           ],
-          "text": "1. Epithelial: cover & protect",
-          "size": 21,
+          "text": "1. Epithelial: covers and protects",
+          "size": 22,
           "color": "pink",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.161
+            ],
+            "en": [
+              1,
+              0.161
+            ]
+          }
         },
         {
           "id": "f2",
@@ -575,10 +1003,19 @@
             -1.2,
             3.2
           ],
-          "text": "2. Connective: connect, support, transport",
-          "size": 21,
+          "text": "2. Connective: connects, supports, transports",
+          "size": 22,
           "color": "orange",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "f3",
@@ -587,10 +1024,19 @@
             -1.2,
             2.0
           ],
-          "text": "3. Muscular: contraction, locomotion",
-          "size": 21,
+          "text": "3. Muscular: contraction and movement",
+          "size": 22,
           "color": "red",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "f4",
@@ -599,36 +1045,45 @@
             -1.2,
             0.8
           ],
-          "text": "4. Nervous: nerve impulses",
-          "size": 21,
+          "text": "4. Nervous: makes and carries nerve impulses",
+          "size": 22,
           "color": "lightblue",
-          "beat": 4
+          "cue": {
+            "hi": [
+              3,
+              0.376
+            ],
+            "en": [
+              3,
+              0.376
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "और मज़े की बात: इतने complex जानवर, पर tissues सिर्फ़ चार तरह के।",
+          "t": "So, the four. Epithelial tissue covers and protects, like the outer layer of your skin.",
+          "en": "So, the four. Epithelial tissue covers and protects, like the outer layer of your skin.",
           "mood": "calm"
         },
         {
-          "t": "Epithelial: ढकने और बचाने वाला, जैसे skin की ऊपरी परत।",
+          "t": "Connective tissue connects things, supports the body, and transports substances. Believe it or not, bone and blood are both connective tissue.",
+          "en": "Connective tissue connects things, supports the body, and transports substances. Believe it or not, bone and blood are both connective tissue.",
           "mood": "calm"
         },
         {
-          "t": "Connective: जोड़ने, सहारा देने, और चीज़ें पहुँचाने वाला। Bone और blood दोनों इसी में आते हैं।",
-          "mood": "calm"
-        },
-        {
-          "t": "Muscular: सिकुड़ने और हिलने के लिए। और nervous: nerve impulses बनाने और भेजने के लिए।",
+          "t": "Muscular tissue contracts, so you can move. And nervous tissue makes nerve impulses and carries them around the body.",
+          "en": "Muscular tissue contracts, so you can move. And nervous tissue makes nerve impulses and carries them around the body.",
           "mood": "calm"
         }
       ]
     },
     {
-      "say": "Your heart is one organ. How many of the four basic tissues does it have?",
+      "say": "Your heart is one organ. How many of the four basic tissues does it contain?",
       "speak": [
         {
-          "t": "एक सवाल। आपका heart एक organ है। उसमें चार में से कितने tissues हैं?",
+          "t": "Now a question. Your heart is one organ. How many of these four tissues does it contain?",
+          "en": "Now a question. Your heart is one organ. How many of these four tissues does it contain?",
           "mood": "curious"
         }
       ],
@@ -641,24 +1096,52 @@
         "answer": 2,
         "right": [
           {
-            "t": "बिल्कुल सही! Module खुद यही कहता है: heart में चारों tissues हैं।",
+            "t": "Yes, all four! A lining of epithelium, connective tissue holding it together, muscle doing the pumping, and nerves setting the beat.",
+            "en": "Yes, all four! A lining of epithelium, connective tissue holding it together, muscle doing the pumping, and nerves setting the beat.",
             "mood": "excited"
           }
         ],
         "wrong": [
           {
-            "t": "Heart सिर्फ़ muscle नहीं है।",
+            "t": "The heart is more than a muscle.",
+            "en": "The heart is more than a muscle.",
             "mood": "warm"
           },
           {
-            "t": "ऊपर covering, epithelium। Blood, connective। Pumping, muscle। और beat को control करती nerves। चारों।",
+            "t": "It has an epithelial lining, connective tissue holding it together, muscle doing the pumping, and nerves controlling the beat. All four.",
+            "en": "It has an epithelial lining, connective tissue holding it together, muscle doing the pumping, and nerves controlling the beat. All four.",
             "mood": "slow"
           }
         ]
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Historical background</div><span style=\"font-size:.8em;opacity:.7\">Module §02</span> Epithelium (word): <b>Ruysch</b> · animal tissue (word): <b>Bichat</b> (plant tissue: Grew) · study of tissue: <b>Histology</b> · histology (word): <b>Mayer</b> · father of histology: <b>Bichat</b> · founder of microscopic anatomy: <b>Marcello Malpighi</b>.",
+      "say": "<b>Four tissues: epithelial (cover), connective (connect, support, transport), muscular (contract), nervous (impulses)</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the four tissues, with one job each.",
+          "en": "Into your notes: the four tissues, with one job each.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Four tissues: epithelial (cover), connective (connect, support, transport), muscular (contract), nervous (impulses)",
+        "points": [
+          "Four tissues: epithelial (cover), connective (connect, support, transport), muscular (contract), nervous (impulses)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the four tissues in.",
+            "en": "{name}, copy the four tissues in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Historical background</div>‘Epithelium’ (word): <b>Ruysch</b> · ‘animal tissue’ (word): <b>Bichat</b> (plant tissue: Grew) · study of tissue: <b>Histology</b>, word given by <b>Mayer</b> · father of histology: <b>Bichat</b> · founder of microscopic anatomy: <b>Marcello Malpighi</b>",
       "hide": [
         "f1",
         "f2",
@@ -671,65 +1154,105 @@
           "type": "text",
           "at": [
             -1.2,
-            4.6
+            4.5
           ],
-          "text": "Histology = study of tissues (word: Mayer)",
-          "size": 20,
+          "text": "histology = study of tissues (word: Mayer)",
+          "size": 22,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.328
+            ],
+            "en": [
+              1,
+              0.328
+            ]
+          }
         },
         {
           "id": "h2",
           "type": "text",
           "at": [
             -1.2,
-            3.4
+            3.3
           ],
-          "text": "Father of histology: Bichat",
+          "text": "father of histology: Bichat (no microscope!)",
           "size": 22,
           "color": "yellow",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "h3",
           "type": "text",
           "at": [
             -1.2,
-            2.2
+            2.1
           ],
-          "text": "Microscopic anatomy: Malpighi",
-          "size": 20,
+          "text": "microscopic anatomy: Malpighi",
+          "size": 22,
           "color": "white",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "h4",
           "type": "text",
           "at": [
             -1.2,
-            1.0
+            0.9
           ],
-          "text": "'Epithelium': Ruysch · 'tissue' (plant): Grew",
-          "size": 20,
-          "color": "white",
-          "beat": 4
+          "text": "'epithelium': Ruysch   ·   'plant tissue': Grew",
+          "size": 21,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              4,
+              0.0
+            ],
+            "en": [
+              4,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "NEET में नाम भी पूछे जाते हैं, तो ये list ध्यान से। Tissues की study को histology कहते हैं, और ये शब्द Mayer ने दिया।",
+          "t": "A few names now, because NEET asks them. The study of tissues is called histology, and the word histology was given by Mayer.",
+          "en": "A few names now, because NEET asks them. The study of tissues is called histology, and the word histology was given by Mayer.",
           "mood": "calm"
         },
         {
-          "t": "Father of histology: Bichat। मज़े की बात, उन्होंने बिना microscope के tissues को पहचाना। Animal tissue शब्द भी उन्हीं का।",
+          "t": "The father of histology is Bichat, a French anatomist. And here's the amazing part. He worked without a microscope. Just by careful dissection, he worked out that the body is built from distinct tissues. He also gave us the term animal tissue. He died at just thirty.",
+          "en": "The father of histology is Bichat, a French anatomist. And here's the amazing part. He worked without a microscope. Just by careful dissection, he worked out that the body is built from distinct tissues. He also gave us the term animal tissue. He died at just thirty.",
           "mood": "warm"
         },
         {
-          "t": "Microscopic anatomy के founder: Marcello Malpighi।",
+          "t": "Marcello Malpighi, an Italian, is the founder of microscopic anatomy. He was the first to see capillaries, the tiny link between arteries and veins.",
+          "en": "Marcello Malpighi, an Italian, is the founder of microscopic anatomy. He was the first to see capillaries, the tiny link between arteries and veins.",
           "mood": "calm"
         },
         {
-          "t": "Epithelium शब्द Ruysch का, और plant tissue शब्द Grew का।",
+          "t": "And two smaller ones. The word epithelium came from Ruysch, and the term plant tissue from Grew.",
+          "en": "And two smaller ones. The word epithelium came from Ruysch, and the term plant tissue from Grew.",
           "mood": "calm"
         }
       ]
@@ -738,7 +1261,8 @@
       "say": "Who is called the father of histology?",
       "speak": [
         {
-          "t": "जल्दी बताओ: father of histology कौन?",
+          "t": "Quick. Who's the father of histology?",
+          "en": "Quick. Who's the father of histology?",
           "mood": "curious"
         }
       ],
@@ -751,24 +1275,52 @@
         "answer": 1,
         "right": [
           {
-            "t": "सही! Bichat।",
+            "t": "Right, Bichat. The one with no microscope.",
+            "en": "Right, Bichat. The one with no microscope.",
             "mood": "excited"
           }
         ],
         "wrong": [
           {
-            "t": "ये तीनों नाम मिलते जुलते लगते हैं, इसलिए पूछा।",
+            "t": "These three names blur together, which is why I asked.",
+            "en": "These three names blur together, which is why I asked.",
             "mood": "warm"
           },
           {
-            "t": "Father of histology, Bichat। Malpighi microscopic anatomy के, और Mayer ने histology शब्द दिया।",
+            "t": "Here's a hook: Bichat, no microscope, father of histology. Malpighi, with a microscope, microscopic anatomy. Mayer gave the word.",
+            "en": "Here's a hook: Bichat, no microscope, father of histology. Malpighi, with a microscope, microscopic anatomy. Mayer gave the word.",
             "mood": "slow"
           }
         ]
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">03. Epithelial tissue</div><span style=\"font-size:.8em;opacity:.7\">Module §03</span> 1. During embryonic development epithelium originates first. · 2. Power of regeneration is present (absent or least in nervous tissue). · 3. <i>“faces either a body fluid or outside environment and thus provides a covering or a lining.”</i>",
+      "say": "<b>Histology (word: Mayer);  father of histology: Bichat;  microscopic anatomy: Malpighi;  'epithelium': Ruysch</b>",
+      "speak": [
+        {
+          "t": "Write the four names into your notes.",
+          "en": "Write the four names into your notes.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Histology (word: Mayer);  father of histology: Bichat;  microscopic anatomy: Malpighi;  'epithelium': Ruysch",
+        "points": [
+          "Histology (word: Mayer);  father of histology: Bichat;  microscopic anatomy: Malpighi;  'epithelium': Ruysch"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the names in.",
+            "en": "{name}, copy the names in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">03. Epithelial tissue</div>Your skin, the inside of your mouth, the lining of your stomach. What do they have in common?",
       "hide": [
         "h1",
         "h2",
@@ -777,7 +1329,7 @@
       ],
       "add": [
         {
-          "id": "e0",
+          "id": "fw0",
           "type": "segment",
           "from": [
             0.4,
@@ -789,12 +1341,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e1",
+          "id": "fw1",
           "type": "segment",
           "from": [
             2.0,
@@ -806,12 +1367,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e2",
+          "id": "fw2",
           "type": "segment",
           "from": [
             3.6,
@@ -823,12 +1393,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e3",
+          "id": "fw3",
           "type": "segment",
           "from": [
             5.200000000000001,
@@ -840,12 +1419,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e4",
+          "id": "fw4",
           "type": "segment",
           "from": [
             6.800000000000001,
@@ -857,12 +1445,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e5",
+          "id": "fw5",
           "type": "segment",
           "from": [
             8.4,
@@ -874,12 +1471,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "e6",
+          "id": "fw6",
           "type": "segment",
           "from": [
             10.000000000000002,
@@ -891,12 +1497,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "et",
+          "id": "ft",
           "type": "segment",
           "from": [
             0.4,
@@ -908,12 +1523,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "eb",
+          "id": "fb",
           "type": "segment",
           "from": [
             0.4,
@@ -925,12 +1549,21 @@
           ],
           "color": "pink",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n0",
+          "id": "fn0",
           "type": "point",
           "at": [
             1.2,
@@ -938,11 +1571,20 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n1",
+          "id": "fn1",
           "type": "point",
           "at": [
             2.8,
@@ -950,11 +1592,20 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n2",
+          "id": "fn2",
           "type": "point",
           "at": [
             4.4,
@@ -962,11 +1613,20 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n3",
+          "id": "fn3",
           "type": "point",
           "at": [
             6.000000000000001,
@@ -974,11 +1634,20 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n4",
+          "id": "fn4",
           "type": "point",
           "at": [
             7.6000000000000005,
@@ -986,11 +1655,20 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "n5",
+          "id": "fn5",
           "type": "point",
           "at": [
             9.2,
@@ -998,9 +1676,385 @@
           ],
           "color": "purple",
           "size": 6,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
+        {
+          "id": "ou",
+          "type": "text",
+          "at": [
+            5.2,
+            4.4
+          ],
+          "text": "faces the outside, or a body fluid",
+          "size": 21,
+          "color": "lightblue",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.529
+            ],
+            "en": [
+              2,
+              0.529
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Now the first tissue: epithelium. Think about your skin. And the inside of your mouth. And the lining of your stomach. What do they all have in common?",
+          "en": "Now the first tissue: epithelium. Think about your skin. And the inside of your mouth. And the lining of your stomach. What do they all have in common?",
+          "mood": "curious"
+        },
+        {
+          "t": "Each one faces something. Your skin faces the outside world. Your stomach lining faces the food and juices inside it. Epithelium always faces either the outside, or a body fluid. That's why it forms a covering, or a lining.",
+          "en": "Each one faces something. Your skin faces the outside world. Your stomach lining faces the food and juices inside it. Epithelium always faces either the outside, or a body fluid. That's why it forms a covering, or a lining.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "1. During embryonic development epithelium originates first. · 2. Power of regeneration is present in this tissue, while it is absent or least in nervous tissue. · 3. <i>“This tissue faces either a body fluid or outside environment and thus provides a covering or a lining.”</i>",
+      "hide": [
+        "ou"
+      ],
+      "add": [
+        {
+          "id": "p1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "first tissue to form in the embryo",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.198
+            ],
+            "en": [
+              1,
+              0.198
+            ]
+          }
+        },
+        {
+          "id": "p2",
+          "type": "text",
+          "at": [
+            6.0,
+            4.6
+          ],
+          "text": "regenerates fast (nervous: least)",
+          "size": 21,
+          "color": "green",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Two more facts. In a growing embryo, epithelium is the very first tissue to form.",
+          "en": "Two more facts. In a growing embryo, epithelium is the very first tissue to form.",
+          "mood": "calm"
+        },
+        {
+          "t": "And it has a great power of regeneration. Scrape your knee, and in a week or so the skin has grown back. Compare that with nervous tissue, which can barely repair itself at all.",
+          "en": "And it has a great power of regeneration. Scrape your knee, and in a week or so the skin has grown back. Compare that with nervous tissue, which can barely repair itself at all.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "4. Epi – upon, thelia – growth: <i>“A tissue which grows upon another tissue is called Epithelium.”</i> · 5. It always rests upon underlying connective tissue; the only tissue whose cells are always arranged in a uniform layer; compactly packed with little intercellular matrix.",
+      "hide": [
+        "p1",
+        "p2"
+      ],
+      "add": [
+        {
+          "id": "et1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "epi = upon,  thelia = growth",
+          "size": 23,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.28
+            ],
+            "en": [
+              1,
+              0.28
+            ]
+          }
+        },
+        {
+          "id": "ct0",
+          "type": "curve",
+          "fn": "-0.25+0.18*sin(2.2*x+0)",
+          "domain": [
+            0.4,
+            10
+          ],
+          "color": "orange",
+          "width": 2,
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ct1",
+          "type": "curve",
+          "fn": "-0.8+0.18*sin(2.2*x+1)",
+          "domain": [
+            0.4,
+            10
+          ],
+          "color": "orange",
+          "width": 2,
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ct2",
+          "type": "curve",
+          "fn": "-1.35+0.18*sin(2.2*x+2)",
+          "domain": [
+            0.4,
+            10
+          ],
+          "color": "orange",
+          "width": 2,
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ctl",
+          "type": "text",
+          "at": [
+            10.3,
+            -0.9
+          ],
+          "text": "connective tissue",
+          "size": 18,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "The name tells you something. Epi means upon. Thelia means growth. A tissue that grows upon another tissue.",
+          "en": "The name tells you something. Epi means upon. Thelia means growth. A tissue that grows upon another tissue.",
+          "mood": "calm"
+        },
+        {
+          "t": "And what does it grow upon? It always rests on connective tissue, underneath it.",
+          "en": "And what does it grow upon? It always rests on connective tissue, underneath it.",
+          "mood": "calm"
+        },
+        {
+          "t": "Now look at how the cells are packed. Shoulder to shoulder, almost no space between them, in one neat layer. Epithelium is the only tissue whose cells are always arranged in a uniform layer like this.",
+          "en": "Now look at how the cells are packed. Shoulder to shoulder, almost no space between them, in one neat layer. Epithelium is the only tissue whose cells are always arranged in a uniform layer like this.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "Epithelial cells are packed so tightly that blood vessels can't get in. So where do they get their nutrients?",
+      "speak": [
+        {
+          "t": "And that raises a problem. The cells are packed so tightly that blood vessels can't squeeze in between them. So where do they get their food and oxygen from?",
+          "en": "And that raises a problem. The cells are packed so tightly that blood vessels can't squeeze in between them. So where do they get their food and oxygen from?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "From their own blood vessels",
+          "From the connective tissue underneath",
+          "Straight from the air"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Yes! With no gaps, blood vessels can't get in, so epithelium has no blood supply of its own. Its cells get their nutrients from the connective tissue underneath.",
+            "en": "Yes! With no gaps, blood vessels can't get in, so epithelium has no blood supply of its own. Its cells get their nutrients from the connective tissue underneath.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "There aren't any blood vessels inside it, that's the puzzle.",
+            "en": "There aren't any blood vessels inside it, that's the puzzle.",
+            "mood": "warm"
+          },
+          {
+            "t": "So the nutrients come up from the connective tissue underneath. Epithelium depends on it for food.",
+            "en": "So the nutrients come up from the connective tissue underneath. Epithelium depends on it for food.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "6. <i>“Due to absence of intercellular spaces blood vessels, lymph vessels & capillaries are unable to pierce this tissue so blood circulation is absent in epithelium. Hence cells depend for their nutrients on underlying connective tissue.”</i>",
+      "add": [
+        {
+          "id": "nu",
+          "type": "arrow",
+          "from": [
+            5.6,
+            -2.2
+          ],
+          "to": [
+            5.6,
+            1.1
+          ],
+          "color": "green",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "nul",
+          "type": "text",
+          "at": [
+            6.0,
+            -2.3
+          ],
+          "text": "nutrients come up from below",
+          "size": 19,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "So the food and oxygen travel up from the connective tissue below, into the epithelium. Keep that arrow in mind. There's something in the way, and it's next.",
+          "en": "So the food and oxygen travel up from the connective tissue below, into the epithelium. Keep that arrow in mind. There's something in the way, and it's next.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Between the epithelium and the connective tissue lies a thin sheet, the basement membrane. Who makes it?",
+      "speak": [
+        {
+          "t": "Between the epithelium and the connective tissue there's a very thin sheet. It's called the basement membrane.",
+          "en": "Between the epithelium and the connective tissue there's a very thin sheet. It's called the basement membrane.",
+          "mood": "calm"
+        },
+        {
+          "t": "Guess who makes it?",
+          "en": "Guess who makes it?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "The epithelium alone",
+          "The connective tissue alone",
+          "Both of them together"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "Brilliant. Both of them, each making one of its two layers.",
+            "en": "Brilliant. Both of them, each making one of its two layers.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Good guess, but there's a twist.",
+            "en": "Good guess, but there's a twist.",
+            "mood": "warm"
+          },
+          {
+            "t": "It has two layers, and each one is made by a different tissue. So both of them make it.",
+            "en": "It has two layers, and each one is made by a different tissue. So both of them make it.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "add": [
         {
           "id": "bm",
           "type": "segment",
@@ -1013,163 +2067,47 @@
             1.0
           ],
           "color": "white",
-          "width": 4,
-          "beat": 2,
+          "width": 5,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "bml",
           "type": "text",
           "at": [
             10.3,
-            1.0
-          ],
-          "text": "basement membrane",
-          "size": 17,
-          "color": "white",
-          "beat": 2
-        },
-        {
-          "id": "ctl",
-          "type": "text",
-          "at": [
-            3.0,
-            -0.2
-          ],
-          "text": "connective tissue",
-          "size": 19,
-          "color": "orange",
-          "beat": 2
-        },
-        {
-          "id": "ou",
-          "type": "text",
-          "at": [
-            3.0,
-            4.0
-          ],
-          "text": "outside / body fluid",
-          "size": 18,
-          "color": "lightblue",
-          "beat": 3
-        }
-      ],
-      "speak": [
-        {
-          "t": "अब पहला tissue, epithelium। Embryo में सबसे पहले यही बनता है।",
-          "mood": "calm"
-        },
-        {
-          "t": "इसमें regeneration की ताक़त है। चोट लगी, skin फिर से बन गई। Nervous tissue में ये ताक़त सबसे कम, या नहीं।",
-          "mood": "calm"
-        },
-        {
-          "t": "और ये हमेशा एक तरफ़ बाहर की दुनिया या body fluid को face करता है। इसलिए ये covering या lining बनाता है।",
-          "mood": "calm"
-        }
-      ]
-    },
-    {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Epithelium · points 4–6</div><span style=\"font-size:.8em;opacity:.7\">Module §03</span> Epi – upon, thelia – growth: <i>“A tissue which grows upon another tissue.”</i> It always rests upon connective tissue; cells compactly packed with little intercellular matrix.<br><i>“blood circulation is absent in epithelium. Hence cells depend for their nutrients on underlying connective tissue.”</i>",
-      "add": [
-        {
-          "id": "ep1",
-          "type": "text",
-          "at": [
-            -1.2,
-            4.6
-          ],
-          "text": "epi = upon · thelia = growth",
-          "size": 20,
-          "color": "yellow",
-          "beat": 1
-        },
-        {
-          "id": "nu",
-          "type": "arrow",
-          "from": [
-            6.0,
-            -0.6
-          ],
-          "to": [
-            6.0,
             1.1
           ],
-          "color": "green",
-          "width": 3,
-          "beat": 3,
-          "dash": false,
-          "label": ""
-        },
-        {
-          "id": "nul",
-          "type": "text",
-          "at": [
-            6.4,
-            -0.6
-          ],
-          "text": "nutrients come up from below",
+          "text": "basement membrane",
           "size": 18,
-          "color": "green",
-          "beat": 3
-        }
-      ],
-      "speak": [
-        {
-          "t": "Epithelium शब्द दो हिस्सों से: epi मतलब ऊपर, thelia मतलब growth। यानी जो tissue किसी दूसरे tissue के ऊपर उगे।",
-          "mood": "calm"
-        },
-        {
-          "t": "ये हमेशा connective tissue के ऊपर टिका रहता है। Cells एकदम पास पास, बीच में matrix बहुत कम।",
-          "mood": "calm"
-        },
-        {
-          "t": "अब ध्यान से: cells इतनी चिपकी हैं कि blood vessels अंदर घुस ही नहीं सकतीं। तो epithelium में blood circulation नहीं। खाना नीचे वाले connective tissue से आता है।",
-          "mood": "slow"
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         }
       ]
     },
     {
-      "say": "Epithelium has no blood vessels. Its cells get their nutrients from…",
-      "speak": [
-        {
-          "t": "Check करते हैं। Epithelium में blood vessels नहीं। तो उसकी cells को खाना कहाँ से मिलता है?",
-          "mood": "curious"
-        }
-      ],
-      "predict": {
-        "options": [
-          "Their own blood vessels",
-          "The underlying connective tissue",
-          "Directly from the air"
-        ],
-        "answer": 1,
-        "right": [
-          {
-            "t": "बढ़िया! नीचे वाला connective tissue।",
-            "mood": "excited"
-          }
-        ],
-        "wrong": [
-          {
-            "t": "Blood vessels तो हैं ही नहीं।",
-            "mood": "warm"
-          },
-          {
-            "t": "Epithelium connective tissue के ऊपर टिका है, खाना वहीं से ऊपर आता है।",
-            "mood": "slow"
-          }
-        ]
-      }
-    },
-    {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Basement membrane</div><span style=\"font-size:.8em;opacity:.7\">Module §03</span> <i>“Between epithelium and connective tissue, a thin non living acellular basement membrane is present which is highly permeable.”</i> Two layers:<br><b>Basal lamina</b> (towards epithelium): glycoproteins, secreted by epithelium cells.<br><b>Fibrous lamina</b> (towards connective tissue): collagen and reticular fibres in mucopolysaccharide (hyaluronic acid).<br><b>So basement membrane is secreted by both epithelium and connective tissue.</b>",
+      "say": "7. <b>Basement membrane:</b> <i>“Between epithelium and connective tissue, a thin non living acellular basement membrane is present which is highly permeable.”</i> Two layers: <b>basal lamina</b> (towards epithelium): glycoproteins, secreted by epithelium cells · <b>fibrous lamina</b> (towards connective tissue): collagen and reticular fibres in mucopolysaccharide (hyaluronic acid). <b>So basement membrane is secreted by both epithelium and connective tissue.</b>",
       "hide": [
-        "ep1",
-        "nu",
-        "nul",
-        "ou"
+        "et1"
       ],
       "add": [
         {
@@ -1179,10 +2117,19 @@
             -1.2,
             4.6
           ],
-          "text": "basal lamina: glycoproteins ← epithelium",
+          "text": "basal lamina (top): glycoproteins ← made by epithelium",
           "size": 19,
           "color": "pink",
-          "beat": 1
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "fl",
@@ -1191,115 +2138,789 @@
             -1.2,
             3.8
           ],
-          "text": "fibrous lamina: collagen, reticular ← connective",
+          "text": "fibrous lamina (bottom): collagen, reticular fibres ← connective",
           "size": 19,
           "color": "orange",
-          "beat": 2
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "both",
           "type": "text",
           "at": [
             -1.2,
-            -1.4
+            -3.0
           ],
-          "text": "basement membrane = made by BOTH",
-          "size": 21,
+          "text": "basement membrane: made by BOTH",
+          "size": 22,
           "color": "yellow",
-          "beat": 3
+          "cue": {
+            "hi": [
+              4,
+              0.0
+            ],
+            "en": [
+              4,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "Epithelium और connective tissue के बीच एक पतली परत, basement membrane। ये non living है, इसमें कोई cell नहीं, और ये बहुत permeable है।",
+          "t": "It's thin and non-living, with no cells of its own. And it's highly permeable. Remember the nutrients climbing up from below? This is the sieve they pass through.",
+          "en": "It's thin and non-living, with no cells of its own. And it's highly permeable. Remember the nutrients climbing up from below? This is the sieve they pass through.",
           "mood": "calm"
         },
         {
-          "t": "इसकी दो परतें। ऊपर वाली, epithelium की तरफ़: basal lamina, glycoproteins की, epithelium cells बनाती हैं।",
+          "t": "It has two layers. The top one, facing the epithelium, is the basal lamina. It's made of glycoproteins, and the epithelium cells make it.",
+          "en": "It has two layers. The top one, facing the epithelium, is the basal lamina. It's made of glycoproteins, and the epithelium cells make it.",
           "mood": "calm"
         },
         {
-          "t": "नीचे वाली, connective tissue की तरफ़: fibrous lamina, collagen और reticular fibres, hyaluronic acid में।",
+          "t": "The bottom one, facing the connective tissue, is the fibrous lamina. Collagen and reticular fibres, sitting in a mucopolysaccharide called hyaluronic acid. The connective tissue makes this one.",
+          "en": "The bottom one, facing the connective tissue, is the fibrous lamina. Collagen and reticular fibres, sitting in a mucopolysaccharide called hyaluronic acid. The connective tissue makes this one.",
           "mood": "calm"
         },
         {
-          "t": "तो NEET का favourite सवाल: basement membrane कौन बनाता है? दोनों मिलके, epithelium और connective tissue।",
+          "t": "So, who makes the basement membrane? Both of them, together. That's NEET's favourite question on this page.",
+          "en": "So, who makes the basement membrane? Both of them, together. That's NEET's favourite question on this page.",
           "mood": "slow"
         }
       ]
     },
     {
-      "say": "Pause the lecture and write it in your own words.",
-      "hide": [
-        "bl",
-        "fl",
-        "both"
-      ],
+      "say": "<b>Basement membrane: basal lamina (glycoproteins, by epithelium) + fibrous lamina (collagen, reticular fibres, by connective tissue)</b>",
       "speak": [
         {
-          "t": "चलो, एक minute रुकते हैं।",
-          "mood": "warm"
-        },
-        {
-          "t": "{name}, pen उठाओ। अपने words में लिखो: tissue की definition, चार types, father of histology, epithelium को खाना कहाँ से मिलता है, और basement membrane कौन बनाता है। मैं wait कर रहा हूँ।",
+          "t": "Into your notes: the two layers of the basement membrane, and who makes each.",
+          "en": "Into your notes: the two layers of the basement membrane, and who makes each.",
           "mood": "warm"
         }
       ],
       "likho": {
-        "prompt": "Tissue ki definition, chaar types, father of histology, epithelium ko nutrients kahan se, aur basement membrane kaun banata hai: apne words mein likho.",
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Basement membrane: basal lamina (glycoproteins, by epithelium) + fibrous lamina (collagen, reticular fibres, by connective tissue)",
         "points": [
-          "Tissue: cells similar in structure, function and origin (always similar in origin)",
-          "Tissue → organ → organ system; division of labour",
-          "Four tissues: epithelial, connective, muscular, nervous",
-          "Father of histology: Bichat; microscopic anatomy: Malpighi; histology word: Mayer",
-          "Epithelium has no blood vessels; nutrients from the underlying connective tissue",
-          "Basement membrane: basal lamina (by epithelium) + fibrous lamina (by connective tissue)"
+          "Basement membrane: basal lamina (glycoproteins, by epithelium) + fibrous lamina (collagen, reticular fibres, by connective tissue)"
         ],
         "nudge": [
           {
-            "t": "{name}, notebook खाली दिख रही है।",
-            "mood": "warm"
-          },
-          {
-            "t": "Tissue की definition से शुरू करो।",
+            "t": "{name}, copy the basement membrane line in.",
+            "en": "{name}, copy the basement membrane line in.",
             "mood": "warm"
           }
         ]
       }
     },
     {
-      "say": "Today: tissue → organ → organ system · four basic tissues · the names (Bichat, Malpighi, Mayer, Ruysch) · epithelium: grows upon connective tissue, no blood vessels, basement membrane made by both.<br>Next: <b>cell junctions</b> (tight, gap, desmosomes) and the types of epithelium.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Draw a labelled diagram: epithelium resting on connective tissue. Label the basement membrane with its <b>basal lamina</b> and <b>fibrous lamina</b>, and show with an arrow where the epithelium gets its nutrients from.",
       "hide": [
-        "e0",
-        "e1",
-        "e2",
-        "e3",
-        "e4",
-        "e5",
-        "e6",
-        "et",
-        "eb",
-        "n0",
-        "n1",
-        "n2",
-        "n3",
-        "n4",
-        "n5",
+        "fw0",
+        "fw1",
+        "fw2",
+        "fw3",
+        "fw4",
+        "fw5",
+        "fw6",
+        "ft",
+        "fb",
+        "fn0",
+        "fn1",
+        "fn2",
+        "fn3",
+        "fn4",
+        "fn5",
+        "ct0",
+        "ct1",
+        "ct2",
+        "ctl",
+        "nu",
+        "nul",
         "bm",
         "bml",
-        "ctl"
+        "bl",
+        "fl",
+        "both"
       ],
       "speak": [
         {
-          "t": "तो आज: cell से organ system तक, चार tissues, histology के नाम, और epithelium की basic बातें।",
+          "t": "Your turn on the pad. Draw it yourself, from memory. Epithelium on top, connective tissue underneath, and the basement membrane between them.",
+          "en": "Your turn on the pad. Draw it yourself, from memory. Epithelium on top, connective tissue underneath, and the basement membrane between them.",
+          "mood": "curious"
+        },
+        {
+          "t": "Label the basal lamina and the fibrous lamina, and draw an arrow showing where the epithelium gets its nutrients from. Then press done, and I'll look at your drawing.",
+          "en": "Label the basal lamina and the fibrous lamina, and draw an arrow showing where the epithelium gets its nutrients from. Then press done, and I'll look at your drawing.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">A good diagram</div>Epithelial cells in one layer, packed close · below them the basement membrane: basal lamina (by epithelium) on top, fibrous lamina (by connective tissue) below · connective tissue at the bottom · an arrow from the connective tissue up into the epithelium (nutrients).",
+      "add": [
+        {
+          "id": "gw0",
+          "type": "segment",
+          "from": [
+            0.4,
+            1.2
+          ],
+          "to": [
+            0.4,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gw1",
+          "type": "segment",
+          "from": [
+            2.0,
+            1.2
+          ],
+          "to": [
+            2.0,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gw2",
+          "type": "segment",
+          "from": [
+            3.6,
+            1.2
+          ],
+          "to": [
+            3.6,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gw3",
+          "type": "segment",
+          "from": [
+            5.200000000000001,
+            1.2
+          ],
+          "to": [
+            5.200000000000001,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gw4",
+          "type": "segment",
+          "from": [
+            6.800000000000001,
+            1.2
+          ],
+          "to": [
+            6.800000000000001,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gw5",
+          "type": "segment",
+          "from": [
+            8.4,
+            1.2
+          ],
+          "to": [
+            8.4,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gw6",
+          "type": "segment",
+          "from": [
+            10.000000000000002,
+            1.2
+          ],
+          "to": [
+            10.000000000000002,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gt",
+          "type": "segment",
+          "from": [
+            0.4,
+            3.0
+          ],
+          "to": [
+            10.0,
+            3.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gb",
+          "type": "segment",
+          "from": [
+            0.4,
+            1.2
+          ],
+          "to": [
+            10.0,
+            1.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gn0",
+          "type": "point",
+          "at": [
+            1.2,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gn1",
+          "type": "point",
+          "at": [
+            2.8,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gn2",
+          "type": "point",
+          "at": [
+            4.4,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gn3",
+          "type": "point",
+          "at": [
+            6.000000000000001,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gn4",
+          "type": "point",
+          "at": [
+            7.6000000000000005,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gn5",
+          "type": "point",
+          "at": [
+            9.2,
+            2.1
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.427
+            ],
+            "en": [
+              1,
+              0.427
+            ]
+          }
+        },
+        {
+          "id": "gbm1",
+          "type": "segment",
+          "from": [
+            0.4,
+            1.0
+          ],
+          "to": [
+            10.0,
+            1.0
+          ],
+          "color": "pink",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gbm2",
+          "type": "segment",
+          "from": [
+            0.4,
+            0.75
+          ],
+          "to": [
+            10.0,
+            0.75
+          ],
+          "color": "orange",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.36
+            ],
+            "en": [
+              2,
+              0.36
+            ]
+          }
+        },
+        {
+          "id": "gl1",
+          "type": "text",
+          "at": [
+            10.3,
+            1.15
+          ],
+          "text": "basal lamina",
+          "size": 17,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gl2",
+          "type": "text",
+          "at": [
+            10.3,
+            0.55
+          ],
+          "text": "fibrous lamina",
+          "size": 17,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.36
+            ],
+            "en": [
+              2,
+              0.36
+            ]
+          }
+        },
+        {
+          "id": "gc0",
+          "type": "curve",
+          "fn": "-0.25+0.18*sin(2.2*x+0)",
+          "domain": [
+            0.4,
+            10
+          ],
+          "color": "orange",
+          "width": 2,
+          "cue": {
+            "hi": [
+              2,
+              0.733
+            ],
+            "en": [
+              2,
+              0.733
+            ]
+          }
+        },
+        {
+          "id": "gc1",
+          "type": "curve",
+          "fn": "-0.8+0.18*sin(2.2*x+1)",
+          "domain": [
+            0.4,
+            10
+          ],
+          "color": "orange",
+          "width": 2,
+          "cue": {
+            "hi": [
+              2,
+              0.733
+            ],
+            "en": [
+              2,
+              0.733
+            ]
+          }
+        },
+        {
+          "id": "gc2",
+          "type": "curve",
+          "fn": "-1.35+0.18*sin(2.2*x+2)",
+          "domain": [
+            0.4,
+            10
+          ],
+          "color": "orange",
+          "width": 2,
+          "cue": {
+            "hi": [
+              2,
+              0.733
+            ],
+            "en": [
+              2,
+              0.733
+            ]
+          }
+        },
+        {
+          "id": "gcl",
+          "type": "text",
+          "at": [
+            10.3,
+            -0.9
+          ],
+          "text": "connective tissue",
+          "size": 17,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.733
+            ],
+            "en": [
+              2,
+              0.733
+            ]
+          }
+        },
+        {
+          "id": "gnu",
+          "type": "arrow",
+          "from": [
+            5.6,
+            -2.2
+          ],
+          "to": [
+            5.6,
+            1.1
+          ],
+          "color": "green",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gnl",
+          "type": "text",
+          "at": [
+            6.0,
+            -2.3
+          ],
+          "text": "nutrients",
+          "size": 18,
+          "color": "green",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Here's what a good diagram has. Epithelial cells in one tight layer on top.",
+          "en": "Here's what a good diagram has. Epithelial cells in one tight layer on top.",
+          "mood": "calm"
+        },
+        {
+          "t": "Under them, the basal lamina, made by the epithelium. Then the fibrous lamina, made by the connective tissue. And the connective tissue at the bottom.",
+          "en": "Under them, the basal lamina, made by the epithelium. Then the fibrous lamina, made by the connective tissue. And the connective tissue at the bottom.",
+          "mood": "calm"
+        },
+        {
+          "t": "And an arrow, from the connective tissue up into the epithelium, for the nutrients. If yours has all of that, it's a full marks diagram.",
+          "en": "And an arrow, from the connective tissue up into the epithelium, for the nutrients. If yours has all of that, it's a full marks diagram.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: tissue (always similar in origin) · cell → tissue → organ → organ system, division of labour · the four tissues · the names: Bichat, Malpighi, Mayer, Ruysch · epithelium: faces outside or a body fluid, forms first, regenerates, rests on connective tissue, no blood vessels, basement membrane made by both.<br>Next: <b>cell junctions</b> (tight, gap, desmosomes) and the types of epithelium.",
+      "hide": [
+        "gw0",
+        "gw1",
+        "gw2",
+        "gw3",
+        "gw4",
+        "gw5",
+        "gw6",
+        "gt",
+        "gb",
+        "gn0",
+        "gn1",
+        "gn2",
+        "gn3",
+        "gn4",
+        "gn5",
+        "gbm1",
+        "gbm2",
+        "gl1",
+        "gl2",
+        "gc0",
+        "gc1",
+        "gc2",
+        "gcl",
+        "gnu",
+        "gnl"
+      ],
+      "speak": [
+        {
+          "t": "Let's look back. We started with an Amoeba doing every job alone, and asked how billions of cells work together.",
+          "en": "Let's look back. We started with an Amoeba doing every job alone, and asked how billions of cells work together.",
           "mood": "warm"
         },
         {
-          "t": "{name}, बहुत अच्छे। Homework: historical background वाले छः नाम, बिना देखे एक बार लिखना।",
+          "t": "The answer: cells team up into tissues, tissues into organs, organs into systems, and they share out the work. Only four tissues build it all. And the first of them, the epithelium, covers and lines us, has no blood vessels, and sits on a basement membrane that two tissues build together.",
+          "en": "The answer: cells team up into tissues, tissues into organs, organs into systems, and they share out the work. Only four tissues build it all. And the first of them, the epithelium, covers and lines us, has no blood vessels, and sits on a basement membrane that two tissues build together.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, great focus today. Homework: draw the basement membrane diagram once more tonight, without looking, and say the four names out loud: Bichat, Malpighi, Mayer, Ruysch.",
+          "en": "{name}, great focus today. Homework: draw the basement membrane diagram once more tonight, without looking, and say the four names out loud: Bichat, Malpighi, Mayer, Ruysch.",
           "mood": "warm"
         },
         {
-          "t": "अगले lecture में: cells आपस में चिपकती कैसे हैं, यानी cell junctions, और epithelium के types। मिलते हैं!",
+          "t": "Next lecture: how epithelial cells hold on to each other, the cell junctions, and the different types of epithelium. See you there!",
+          "en": "Next lecture: how epithelial cells hold on to each other, the cell junctions, and the different types of epithelium. See you there!",
           "mood": "excited"
         }
       ]

@@ -1,6 +1,6 @@
 {
-  "title": "Thermodynamics · Lecture 1: the system, internal energy and work",
-  "question": "NEET Physics · Thermodynamics. Follows the ALLEN module (Thermal Physics §5) in order: definition, 5.1 System and internal energy, thermodynamic processes, sign convention, P–V diagram, 5.2 Work done by a thermodynamic system.",
+  "title": "Thermodynamics · Lecture 1: heat, work and a gas in a cylinder",
+  "question": "NEET Physics · Thermodynamics. English only. Follows the ALLEN module (Thermal Physics §5–5.2) in order: thermodynamics, system and surrounding, kinds of system, variables and state, internal energy, processes and the sign convention, the P–V diagram, kinds of process, work done by a gas (dW = P dV, area under the P–V graph, cases, cycles). The student tries first; the lecture builds on it.",
   "mistake": {
     "who": "lecture",
     "student_wrote": "—",
@@ -19,62 +19,94 @@
   "nudges": {
     "notes": [
       {
-        "t": "{name}, एक second।",
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
         "mood": "warm"
       },
       {
-        "t": "जो अभी board पे आया, उसकी एक line अपने pad पे लिख लो। लिखोगे तो याद रहेगा।",
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
         "mood": "warm"
       }
     ],
     "blank": [
       {
-        "t": "{name}, pad अभी खाली है।",
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
         "mood": "warm"
       },
       {
-        "t": "शुरू करो: system किसे कहते हैं, एक line में लिखो।",
+        "t": "Write anything you have. Start with the force on the piston, P times A, and what work means.",
+        "en": "Write anything you have. Start with the force on the piston, P times A, and what work means.",
         "mood": "warm"
       }
     ],
     "stuck": [
       {
-        "t": "{name}, अटक गए क्या?",
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
         "mood": "curious"
       },
       {
-        "t": "Hint: P V graph के नीचे का area, यही work है। Volume बढ़ा तो work positive।",
+        "t": "Hint: work is force times distance. And the piston's area times how far it moved is the change in volume.",
+        "en": "Hint: work is force times distance. And the piston's area times how far it moved is the change in volume.",
         "mood": "warm"
       }
     ],
     "predict": [
       {
-        "t": "{name}, कोई भी एक चुन लो।",
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
         "mood": "warm"
       },
       {
-        "t": "यहाँ गलत होना बिल्कुल ठीक है। अंदाज़ा लगाना ही तो सीखने का पहला कदम है।",
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
         "mood": "warm"
       }
     ],
     "press": [
       {
-        "t": "{name}, लिख लिया? तो नीचे वाला button दबा दो।",
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
         "mood": "warm"
       },
       {
-        "t": "अटके हो तो भी कोई बात नहीं। जितना आता है उतना लिखो, button दबाओ, मैं देख लूँगा।",
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
         "mood": "calm"
       }
     ]
   },
   "v": 1,
+  "lang": "en",
   "steps": [
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamics · Lecture 1</div>Pump air into a cycle tyre fast, and the pump gets hot. You did <b>work</b>; out came <b>heat</b>.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamics · Lecture 1</div>Rub your palms together fast for five seconds. What do you feel?",
       "add": [
         {
-          "id": "c1",
+          "id": "hk",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "work  →  heat",
+          "size": 28,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.786
+            ],
+            "en": [
+              3,
+              0.786
+            ]
+          }
+        },
+        {
+          "id": "ac1",
           "type": "segment",
           "from": [
             0,
@@ -86,12 +118,21 @@
           ],
           "color": "white",
           "width": 3,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              4,
+              0.143
+            ],
+            "en": [
+              4,
+              0.143
+            ]
+          }
         },
         {
-          "id": "c2",
+          "id": "ac2",
           "type": "segment",
           "from": [
             0,
@@ -103,12 +144,21 @@
           ],
           "color": "white",
           "width": 3,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              4,
+              0.143
+            ],
+            "en": [
+              4,
+              0.143
+            ]
+          }
         },
         {
-          "id": "c3",
+          "id": "ac3",
           "type": "segment",
           "from": [
             0,
@@ -120,9 +170,18 @@
           ],
           "color": "white",
           "width": 3,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              4,
+              0.143
+            ],
+            "en": [
+              4,
+              0.143
+            ]
+          }
         },
         {
           "id": "p",
@@ -145,7 +204,7 @@
           "hidden": true
         },
         {
-          "id": "pa",
+          "id": "apa",
           "type": "point",
           "at": [
             "6+p",
@@ -153,14 +212,13 @@
           ],
           "color": "white",
           "size": 0,
-          "beat": 1,
           "label": "",
           "params": {
             "p": "p"
           }
         },
         {
-          "id": "pb",
+          "id": "apb",
           "type": "point",
           "at": [
             "6+p",
@@ -168,25 +226,33 @@
           ],
           "color": "white",
           "size": 0,
-          "beat": 1,
           "label": "",
           "params": {
             "p": "p"
           }
         },
         {
-          "id": "pis",
+          "id": "apis",
           "type": "segment",
-          "from": "pa",
-          "to": "pb",
+          "from": "apa",
+          "to": "apb",
           "color": "yellow",
           "width": 7,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              4,
+              0.143
+            ],
+            "en": [
+              4,
+              0.143
+            ]
+          }
         },
         {
-          "id": "ra",
+          "id": "ara",
           "type": "point",
           "at": [
             "6+p",
@@ -194,14 +260,13 @@
           ],
           "color": "white",
           "size": 0,
-          "beat": 1,
           "label": "",
           "params": {
             "p": "p"
           }
         },
         {
-          "id": "rb",
+          "id": "arb",
           "type": "point",
           "at": [
             "10+p",
@@ -209,25 +274,33 @@
           ],
           "color": "white",
           "size": 0,
-          "beat": 1,
           "label": "",
           "params": {
             "p": "p"
           }
         },
         {
-          "id": "rod",
+          "id": "arod",
           "type": "segment",
-          "from": "ra",
-          "to": "rb",
+          "from": "ara",
+          "to": "arb",
           "color": "yellow",
           "width": 4,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              4,
+              0.143
+            ],
+            "en": [
+              4,
+              0.143
+            ]
+          }
         },
         {
-          "id": "g0",
+          "id": "ag0",
           "type": "point",
           "at": [
             "1*(6+p)/6",
@@ -235,14 +308,23 @@
           ],
           "color": "orange",
           "size": 2,
-          "beat": 2,
           "label": "",
           "params": {
             "p": "p"
+          },
+          "cue": {
+            "hi": [
+              4,
+              0.279
+            ],
+            "en": [
+              4,
+              0.279
+            ]
           }
         },
         {
-          "id": "g1",
+          "id": "ag1",
           "type": "point",
           "at": [
             "2.2*(6+p)/6",
@@ -250,14 +332,23 @@
           ],
           "color": "orange",
           "size": 2,
-          "beat": 2,
           "label": "",
           "params": {
             "p": "p"
+          },
+          "cue": {
+            "hi": [
+              4,
+              0.279
+            ],
+            "en": [
+              4,
+              0.279
+            ]
           }
         },
         {
-          "id": "g2",
+          "id": "ag2",
           "type": "point",
           "at": [
             "3.1*(6+p)/6",
@@ -265,14 +356,23 @@
           ],
           "color": "orange",
           "size": 2,
-          "beat": 2,
           "label": "",
           "params": {
             "p": "p"
+          },
+          "cue": {
+            "hi": [
+              4,
+              0.279
+            ],
+            "en": [
+              4,
+              0.279
+            ]
           }
         },
         {
-          "id": "g3",
+          "id": "ag3",
           "type": "point",
           "at": [
             "4.3*(6+p)/6",
@@ -280,14 +380,23 @@
           ],
           "color": "orange",
           "size": 2,
-          "beat": 2,
           "label": "",
           "params": {
             "p": "p"
+          },
+          "cue": {
+            "hi": [
+              4,
+              0.279
+            ],
+            "en": [
+              4,
+              0.279
+            ]
           }
         },
         {
-          "id": "g4",
+          "id": "ag4",
           "type": "point",
           "at": [
             "5.1*(6+p)/6",
@@ -295,14 +404,23 @@
           ],
           "color": "orange",
           "size": 2,
-          "beat": 2,
           "label": "",
           "params": {
             "p": "p"
+          },
+          "cue": {
+            "hi": [
+              4,
+              0.279
+            ],
+            "en": [
+              4,
+              0.279
+            ]
           }
         },
         {
-          "id": "g5",
+          "id": "ag5",
           "type": "point",
           "at": [
             "1.6*(6+p)/6",
@@ -310,14 +428,23 @@
           ],
           "color": "orange",
           "size": 2,
-          "beat": 2,
           "label": "",
           "params": {
             "p": "p"
+          },
+          "cue": {
+            "hi": [
+              4,
+              0.279
+            ],
+            "en": [
+              4,
+              0.279
+            ]
           }
         },
         {
-          "id": "g6",
+          "id": "ag6",
           "type": "point",
           "at": [
             "3.8*(6+p)/6",
@@ -325,14 +452,23 @@
           ],
           "color": "orange",
           "size": 2,
-          "beat": 2,
           "label": "",
           "params": {
             "p": "p"
+          },
+          "cue": {
+            "hi": [
+              4,
+              0.279
+            ],
+            "en": [
+              4,
+              0.279
+            ]
           }
         },
         {
-          "id": "g7",
+          "id": "ag7",
           "type": "point",
           "at": [
             "2.6*(6+p)/6",
@@ -340,14 +476,23 @@
           ],
           "color": "orange",
           "size": 2,
-          "beat": 2,
           "label": "",
           "params": {
             "p": "p"
+          },
+          "cue": {
+            "hi": [
+              4,
+              0.279
+            ],
+            "en": [
+              4,
+              0.279
+            ]
           }
         },
         {
-          "id": "g8",
+          "id": "ag8",
           "type": "point",
           "at": [
             "4.9*(6+p)/6",
@@ -355,23 +500,20 @@
           ],
           "color": "orange",
           "size": 2,
-          "beat": 2,
           "label": "",
           "params": {
             "p": "p"
+          },
+          "cue": {
+            "hi": [
+              4,
+              0.279
+            ],
+            "en": [
+              4,
+              0.279
+            ]
           }
-        },
-        {
-          "id": "hk",
-          "type": "text",
-          "at": [
-            -1.2,
-            4.6
-          ],
-          "text": "work  ⇄  heat",
-          "size": 26,
-          "color": "yellow",
-          "beat": 3
         }
       ],
       "run": [
@@ -379,31 +521,75 @@
           "slider": "p",
           "from": 0,
           "to": -2.5,
-          "ms": 2500,
-          "beat": 3
+          "ms": 2600,
+          "beat": 4
         }
       ],
       "speak": [
         {
-          "t": "नमस्ते {name}! कैसे हो? आराम से बैठ जाओ, pen पास रख लो। आज से नया chapter: Thermodynamics।",
+          "t": "Hello {name}! Good to see you. Get comfortable, and keep your notebook and pen close. Today we start a brand new chapter: thermodynamics.",
+          "en": "Hello {name}! Good to see you. Get comfortable, and keep your notebook and pen close. Today we start a brand new chapter: thermodynamics.",
           "mood": "warm"
         },
         {
-          "t": "कभी cycle के tyre में हवा तेज़ी से भरी है? थोड़ी देर बाद pump नीचे से गरम हो जाता है। सोचो, ये गर्मी आई कहाँ से?",
+          "t": "Before anything else, try something for me. Rub your palms together. Fast. For five seconds. Go on, I'll wait.",
+          "en": "Before anything else, try something for me. Rub your palms together. Fast. For five seconds. Go on, I'll wait.",
           "mood": "curious"
         },
         {
-          "t": "आपने piston को दबाया, यानी work किया। और बदले में निकली heat। Work, heat में बदल गया!",
-          "mood": "excited"
+          "t": "Warm, right? Your hands did work, rubbing against each other. And out came heat. Work turned into heat.",
+          "en": "Warm, right? Your hands did work, rubbing against each other. And out came heat. Work turned into heat.",
+          "mood": "warm"
         },
         {
-          "t": "और उल्टा भी होता है: engine में heat से work बनता है। आज का chapter इसी लेन-देन के बारे में है।",
-          "mood": "warm"
+          "t": "Now a bicycle pump. Here's the barrel, with air trapped inside. Pump it fast, again and again, and feel the bottom of the pump. It gets hot.",
+          "en": "Now a bicycle pump. Here's the barrel, with air trapped inside. Pump it fast, again and again, and feel the bottom of the pump. It gets hot.",
+          "mood": "calm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">5. Thermodynamics</div><span style=\"font-size:.8em;opacity:.7\">Module §5</span> <i>“Branch of physics which deals with the inter–conversion between heat energy and any other form of energy is known as thermodynamics. In this branch of physics we deal with the processes involving heat, work and internal energy.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your guess</div>Pump a tyre fast and the bottom of the pump gets hot. Mainly because…",
+      "speak": [
+        {
+          "t": "So here's my question. Why does the pump get hot?",
+          "en": "So here's my question. Why does the pump get hot?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "The piston rubbing on the barrel",
+          "The air being squeezed",
+          "The tyre rubbing on the road"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Yes! Friction adds a little, but most of that heat comes from the air itself. You squeeze it, you do work on it, and it warms up.",
+            "en": "Yes! Friction adds a little, but most of that heat comes from the air itself. You squeeze it, you do work on it, and it warms up.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Friction adds a little, but that's not the main story.",
+            "en": "Friction adds a little, but that's not the main story.",
+            "mood": "warm"
+          },
+          {
+            "t": "The big one is the air itself. Squeeze air, and you're doing work on it. That work shows up as heat. Hold on to that idea. It's the heart of today.",
+            "en": "The big one is the air itself. Squeeze air, and you're doing work on it. That work shows up as heat. Hold on to that idea. It's the heart of today.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5. Thermodynamics</div><i>“Branch of physics which deals with the inter–conversion between heat energy and any other form of energy is known as thermodynamics. In this branch of physics we deal with the processes involving heat, work and internal energy.”</i>",
+      "hide": [
+        "hk"
+      ],
       "run": [
         {
           "slider": "p",
@@ -413,103 +599,316 @@
           "beat": 1
         }
       ],
+      "add": [
+        {
+          "id": "d1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "heat  ⇄  any other energy",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.305
+            ],
+            "en": [
+              1,
+              0.305
+            ]
+          }
+        },
+        {
+          "id": "d2",
+          "type": "text",
+          "at": [
+            9.4,
+            2.7
+          ],
+          "text": "heat",
+          "size": 22,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.284
+            ],
+            "en": [
+              2,
+              0.284
+            ]
+          }
+        },
+        {
+          "id": "d3",
+          "type": "text",
+          "at": [
+            9.4,
+            1.7
+          ],
+          "text": "work",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.323
+            ],
+            "en": [
+              2,
+              0.323
+            ]
+          }
+        },
+        {
+          "id": "d4",
+          "type": "text",
+          "at": [
+            9.4,
+            0.7
+          ],
+          "text": "internal energy",
+          "size": 22,
+          "color": "green",
+          "cue": {
+            "hi": [
+              2,
+              0.361
+            ],
+            "en": [
+              2,
+              0.361
+            ]
+          }
+        }
+      ],
       "speak": [
         {
-          "t": "तो module की definition: physics की वो branch जो heat energy और दूसरी forms of energy के बीच inter-conversion की बात करती है, उसे thermodynamics कहते हैं।",
+          "t": "So heat can become work, and work can become heat. The branch of physics that studies this swap, between heat and every other kind of energy, is called thermodynamics.",
+          "en": "So heat can become work, and work can become heat. The branch of physics that studies this swap, between heat and every other kind of energy, is called thermodynamics.",
           "mood": "calm"
         },
         {
-          "t": "इसमें तीन चीज़ें बार बार आएँगी: heat, work, और internal energy। ये तीन नाम याद रखो, पूरा chapter इन्हीं पे चलता है।",
+          "t": "Three words will come back again and again. Heat. Work. And internal energy. The whole chapter runs on these three, and today we meet all of them properly.",
+          "en": "Three words will come back again and again. Heat. Work. And internal energy. The whole chapter runs on these three, and today we meet all of them properly.",
           "mood": "slow"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">5.1 Thermodynamic system and internal energy</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <b>Thermodynamic System:</b> <i>“A specified portion of matter consisting of one or more substances on which the effects of thermodynamic variables such as temperature, volume and pressure are to be studied, is called a system.”</i> e.g. a gas enclosed in a cylinder fitted with a piston.<br><b>Surrounding:</b> <i>“Anything outside the system, which exchanges energy with the system and which tends to change the properties of the system.”</i>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">The system</div>We'll study the air inside the cylinder. Is the piston part of the system?",
+      "speak": [
+        {
+          "t": "In thermodynamics, we always pick one thing to study, and give it a name. Let's pick the air inside this cylinder. That's our system.",
+          "en": "In thermodynamics, we always pick one thing to study, and give it a name. Let's pick the air inside this cylinder. That's our system.",
+          "mood": "calm"
+        },
+        {
+          "t": "Quick question. If the air is the system, what about the piston? Is it part of the system, or not?",
+          "en": "Quick question. If the air is the system, what about the piston? Is it part of the system, or not?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Part of the system",
+          "Outside it, part of the surrounding"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Right. The piston isn't what we're studying. It's outside, pushing on the gas and getting pushed back.",
+            "en": "Right. The piston isn't what we're studying. It's outside, pushing on the gas and getting pushed back.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Careful. We said the system is only the air.",
+            "en": "Careful. We said the system is only the air.",
+            "mood": "warm"
+          },
+          {
+            "t": "The piston is outside it, trading energy with the gas by pushing and being pushed. That makes it part of the surrounding.",
+            "en": "The piston is outside it, trading energy with the gas by pushing and being pushed. That makes it part of the surrounding.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
       "add": [
         {
           "id": "sy",
           "type": "text",
           "at": [
-            1.4,
+            1.2,
             -0.7
           ],
-          "text": "system (gas)",
-          "size": 18,
+          "text": "system: the gas",
+          "size": 20,
           "color": "orange",
-          "beat": 2
-        },
+          "cue": {
+            "hi": [
+              1,
+              0.556
+            ],
+            "en": [
+              1,
+              0.556
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.1 Thermodynamic system</div><b>System:</b> <i>“A specified portion of matter consisting of one or more substances on which the effects of thermodynamic variables such as temperature, volume and pressure are to be studied, is called a system.”</i><br><b>Surrounding:</b> <i>“Anything outside the system, which exchanges energy with the system and which tends to change the properties of the system is called its surrounding.”</i>",
+      "add": [
         {
           "id": "su",
           "type": "text",
           "at": [
-            8.6,
-            4.4
+            9.0,
+            4.5
           ],
           "text": "surrounding",
-          "size": 18,
+          "size": 20,
           "color": "green",
-          "beat": 3
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "sa",
           "type": "arrow",
           "from": [
-            9.6,
-            4.0
+            9.8,
+            4.1
           ],
           "to": [
-            9.0,
+            8.3,
             3.2
           ],
           "color": "green",
           "width": 2,
-          "beat": 3,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "un",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "universe = system + surrounding",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "पहला शब्द: system। Matter का वो हिस्सा जिस पे हम temperature, volume, pressure का असर study कर रहे हैं।",
+          "t": "Here's how it's put formally. A system is a chosen portion of matter, where we study how temperature, volume and pressure affect it. And the classic example is exactly this one: a gas in a cylinder, fitted with a piston.",
+          "en": "Here's how it's put formally. A system is a chosen portion of matter, where we study how temperature, volume and pressure affect it. And the classic example is exactly this one: a gas in a cylinder, fitted with a piston.",
           "mood": "calm"
         },
         {
-          "t": "Module का example: cylinder में बंद gas, जिस पे piston लगा है। ये orange वाली gas, यही हमारा system है।",
+          "t": "The surrounding is everything outside that trades energy with the system, and can change it. The piston, the walls of the cylinder, the air in the room.",
+          "en": "The surrounding is everything outside that trades energy with the system, and can change it. The piston, the walls of the cylinder, the air in the room.",
           "mood": "calm"
         },
         {
-          "t": "और system के बाहर जो कुछ भी है, जो उससे energy का लेन-देन करता है, वो surrounding। Piston, cylinder की दीवार, बाहर की हवा, सब surrounding।",
-          "mood": "calm"
+          "t": "Put the system and its surrounding together, and you get the universe. In thermodynamics, that's all a universe means.",
+          "en": "Put the system and its surrounding together, and you get the universe. In thermodynamics, that's all a universe means.",
+          "mood": "warm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Types of system</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <b>Heterogeneous:</b> not uniform throughout (two or more immiscible liquids) · <b>Homogeneous:</b> completely uniform (pure solid or liquid)<br><b>Isolated:</b> <i>“no exchange of matter and energy with the surrounding”</i> · <b>Universe:</b> the system and its surrounding together.",
+      "say": "<b>System = the part we study;  surrounding = everything outside it that exchanges energy;  universe = system + surrounding</b>",
+      "speak": [
+        {
+          "t": "Let's get this into your notes. System, surrounding and universe, in one line, just as it is on the board. Write it, then press the button and I'll have a look.",
+          "en": "Let's get this into your notes. System, surrounding and universe, in one line, just as it is on the board. Write it, then press the button and I'll have a look.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "System = the part we study;  surrounding = everything outside it that exchanges energy;  universe = system + surrounding",
+        "points": [
+          "System = the part we study;  surrounding = everything outside it that exchanges energy;  universe = system + surrounding"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the line about the system and the surrounding into your notes.",
+            "en": "{name}, copy the line about the system and the surrounding into your notes.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Kinds of system</div><b>Heterogeneous:</b> not uniform throughout (two or more immiscible liquids) · <b>Homogeneous:</b> completely uniform throughout (pure solid or liquid) · <b>Isolated:</b> <i>“no exchange of matter and energy with the surrounding take place”</i>",
       "hide": [
-        "hk",
         "sy",
         "su",
         "sa",
-        "g0",
-        "g1",
-        "g2",
-        "g3",
-        "g4",
-        "g5",
-        "g6",
-        "g7",
-        "g8",
-        "c1",
-        "c2",
-        "c3",
+        "un",
+        "ac1",
+        "ac2",
+        "ac3",
         "p",
-        "pa",
-        "pb",
-        "pis",
-        "ra",
-        "rb",
-        "rod"
+        "apa",
+        "apb",
+        "apis",
+        "ara",
+        "arb",
+        "arod",
+        "ag0",
+        "ag1",
+        "ag2",
+        "ag3",
+        "ag4",
+        "ag5",
+        "ag6",
+        "ag7",
+        "ag8"
       ],
       "add": [
         {
@@ -519,10 +918,19 @@
             -1.2,
             4.2
           ],
-          "text": "Heterogeneous: not uniform (oil + water)",
-          "size": 19,
+          "text": "Heterogeneous: not uniform   (oil + water)",
+          "size": 21,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.61
+            ],
+            "en": [
+              1,
+              0.61
+            ]
+          }
         },
         {
           "id": "t2",
@@ -531,10 +939,19 @@
             -1.2,
             2.9
           ],
-          "text": "Homogeneous: uniform (pure water)",
-          "size": 19,
+          "text": "Homogeneous: uniform throughout   (pure water)",
+          "size": 21,
           "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "t3",
@@ -543,48 +960,45 @@
             -1.2,
             1.6
           ],
-          "text": "Isolated: no matter, no energy exchanged",
-          "size": 19,
+          "text": "Isolated: no matter, no energy in or out",
+          "size": 21,
           "color": "yellow",
-          "beat": 3
-        },
-        {
-          "id": "t4",
-          "type": "text",
-          "at": [
-            -1.2,
-            0.3
-          ],
-          "text": "Universe = system + surrounding",
-          "size": 19,
-          "color": "green",
-          "beat": 4
+          "cue": {
+            "hi": [
+              3,
+              0.135
+            ],
+            "en": [
+              3,
+              0.135
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "System कई तरह के होते हैं। जो पूरा एक जैसा नहीं है, वो heterogeneous। जैसे तेल और पानी, जो आपस में मिलते नहीं।",
+          "t": "Systems come in a few kinds. Shake some oil and water in a bottle and wait. They split into layers. Not the same all the way through. That's a heterogeneous system.",
+          "en": "Systems come in a few kinds. Shake some oil and water in a bottle and wait. They split into layers. Not the same all the way through. That's a heterogeneous system.",
           "mood": "calm"
         },
         {
-          "t": "जो पूरा एक जैसा है, वो homogeneous। जैसे pure पानी।",
+          "t": "Pure water in a glass is the same everywhere. That's homogeneous.",
+          "en": "Pure water in a glass is the same everywhere. That's homogeneous.",
           "mood": "calm"
         },
         {
-          "t": "और isolated system: जो surrounding से न matter का लेन-देन करे, न energy का। बिल्कुल अकेला।",
+          "t": "And then the loner. A system that exchanges nothing with its surrounding. No matter goes in or out, and no energy either. That's an isolated system.",
+          "en": "And then the loner. A system that exchanges nothing with its surrounding. No matter goes in or out, and no energy either. That's an isolated system.",
           "mood": "slow"
-        },
-        {
-          "t": "और system plus surrounding, दोनों मिला के, universe।",
-          "mood": "calm"
         }
       ]
     },
     {
-      "say": "Hot tea in an ideal, perfectly sealed thermos flask. Which system is it?",
+      "say": "Hot tea in a perfect, sealed flask. Which kind of system is it?",
       "speak": [
         {
-          "t": "चलो, एक सवाल। एक ideal thermos flask, पूरी तरह बंद, उसमें गरम चाय। ये कौन सा system है?",
+          "t": "Try this one. Hot tea, in a perfect flask, sealed tight. Which kind of system is that?",
+          "en": "Try this one. Hot tea, in a perfect flask, sealed tight. Which kind of system is that?",
           "mood": "curious"
         }
       ],
@@ -597,29 +1011,70 @@
         "answer": 1,
         "right": [
           {
-            "t": "बिल्कुल सही! न चाय बाहर जा रही, न गर्मी। Matter भी नहीं, energy भी नहीं। Isolated।",
+            "t": "Exactly. No tea escapes, and no heat escapes either. No matter, no energy. Isolated.",
+            "en": "Exactly. No tea escapes, and no heat escapes either. No matter, no energy. Isolated.",
             "mood": "excited"
           }
         ],
         "wrong": [
           {
-            "t": "सोचो, ideal flask क्या करता है? चाय बाहर नहीं जाती, और गर्मी भी नहीं।",
+            "t": "Think about what a perfect flask is for.",
+            "en": "Think about what a perfect flask is for.",
             "mood": "warm"
           },
           {
-            "t": "Matter और energy, दोनों का लेन-देन बंद। ऐसे system को isolated कहते हैं।",
+            "t": "It keeps the tea in, and it keeps the heat in. Nothing crosses the wall, not matter, not energy. That's isolated.",
+            "en": "It keeps the tea in, and it keeps the heat in. Nothing crosses the wall, not matter, not energy. That's isolated.",
             "mood": "slow"
           }
         ]
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Variables and state</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <b>Thermodynamic variables:</b> composition (μ), temperature (T), volume (V), pressure (P), mass.<br><b>State:</b> <i>“The thermodynamic state of the system is its condition as identified by two independent thermodynamic variables (P, V or P, T or V, T).”</i> They are related by $PV = \\mu RT$.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Variables of a system</div>You know a gas's pressure, its volume, and how many moles there are. Can you work out its temperature?",
+      "speak": [
+        {
+          "t": "To describe a system, we use a few measurements. What it's made of and how much, its temperature, volume, pressure and mass. These are the thermodynamic variables.",
+          "en": "To describe a system, we use a few measurements. What it's made of and how much, its temperature, volume, pressure and mass. These are the thermodynamic variables.",
+          "mood": "calm"
+        },
+        {
+          "t": "Now a puzzle. Say I tell you the pressure and the volume of a gas, and how many moles there are. Can you find its temperature, without a thermometer? Here's a hint: P V equals mu R T.",
+          "en": "Now a puzzle. Say I tell you the pressure and the volume of a gas, and how many moles there are. Can you find its temperature, without a thermometer? Here's a hint: P V equals mu R T.",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Yes",
+          "No, it has to be measured",
+          "Only if the gas is hot"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Yes! Rearrange it: T equals P V over mu R. Two of them hand you the third for free.",
+            "en": "Yes! Rearrange it: T equals P V over mu R. Two of them hand you the third for free.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "You don't need a thermometer here.",
+            "en": "You don't need a thermometer here.",
+            "mood": "warm"
+          },
+          {
+            "t": "P V equals mu R T. Know P and V, and T is just P V over mu R. Two of them hand you the third.",
+            "en": "P V equals mu R T. Know P and V, and T is just P V over mu R. Two of them hand you the third.",
+            "mood": "slow"
+          }
+        ]
+      },
       "hide": [
         "t1",
         "t2",
-        "t3",
-        "t4"
+        "t3"
       ],
       "add": [
         {
@@ -627,246 +1082,1383 @@
           "type": "text",
           "at": [
             -1.2,
-            4.2
+            4.4
           ],
-          "text": "variables: μ, T, V, P, mass",
-          "size": 20,
+          "text": "variables:  composition (μ),  T,  V,  P,  mass",
+          "size": 21,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.301
+            ],
+            "en": [
+              1,
+              0.301
+            ]
+          }
         },
         {
           "id": "v2",
           "type": "text",
           "at": [
             -1.2,
-            2.6
+            2.8
           ],
           "text": "PV = μRT",
-          "size": 32,
+          "size": 36,
           "color": "yellow",
-          "beat": 2
-        },
+          "cue": {
+            "hi": [
+              2,
+              0.82
+            ],
+            "en": [
+              2,
+              0.82
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamic state</div><i>“The thermodynamic state of the system is its condition as identified by two independent thermodynamic variables (P, V or P, T or V, T).”</i>",
+      "add": [
         {
           "id": "v3",
           "type": "text",
           "at": [
             -1.2,
-            0.8
+            1.0
           ],
-          "text": "know any two of P, V, T  →  the state is fixed",
-          "size": 19,
+          "text": "any two of P, V, T  →  the state is fixed",
+          "size": 23,
           "color": "green",
-          "beat": 3
+          "cue": {
+            "hi": [
+              1,
+              0.182
+            ],
+            "en": [
+              1,
+              0.182
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "System को describe कैसे करें? Thermodynamic variables से: composition, temperature, volume, pressure, और mass।",
+          "t": "And that's the idea of a state. For a fixed amount of gas, pick any two of pressure, volume and temperature, and its state is completely fixed. P and V. Or P and T. Or V and T.",
+          "en": "And that's the idea of a state. For a fixed amount of gas, pick any two of pressure, volume and temperature, and its state is completely fixed. P and V. Or P and T. Or V and T.",
           "mood": "calm"
         },
         {
-          "t": "और ये आपस में जुड़े हैं, gas equation से: P V बराबर mu R T।",
-          "mood": "calm"
-        },
-        {
-          "t": "तो P, V, T में से कोई भी दो पता हों, तीसरा अपने आप निकल आता है। इसलिए system की state, दो independent variables से पूरी तय हो जाती है।",
+          "t": "Change even one of them, and the system is in a new state. Remember that word, state. It matters in a minute.",
+          "en": "Change even one of them, and the system is in a new state. Remember that word, state. It matters in a minute.",
           "mood": "slow"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Internal energy</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <i>“Internal energy of a system is the energy possessed by the system due to molecular motion and molecular configuration.”</i> $dU = dU_k + dU_p$.<br>No intermolecular forces (ideal gas): $dU_p = 0$, so $dU = \\mu C_v\\, dT$. <i>“It is independent of path followed.”</i> $\\Delta U = U_f - U_i$",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Internal energy</div><i>“Internal energy of a system is the energy possessed by the system due to molecular motion and molecular configuration.”</i>  $dU = dU_k + dU_p$",
       "hide": [
         "v1",
         "v2",
         "v3"
       ],
+      "run": [
+        {
+          "slider": "w",
+          "from": 0,
+          "to": 40,
+          "ms": 14000,
+          "beat": 1
+        }
+      ],
       "add": [
+        {
+          "id": "kb1",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            6,
+            0
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "kb2",
+          "type": "segment",
+          "from": [
+            0,
+            3.4
+          ],
+          "to": [
+            6,
+            3.4
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "kb3",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            3.4
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "kb4",
+          "type": "segment",
+          "from": [
+            6,
+            0
+          ],
+          "to": [
+            6,
+            3.4
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "w",
+          "type": "slider",
+          "at": [
+            [
+              100,
+              100
+            ],
+            [
+              101,
+              100
+            ]
+          ],
+          "range": [
+            0,
+            0,
+            40
+          ],
+          "hidden": true
+        },
+        {
+          "id": "km0",
+          "type": "point",
+          "at": [
+            "1+0.32*sin(1.3*w+0)",
+            "0.8+0.32*cos(1.1*w+0)"
+          ],
+          "color": "orange",
+          "size": 4,
+          "label": "",
+          "params": {
+            "w": "w"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "km1",
+          "type": "point",
+          "at": [
+            "2.4+0.32*sin(1.1*w+1)",
+            "2.4+0.32*cos(1.7*w+2)"
+          ],
+          "color": "orange",
+          "size": 4,
+          "label": "",
+          "params": {
+            "w": "w"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "km2",
+          "type": "point",
+          "at": [
+            "3.6+0.32*sin(1.9*w+2)",
+            "1.2+0.32*cos(1.2*w+4)"
+          ],
+          "color": "orange",
+          "size": 4,
+          "label": "",
+          "params": {
+            "w": "w"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "km3",
+          "type": "point",
+          "at": [
+            "4.8+0.32*sin(1.4*w+3)",
+            "2.6+0.32*cos(1.5*w+6)"
+          ],
+          "color": "orange",
+          "size": 4,
+          "label": "",
+          "params": {
+            "w": "w"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "km4",
+          "type": "point",
+          "at": [
+            "1.4+0.32*sin(1.6*w+4)",
+            "2.5+0.32*cos(1.3*w+8)"
+          ],
+          "color": "orange",
+          "size": 4,
+          "label": "",
+          "params": {
+            "w": "w"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "km5",
+          "type": "point",
+          "at": [
+            "3+0.32*sin(1.2*w+5)",
+            "2.9+0.32*cos(1.8*w+10)"
+          ],
+          "color": "orange",
+          "size": 4,
+          "label": "",
+          "params": {
+            "w": "w"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "km6",
+          "type": "point",
+          "at": [
+            "4.9+0.32*sin(1.7*w+6)",
+            "0.8+0.32*cos(1.1*w+12)"
+          ],
+          "color": "orange",
+          "size": 4,
+          "label": "",
+          "params": {
+            "w": "w"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "km7",
+          "type": "point",
+          "at": [
+            "2.2+0.32*sin(1.5*w+7)",
+            "1.5+0.32*cos(1.4*w+14)"
+          ],
+          "color": "orange",
+          "size": 4,
+          "label": "",
+          "params": {
+            "w": "w"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
         {
           "id": "u1",
           "type": "text",
           "at": [
-            -1.2,
-            4.3
+            7.0,
+            3.7
           ],
-          "text": "U = kinetic (motion) + potential (configuration)",
-          "size": 18,
+          "text": "kinetic: molecules moving",
+          "size": 20,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "u2",
           "type": "text",
           "at": [
-            -1.2,
-            2.9
+            7.0,
+            2.6
           ],
-          "text": "ideal gas: no forces → U_p = 0",
-          "size": 19,
+          "text": "potential: forces between them",
+          "size": 20,
           "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.281
+            ],
+            "en": [
+              2,
+              0.281
+            ]
+          }
         },
         {
           "id": "u3",
           "type": "text",
           "at": [
-            -1.2,
-            1.6
+            7.0,
+            1.2
           ],
-          "text": "dU = μ C_v dT     (only on T)",
-          "size": 22,
+          "text": "U = U_k + U_p",
+          "size": 28,
           "color": "yellow",
-          "beat": 2
-        },
-        {
-          "id": "u4",
-          "type": "text",
-          "at": [
-            -1.2,
-            0.0
-          ],
-          "text": "ΔU = U_f − U_i     path doesn't matter",
-          "size": 22,
-          "color": "green",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "अब सबसे ज़रूरी शब्द: internal energy। Molecules हमेशा भाग रहे हैं, ये kinetic energy। और एक दूसरे से जो forces हैं, उनसे potential energy। दोनों मिला के internal energy, U।",
+          "t": "Let's zoom right into a gas. Molecules, everywhere, and never sitting still. Even in a gas that looks perfectly calm from outside.",
+          "en": "Let's zoom right into a gas. Molecules, everywhere, and never sitting still. Even in a gas that looks perfectly calm from outside.",
           "mood": "calm"
         },
         {
-          "t": "Ideal gas में molecules के बीच कोई force नहीं, तो potential energy zero। बची सिर्फ़ kinetic, और वो सिर्फ़ temperature पे depend करती है। d U बराबर mu C v d T।",
+          "t": "Because they move, they have kinetic energy. And because they pull and push on each other, they have potential energy too, a bit like tiny springs between them.",
+          "en": "Because they move, they have kinetic energy. And because they pull and push on each other, they have potential energy too, a bit like tiny springs between them.",
           "mood": "calm"
         },
         {
-          "t": "और इसका सबसे बड़ा मतलब: U का change सिर्फ़ शुरू और आख़िर की state पे depend करता है, रास्ते पे नहीं। Delta U बराबर U final minus U initial।",
+          "t": "Add up all of that energy inside the system, and you have its internal energy, U. The kinetic part, plus the potential part.",
+          "en": "Add up all of that energy inside the system, and you have its internal energy, U. The kinetic part, plus the potential part.",
           "mood": "slow"
         }
       ]
     },
     {
-      "say": "An ideal gas goes from state A to state B, once by path 1 and once by path 2. A and B are the same both times. Compare ΔU.",
+      "say": "Ideal gas: no intermolecular forces, so $dU_p = 0$ and $dU = \\mu C_v\\,dT$. <i>“Internal energy in the absence of inter–molecular forces is simply the function of temperature and state only, it is independent of path followed.”</i>",
+      "add": [
+        {
+          "id": "u4",
+          "type": "text",
+          "at": [
+            7.0,
+            -0.2
+          ],
+          "text": "ideal gas: no forces → U_p = 0",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.288
+            ],
+            "en": [
+              1,
+              0.288
+            ]
+          }
+        },
+        {
+          "id": "u5",
+          "type": "text",
+          "at": [
+            7.0,
+            -1.5
+          ],
+          "text": "U depends only on T",
+          "size": 25,
+          "color": "green",
+          "cue": {
+            "hi": [
+              2,
+              0.503
+            ],
+            "en": [
+              2,
+              0.503
+            ]
+          }
+        }
+      ],
       "speak": [
         {
-          "t": "Check करते हैं। Ideal gas, state A से state B तक जाती है। एक बार path one से, एक बार path two से। तो delta U किसमें ज़्यादा?",
+          "t": "Now our favourite gas, the ideal gas. In an ideal gas, the molecules don't pull on each other at all. So the potential part is zero.",
+          "en": "Now our favourite gas, the ideal gas. In an ideal gas, the molecules don't pull on each other at all. So the potential part is zero.",
+          "mood": "calm"
+        },
+        {
+          "t": "What's left is only the kinetic part, and how fast molecules move is set by temperature. So for an ideal gas, internal energy depends only on temperature. d U equals mu C v d T.",
+          "en": "What's left is only the kinetic part, and how fast molecules move is set by temperature. So for an ideal gas, internal energy depends only on temperature. d U equals mu C v d T.",
+          "mood": "calm"
+        },
+        {
+          "t": "Hotter gas, faster molecules, more internal energy. Same temperature, same internal energy.",
+          "en": "Hotter gas, faster molecules, more internal energy. Same temperature, same internal energy.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "A gas goes from state A to state B, once by a short path and once by a long, winding one. Which changes its internal energy more?",
+      "speak": [
+        {
+          "t": "A gas starts in state A and ends in state B. Once it takes the short road. Once it takes a long, winding road.",
+          "en": "A gas starts in state A and ends in state B. Once it takes the short road. Once it takes a long, winding road.",
+          "mood": "calm"
+        },
+        {
+          "t": "Which trip changes its internal energy more?",
+          "en": "Which trip changes its internal energy more?",
           "mood": "curious"
         }
       ],
       "predict": {
         "options": [
-          "More along the longer path",
-          "The same both ways",
-          "Can't say without the path"
+          "The long road",
+          "Both the same",
+          "Can't say without more details"
         ],
         "answer": 1,
         "right": [
           {
-            "t": "वाह! Same। Internal energy path पे depend नहीं करती, सिर्फ़ A और B पे।",
+            "t": "Yes! Internal energy depends only on the state. Same start, same finish, same change. The road doesn't matter.",
+            "en": "Yes! Internal energy depends only on the state. Same start, same finish, same change. The road doesn't matter.",
             "mood": "excited"
           }
         ],
         "wrong": [
           {
-            "t": "यहीं सब फँसते हैं।",
+            "t": "This is where most people slip.",
+            "en": "This is where most people slip.",
             "mood": "warm"
           },
           {
-            "t": "U सिर्फ़ state पे depend करता है। A और B same, तो delta U same, रास्ता कोई भी हो।",
+            "t": "U depends only on the state, and the state is fixed by where you are, not how you got there. Same A, same B, same change in U.",
+            "en": "U depends only on the state, and the state is fixed by where you are, not how you got there. Same A, same B, same change in U.",
             "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "kb1",
+        "kb2",
+        "kb3",
+        "kb4",
+        "w",
+        "km0",
+        "km1",
+        "km2",
+        "km3",
+        "km4",
+        "km5",
+        "km6",
+        "km7",
+        "u1",
+        "u2",
+        "u3",
+        "u4",
+        "u5"
+      ],
+      "add": [
+        {
+          "id": "pA",
+          "type": "point",
+          "at": [
+            1,
+            0.4
+          ],
+          "color": "yellow",
+          "size": 6,
+          "label": "A",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pB",
+          "type": "point",
+          "at": [
+            9,
+            3.8
+          ],
+          "color": "yellow",
+          "size": 6,
+          "label": "B",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pr1",
+          "type": "curve",
+          "fn": "0.4+3.4*(x-1)/8",
+          "domain": [
+            1,
+            9
+          ],
+          "color": "white",
+          "width": 2,
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "pr2",
+          "type": "curve",
+          "fn": "0.4+3.4*((x-1)/8)^3+1.8*sin(3.1416*(x-1)/8)+0.5*sin(6.2832*(x-1)/8)",
+          "domain": [
+            1,
+            9
+          ],
+          "color": "orange",
+          "width": 2,
+          "cue": {
+            "hi": [
+              1,
+              0.682
+            ],
+            "en": [
+              1,
+              0.682
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "$\\Delta U = U_f - U_i$: it depends only on the initial and final states, not on the path.",
+      "add": [
+        {
+          "id": "u6",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.7
+          ],
+          "text": "ΔU = U_f − U_i     (the path doesn't matter)",
+          "size": 23,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Think of climbing to the top floor of a building. Stairs or lift, you end up at the same height. Your height only depends on which floor you're on, not how you got there.",
+          "en": "Think of climbing to the top floor of a building. Stairs or lift, you end up at the same height. Your height only depends on which floor you're on, not how you got there.",
+          "mood": "calm"
+        },
+        {
+          "t": "Internal energy is like that height. Delta U is simply U final minus U initial. The path doesn't matter.",
+          "en": "Internal energy is like that height. Delta U is simply U final minus U initial. The path doesn't matter.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<b>ΔU = U_f − U_i;  for an ideal gas U depends only on T, not on the path</b>",
+      "speak": [
+        {
+          "t": "Into your notes. Delta U equals U final minus U initial, and for an ideal gas, U depends only on temperature, never on the path.",
+          "en": "Into your notes. Delta U equals U final minus U initial, and for an ideal gas, U depends only on temperature, never on the path.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "ΔU = U_f − U_i;  for an ideal gas U depends only on T, not on the path",
+        "points": [
+          "ΔU = U_f − U_i;  for an ideal gas U depends only on T, not on the path"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, write the delta U line in, just one line.",
+            "en": "{name}, write the delta U line in, just one line.",
+            "mood": "warm"
           }
         ]
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamic processes · sign convention</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <i>“Thermodynamic process is said to take place if change occurs in the state of a thermodynamic system.”</i><br>Heat gained by a system: <b>+</b> · heat lost: <b>−</b> · work done <b>by</b> a system: <b>+</b> · work done <b>on</b> the system: <b>−</b> · increase in internal energy: <b>+</b> · decrease: <b>−</b>",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Sign convention</div>I push the piston in and squeeze the gas. Did the gas do work, or was work done on the gas?",
+      "speak": [
+        {
+          "t": "Now we need to keep accounts. Heat and work flow in and out of the system, so we need plus and minus signs that everyone agrees on.",
+          "en": "Now we need to keep accounts. Heat and work flow in and out of the system, so we need plus and minus signs that everyone agrees on.",
+          "mood": "calm"
+        },
+        {
+          "t": "Here's our cylinder again. I push the piston in and squeeze the gas. Who did the work? The gas, or me, on the gas?",
+          "en": "Here's our cylinder again. I push the piston in and squeeze the gas. Who did the work? The gas, or me, on the gas?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "The gas did work",
+          "Work was done on the gas"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Right. I pushed, the gas got squeezed. Work was done on the gas.",
+            "en": "Right. I pushed, the gas got squeezed. Work was done on the gas.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "The gas didn't push anything here. It got pushed.",
+            "en": "The gas didn't push anything here. It got pushed.",
+            "mood": "warm"
+          },
+          {
+            "t": "So work was done on the gas, by me.",
+            "en": "So work was done on the gas, by me.",
+            "mood": "slow"
+          }
+        ]
+      },
       "hide": [
-        "u1",
-        "u2",
-        "u3",
-        "u4"
+        "pA",
+        "pB",
+        "pr1",
+        "pr2",
+        "u6"
       ],
       "add": [
         {
-          "id": "s0",
-          "type": "text",
-          "at": [
-            -1.2,
-            4.6
+          "id": "xc1",
+          "type": "segment",
+          "from": [
+            0,
+            0
           ],
-          "text": "Sign convention",
-          "size": 22,
-          "color": "yellow",
-          "beat": 1
+          "to": [
+            8.5,
+            0
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
+        {
+          "id": "xc2",
+          "type": "segment",
+          "from": [
+            0,
+            3
+          ],
+          "to": [
+            8.5,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "xc3",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "q",
+          "type": "slider",
+          "at": [
+            [
+              100,
+              100
+            ],
+            [
+              101,
+              100
+            ]
+          ],
+          "range": [
+            0,
+            0,
+            2
+          ],
+          "hidden": true
+        },
+        {
+          "id": "xpa",
+          "type": "point",
+          "at": [
+            "6+q",
+            0
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "q": "q"
+          }
+        },
+        {
+          "id": "xpb",
+          "type": "point",
+          "at": [
+            "6+q",
+            3
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "q": "q"
+          }
+        },
+        {
+          "id": "xpis",
+          "type": "segment",
+          "from": "xpa",
+          "to": "xpb",
+          "color": "yellow",
+          "width": 7,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "xra",
+          "type": "point",
+          "at": [
+            "6+q",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "q": "q"
+          }
+        },
+        {
+          "id": "xrb",
+          "type": "point",
+          "at": [
+            "10+q",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "q": "q"
+          }
+        },
+        {
+          "id": "xrod",
+          "type": "segment",
+          "from": "xra",
+          "to": "xrb",
+          "color": "yellow",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "xg0",
+          "type": "point",
+          "at": [
+            "1*(6+q)/6",
+            0.7
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "xg1",
+          "type": "point",
+          "at": [
+            "2.2*(6+q)/6",
+            2.1
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "xg2",
+          "type": "point",
+          "at": [
+            "3.1*(6+q)/6",
+            1.0
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "xg3",
+          "type": "point",
+          "at": [
+            "4.3*(6+q)/6",
+            2.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "xg4",
+          "type": "point",
+          "at": [
+            "5.1*(6+q)/6",
+            0.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "xg5",
+          "type": "point",
+          "at": [
+            "1.6*(6+q)/6",
+            1.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "xg6",
+          "type": "point",
+          "at": [
+            "3.8*(6+q)/6",
+            1.8
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "xg7",
+          "type": "point",
+          "at": [
+            "2.6*(6+q)/6",
+            0.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "xg8",
+          "type": "point",
+          "at": [
+            "4.9*(6+q)/6",
+            1.5
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "q": "q"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "run": [
+        {
+          "slider": "q",
+          "from": 0,
+          "to": -2.5,
+          "ms": 2200,
+          "beat": 2
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Sign convention</div><b>Heat gained</b> by a system: + · <b>heat lost</b>: − · <b>work done by</b> the system: + · <b>work done on</b> the system: − · <b>increase</b> in internal energy: + · <b>decrease</b>: −",
+      "hide": [
+        "xc1",
+        "xc2",
+        "xc3",
+        "q",
+        "xpa",
+        "xpb",
+        "xpis",
+        "xra",
+        "xrb",
+        "xrod",
+        "xg0",
+        "xg1",
+        "xg2",
+        "xg3",
+        "xg4",
+        "xg5",
+        "xg6",
+        "xg7",
+        "xg8"
+      ],
+      "add": [
         {
           "id": "s1",
           "type": "text",
           "at": [
             -1.2,
-            3.3
+            4.2
           ],
-          "text": "heat gained  +        heat lost  −",
-          "size": 20,
+          "text": "heat gained  +          heat lost  −",
+          "size": 23,
           "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              1,
+              0.515
+            ],
+            "en": [
+              1,
+              0.515
+            ]
+          }
         },
         {
           "id": "s2",
           "type": "text",
           "at": [
             -1.2,
-            2.0
+            2.8
           ],
-          "text": "work BY system  +        work ON system  −",
-          "size": 20,
+          "text": "work BY system  +          work ON system  −",
+          "size": 23,
           "color": "white",
-          "beat": 3
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "s3",
           "type": "text",
           "at": [
             -1.2,
-            0.7
+            1.4
           ],
-          "text": "U increases  +        U decreases  −",
-          "size": 20,
+          "text": "U increases  +          U decreases  −",
+          "size": 23,
           "color": "white",
-          "beat": 4
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "जब system की state बदलती है, उसे thermodynamic process कहते हैं। और process में heat और work का हिसाब रखने के लिए, signs पक्के करने होंगे।",
+          "t": "Here are the rules. Think of the system as you, and energy as money. Heat coming in is like getting paid. Plus. Heat going out, minus.",
+          "en": "Here are the rules. Think of the system as you, and energy as money. Heat coming in is like getting paid. Plus. Heat going out, minus.",
           "mood": "calm"
         },
         {
-          "t": "System ने heat ली, तो positive। Heat दी, तो negative।",
+          "t": "Work done by the system, like the gas pushing a piston out, is plus. Work done on the system, like my squeeze just now, is minus.",
+          "en": "Work done by the system, like the gas pushing a piston out, is plus. Work done on the system, like my squeeze just now, is minus.",
           "mood": "calm"
         },
         {
-          "t": "System ने work किया, जैसे gas ने piston को धकेला, तो positive। System पे work हुआ, जैसे हमने piston दबाया, तो negative।",
+          "t": "And internal energy going up is plus, going down is minus. Learn this table cold. Every first law question in your exam depends on it.",
+          "en": "And internal energy going up is plus, going down is minus. Learn this table cold. Every first law question in your exam depends on it.",
           "mood": "slow"
-        },
-        {
-          "t": "और internal energy बढ़ी तो positive, घटी तो negative। ये table रट लो, NEET में बहुत काम आएगा।",
-          "mood": "warm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Indicator diagram or P–V diagram</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <i>“P–V diagram is a graph between the volume V and the pressure P of the system.”</i> A: the initial state $(P_i, V_i)$, B: the final state $(P_f, V_f)$; <i>“With the help of the indicator diagram we calculate the amount of work done by the gas or on the gas during expansion or compression.”</i>",
+      "say": "<b>Heat in +, heat out −;  work by the system +, work on the system −;  U up +, U down −</b>",
+      "speak": [
+        {
+          "t": "Write the sign table into your notes, all three lines.",
+          "en": "Write the sign table into your notes, all three lines.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Heat in +, heat out −;  work by the system +, work on the system −;  U up +, U down −",
+        "points": [
+          "Heat in +, heat out −;  work by the system +, work on the system −;  U up +, U down −"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the three sign rules in.",
+            "en": "{name}, copy the three sign rules in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Indicator diagram or P–V diagram</div><i>“P–V diagram is a graph between the volume V and the pressure P of the system.”</i> Volume along x, pressure along y. A is the initial state $(P_i, V_i)$, B the final state $(P_f, V_f)$; the points between are the intermediate states.",
       "hide": [
-        "s0",
         "s1",
         "s2",
         "s3"
       ],
       "add": [
         {
-          "id": "ax",
+          "id": "gax",
           "type": "arrow",
           "from": [
             0,
@@ -878,12 +2470,21 @@
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "ay",
+          "id": "gay",
           "type": "arrow",
           "from": [
             0,
@@ -895,36 +2496,63 @@
           ],
           "color": "gray",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "axl",
+          "id": "gxl",
           "type": "text",
           "at": [
-            11.5,
-            -0.5
+            11.6,
+            -0.55
           ],
           "text": "V",
           "size": 18,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "ayl",
+          "id": "gyl",
           "type": "text",
           "at": [
-            -0.7,
+            -0.75,
             4.7
           ],
           "text": "P",
           "size": 18,
           "color": "gray",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "id": "pv",
+          "id": "gpv",
           "type": "curve",
           "fn": "0.6+7/(x+0.5)",
           "domain": [
@@ -933,10 +2561,19 @@
           ],
           "color": "white",
           "width": 3,
-          "beat": 2
+          "cue": {
+            "hi": [
+              3,
+              0.138
+            ],
+            "en": [
+              3,
+              0.138
+            ]
+          }
         },
         {
-          "id": "A",
+          "id": "gA",
           "type": "point",
           "at": [
             1.5,
@@ -944,11 +2581,20 @@
           ],
           "color": "yellow",
           "size": 5,
-          "beat": 2,
-          "label": "A (Pi, Vi)"
+          "label": "A (Pi, Vi)",
+          "cue": {
+            "hi": [
+              2,
+              0.591
+            ],
+            "en": [
+              2,
+              0.591
+            ]
+          }
         },
         {
-          "id": "B",
+          "id": "gB",
           "type": "point",
           "at": [
             9,
@@ -956,145 +2602,966 @@
           ],
           "color": "yellow",
           "size": 5,
-          "beat": 3,
-          "label": "B (Pf, Vf)"
+          "label": "B (Pf, Vf)",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "अब एक graph, जो पूरे chapter में साथ रहेगा: P V diagram, या indicator diagram। X axis पे volume, Y axis पे pressure।",
+          "t": "Now a picture we'll use for the whole chapter. Volume along the x axis, pressure along the y axis. It's called the P V diagram, or the indicator diagram.",
+          "en": "Now a picture we'll use for the whole chapter. Volume along the x axis, pressure along the y axis. It's called the P V diagram, or the indicator diagram.",
           "mood": "calm"
         },
         {
-          "t": "Point A, शुरुआत की state: P i, V i।",
+          "t": "Every point on it is one state of the gas, because two variables fix a state. Here's the start, A, with pressure P i and volume V i.",
+          "en": "Every point on it is one state of the gas, because two variables fix a state. Here's the start, A, with pressure P i and volume V i.",
           "mood": "calm"
         },
         {
-          "t": "Point B, आख़िर की state: P f, V f। और बीच की curve, बीच की सारी states। इसी graph से हम निकालेंगे कि gas ने कितना work किया।",
-          "mood": "calm"
+          "t": "Here's the end, B. And this curve joins them through every state in between. Keep this picture in mind, because there's work hiding in it.",
+          "en": "Here's the end, B. And this curve joins them through every state in between. Keep this picture in mind, because there's work hiding in it.",
+          "mood": "curious"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">5.2 Work done by thermodynamic system</div><span style=\"font-size:.8em;opacity:.7\">Module §5.2</span> Force on the piston $F = PA$. Pushed out a small $dx$: $dW = F\\,dx = PA\\,dx$, and $dV = A\\,dx$, so $dW = P\\,dV$.<br>$W = \\int_{V_i}^{V_f} P\\,dV$. <i>“Hence the work done by a gas is equal to the area under P–V graph.”</i>",
-      "add": [
-        {
-          "id": "ar",
-          "type": "shade",
-          "from": 1.5,
-          "to": 9,
-          "curve": "pv",
-          "color": "orange",
-          "beat": 3
-        },
-        {
-          "id": "w1",
-          "type": "text",
-          "at": [
-            3.0,
-            4.6
-          ],
-          "text": "dW = P dV",
-          "size": 22,
-          "color": "white",
-          "beat": 1
-        },
-        {
-          "id": "w2",
-          "type": "text",
-          "at": [
-            3.0,
-            3.6
-          ],
-          "text": "W = area under P–V",
-          "size": 22,
-          "color": "orange",
-          "beat": 3
-        }
-      ],
-      "speak": [
-        {
-          "t": "तो work कितना? Gas piston पे pressure P डालती है। Piston का area A, तो force P A। Piston थोड़ा सा dx बाहर खिसका, तो work d W बराबर P A d x।",
-          "mood": "calm"
-        },
-        {
-          "t": "और A गुणा d x क्या है? Volume का बढ़ना, d V। तो d W बराबर P d V।",
-          "mood": "calm"
-        },
-        {
-          "t": "सारे छोटे छोटे टुकड़े जोड़ो, V i से V f तक। ये क्या है? P V graph के नीचे का पूरा area!",
-          "mood": "excited"
-        },
-        {
-          "t": "तो याद रखो: gas का किया work, P V graph के नीचे का area।",
-          "mood": "slow"
-        }
-      ]
-    },
-    {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Cases</div><span style=\"font-size:.8em;opacity:.7\">Module §5.2</span> (i) Volume constant: $W = 0$ · (ii) volume increasing: $W_{AB} > 0$, the shaded area · (iii) volume decreasing: $W_{AB} < 0$, minus the shaded area.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamic processes</div><b>Cyclic:</b> returns to its initial state · <b>Non–cyclic:</b> does not · <b>Quasi–static:</b> so slow that at every instant T and P are the same in all parts · <b>Reversible:</b> heat and work exactly retraced in the reverse process, system and surroundings left in their initial states. <i>“In nature the processes are irreversible.”</i>",
       "hide": [
-        "w1",
-        "w2"
+        "gax",
+        "gay",
+        "gxl",
+        "gyl",
+        "gpv",
+        "gA",
+        "gB"
       ],
       "add": [
         {
           "id": "k1",
           "type": "text",
           "at": [
-            4.0,
-            4.6
+            -1.2,
+            4.4
           ],
-          "text": "V same → W = 0",
+          "text": "cyclic: comes back to the start     non-cyclic: doesn't",
           "size": 20,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.514
+            ],
+            "en": [
+              1,
+              0.514
+            ]
+          }
         },
         {
           "id": "k2",
           "type": "text",
           "at": [
-            4.0,
-            3.8
+            -1.2,
+            3.1
           ],
-          "text": "V ↑ → W > 0 (by the gas)",
+          "text": "quasi-static: so slow, T and P are even everywhere",
           "size": 20,
-          "color": "green",
-          "beat": 2
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "k3",
           "type": "text",
           "at": [
-            4.0,
-            3.0
+            -1.2,
+            1.8
           ],
-          "text": "V ↓ → W < 0 (on the gas)",
+          "text": "reversible: can be exactly undone (an ideal)",
           "size": 20,
-          "color": "red",
-          "beat": 3
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.5
+          ],
+          "text": "real processes in nature: irreversible",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              4,
+              0.275
+            ],
+            "en": [
+              4,
+              0.275
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "तीन cases। Volume बदला ही नहीं, तो graph के नीचे कोई चौड़ाई नहीं, area zero। Work zero।",
+          "t": "When the state of a system changes, we call it a thermodynamic process. A few kinds you should know by name. If the system comes back to exactly where it started, it's a cyclic process. If it doesn't, non-cyclic.",
+          "en": "When the state of a system changes, we call it a thermodynamic process. A few kinds you should know by name. If the system comes back to exactly where it started, it's a cyclic process. If it doesn't, non-cyclic.",
           "mood": "calm"
         },
         {
-          "t": "Volume बढ़ा, gas फैली, piston को धकेला। Work positive, बराबर shaded area।",
+          "t": "If it happens so slowly that, at every moment, the whole gas has the same temperature and pressure everywhere, it's quasi-static. Slow and gentle.",
+          "en": "If it happens so slowly that, at every moment, the whole gas has the same temperature and pressure everywhere, it's quasi-static. Slow and gentle.",
           "mood": "calm"
         },
         {
-          "t": "Volume घटा, यानी gas को दबाया। Work negative, minus shaded area। ये वही sign convention है जो अभी पढ़ा।",
+          "t": "And a reversible process is one you could run backwards, with every bit of heat and work exactly undone, the system and its surroundings back as they were.",
+          "en": "And a reversible process is one you could run backwards, with every bit of heat and work exactly undone, the system and its surroundings back as they were.",
           "mood": "calm"
+        },
+        {
+          "t": "Can you un-burn a matchstick? Un-break an egg? No. Real processes in nature are irreversible. Reversible is a perfect ideal: very useful for calculating, never quite real.",
+          "en": "Can you un-burn a matchstick? Un-break an egg? No. Real processes in nature are irreversible. Reversible is a perfect ideal: very useful for calculating, never quite real.",
+          "mood": "curious"
         }
       ]
     },
     {
-      "say": "A gas is squeezed from 3 L to 1 L at a constant pressure. The work done BY the gas is…",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.2 Work done by a gas</div>The gas pushes on the piston (area A) with pressure P, and the piston moves out a tiny distance $dx$. <b>Write the work done by the gas in terms of P and the change in volume.</b>",
+      "hide": [
+        "k1",
+        "k2",
+        "k3",
+        "k4"
+      ],
+      "run": [
+        {
+          "slider": "r",
+          "from": 0,
+          "to": 1.2,
+          "ms": 1800,
+          "beat": 2
+        }
+      ],
+      "add": [
+        {
+          "id": "yc1",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            8.5,
+            0
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yc2",
+          "type": "segment",
+          "from": [
+            0,
+            3
+          ],
+          "to": [
+            8.5,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yc3",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "r",
+          "type": "slider",
+          "at": [
+            [
+              100,
+              100
+            ],
+            [
+              101,
+              100
+            ]
+          ],
+          "range": [
+            0,
+            0,
+            2
+          ],
+          "hidden": true
+        },
+        {
+          "id": "ypa",
+          "type": "point",
+          "at": [
+            "6+r",
+            0
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "r": "r"
+          }
+        },
+        {
+          "id": "ypb",
+          "type": "point",
+          "at": [
+            "6+r",
+            3
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "r": "r"
+          }
+        },
+        {
+          "id": "ypis",
+          "type": "segment",
+          "from": "ypa",
+          "to": "ypb",
+          "color": "yellow",
+          "width": 7,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yra",
+          "type": "point",
+          "at": [
+            "6+r",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "r": "r"
+          }
+        },
+        {
+          "id": "yrb",
+          "type": "point",
+          "at": [
+            "10+r",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "r": "r"
+          }
+        },
+        {
+          "id": "yrod",
+          "type": "segment",
+          "from": "yra",
+          "to": "yrb",
+          "color": "yellow",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yg0",
+          "type": "point",
+          "at": [
+            "1*(6+r)/6",
+            0.7
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "r": "r"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yg1",
+          "type": "point",
+          "at": [
+            "2.2*(6+r)/6",
+            2.1
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "r": "r"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yg2",
+          "type": "point",
+          "at": [
+            "3.1*(6+r)/6",
+            1.0
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "r": "r"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yg3",
+          "type": "point",
+          "at": [
+            "4.3*(6+r)/6",
+            2.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "r": "r"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yg4",
+          "type": "point",
+          "at": [
+            "5.1*(6+r)/6",
+            0.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "r": "r"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yg5",
+          "type": "point",
+          "at": [
+            "1.6*(6+r)/6",
+            1.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "r": "r"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yg6",
+          "type": "point",
+          "at": [
+            "3.8*(6+r)/6",
+            1.8
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "r": "r"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yg7",
+          "type": "point",
+          "at": [
+            "2.6*(6+r)/6",
+            0.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "r": "r"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "yg8",
+          "type": "point",
+          "at": [
+            "4.9*(6+r)/6",
+            1.5
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "r": "r"
+          },
+          "cue": {
+            "hi": [
+              1,
+              0.313
+            ],
+            "en": [
+              1,
+              0.313
+            ]
+          }
+        },
+        {
+          "id": "wf",
+          "type": "text",
+          "at": [
+            9.8,
+            4.5
+          ],
+          "text": "F = P × A",
+          "size": 23,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.626
+            ],
+            "en": [
+              1,
+              0.626
+            ]
+          }
+        },
+        {
+          "id": "wd",
+          "type": "text",
+          "at": [
+            9.8,
+            3.6
+          ],
+          "text": "moves out dx",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
       "speak": [
         {
-          "t": "Quick check। Constant pressure पे gas को three litre से one litre तक दबाया गया। Gas का किया work कैसा होगा?",
+          "t": "Now the big one. How much work does a gas do? The gas pushes on the piston with pressure P. The piston has area A, so the force on it is P times A.",
+          "en": "Now the big one. How much work does a gas do? The gas pushes on the piston with pressure P. The piston has area A, so the force on it is P times A.",
+          "mood": "calm"
+        },
+        {
+          "t": "Now let the piston slide out a tiny distance, d x.",
+          "en": "Now let the piston slide out a tiny distance, d x.",
+          "mood": "calm"
+        },
+        {
+          "t": "Your turn. Work is force times distance. Try to write the work done by the gas, but in terms of P and the change in volume. Go as far as you can on the pad. Getting stuck is completely fine.",
+          "en": "Your turn. Work is force times distance. Try to write the work done by the gas, but in terms of P and the change in volume. Go as far as you can on the pad. Getting stuck is completely fine.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 2,
+      "try": true
+    },
+    {
+      "say": "$dW = F\\,dx = PA\\,dx$ and $A\\,dx = dV$, so $dW = P\\,dV$. For a finite change, $W = \\int_{V_i}^{V_f} P\\,dV$.",
+      "add": [
+        {
+          "id": "w1",
+          "type": "text",
+          "at": [
+            9.8,
+            2.4
+          ],
+          "text": "dW = PA dx",
+          "size": 23,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.14
+            ],
+            "en": [
+              1,
+              0.14
+            ]
+          }
+        },
+        {
+          "id": "w2",
+          "type": "text",
+          "at": [
+            9.8,
+            1.3
+          ],
+          "text": "A dx = dV",
+          "size": 23,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.688
+            ],
+            "en": [
+              2,
+              0.688
+            ]
+          }
+        },
+        {
+          "id": "w3",
+          "type": "text",
+          "at": [
+            9.8,
+            0.0
+          ],
+          "text": "dW = P dV",
+          "size": 30,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's look. Work is force times distance, so d W is P A d x. Most people get this far.",
+          "en": "Let's look. Work is force times distance, so d W is P A d x. Most people get this far.",
+          "mood": "calm"
+        },
+        {
+          "t": "Now look at A times d x. The area of the piston, times how far it moved. What is that, really? It's exactly how much the volume grew. d V.",
+          "en": "Now look at A times d x. The area of the piston, times how far it moved. What is that, really? It's exactly how much the volume grew. d V.",
+          "mood": "curious"
+        },
+        {
+          "t": "So d W equals P d V. Pressure times the change in volume. No piston area, no distance. Just P and V.",
+          "en": "So d W equals P d V. Pressure times the change in volume. No piston area, no distance. Just P and V.",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "<i>“Hence the work done by a gas is equal to the area under P–V graph.”</i>",
+      "hide": [
+        "yc1",
+        "yc2",
+        "yc3",
+        "r",
+        "ypa",
+        "ypb",
+        "ypis",
+        "yra",
+        "yrb",
+        "yrod",
+        "yg0",
+        "yg1",
+        "yg2",
+        "yg3",
+        "yg4",
+        "yg5",
+        "yg6",
+        "yg7",
+        "yg8",
+        "wf",
+        "wd",
+        "w1",
+        "w2",
+        "w3"
+      ],
+      "add": [
+        {
+          "id": "hax",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            12,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "hay",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.9
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "hxl",
+          "type": "text",
+          "at": [
+            11.6,
+            -0.55
+          ],
+          "text": "V",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "hyl",
+          "type": "text",
+          "at": [
+            -0.75,
+            4.7
+          ],
+          "text": "P",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "hpv",
+          "type": "curve",
+          "fn": "0.6+7/(x+0.5)",
+          "domain": [
+            1.5,
+            9
+          ],
+          "color": "white",
+          "width": 3,
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "hsh",
+          "type": "shade",
+          "from": 1.5,
+          "to": 9,
+          "curve": "hpv",
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.426
+            ],
+            "en": [
+              2,
+              0.426
+            ]
+          }
+        },
+        {
+          "id": "hwa",
+          "type": "text",
+          "at": [
+            3.2,
+            4.6
+          ],
+          "text": "W = area under the P–V curve",
+          "size": 23,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Back to our P V diagram. Each tiny bit of expansion does P times d V of work. On the graph, that's a thin strip under the curve. Height P, width d V.",
+          "en": "Back to our P V diagram. Each tiny bit of expansion does P times d V of work. On the graph, that's a thin strip under the curve. Height P, width d V.",
+          "mood": "calm"
+        },
+        {
+          "t": "Add up all the strips, from V i to V f, and you've coloured in the whole area under the curve.",
+          "en": "Add up all the strips, from V i to V f, and you've coloured in the whole area under the curve.",
+          "mood": "slow"
+        },
+        {
+          "t": "So the work done by a gas is the area under the P V graph. That's what the integral of P d V means. Now you can see work, not just calculate it.",
+          "en": "So the work done by a gas is the area under the P V graph. That's what the integral of P d V means. Now you can see work, not just calculate it.",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "<b>dW = P dV,  so  W = ∫P dV = the area under the P–V graph</b>",
+      "speak": [
+        {
+          "t": "This one's important. Write: d W equals P d V, so the work is the integral of P d V, the area under the P V graph.",
+          "en": "This one's important. Write: d W equals P d V, so the work is the integral of P d V, the area under the P V graph.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "dW = P dV,  so  W = ∫P dV = the area under the P–V graph",
+        "points": [
+          "dW = P dV,  so  W = ∫P dV = the area under the P–V graph"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, write the work line in.",
+            "en": "{name}, write the work line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "A gas is squeezed from 3 L to 1 L at constant pressure. The work done BY the gas is…",
+      "speak": [
+        {
+          "t": "Use it straight away. A gas is squeezed from three litres down to one litre, at constant pressure. The work done by the gas: positive, zero, or negative?",
+          "en": "Use it straight away. A gas is squeezed from three litres down to one litre, at constant pressure. The work done by the gas: positive, zero, or negative?",
           "mood": "curious"
         }
       ],
@@ -1107,72 +3574,882 @@
         "answer": 2,
         "right": [
           {
-            "t": "सही! Volume घटा, तो gas पे work हुआ। Gas का work negative।",
+            "t": "Yes. The volume went down, so the gas got pushed. The work done by the gas is negative.",
+            "en": "Yes. The volume went down, so the gas got pushed. The work done by the gas is negative.",
             "mood": "excited"
           }
         ],
         "wrong": [
           {
-            "t": "Volume देखो: तीन से एक, घटा।",
+            "t": "Look at the volume. Three to one, it shrank.",
+            "en": "Look at the volume. Three to one, it shrank.",
             "mood": "warm"
           },
           {
-            "t": "Volume घटे तो work gas पे होता है, यानी gas का work negative।",
+            "t": "When the volume shrinks, work is done on the gas, so the work done by the gas is negative. The same sign rule as before.",
+            "en": "When the volume shrinks, work is done on the gas, so the work done by the gas is negative. The same sign rule as before.",
             "mood": "slow"
           }
         ]
       }
     },
     {
-      "say": "Pause the lecture and write it in your own words.",
-      "speak": [
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Cases</div>(i) Volume constant: $W = 0$ · (ii) volume increasing: $W_{AB} > 0$, the shaded area · (iii) volume decreasing: $W_{AB} < 0$, minus the shaded area",
+      "hide": [
+        "hwa"
+      ],
+      "add": [
         {
-          "t": "चलो, यहाँ एक minute रुकते हैं। बहुत कुछ हो गया।",
-          "mood": "warm"
+          "id": "c1",
+          "type": "text",
+          "at": [
+            6.4,
+            4.6
+          ],
+          "text": "V constant → W = 0",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
-          "t": "{name}, pen उठाओ। अपने words में लिखो: system और surrounding, internal energy किस पे depend करती है, sign convention, और P V graph से work कैसे निकालते हैं। मैं wait कर रहा हूँ।",
+          "id": "c2",
+          "type": "text",
+          "at": [
+            6.4,
+            3.9
+          ],
+          "text": "V increasing → W = + area",
+          "size": 21,
+          "color": "green",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "at": [
+            6.4,
+            3.2
+          ],
+          "text": "V decreasing → W = − area",
+          "size": 21,
+          "color": "red",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "So, three cases. If the volume doesn't change, there's no width under the graph. Zero area, zero work.",
+          "en": "So, three cases. If the volume doesn't change, there's no width under the graph. Zero area, zero work.",
+          "mood": "calm"
+        },
+        {
+          "t": "If the volume goes up, the gas pushes out. The work is positive, equal to the area.",
+          "en": "If the volume goes up, the gas pushes out. The work is positive, equal to the area.",
+          "mood": "calm"
+        },
+        {
+          "t": "If the volume goes down, the work is negative, minus the area. On a graph, moving right means positive work, moving left means negative.",
+          "en": "If the volume goes down, the work is negative, minus the area. On a graph, moving right means positive work, moving left means negative.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Cyclic process</div>A gas goes round a clockwise loop on the P–V diagram and comes back to where it started. The net work done by the gas is…",
+      "speak": [
+        {
+          "t": "One last case. A gas expands along the top at high pressure, then gets squeezed back along the bottom at low pressure. A clockwise loop, ending exactly where it started.",
+          "en": "One last case. A gas expands along the top at high pressure, then gets squeezed back along the bottom at low pressure. A clockwise loop, ending exactly where it started.",
+          "mood": "calm"
+        },
+        {
+          "t": "Over the whole loop, is the net work done by the gas positive, zero, or negative?",
+          "en": "Over the whole loop, is the net work done by the gas positive, zero, or negative?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Positive",
+          "Zero, it came back to the start",
+          "Negative"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Lovely. Going right along the top, at high pressure, the gas does a lot of positive work. Coming back along the bottom, at low pressure, there's less negative work. More out than in: positive.",
+            "en": "Lovely. Going right along the top, at high pressure, the gas does a lot of positive work. Coming back along the bottom, at low pressure, there's less negative work. More out than in: positive.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Coming back to the start doesn't mean zero work.",
+            "en": "Coming back to the start doesn't mean zero work.",
+            "mood": "warm"
+          },
+          {
+            "t": "Along the top it expands at high pressure: big positive work. Along the bottom it's squeezed at low pressure: smaller negative work. What's left over is positive.",
+            "en": "Along the top it expands at high pressure: big positive work. Along the bottom it's squeezed at low pressure: smaller negative work. What's left over is positive.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "hax",
+        "hay",
+        "hxl",
+        "hyl",
+        "hpv",
+        "hsh",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "add": [
+        {
+          "id": "lax",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            12,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "lay",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.9
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "lxl",
+          "type": "text",
+          "at": [
+            11.6,
+            -0.55
+          ],
+          "text": "V",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "lyl",
+          "type": "text",
+          "at": [
+            -0.75,
+            4.7
+          ],
+          "text": "P",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "lc1",
+          "type": "arrow",
+          "from": [
+            2,
+            4
+          ],
+          "to": [
+            7,
+            4
+          ],
+          "color": "green",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "lc2",
+          "type": "arrow",
+          "from": [
+            7,
+            4
+          ],
+          "to": [
+            7,
+            1
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "lc3",
+          "type": "arrow",
+          "from": [
+            7,
+            1
+          ],
+          "to": [
+            2,
+            1
+          ],
+          "color": "red",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "lc4",
+          "type": "arrow",
+          "from": [
+            2,
+            1
+          ],
+          "to": [
+            2,
+            4
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "<b>Cyclic process:</b> $W_{clockwise} = +$ area enclosed · $W_{anticlockwise} = -$ area enclosed",
+      "add": [
+        {
+          "id": "lar",
+          "type": "polygon",
+          "pts": [
+            [
+              2,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "lt1",
+          "type": "text",
+          "at": [
+            7.8,
+            4.4
+          ],
+          "text": "clockwise: W = + area inside",
+          "size": 21,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.487
+            ],
+            "en": [
+              1,
+              0.487
+            ]
+          }
+        },
+        {
+          "id": "lt2",
+          "type": "text",
+          "at": [
+            7.8,
+            3.5
+          ],
+          "text": "anticlockwise: W = − area inside",
+          "size": 21,
+          "color": "red",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "And what's left over is exactly the area inside the loop. So for a clockwise cycle, the work is plus the enclosed area.",
+          "en": "And what's left over is exactly the area inside the loop. So for a clockwise cycle, the work is plus the enclosed area.",
+          "mood": "calm"
+        },
+        {
+          "t": "Go round anticlockwise, and it's minus the enclosed area. This is how every engine works: it goes round a loop, again and again, and turns the area inside into useful work.",
+          "en": "Go round anticlockwise, and it's minus the enclosed area. This is how every engine works: it goes round a loop, again and again, and turns the area inside into useful work.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Cycle: clockwise W = + area enclosed;  anticlockwise W = − area enclosed</b>",
+      "speak": [
+        {
+          "t": "Last line for your notes. Clockwise cycle, plus the enclosed area. Anticlockwise, minus.",
+          "en": "Last line for your notes. Clockwise cycle, plus the enclosed area. Anticlockwise, minus.",
           "mood": "warm"
         }
       ],
       "likho": {
-        "prompt": "System aur surrounding, internal energy kis par depend karti hai, sign convention, aur P–V graph se work: apne words mein likho.",
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Cycle: clockwise W = + area enclosed;  anticlockwise W = − area enclosed",
         "points": [
-          "System: the part of matter we study (e.g. the gas in the cylinder); surrounding: everything outside that exchanges energy with it",
-          "Isolated system: no exchange of matter or energy with the surrounding",
-          "Internal energy = molecular KE + PE; for an ideal gas it depends only on T, and ΔU = U_f − U_i does not depend on the path",
-          "Signs: heat gained +, lost −; work by the system +, on it −",
-          "dW = P dV, so the work by a gas = the area under the P–V graph; V constant → W = 0, V decreasing → W < 0"
+          "Cycle: clockwise W = + area enclosed;  anticlockwise W = − area enclosed"
         ],
         "nudge": [
           {
-            "t": "{name}, notebook खाली दिख रही है।",
-            "mood": "warm"
-          },
-          {
-            "t": "Cylinder वाली gas से शुरू करो: system क्या, surrounding क्या।",
+            "t": "{name}, copy the cycle rule in.",
+            "en": "{name}, copy the cycle rule in.",
             "mood": "warm"
           }
         ]
       }
     },
     {
-      "say": "Today: system and surrounding · isolated system · internal energy depends only on the state · signs of Q and W · $W$ = area under the P–V graph.<br>Next: cyclic and reversible processes, and the <b>first law</b>: $Q = \\Delta U + W$.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>At 8 atm pressure a monoatomic gas expands from 2 litre to 5 litre. Calculate the work done by the gas.",
+      "hide": [
+        "lax",
+        "lay",
+        "lxl",
+        "lyl",
+        "lc1",
+        "lc2",
+        "lc3",
+        "lc4",
+        "lar",
+        "lt1",
+        "lt2"
+      ],
       "speak": [
         {
-          "t": "तो आज क्या सीखा? System, surrounding, और isolated system।",
-          "mood": "warm"
+          "t": "Time for a real question. At eight atmospheres of pressure, a gas expands from two litres to five litres. How much work does the gas do?",
+          "en": "Time for a real question. At eight atmospheres of pressure, a gas expands from two litres to five litres. How much work does the gas do?",
+          "mood": "curious"
         },
         {
-          "t": "Internal energy, जो ideal gas में सिर्फ़ temperature पे depend करती है, रास्ते पे नहीं। Heat और work के signs। और P V graph के नीचे का area, यानी work।",
+          "t": "Sketch the P V graph if it helps, and think about what shape the area is. Solve it on the pad, and press done when you're ready. I'll look at your working.",
+          "en": "Sketch the P V graph if it helps, and think about what shape the area is. Solve it on the pad, and press done when you're ready. I'll look at your working.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div>Constant pressure, so $W = P\\,\\Delta V = 8\\text{ atm} \\times 3\\text{ L} = 24\\text{ L·atm} \\approx 24 \\times 101.3\\text{ J} \\approx 2.4\\text{ kJ}$",
+      "add": [
+        {
+          "id": "jax",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            12,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.216
+            ],
+            "en": [
+              1,
+              0.216
+            ]
+          }
+        },
+        {
+          "id": "jay",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.9
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.216
+            ],
+            "en": [
+              1,
+              0.216
+            ]
+          }
+        },
+        {
+          "id": "jxl",
+          "type": "text",
+          "at": [
+            11.6,
+            -0.55
+          ],
+          "text": "V",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.216
+            ],
+            "en": [
+              1,
+              0.216
+            ]
+          }
+        },
+        {
+          "id": "jyl",
+          "type": "text",
+          "at": [
+            -0.75,
+            4.7
+          ],
+          "text": "P",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.216
+            ],
+            "en": [
+              1,
+              0.216
+            ]
+          }
+        },
+        {
+          "id": "jpl",
+          "type": "segment",
+          "from": [
+            3.6,
+            3.2
+          ],
+          "to": [
+            9,
+            3.2
+          ],
+          "color": "yellow",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.619
+            ],
+            "en": [
+              1,
+              0.619
+            ]
+          }
+        },
+        {
+          "id": "jd1",
+          "type": "segment",
+          "from": [
+            3.6,
+            0
+          ],
+          "to": [
+            3.6,
+            3.2
+          ],
+          "color": "gray",
+          "width": 1,
+          "dash": true,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.827
+            ],
+            "en": [
+              1,
+              0.827
+            ]
+          }
+        },
+        {
+          "id": "jd2",
+          "type": "segment",
+          "from": [
+            9,
+            0
+          ],
+          "to": [
+            9,
+            3.2
+          ],
+          "color": "gray",
+          "width": 1,
+          "dash": true,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.827
+            ],
+            "en": [
+              1,
+              0.827
+            ]
+          }
+        },
+        {
+          "id": "jv2",
+          "type": "text",
+          "at": [
+            3.6,
+            -0.6
+          ],
+          "text": "2 L",
+          "size": 17,
+          "color": "gray",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.827
+            ],
+            "en": [
+              1,
+              0.827
+            ]
+          }
+        },
+        {
+          "id": "jv5",
+          "type": "text",
+          "at": [
+            9,
+            -0.6
+          ],
+          "text": "5 L",
+          "size": 17,
+          "color": "gray",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.827
+            ],
+            "en": [
+              1,
+              0.827
+            ]
+          }
+        },
+        {
+          "id": "jp8",
+          "type": "text",
+          "at": [
+            -1.4,
+            3.2
+          ],
+          "text": "8 atm",
+          "size": 17,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.619
+            ],
+            "en": [
+              1,
+              0.619
+            ]
+          }
+        },
+        {
+          "id": "jre",
+          "type": "polygon",
+          "pts": [
+            [
+              3.6,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              3.2
+            ],
+            [
+              3.6,
+              3.2
+            ]
+          ],
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "js1",
+          "type": "text",
+          "at": [
+            3.8,
+            4.5
+          ],
+          "text": "W = P ΔV = 8 atm × 3 L = 24 L·atm",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.627
+            ],
+            "en": [
+              2,
+              0.627
+            ]
+          }
+        },
+        {
+          "id": "js2",
+          "type": "text",
+          "at": [
+            3.8,
+            3.8
+          ],
+          "text": "≈ 24 × 101.3 J ≈ 2.4 kJ",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's go through it together. The pressure stays at eight atmospheres the whole time, so the graph is a flat line, from two litres to five.",
+          "en": "Let's go through it together. The pressure stays at eight atmospheres the whole time, so the graph is a flat line, from two litres to five.",
           "mood": "calm"
         },
         {
-          "t": "{name}, बहुत बढ़िया काम किया। Homework: आज रात sign convention वाली table बिना देखे एक बार लिखना।",
+          "t": "The area under a flat line is just a rectangle. Height eight atmospheres, width three litres. So the work is P delta V, twenty four litre atmospheres.",
+          "en": "The area under a flat line is just a rectangle. Height eight atmospheres, width three litres. So the work is P delta V, twenty four litre atmospheres.",
+          "mood": "calm"
+        },
+        {
+          "t": "And one litre atmosphere is about a hundred and one joules. So, about two thousand four hundred joules, or two point four kilojoules. If you saw the rectangle, you've got the idea.",
+          "en": "And one litre atmosphere is about a hundred and one joules. So, about two thousand four hundred joules, or two point four kilojoules. If you saw the rectangle, you've got the idea.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: system, surrounding and universe · kinds of system · state, fixed by two of P, V, T · internal energy: for an ideal gas it depends only on T, never on the path · the sign convention · W = area under the P–V graph · cycles: clockwise +, anticlockwise −.<br>Next: <b>the first law</b>, $Q = \\Delta U + W$.",
+      "hide": [
+        "jax",
+        "jay",
+        "jxl",
+        "jyl",
+        "jpl",
+        "jd1",
+        "jd2",
+        "jv2",
+        "jv5",
+        "jp8",
+        "jre",
+        "js1",
+        "js2"
+      ],
+      "speak": [
+        {
+          "t": "Let's look back. We started with warm palms and a hot bicycle pump. Work turning into heat.",
+          "en": "Let's look back. We started with warm palms and a hot bicycle pump. Work turning into heat.",
           "mood": "warm"
         },
         {
-          "t": "अगले lecture में: cyclic process, reversible process, और thermodynamics का first law, Q बराबर delta U plus W। Tyre pump वाली गर्मी का पूरा हिसाब वहीं मिलेगा। मिलते हैं!",
+          "t": "Along the way we met the system and its surrounding, internal energy, which only cares about the state, the sign rules, and work as the area under a P V graph.",
+          "en": "Along the way we met the system and its surrounding, internal energy, which only cares about the state, the sign rules, and work as the area under a P V graph.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, you did really well today. Homework: tonight, write the sign table without looking. And draw one clockwise cycle, and shade the work it does.",
+          "en": "{name}, you did really well today. Homework: tonight, write the sign table without looking. And draw one clockwise cycle, and shade the work it does.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: the first law of thermodynamics. Heat in equals the change in internal energy plus the work out. And then we'll know exactly where the heat in that pump came from. See you there!",
+          "en": "Next lecture: the first law of thermodynamics. Heat in equals the change in internal energy plus the work out. And then we'll know exactly where the heat in that pump came from. See you there!",
           "mood": "excited"
         }
       ]

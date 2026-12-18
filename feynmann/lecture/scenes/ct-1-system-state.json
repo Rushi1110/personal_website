@@ -1,6 +1,6 @@
 {
-  "title": "Chemical Thermodynamics · Lecture 1: system, types of system and state functions",
-  "question": "NEET Chemistry · Chemical Thermodynamics. Follows the ALLEN module in order: 5.0 Introduction, 5.1 Some important terms, 5.2 Types of system, 5.3 State of the system (state and path functions, intensive and extensive properties).",
+  "title": "Chemical Thermodynamics · Lecture 1: systems, states and properties",
+  "question": "NEET Chemistry · Chemical Thermodynamics. English only. Follows the ALLEN module in order: 5.0 Introduction (advantages, limitations), 5.1 System, surrounding, boundary and its types, 5.2 Open, closed and isolated systems, 5.3 State of the system: state and path functions, intensive and extensive properties, special points. The student tries first; the lecture builds on it.",
   "mistake": {
     "who": "lecture",
     "student_wrote": "—",
@@ -19,62 +19,73 @@
   "nudges": {
     "notes": [
       {
-        "t": "{name}, एक second।",
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
         "mood": "warm"
       },
       {
-        "t": "जो अभी board पे आया, उसकी एक line अपने pad पे लिख लो। लिखोगे तो याद रहेगा।",
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
         "mood": "warm"
       }
     ],
     "blank": [
       {
-        "t": "{name}, pad अभी खाली है।",
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
         "mood": "warm"
       },
       {
-        "t": "शुरू करो: open, closed, isolated system, हर एक का एक example लिखो।",
+        "t": "Start with the easy ones. Does mass change if you take half? Then it's extensive.",
+        "en": "Start with the easy ones. Does mass change if you take half? Then it's extensive.",
         "mood": "warm"
       }
     ],
     "stuck": [
       {
-        "t": "{name}, अटक गए क्या?",
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
         "mood": "curious"
       },
       {
-        "t": "Hint: capital letter वाले (H, U, S, G, T, P, V) state function; small letter वाले (q, w) path function।",
+        "t": "Hint: ask of each one, does it double if I double the amount? Yes means extensive, no means intensive.",
+        "en": "Hint: ask of each one, does it double if I double the amount? Yes means extensive, no means intensive.",
         "mood": "warm"
       }
     ],
     "predict": [
       {
-        "t": "{name}, कोई भी एक चुन लो।",
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
         "mood": "warm"
       },
       {
-        "t": "यहाँ गलत होना बिल्कुल ठीक है। अंदाज़ा लगाना ही तो सीखने का पहला कदम है।",
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
         "mood": "warm"
       }
     ],
     "press": [
       {
-        "t": "{name}, लिख लिया? तो नीचे वाला button दबा दो।",
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
         "mood": "warm"
       },
       {
-        "t": "अटके हो तो भी कोई बात नहीं। जितना आता है उतना लिखो, button दबाओ, मैं देख लूँगा।",
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
         "mood": "calm"
       }
     ]
   },
   "v": 1,
+  "lang": "en",
   "steps": [
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Chemical Thermodynamics · Lecture 1</div>A reaction runs in a beaker. Will it happen at all? How much energy will it take or give? Thermodynamics answers both.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Chemical Thermodynamics · Lecture 1</div>Pour two chemicals into a beaker. Will they react? Will heat come out, or get soaked up?",
       "add": [
         {
-          "id": "b1",
+          "id": "bw1",
           "type": "segment",
           "from": [
             1,
@@ -86,12 +97,21 @@
           ],
           "color": "white",
           "width": 3,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
-          "id": "b2",
+          "id": "bw2",
           "type": "segment",
           "from": [
             1,
@@ -103,12 +123,21 @@
           ],
           "color": "white",
           "width": 3,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
-          "id": "b3",
+          "id": "bw3",
           "type": "segment",
           "from": [
             5,
@@ -120,12 +149,21 @@
           ],
           "color": "white",
           "width": 3,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
-          "id": "lq",
+          "id": "bwl",
           "type": "segment",
           "from": [
             1.1,
@@ -137,12 +175,21 @@
           ],
           "color": "lightblue",
           "width": 2,
-          "beat": 1,
           "dash": false,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
-          "id": "m0",
+          "id": "bm0",
           "type": "point",
           "at": [
             1.6,
@@ -150,11 +197,20 @@
           ],
           "color": "lightblue",
           "size": 2,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
-          "id": "m1",
+          "id": "bm1",
           "type": "point",
           "at": [
             2.5,
@@ -162,11 +218,20 @@
           ],
           "color": "lightblue",
           "size": 2,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
-          "id": "m2",
+          "id": "bm2",
           "type": "point",
           "at": [
             3.4,
@@ -174,11 +239,20 @@
           ],
           "color": "lightblue",
           "size": 2,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
-          "id": "m3",
+          "id": "bm3",
           "type": "point",
           "at": [
             4.3,
@@ -186,11 +260,20 @@
           ],
           "color": "lightblue",
           "size": 2,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
-          "id": "m4",
+          "id": "bm4",
           "type": "point",
           "at": [
             2.1,
@@ -198,11 +281,20 @@
           ],
           "color": "lightblue",
           "size": 2,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
-          "id": "m5",
+          "id": "bm5",
           "type": "point",
           "at": [
             3.9,
@@ -210,110 +302,315 @@
           ],
           "color": "lightblue",
           "size": 2,
-          "beat": 1,
-          "label": ""
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
-          "id": "hk",
+          "id": "hk1",
           "type": "text",
           "at": [
-            6.2,
-            3.0
+            6.4,
+            3.4
           ],
-          "text": "will it happen?  how much energy?",
-          "size": 20,
+          "text": "will it happen?",
+          "size": 24,
           "color": "yellow",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.516
+            ],
+            "en": [
+              2,
+              0.516
+            ]
+          }
+        },
+        {
+          "id": "hk2",
+          "type": "text",
+          "at": [
+            6.4,
+            2.2
+          ],
+          "text": "how much energy?",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.667
+            ],
+            "en": [
+              2,
+              0.667
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "नमस्ते {name}! Physics में thermodynamics शुरू हो चुका है, आज chemistry वाला। अच्छी बात ये है कि बहुत सारे शब्द same हैं, तो double फ़ायदा।",
+          "t": "Hello {name}! In physics we've just started thermodynamics, and today it's chemistry's turn. The good news: a lot of the words are the same, so you get double the benefit.",
+          "en": "Hello {name}! In physics we've just started thermodynamics, and today it's chemistry's turn. The good news: a lot of the words are the same, so you get double the benefit.",
           "mood": "warm"
         },
         {
-          "t": "सोचो, beaker में दो chemicals डाले। Reaction होगा या नहीं? और होगा, तो गर्मी निकलेगी या लगेगी?",
+          "t": "Picture a beaker. You pour two chemicals in. Two questions come up straight away. Will they react at all? And if they do, will heat come out, or get soaked up?",
+          "en": "Picture a beaker. You pour two chemicals in. Two questions come up straight away. Will they react at all? And if they do, will heat come out, or get soaked up?",
           "mood": "curious"
         },
         {
-          "t": "इन दोनों सवालों का जवाब, यही chapter देता है।",
-          "mood": "excited"
+          "t": "Chemical thermodynamics answers both. But there's one thing it can't tell you, and I want you to find it yourself.",
+          "en": "Chemical thermodynamics answers both. But there's one thing it can't tell you, and I want you to find it yourself.",
+          "mood": "calm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">5.0 Introduction</div><span style=\"font-size:.8em;opacity:.7\">Module §5.0</span> Thermo (heat/energy) + Dynamics (flow/motion).<br><i>“<b>Chemical thermodynamics</b> is the branch of thermodynamics which deals with the study of energy changes taking place in chemical processes.”</i><br><b>Advantages:</b> laws · whether a reaction <b>will take place or not</b> · energy changes. <b>Limitations:</b> deals with <b>macroscopic</b> systems, not microscopic; says nothing about the <b>rate</b> of reaction.",
+      "say": "Thermodynamics says diamond should slowly turn into graphite, the stuff in your pencil. So why does a diamond ring last for centuries?",
+      "speak": [
+        {
+          "t": "Here's a famous puzzle. Thermodynamics says diamond should turn into graphite, the same stuff as your pencil lead. So why does a diamond ring last for centuries?",
+          "en": "Here's a famous puzzle. Thermodynamics says diamond should turn into graphite, the same stuff as your pencil lead. So why does a diamond ring last for centuries?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "It never actually happens",
+          "It happens, but incredibly slowly",
+          "Only at a very high temperature"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Exactly! It does happen, just so slowly you'd need millions of years to notice. Thermodynamics tells you whether something will happen. It says nothing about how fast.",
+            "en": "Exactly! It does happen, just so slowly you'd need millions of years to notice. Thermodynamics tells you whether something will happen. It says nothing about how fast.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Thermodynamics really does say it's allowed.",
+            "en": "Thermodynamics really does say it's allowed.",
+            "mood": "warm"
+          },
+          {
+            "t": "The catch is speed. It happens, incredibly slowly. Thermodynamics tells you whether, never how fast.",
+            "en": "The catch is speed. It happens, incredibly slowly. Thermodynamics tells you whether, never how fast.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.0 Introduction</div>Thermo (heat/energy) + Dynamics (flow/motion). <i>“Chemical thermodynamics is the branch of thermodynamics which deals with the study of energy changes taking place in chemical processes.”</i><br><b>It tells us:</b> the laws · whether a reaction will take place or not · the energy changes. <b>It can't tell us:</b> the rate of reaction · anything about single atoms or molecules (it deals with macroscopic systems).",
       "hide": [
-        "hk"
+        "hk1",
+        "hk2"
       ],
       "add": [
+        {
+          "id": "i0",
+          "type": "text",
+          "at": [
+            6.4,
+            4.6
+          ],
+          "text": "thermo = heat · dynamics = flow",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
         {
           "id": "i1",
           "type": "text",
           "at": [
-            6.2,
-            4.4
+            6.4,
+            3.5
           ],
           "text": "✓ will it happen?",
-          "size": 20,
+          "size": 22,
           "color": "green",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "i2",
           "type": "text",
           "at": [
-            6.2,
-            3.4
+            6.4,
+            2.6
           ],
-          "text": "✓ energy change",
-          "size": 20,
+          "text": "✓ how much energy?",
+          "size": 22,
           "color": "green",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.563
+            ],
+            "en": [
+              2,
+              0.563
+            ]
+          }
         },
         {
           "id": "i3",
           "type": "text",
           "at": [
-            6.2,
-            2.2
+            6.4,
+            1.4
           ],
           "text": "✗ how fast? (rate)",
-          "size": 20,
+          "size": 22,
           "color": "red",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "i4",
           "type": "text",
           "at": [
-            6.2,
-            1.2
+            6.4,
+            0.5
           ],
-          "text": "✗ single atoms (only bulk)",
-          "size": 20,
+          "text": "✗ single molecules: bulk only",
+          "size": 22,
           "color": "red",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.312
+            ],
+            "en": [
+              3,
+              0.312
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "Thermo मतलब heat, dynamics मतलब flow। Module की definition: chemical thermodynamics, thermodynamics की वो branch है जो chemical processes में होने वाले energy changes को study करती है।",
+          "t": "The name tells the story. Thermo means heat, dynamics means flow. Chemical thermodynamics studies the energy changes in chemical processes.",
+          "en": "The name tells the story. Thermo means heat, dynamics means flow. Chemical thermodynamics studies the energy changes in chemical processes.",
           "mood": "calm"
         },
         {
-          "t": "ये बताता है कि reaction होगा या नहीं, और कितनी energy बदलेगी।",
+          "t": "It can tell you whether a reaction will happen under given conditions. And how much energy changes. It also gives us its laws.",
+          "en": "It can tell you whether a reaction will happen under given conditions. And how much energy changes. It also gives us its laws.",
           "mood": "calm"
         },
         {
-          "t": "पर दो चीज़ें नहीं बताता। एक, reaction कितनी तेज़ी से होगा, यानी rate। दो, एक एक atom के बारे में। ये सिर्फ़ bulk matter की बात करता है, macroscopic।",
+          "t": "What it can't tell you is how fast, as the diamond just showed you. And it only talks about matter in bulk, enough to have a temperature and a pressure. Not about single atoms. We say it's macroscopic, not microscopic.",
+          "en": "What it can't tell you is how fast, as the diamond just showed you. And it only talks about matter in bulk, enough to have a temperature and a pressure. Not about single atoms. We say it's macroscopic, not microscopic.",
           "mood": "slow"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">5.1 Some important terms</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> <b>System:</b> <i>“a specific part of universe or specified portion of the matter which is under experimental investigation.”</i><br><b>Surrounding:</b> <i>“The rest part of the universe excluding the system.”</i> Universe = System + Surrounding.<br><b>Boundary:</b> <i>“Anything which separates system and surrounding.”</i>",
+      "say": "<b>Thermodynamics tells: will it happen, and the energy change.  It can't tell: the rate, or single molecules (macroscopic only)</b>",
+      "speak": [
+        {
+          "t": "Into your notes: what thermodynamics can tell you, and the two things it can't.",
+          "en": "Into your notes: what thermodynamics can tell you, and the two things it can't.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Thermodynamics tells: will it happen, and the energy change.  It can't tell: the rate, or single molecules (macroscopic only)",
+        "points": [
+          "Thermodynamics tells: will it happen, and the energy change.  It can't tell: the rate, or single molecules (macroscopic only)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the can and can't line in.",
+            "en": "{name}, copy the can and can't line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.1 Some important terms</div>A reaction runs in a beaker. Its contents are the system. What is the beaker's glass?",
+      "speak": [
+        {
+          "t": "Back to our beaker. The chemicals inside are what we're investigating, so they're the system.",
+          "en": "Back to our beaker. The chemicals inside are what we're investigating, so they're the system.",
+          "mood": "calm"
+        },
+        {
+          "t": "Now, the glass of the beaker itself. Is it the system, the surrounding, or something else?",
+          "en": "Now, the glass of the beaker itself. Is it the system, the surrounding, or something else?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "The system",
+          "The surrounding",
+          "Something else: the wall between them"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "Nice thinking! The glass is the wall that separates the two. It has its own name: the boundary.",
+            "en": "Nice thinking! The glass is the wall that separates the two. It has its own name: the boundary.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Fair guess, but the glass is a bit special.",
+            "en": "Fair guess, but the glass is a bit special.",
+            "mood": "warm"
+          },
+          {
+            "t": "It's what separates the system from the surrounding. It has its own name: the boundary.",
+            "en": "It's what separates the system from the surrounding. It has its own name: the boundary.",
+            "mood": "slow"
+          }
+        ]
+      },
       "hide": [
+        "i0",
         "i1",
         "i2",
         "i3",
@@ -324,14 +621,29 @@
           "id": "sy",
           "type": "text",
           "at": [
-            1.3,
+            3.0,
             -0.6
           ],
-          "text": "system (contents)",
-          "size": 18,
+          "text": "system: what's inside",
+          "size": 19,
           "color": "lightblue",
-          "beat": 1
-        },
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "<b>System:</b> <i>“a specific part of universe or specified portion of the matter which is under experimental investigation”</i> · <b>Surrounding:</b> <i>“The rest part of the universe excluding the system”</i> · Universe = System + Surrounding · <b>Boundary:</b> <i>“Anything which separates system and surrounding”</i>",
+      "add": [
         {
           "id": "bd",
           "type": "text",
@@ -339,304 +651,534 @@
             5.4,
             1.6
           ],
-          "text": "← boundary (beaker)",
-          "size": 18,
+          "text": "← boundary (the glass)",
+          "size": 20,
           "color": "yellow",
-          "beat": 2
+          "cue": {
+            "hi": [
+              1,
+              0.394
+            ],
+            "en": [
+              1,
+              0.394
+            ]
+          }
         },
         {
           "id": "su",
           "type": "text",
           "at": [
-            7.5,
-            4.4
+            7.4,
+            4.5
           ],
-          "text": "surrounding (everything outside)",
-          "size": 18,
+          "text": "surrounding: everything outside",
+          "size": 20,
           "color": "green",
-          "beat": 3
+          "cue": {
+            "hi": [
+              1,
+              0.756
+            ],
+            "en": [
+              1,
+              0.756
+            ]
+          }
+        },
+        {
+          "id": "un",
+          "type": "text",
+          "at": [
+            7.4,
+            3.5
+          ],
+          "text": "universe = system + surrounding",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "तीन शब्द। System: universe का वो हिस्सा, जिस पे हम experiment कर रहे हैं। Beaker के अंदर जो है, वो system।",
+          "t": "So the system is the part of the universe we're investigating. The boundary is anything that separates it from the rest. And the surrounding is everything else.",
+          "en": "So the system is the part of the universe we're investigating. The boundary is anything that separates it from the rest. And the surrounding is everything else.",
           "mood": "calm"
         },
         {
-          "t": "Surrounding: system को छोड़ के बाकी सब। और system plus surrounding बराबर universe।",
-          "mood": "calm"
-        },
-        {
-          "t": "और जो इन दोनों को अलग करे, वो boundary। Module का example: beaker में reaction, तो contents system, beaker boundary, और बाहर सब surrounding।",
-          "mood": "calm"
+          "t": "System plus surrounding is the universe. Exactly the same idea as in physics.",
+          "en": "System plus surrounding is the universe. Exactly the same idea as in physics.",
+          "mood": "warm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Types of boundary</div><span style=\"font-size:.8em;opacity:.7\">Module §5.1</span> (i) conducting or non-conducting · (ii) rigid or non-rigid · (iii) real or imaginary.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Types of boundary</div>(i) conducting or non-conducting · (ii) rigid or non-rigid · (iii) real or imaginary",
+      "hide": [
+        "su",
+        "un"
+      ],
       "add": [
         {
-          "id": "bt",
+          "id": "bt1",
           "type": "text",
           "at": [
-            7.5,
-            3.2
+            7.4,
+            4.5
           ],
           "text": "conducting / non-conducting",
-          "size": 18,
+          "size": 20,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.198
+            ],
+            "en": [
+              1,
+              0.198
+            ]
+          }
         },
         {
           "id": "bt2",
           "type": "text",
           "at": [
-            7.5,
-            2.4
+            7.4,
+            3.6
           ],
           "text": "rigid / non-rigid",
-          "size": 18,
+          "size": 20,
           "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "bt3",
           "type": "text",
           "at": [
-            7.5,
-            1.6
+            7.4,
+            2.7
           ],
           "text": "real / imaginary",
-          "size": 18,
+          "size": 20,
           "color": "white",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "Boundary तीन तरह से अलग हो सकती है। Heat जाने दे तो conducting, न जाने दे तो non-conducting।",
+          "t": "Boundaries come in pairs. A steel pot lets heat through, so it's conducting. The wall of a thermos doesn't, so it's non-conducting.",
+          "en": "Boundaries come in pairs. A steel pot lets heat through, so it's conducting. The wall of a thermos doesn't, so it's non-conducting.",
           "mood": "calm"
         },
         {
-          "t": "हिल न सके तो rigid, जैसे steel का डब्बा। हिल सके तो non-rigid, जैसे piston।",
+          "t": "A sealed steel can can't move. That's rigid. A balloon, or a piston, can stretch or slide. Non-rigid.",
+          "en": "A sealed steel can can't move. That's rigid. A balloon, or a piston, can stretch or slide. Non-rigid.",
           "mood": "calm"
         },
         {
-          "t": "और real, जैसे beaker की दीवार, या imaginary, जैसे कमरे की हवा का एक हिस्सा जिसे हमने मन में घेर लिया।",
-          "mood": "calm"
+          "t": "And a boundary doesn't even have to exist physically. The glass of a beaker is real. But if I say, let's study just the air in this corner of the room, I've drawn an imaginary boundary in my head. That works too.",
+          "en": "And a boundary doesn't even have to exist physically. The glass of a beaker is real. But if I say, let's study just the air in this corner of the room, I've drawn an imaginary boundary in my head. That works too.",
+          "mood": "warm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">5.2 Types of system</div><span style=\"font-size:.8em;opacity:.7\">Module §5.2</span> <b>Open:</b> <i>“can exchange energy as well as matter with the surrounding.”</i> Coffee in an open glass; living systems.<br><b>Closed:</b> <i>“can exchange energy… but not matter.”</i> Coffee in a closed vessel; a glowing bulb.<br><b>Isolated:</b> <i>“neither matter nor energy can be exchanged.”</i> Coffee in a thermosflask; the universe.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.2 Types of system</div>Three cups of hot coffee: in an open glass, in a steel tumbler with the lid on, in a thermos flask. Which lose steam? Which lose heat?",
       "hide": [
+        "bw1",
+        "bw2",
+        "bw3",
+        "bwl",
+        "bm0",
+        "bm1",
+        "bm2",
+        "bm3",
+        "bm4",
+        "bm5",
         "sy",
         "bd",
-        "su",
-        "bt",
+        "bt1",
         "bt2",
-        "bt3",
-        "lq",
-        "b1",
-        "b2",
-        "b3",
-        "m0",
-        "m1",
-        "m2",
-        "m3",
-        "m4",
-        "m5"
+        "bt3"
       ],
       "add": [
         {
           "id": "o01",
           "type": "text",
           "at": [
-            2.6,
+            3.6,
             4.6
           ],
-          "text": "matter",
-          "size": 20,
+          "text": "matter out?",
+          "size": 19,
           "color": "gray",
-          "beat": 1
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "o02",
           "type": "text",
           "at": [
-            4.8,
+            6.4,
             4.6
           ],
-          "text": "energy",
-          "size": 20,
+          "text": "energy out?",
+          "size": 19,
           "color": "gray",
-          "beat": 1
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "o10",
           "type": "text",
           "at": [
             -1.2,
-            3.4
-          ],
-          "text": "open",
-          "size": 20,
-          "color": "white",
-          "beat": 1
-        },
-        {
-          "id": "o11",
-          "type": "text",
-          "at": [
-            2.6,
-            3.4
-          ],
-          "text": "✓",
-          "size": 20,
-          "color": "white",
-          "beat": 1
-        },
-        {
-          "id": "o12",
-          "type": "text",
-          "at": [
-            4.8,
-            3.4
-          ],
-          "text": "✓",
-          "size": 20,
-          "color": "white",
-          "beat": 1
-        },
-        {
-          "id": "o13",
-          "type": "text",
-          "at": [
-            7.0,
-            3.4
+            3.5
           ],
           "text": "open glass",
           "size": 20,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "o20",
           "type": "text",
           "at": [
             -1.2,
-            2.2
+            2.3
           ],
-          "text": "closed",
+          "text": "closed tumbler",
           "size": 20,
           "color": "white",
-          "beat": 2
-        },
-        {
-          "id": "o21",
-          "type": "text",
-          "at": [
-            2.6,
-            2.2
-          ],
-          "text": "✗",
-          "size": 20,
-          "color": "white",
-          "beat": 2
-        },
-        {
-          "id": "o22",
-          "type": "text",
-          "at": [
-            4.8,
-            2.2
-          ],
-          "text": "✓",
-          "size": 20,
-          "color": "white",
-          "beat": 2
-        },
-        {
-          "id": "o23",
-          "type": "text",
-          "at": [
-            7.0,
-            2.2
-          ],
-          "text": "closed vessel, bulb",
-          "size": 20,
-          "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "o30",
           "type": "text",
           "at": [
             -1.2,
-            1.0
+            1.1
           ],
-          "text": "isolated",
+          "text": "thermos flask",
           "size": 20,
           "color": "yellow",
-          "beat": 3
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's sort systems by what can cross their boundary: matter, energy, or both.",
+          "en": "Let's sort systems by what can cross their boundary: matter, energy, or both.",
+          "mood": "calm"
+        },
+        {
+          "t": "Three cups of hot coffee. One in an open glass. One in a steel tumbler with the lid screwed on. One in a thermos flask.",
+          "en": "Three cups of hot coffee. One in an open glass. One in a steel tumbler with the lid screwed on. One in a thermos flask.",
+          "mood": "calm"
+        },
+        {
+          "t": "Picture them for a moment. Which ones let steam escape? And which ones lose heat? Think it through before I fill the table.",
+          "en": "Picture them for a moment. Which ones let steam escape? And which ones lose heat? Think it through before I fill the table.",
+          "mood": "curious"
+        }
+      ]
+    },
+    {
+      "say": "<b>Open:</b> <i>“can exchange energy as well as matter with the surrounding”</i> · <b>Closed:</b> <i>“can exchange energy, (in the form of heat, work or radiations) but not matter”</i> · <b>Isolated:</b> <i>“neither matter nor energy can be exchanged with the surrounding”</i>",
+      "add": [
+        {
+          "id": "o11",
+          "type": "text",
+          "at": [
+            3.6,
+            3.5
+          ],
+          "text": "✓",
+          "size": 22,
+          "color": "white",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "o12",
+          "type": "text",
+          "at": [
+            6.4,
+            3.5
+          ],
+          "text": "✓",
+          "size": 22,
+          "color": "white",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "o13",
+          "type": "text",
+          "at": [
+            8.4,
+            3.5
+          ],
+          "text": "OPEN",
+          "size": 22,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.763
+            ],
+            "en": [
+              1,
+              0.763
+            ]
+          }
+        },
+        {
+          "id": "o21",
+          "type": "text",
+          "at": [
+            3.6,
+            2.3
+          ],
+          "text": "✗",
+          "size": 22,
+          "color": "white",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "o22",
+          "type": "text",
+          "at": [
+            6.4,
+            2.3
+          ],
+          "text": "✓",
+          "size": 22,
+          "color": "white",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "o23",
+          "type": "text",
+          "at": [
+            8.4,
+            2.3
+          ],
+          "text": "CLOSED",
+          "size": 22,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.874
+            ],
+            "en": [
+              2,
+              0.874
+            ]
+          }
         },
         {
           "id": "o31",
           "type": "text",
           "at": [
-            2.6,
-            1.0
+            3.6,
+            1.1
           ],
           "text": "✗",
-          "size": 20,
+          "size": 22,
           "color": "yellow",
-          "beat": 3
+          "align": "middle",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "o32",
           "type": "text",
           "at": [
-            4.8,
-            1.0
+            6.4,
+            1.1
           ],
           "text": "✗",
-          "size": 20,
+          "size": 22,
           "color": "yellow",
-          "beat": 3
+          "align": "middle",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         },
         {
           "id": "o33",
           "type": "text",
           "at": [
-            7.0,
-            1.0
+            8.4,
+            1.1
           ],
-          "text": "thermos",
-          "size": 20,
+          "text": "ISOLATED",
+          "size": 22,
           "color": "yellow",
-          "beat": 3
+          "cue": {
+            "hi": [
+              3,
+              0.736
+            ],
+            "en": [
+              3,
+              0.736
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "अब system के तीन types, coffee से समझते हैं। खुले गिलास में coffee: भाप बाहर जा रही, यानी matter भी, और गर्मी भी। ये open system। हम सब भी open system हैं, खाना अंदर, साँस बाहर।",
+          "t": "The open glass. Steam escapes, so matter leaves. And it cools down, so energy leaves too. Both. That's an open system.",
+          "en": "The open glass. Steam escapes, so matter leaves. And it cools down, so energy leaves too. Both. That's an open system.",
           "mood": "calm"
         },
         {
-          "t": "बंद बर्तन में coffee: भाप बाहर नहीं जा सकती, पर बर्तन गरम होके गर्मी बाहर दे रहा है। Energy हाँ, matter नहीं। Closed system।",
+          "t": "The closed tumbler. No steam gets out, but the steel gets warm and the heat leaks away. Energy yes, matter no. A closed system.",
+          "en": "The closed tumbler. No steam gets out, but the steel gets warm and the heat leaks away. Energy yes, matter no. A closed system.",
           "mood": "calm"
         },
         {
-          "t": "Thermos में coffee: न भाप, न गर्मी। कुछ भी नहीं। Isolated system। और पूरा universe भी isolated है, उसके बाहर कुछ है ही नहीं।",
+          "t": "The thermos. No steam, and no heat. Nothing crosses. An isolated system.",
+          "en": "The thermos. No steam, and no heat. Nothing crosses. An isolated system.",
           "mood": "slow"
         }
       ]
     },
     {
-      "say": "A glowing tube light. Which system is it?",
+      "say": "A glowing tube light. Which type of system is it?",
       "speak": [
         {
-          "t": "एक सवाल। जलती हुई tube light। कौन सा system है?",
+          "t": "Try one. A glowing tube light. Which type of system is that?",
+          "en": "Try one. A glowing tube light. Which type of system is that?",
           "mood": "curious"
         }
       ],
@@ -649,36 +1191,101 @@
         "answer": 1,
         "right": [
           {
-            "t": "बिल्कुल! अंदर की gas बाहर नहीं आती, पर light और heat बाहर आती है। Closed।",
+            "t": "Exactly! The gas inside never comes out, but light and heat do. Energy yes, matter no. Closed.",
+            "en": "Exactly! The gas inside never comes out, but light and heat do. Energy yes, matter no. Closed.",
             "mood": "excited"
           }
         ],
         "wrong": [
           {
-            "t": "सोचो, tube के अंदर की gas बाहर आती है क्या? नहीं। और light, गर्मी? हाँ।",
+            "t": "Think: does the gas inside the tube ever come out? No. Do light and heat? Yes.",
+            "en": "Think: does the gas inside the tube ever come out? No. Do light and heat? Yes.",
             "mood": "warm"
           },
           {
-            "t": "Matter नहीं, energy हाँ। यानी closed system। Module में यही example है।",
+            "t": "Energy, but not matter. That's a closed system.",
+            "en": "Energy, but not matter. That's a closed system.",
             "mood": "slow"
           }
         ]
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">5.3 State of the system</div><span style=\"font-size:.8em;opacity:.7\">Module §5.3</span> <b>State function:</b> <i>“depend only upon initial and final state of the system but doesn't depend upon the path.”</i> Capital letters: E, H, S, G, T, P, V.<br><b>Path function:</b> <i>“depend upon the initial and final state… as well as the path.”</i> Small letters: work (w), heat (q).",
+      "say": "And you, sitting there right now. Which type of system are you?",
+      "speak": [
+        {
+          "t": "And here's the most interesting one. You, sitting there right now. Which type of system are you?",
+          "en": "And here's the most interesting one. You, sitting there right now. Which type of system are you?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Open",
+          "Closed",
+          "Isolated"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Yes! You breathe in and out, you eat, you drink, and you give off heat. Matter and energy both cross. Every living thing is an open system. And the whole universe? There's nothing outside it to trade with, so it counts as isolated.",
+            "en": "Yes! You breathe in and out, you eat, you drink, and you give off heat. Matter and energy both cross. Every living thing is an open system. And the whole universe? There's nothing outside it to trade with, so it counts as isolated.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "You breathe in and out, eat and drink, and give off heat.",
+            "en": "You breathe in and out, eat and drink, and give off heat.",
+            "mood": "warm"
+          },
+          {
+            "t": "So matter and energy both cross. Every living thing is an open system. And the universe itself, with nothing outside it, counts as isolated.",
+            "en": "So matter and energy both cross. Every living thing is an open system. And the universe itself, with nothing outside it, counts as isolated.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Open: matter + energy cross.  Closed: energy only.  Isolated: neither (thermos flask, universe)</b>",
+      "speak": [
+        {
+          "t": "Write the three types into your notes, with one example each.",
+          "en": "Write the three types into your notes, with one example each.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Open: matter + energy cross.  Closed: energy only.  Isolated: neither (thermos flask, universe)",
+        "points": [
+          "Open: matter + energy cross.  Closed: energy only.  Isolated: neither (thermos flask, universe)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the open, closed, isolated line in.",
+            "en": "{name}, copy the open, closed, isolated line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.3 State of the system</div><i>“The state of the system is defined by their measurable properties like temperature, pressure, volume etc.”</i> If any of these change, the state changes.<br>Climb to the third floor by the lift, or by the stairs. What's the same both ways? What's different?",
       "hide": [
         "o01",
         "o02",
         "o10",
+        "o20",
+        "o30",
         "o11",
         "o12",
         "o13",
-        "o20",
         "o21",
         "o22",
         "o23",
-        "o30",
         "o31",
         "o32",
         "o33"
@@ -689,49 +1296,149 @@
           "type": "point",
           "at": [
             1,
-            0.6
+            0.3
           ],
           "color": "yellow",
-          "size": 5,
-          "beat": 1,
-          "label": "start"
+          "size": 6,
+          "label": "ground",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "sb",
           "type": "point",
           "at": [
             9,
-            3.6
+            3.8
           ],
           "color": "yellow",
-          "size": 5,
-          "beat": 1,
-          "label": "finish"
+          "size": 6,
+          "label": "3rd floor",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "r1",
           "type": "curve",
-          "fn": "0.6+3*(x-1)/8",
+          "fn": "0.3+3.5*(x-1)/8",
           "domain": [
             1,
             9
           ],
           "color": "white",
           "width": 2,
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.481
+            ],
+            "en": [
+              2,
+              0.481
+            ]
+          }
         },
         {
           "id": "r2",
           "type": "curve",
-          "fn": "0.6+3*((x-1)/8)^3+1.6*sin(3.1416*(x-1)/8)",
+          "fn": "0.3+3.5*((x-1)/8)^3+1.9*sin(3.1416*(x-1)/8)+0.4*sin(9.42*(x-1)/8)",
           "domain": [
             1,
             9
           ],
           "color": "orange",
           "width": 2,
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.618
+            ],
+            "en": [
+              2,
+              0.618
+            ]
+          }
         },
+        {
+          "id": "r1l",
+          "type": "text",
+          "at": [
+            4.6,
+            1.6
+          ],
+          "text": "lift",
+          "size": 18,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.481
+            ],
+            "en": [
+              2,
+              0.481
+            ]
+          }
+        },
+        {
+          "id": "r2l",
+          "type": "text",
+          "at": [
+            2.0,
+            3.2
+          ],
+          "text": "stairs",
+          "size": 18,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.618
+            ],
+            "en": [
+              2,
+              0.618
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "First, the state of a system. It's described by things we can measure: temperature, pressure, volume. Change any one of them, and the system is in a new state.",
+          "en": "First, the state of a system. It's described by things we can measure: temperature, pressure, volume. Change any one of them, and the system is in a new state.",
+          "mood": "calm"
+        },
+        {
+          "t": "Now picture going from the ground floor up to the third floor. Once by the lift. Once by the stairs, wandering round every landing.",
+          "en": "Now picture going from the ground floor up to the third floor. Once by the lift. Once by the stairs, wandering round every landing.",
+          "mood": "calm"
+        },
+        {
+          "t": "What's the same both times? And what's different? Take a second.",
+          "en": "What's the same both times? And what's different? Take a second.",
+          "mood": "curious"
+        }
+      ]
+    },
+    {
+      "say": "<b>State function:</b> <i>“depend only upon initial and final state of the system but doesn't depend upon the path”</i>, capital letters: E, H, S, G, T, P, V · <b>Path function:</b> depends on the initial and final state <i>and</i> the path, small letters: work (w), heat (q)",
+      "add": [
         {
           "id": "sf",
           "type": "text",
@@ -739,48 +1446,66 @@
             -1.2,
             4.7
           ],
-          "text": "State function: E H S G T P V  (capital)",
-          "size": 19,
+          "text": "state function: only start and end   E H S G T P V",
+          "size": 20,
           "color": "green",
-          "beat": 3
+          "cue": {
+            "hi": [
+              1,
+              0.564
+            ],
+            "en": [
+              1,
+              0.564
+            ]
+          }
         },
         {
           "id": "pf",
           "type": "text",
           "at": [
             -1.2,
-            -1.2
+            -1.4
           ],
-          "text": "Path function: q, w  (small)",
-          "size": 19,
+          "text": "path function: the route matters too   q, w",
+          "size": 20,
           "color": "red",
-          "beat": 4
+          "cue": {
+            "hi": [
+              2,
+              0.419
+            ],
+            "en": [
+              2,
+              0.419
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "System की state, temperature, pressure, volume जैसे measurable properties से तय होती है।",
+          "t": "How high you've climbed is the same, three floors, however you got there. It depends only on where you started and where you ended. Quantities like that are state functions. Energy, enthalpy, entropy, G, temperature, pressure, volume.",
+          "en": "How high you've climbed is the same, three floors, however you got there. It depends only on where you started and where you ended. Quantities like that are state functions. Energy, enthalpy, entropy, G, temperature, pressure, volume.",
           "mood": "calm"
         },
         {
-          "t": "अब सोचो, नीचे से ऊपर पहुँचना है। सीढ़ी से जाओ या lift से, ऊँचाई का फ़र्क same। ऐसी चीज़ें, जो सिर्फ़ शुरू और आख़िर पे depend करें, state functions।",
+          "t": "But how tired you are, how many steps you took, depends on the route. Those are path functions. In chemistry, the two you'll meet are work, small w, and heat, small q.",
+          "en": "But how tired you are, how many steps you took, depends on the route. Those are path functions. In chemistry, the two you'll meet are work, small w, and heat, small q.",
           "mood": "calm"
         },
         {
-          "t": "पर थकान? सीढ़ी में ज़्यादा। ये रास्ते पे depend करती है। ऐसी चीज़ें path functions।",
-          "mood": "calm"
-        },
-        {
-          "t": "Trick: state functions capital letters में, E, H, S, G, T, P, V। Path functions small letters में, q और w, यानी heat और work।",
+          "t": "A handy trick: state functions get capital letters. Path functions get small letters. Small w, small q.",
+          "en": "A handy trick: state functions get capital letters. Path functions get small letters. Small w, small q.",
           "mood": "slow"
         }
       ]
     },
     {
-      "say": "Which one is a path function?",
+      "say": "Which one of these is a path function?",
       "speak": [
         {
-          "t": "Check करते हैं। इनमें से path function कौन सा है?",
+          "t": "Quick check. Which one of these is a path function?",
+          "en": "Quick check. Which one of these is a path function?",
           "mood": "curious"
         }
       ],
@@ -793,31 +1518,195 @@
         "answer": 1,
         "right": [
           {
-            "t": "सही! Work, small w, path function। रास्ता बदला तो work बदला।",
+            "t": "Right! Work, small w. Change the route, and the work changes.",
+            "en": "Right! Work, small w. Change the route, and the work changes.",
             "mood": "excited"
           }
         ],
         "wrong": [
           {
-            "t": "Trick याद करो: capital letter, state function।",
+            "t": "Use the trick: capital letters are state functions.",
+            "en": "Use the trick: capital letters are state functions.",
             "mood": "warm"
           },
           {
-            "t": "H और T capital हैं। Small letter वाला w, यानी work, path function है।",
+            "t": "H and T are capitals. Small w, work, is the path function.",
+            "en": "H and T are capitals. Small w, work, is the path function.",
             "mood": "slow"
           }
         ]
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamic properties</div><span style=\"font-size:.8em;opacity:.7\">Module §5.3</span> <b>Intensive:</b> <i>“independent of matter (size and mass) present in system.”</i> T, P, density, molar volume, b.p., pH…<br><b>Extensive:</b> <i>“dependent on matter (size and mass) present in system.”</i> V, n, m, G, S, H, U, heat capacity…",
+      "say": "<b>State function: depends only on start and end (E, H, S, G, T, P, V).  Path function: depends on the path too (q, w)</b>",
+      "speak": [
+        {
+          "t": "Into your notes: state function versus path function, with the capital and small letter trick.",
+          "en": "Into your notes: state function versus path function, with the capital and small letter trick.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "State function: depends only on start and end (E, H, S, G, T, P, V).  Path function: depends on the path too (q, w)",
+        "points": [
+          "State function: depends only on start and end (E, H, S, G, T, P, V).  Path function: depends on the path too (q, w)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the state and path function line in.",
+            "en": "{name}, copy the state and path function line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamic properties</div>Pour away half a bucket of water. Which stays the same?",
+      "speak": [
+        {
+          "t": "Now a bucket of water. Pour half of it away. Think about its volume, its mass, and its boiling point.",
+          "en": "Now a bucket of water. Pour half of it away. Think about its volume, its mass, and its boiling point.",
+          "mood": "calm"
+        },
+        {
+          "t": "Which one stays the same?",
+          "en": "Which one stays the same?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Its volume",
+          "Its mass",
+          "Its boiling point"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "Exactly. Half the water means half the volume and half the mass. But it still boils at a hundred degrees. Boiling point doesn't care how much water you have.",
+            "en": "Exactly. Half the water means half the volume and half the mass. But it still boils at a hundred degrees. Boiling point doesn't care how much water you have.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Half the water means half the volume and half the mass.",
+            "en": "Half the water means half the volume and half the mass.",
+            "mood": "warm"
+          },
+          {
+            "t": "But the boiling point stays at a hundred degrees, whether it's a bucket or a spoonful.",
+            "en": "But the boiling point stays at a hundred degrees, whether it's a bucket or a spoonful.",
+            "mood": "slow"
+          }
+        ]
+      },
       "hide": [
         "sa",
         "sb",
         "r1",
         "r2",
+        "r1l",
+        "r2l",
         "sf",
         "pf"
+      ],
+      "add": [
+        {
+          "id": "e0",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.5
+          ],
+          "text": "pour away half the water:",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "e1",
+          "type": "text",
+          "at": [
+            -0.6,
+            3.4
+          ],
+          "text": "volume ?",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.446
+            ],
+            "en": [
+              1,
+              0.446
+            ]
+          }
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "at": [
+            -0.6,
+            2.5
+          ],
+          "text": "mass ?",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.446
+            ],
+            "en": [
+              1,
+              0.446
+            ]
+          }
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "at": [
+            -0.6,
+            1.6
+          ],
+          "text": "boiling point ?",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.446
+            ],
+            "en": [
+              1,
+              0.446
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "<b>Extensive:</b> <i>“dependent on matter (size and mass) present in system”</i>: V, n, m, G, S, H, U, heat capacity… · <b>Intensive:</b> <i>“independent of matter (size and mass) present in system”</i>: T, P, density, molar volume, boiling point, pH, concentration…",
+      "hide": [
+        "e0",
+        "e1",
+        "e2",
+        "e3"
       ],
       "add": [
         {
@@ -827,107 +1716,224 @@
             -1.2,
             4.6
           ],
-          "text": "Extensive (depends on amount)",
-          "size": 20,
+          "text": "extensive: grows with the amount",
+          "size": 22,
           "color": "orange",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "x1",
           "type": "text",
           "at": [
-            -1.2,
-            3.6
+            -0.6,
+            3.7
           ],
-          "text": "V, n, m, H, U, S, G, heat capacity",
-          "size": 19,
+          "text": "V,  n,  m,  H,  U,  S,  G,  heat capacity",
+          "size": 20,
           "color": "white",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "x2",
           "type": "text",
           "at": [
             -1.2,
-            2.2
+            2.5
           ],
-          "text": "Intensive (doesn't)",
-          "size": 20,
+          "text": "intensive: doesn't",
+          "size": 22,
           "color": "lightblue",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         },
         {
           "id": "x3",
           "type": "text",
           "at": [
-            -1.2,
-            1.2
+            -0.6,
+            1.6
           ],
-          "text": "T, P, density, molar volume, b.p., pH",
-          "size": 19,
+          "text": "T,  P,  density,  molar volume,  b.p.,  pH",
+          "size": 20,
           "color": "white",
-          "beat": 2
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "Properties के दो types। जो matter की मात्रा पे depend करें, वो extensive। Volume, moles, mass, enthalpy, internal energy, entropy।",
+          "t": "Properties that grow with the amount of stuff are extensive. Volume, moles, mass, and the energy ones: enthalpy, internal energy, entropy, G, heat capacity.",
+          "en": "Properties that grow with the amount of stuff are extensive. Volume, moles, mass, and the energy ones: enthalpy, internal energy, entropy, G, heat capacity.",
           "mood": "calm"
         },
         {
-          "t": "जो मात्रा पे depend न करें, वो intensive। Temperature, pressure, density, boiling point, pH।",
+          "t": "Properties that don't care about the amount are intensive. Temperature, pressure, density, molar volume, boiling point, pH, concentration.",
+          "en": "Properties that don't care about the amount are intensive. Temperature, pressure, density, molar volume, boiling point, pH, concentration.",
           "mood": "calm"
-        },
-        {
-          "t": "एक बाल्टी पानी हो या एक चम्मच, boiling point सौ degree ही रहेगा। यही intensive है।",
-          "mood": "warm"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Special points</div><span style=\"font-size:.8em;opacity:.7\">Module §5.3</span> (i) <i>“The ratio of two extensive properties indicates the intensive property”</i>: $d = \\frac{mass}{volume}$.<br>(iii) <i>“Intensive properties… are non-additive in nature while extensive properties are additive.”</i> Mix vessel A and B: mass, moles, volume add up; density, boiling point remain same.",
+      "say": "Mass is extensive. Volume is extensive. What is mass ÷ volume?",
+      "speak": [
+        {
+          "t": "Here's a twist. Mass is extensive. Volume is extensive. So what about mass divided by volume?",
+          "en": "Here's a twist. Mass is extensive. Volume is extensive. So what about mass divided by volume?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Extensive",
+          "Intensive"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Yes! That's density, and density is intensive. Double the water: mass doubles, volume doubles, and the ratio stays exactly the same.",
+            "en": "Yes! That's density, and density is intensive. Double the water: mass doubles, volume doubles, and the ratio stays exactly the same.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Try doubling the water.",
+            "en": "Try doubling the water.",
+            "mood": "warm"
+          },
+          {
+            "t": "Mass doubles, volume doubles, and mass over volume stays the same. That's density, and it's intensive.",
+            "en": "Mass doubles, volume doubles, and mass over volume stays the same. That's density, and it's intensive.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Special points</div>(i) <i>“The ratio of two extensive properties indicates the intensive property”</i>: $d = \\frac{mass}{volume}$ · (ii) an extensive property per unit amount is intensive (molar volume = V/n) · (iii) <i>“Intensive properties of a substance are non-additive in nature while extensive properties are additive in nature.”</i>",
       "add": [
         {
           "id": "y1",
           "type": "text",
           "at": [
             -1.2,
-            -0.2
+            0.3
           ],
           "text": "extensive ÷ extensive = intensive   (d = m/V)",
-          "size": 20,
+          "size": 21,
           "color": "yellow",
-          "beat": 1
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
         },
         {
           "id": "y2",
           "type": "text",
           "at": [
             -1.2,
-            -1.4
+            -0.8
           ],
-          "text": "mix A + B: m, n, V add · d, T stay the same",
-          "size": 20,
+          "text": "per unit amount → intensive   (molar volume = V/n)",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "y3",
+          "type": "text",
+          "at": [
+            -1.2,
+            -1.9
+          ],
+          "text": "mix A + B:  m, n, V add up  ·  d, b.p. stay the same",
+          "size": 21,
           "color": "green",
-          "beat": 2
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
         {
-          "t": "दो special points। पहला: दो extensive को divide करो, intensive मिलता है। Mass और volume दोनों extensive, पर mass by volume, यानी density, intensive।",
+          "t": "So, rule one. Extensive divided by extensive gives intensive. Density is mass over volume.",
+          "en": "So, rule one. Extensive divided by extensive gives intensive. Density is mass over volume.",
           "mood": "calm"
         },
         {
-          "t": "दूसरा: दो बर्तन का पानी मिलाओ। Mass जुड़ेगा, moles जुड़ेंगे, volume जुड़ेगा, ये additive हैं। पर density और boiling point? Same रहेंगे।",
+          "t": "Rule two is really the same idea. Any extensive property per unit amount becomes intensive. Volume per mole, the molar volume, is intensive.",
+          "en": "Rule two is really the same idea. Any extensive property per unit amount becomes intensive. Volume per mole, the molar volume, is intensive.",
+          "mood": "calm"
+        },
+        {
+          "t": "And rule three. Mix two vessels of water. The mass adds up, the moles add up, the volume adds up. Extensive properties are additive. But the density and the boiling point stay the same. Intensive properties don't add.",
+          "en": "And rule three. Mix two vessels of water. The mass adds up, the moles add up, the volume adds up. Extensive properties are additive. But the density and the boiling point stay the same. Intensive properties don't add.",
           "mood": "slow"
         }
       ]
     },
     {
-      "say": "Two beakers of the same water, each at 25 °C, are poured together. The temperature of the mixture is…",
+      "say": "Two beakers of the same water, each at 25 °C, are poured together. The mixture's temperature is…",
       "speak": [
         {
-          "t": "एक सवाल। दो beaker, same पानी, दोनों पच्चीस degree पे। मिला दिए। Mixture का temperature?",
+          "t": "One more. Two beakers of the same water, both at twenty five degrees. Pour them together. What's the temperature of the mixture?",
+          "en": "One more. Two beakers of the same water, both at twenty five degrees. Pour them together. What's the temperature of the mixture?",
           "mood": "curious"
         }
       ],
@@ -940,75 +1946,186 @@
         "answer": 1,
         "right": [
           {
-            "t": "वाह! पच्चीस ही। Temperature intensive है, जुड़ता नहीं।",
+            "t": "Exactly, twenty five. Temperature is intensive. It doesn't add up.",
+            "en": "Exactly, twenty five. Temperature is intensive. It doesn't add up.",
             "mood": "excited"
           }
         ],
         "wrong": [
           {
-            "t": "यहीं सब फँसते हैं, कि जोड़ दो।",
+            "t": "This is the classic trap: adding them.",
+            "en": "This is the classic trap: adding them.",
             "mood": "warm"
           },
           {
-            "t": "पर temperature intensive है, non-additive। दोनों पच्चीस, तो mixture भी पच्चीस।",
+            "t": "But temperature is intensive, it doesn't add. Both at twenty five, so the mixture is at twenty five.",
+            "en": "But temperature is intensive, it doesn't add. Both at twenty five, so the mixture is at twenty five.",
             "mood": "slow"
           }
         ]
       }
     },
     {
-      "say": "Pause the lecture and write it in your own words.",
-      "hide": [
-        "x0",
-        "x1",
-        "x2",
-        "x3",
-        "y1",
-        "y2"
-      ],
+      "say": "<b>Extensive depends on the amount (V, n, m, H, U);  intensive doesn't (T, P, d, b.p., pH);  extensive ÷ extensive = intensive</b>",
       "speak": [
         {
-          "t": "चलो, यहाँ एक minute रुकते हैं।",
-          "mood": "warm"
-        },
-        {
-          "t": "{name}, pen उठाओ। अपने words में लिखो: open, closed, isolated system एक एक example के साथ, state और path function का फ़र्क, और intensive extensive के दो दो examples। मैं wait कर रहा हूँ।",
+          "t": "Into your notes: extensive and intensive, a few examples of each, and the ratio rule.",
+          "en": "Into your notes: extensive and intensive, a few examples of each, and the ratio rule.",
           "mood": "warm"
         }
       ],
       "likho": {
-        "prompt": "Open, closed, isolated system (ek ek example), state vs path function, aur intensive vs extensive: apne words mein likho.",
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Extensive depends on the amount (V, n, m, H, U);  intensive doesn't (T, P, d, b.p., pH);  extensive ÷ extensive = intensive",
         "points": [
-          "System: the part of the universe under study; surrounding: the rest; boundary separates them",
-          "Open: matter + energy exchanged (coffee in open glass); closed: energy only (closed vessel, glowing bulb); isolated: neither (thermos, universe)",
-          "State function depends only on initial and final state (E, H, S, G, T, P, V); path function also on the path (q, w)",
-          "Extensive depends on amount (V, n, m, H, U); intensive does not (T, P, density, b.p.); extensive/extensive = intensive"
+          "Extensive depends on the amount (V, n, m, H, U);  intensive doesn't (T, P, d, b.p., pH);  extensive ÷ extensive = intensive"
         ],
         "nudge": [
           {
-            "t": "{name}, notebook खाली दिख रही है।",
-            "mood": "warm"
-          },
-          {
-            "t": "Coffee वाले तीन examples से शुरू करो।",
+            "t": "{name}, copy the extensive and intensive line in.",
+            "en": "{name}, copy the extensive and intensive line in.",
             "mood": "warm"
           }
         ]
       }
     },
     {
-      "say": "Today: system, surrounding, boundary · open, closed, isolated · state vs path functions · intensive vs extensive.<br>Next: <b>5.4 Types of thermodynamic processes</b>: isothermal, isobaric, isochoric, adiabatic.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Classify each as <b>intensive</b> or <b>extensive</b>: (a) mass (b) density (c) enthalpy (d) molar volume (e) boiling point (f) heat capacity (g) pH (h) number of moles",
+      "hide": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "y1",
+        "y2",
+        "y3"
+      ],
       "speak": [
         {
-          "t": "तो आज: system, surrounding, boundary। Open, closed, isolated। State और path function। और intensive, extensive।",
+          "t": "Your turn on the pad. Eight properties. Sort each one into intensive or extensive: mass, density, enthalpy, molar volume, boiling point, heat capacity, pH, and number of moles.",
+          "en": "Your turn on the pad. Eight properties. Sort each one into intensive or extensive: mass, density, enthalpy, molar volume, boiling point, heat capacity, pH, and number of moles.",
+          "mood": "curious"
+        },
+        {
+          "t": "For each one, ask yourself: if I double the amount, does it double? Write your two lists, then press done.",
+          "en": "For each one, ask yourself: if I double the amount, does it double? Write your two lists, then press done.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div><b>Extensive:</b> mass, enthalpy, heat capacity, number of moles · <b>Intensive:</b> density, molar volume, boiling point, pH",
+      "add": [
+        {
+          "id": "z1",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.6
+          ],
+          "text": "extensive:  mass,  enthalpy,  heat capacity,  moles",
+          "size": 22,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              1,
+              0.115
+            ],
+            "en": [
+              1,
+              0.115
+            ]
+          }
+        },
+        {
+          "id": "z2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.2
+          ],
+          "text": "intensive:  density,  molar volume,  b.p.,  pH",
+          "size": 22,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "z3",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.6
+          ],
+          "text": "the traps: density and molar volume are ratios",
+          "size": 20,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. Extensive: mass, enthalpy, heat capacity and number of moles. Double the stuff, and all four double.",
+          "en": "Let's check. Extensive: mass, enthalpy, heat capacity and number of moles. Double the stuff, and all four double.",
+          "mood": "calm"
+        },
+        {
+          "t": "Intensive: density, molar volume, boiling point and pH.",
+          "en": "Intensive: density, molar volume, boiling point and pH.",
+          "mood": "calm"
+        },
+        {
+          "t": "The two that catch people are density and molar volume. They're built from extensive things, but they're ratios, so they're intensive. If you got those two, well done.",
+          "en": "The two that catch people are density and molar volume. They're built from extensive things, but they're ratios, so they're intensive. If you got those two, well done.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: what thermodynamics can and can't tell us · system, surrounding, boundary · open, closed, isolated · state vs path functions · intensive vs extensive.<br>Next: <b>5.4 Types of thermodynamic processes</b>: isothermal, isobaric, isochoric, adiabatic.",
+      "hide": [
+        "z1",
+        "z2",
+        "z3"
+      ],
+      "speak": [
+        {
+          "t": "Let's look back. We started with a diamond that should become graphite, and learned that thermodynamics tells you whether, never how fast.",
+          "en": "Let's look back. We started with a diamond that should become graphite, and learned that thermodynamics tells you whether, never how fast.",
           "mood": "warm"
         },
         {
-          "t": "{name}, बढ़िया। Homework: घर की पाँच चीज़ें लो, जैसे pressure cooker, fridge, ice box, और लिखो हर एक कौन सा system है।",
+          "t": "Then the system, its boundary and surrounding. Open, closed and isolated, from three cups of coffee. State and path functions, from the stairs and the lift. And intensive versus extensive, from half a bucket of water.",
+          "en": "Then the system, its boundary and surrounding. Open, closed and isolated, from three cups of coffee. State and path functions, from the stairs and the lift. And intensive versus extensive, from half a bucket of water.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, lovely work today. Homework: pick five things at home, like a pressure cooker, a fridge, an ice box, a matchstick burning, and you. Write which type of system each one is.",
+          "en": "{name}, lovely work today. Homework: pick five things at home, like a pressure cooker, a fridge, an ice box, a matchstick burning, and you. Write which type of system each one is.",
           "mood": "warm"
         },
         {
-          "t": "अगले lecture में: thermodynamic processes। Isothermal, isobaric, isochoric, adiabatic। मिलते हैं!",
+          "t": "Next lecture: the kinds of thermodynamic process. Isothermal, isobaric, isochoric, and adiabatic. See you there!",
+          "en": "Next lecture: the kinds of thermodynamic process. Isothermal, isobaric, isochoric, and adiabatic. See you there!",
           "mood": "excited"
         }
       ]
