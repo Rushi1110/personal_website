@@ -1,0 +1,655 @@
+{
+  "title": "Chemical Thermodynamics · Lecture 5: heat capacity",
+  "question": "NEET Chemistry · Chemical Thermodynamics. English only. Follows the ALLEN module in order: 5.9 heat capacity (C = dq/dT, extensive), molar heat capacity (Cm = C/n, intensive), specific heat capacity (per gram, intensive), C_P = dH/dT and C_V = dE/dT, ΔH = nC_P,m ΔT, ΔE = nC_V,m ΔT, ΔH = m c_P ΔT, relation C_P − C_V = R for an ideal gas (Mayer's formula), γ = C_P/C_V. The student tries first.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Start with delta E: n times C v m times delta T.",
+        "en": "Start with delta E: n times C v m times delta T.",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: C p m is C v m plus R, so five halves R here. Delta H is n C p m delta T.",
+        "en": "Hint: C p m is C v m plus R, so five halves R here. Delta H is n C p m delta T.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Chemical Thermodynamics · Lecture 5</div>Same flame, 1 kg of water and 1 kg of iron. Which gets hot faster?",
+      "speak": [
+        {
+          "t": "Hello {name}! Today, heat capacity. Start with your kitchen. The same flame heats one kilo of water, and one kilo of iron.",
+          "en": "Hello {name}! Today, heat capacity. Start with your kitchen. The same flame heats one kilo of water, and one kilo of iron.",
+          "mood": "calm"
+        },
+        {
+          "t": "Which gets hot faster?",
+          "en": "Which gets hot faster?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Water",
+          "Iron",
+          "Both the same"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Iron. Water needs far more heat for each degree. That's why a steel pan is hot in seconds while the water in it takes minutes.",
+            "en": "Iron. Water needs far more heat for each degree. That's why a steel pan is hot in seconds while the water in it takes minutes.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Think of a steel pan with water in it.",
+            "en": "Think of a steel pan with water in it.",
+            "mood": "warm"
+          },
+          {
+            "t": "The pan gets hot in seconds, the water takes minutes. Water needs much more heat per degree. Iron gets hot faster.",
+            "en": "The pan gets hot in seconds, the water takes minutes. Water needs much more heat per degree. Iron gets hot faster.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.9 Heat capacity</div>(i) <b>Heat capacity (C)</b>: <i>“Amount of heat required to raise the temperature of given amount of a substance by 1°C or 1K”</i> · $C = \\frac{dq}{dT}$ · J K⁻¹ · extensive<br>(ii) <b>Molar heat capacity</b> $C_m = C/n$ · per mole · J mol⁻¹ K⁻¹ · intensive<br>(iii) <b>Specific heat capacity (c)</b>: per gram · J g⁻¹ K⁻¹ · intensive · $C_m = c \\times$ molar mass",
+      "add": [
+        {
+          "id": "c1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "heat capacity  C = dq/dT       (J/K)",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.4
+          ],
+          "text": "molar  C_m = C/n                (J/mol K)",
+          "size": 22,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.4
+          ],
+          "text": "specific  c: per gram           (J/g K)",
+          "size": 22,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.24
+            ],
+            "en": [
+              2,
+              0.24
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Heat capacity is the heat needed to raise a given amount of something by one degree. C equals d q over d T, in joules per kelvin.",
+          "en": "Heat capacity is the heat needed to raise a given amount of something by one degree. C equals d q over d T, in joules per kelvin.",
+          "mood": "calm"
+        },
+        {
+          "t": "Per mole, it's the molar heat capacity. Per gram, it's the specific heat capacity. Water's is about four point two joules per gram per degree, much higher than iron's.",
+          "en": "Per mole, it's the molar heat capacity. Per gram, it's the specific heat capacity. Water's is about four point two joules per gram per degree, much higher than iron's.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Which of these is intensive?",
+      "speak": [
+        {
+          "t": "A question from lecture one. Which of these is intensive?",
+          "en": "A question from lecture one. Which of these is intensive?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Heat capacity",
+          "Molar heat capacity"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Molar heat capacity. It's heat capacity per mole: an extensive property divided by an amount, so it's intensive. Our rule from lecture one.",
+            "en": "Molar heat capacity. It's heat capacity per mole: an extensive property divided by an amount, so it's intensive. Our rule from lecture one.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Double the water, and its heat capacity doubles: extensive.",
+            "en": "Double the water, and its heat capacity doubles: extensive.",
+            "mood": "warm"
+          },
+          {
+            "t": "But per mole, it stays the same. Extensive divided by amount gives intensive. Molar heat capacity is intensive.",
+            "en": "But per mole, it stays the same. Extensive divided by amount gives intensive. Molar heat capacity is intensive.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Heat capacity C = dq/dT (extensive) · molar C_m = C/n and specific c per gram (both intensive)</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the three heat capacities.",
+          "en": "Into your notes: the three heat capacities.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Heat capacity C = dq/dT (extensive) · molar C_m = C/n and specific c per gram (both intensive)",
+        "points": [
+          "Heat capacity C = dq/dT (extensive) · molar C_m = C/n and specific c per gram (both intensive)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the heat capacity line in.",
+            "en": "{name}, copy the heat capacity line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "At constant pressure: $C_P = \\left(\\frac{dq}{dT}\\right)_P = \\frac{dH}{dT}$ · at constant volume: $C_V = \\left(\\frac{dq}{dT}\\right)_V = \\frac{dE}{dT}$ · for n moles: $\\Delta H = nC_{P,m}\\Delta T$, $\\Delta E = nC_{V,m}\\Delta T$ · for m grams: $\\Delta H = mc_P\\Delta T$, $\\Delta E = mc_V\\Delta T$",
+      "hide": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "add": [
+        {
+          "id": "p1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "C_P = dH/dT       C_V = dE/dT",
+          "size": 24,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "p2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.1
+          ],
+          "text": "ΔH = n C_P,m ΔT",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "p3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.0
+          ],
+          "text": "ΔE = n C_V,m ΔT",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Now connect it to last lecture. At constant pressure, heat is delta H, so C p is d H by d T. At constant volume, heat is delta E, so C v is d E by d T.",
+          "en": "Now connect it to last lecture. At constant pressure, heat is delta H, so C p is d H by d T. At constant volume, heat is delta E, so C v is d E by d T.",
+          "mood": "calm"
+        },
+        {
+          "t": "So for n moles, delta H is n C p m delta T, and delta E is n C v m delta T. For grams, use the specific heat instead.",
+          "en": "So for n moles, delta H is n C p m delta T, and delta E is n C v m delta T. For grams, use the specific heat instead.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "For an ideal gas, which is bigger, C_P or C_V?",
+      "speak": [
+        {
+          "t": "You've seen this in physics. For an ideal gas, which is bigger, C p or C v?",
+          "en": "You've seen this in physics. For an ideal gas, which is bigger, C p or C v?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "C_P",
+          "C_V",
+          "Equal"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "C p. At constant pressure the gas also does work as it expands, so it needs extra heat.",
+            "en": "C p. At constant pressure the gas also does work as it expands, so it needs extra heat.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Think of the piston from physics.",
+            "en": "Think of the piston from physics.",
+            "mood": "warm"
+          },
+          {
+            "t": "At constant pressure the gas expands and does work, so it needs more heat per degree. C p is bigger.",
+            "en": "At constant pressure the gas expands and does work, so it needs more heat per degree. C p is bigger.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Relation between C_P and C_V</div>For 1 mole of an ideal gas: $H = E + PV = E + RT$. Differentiate with respect to T: $\\frac{dH}{dT} = \\frac{dE}{dT} + R$, so $C_P = C_V + R$: <b>$C_P - C_V = R$</b> (Mayer's formula) · $\\frac{C_P}{C_V} = \\gamma$ (Poisson's ratio)",
+      "add": [
+        {
+          "id": "m1",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.8
+          ],
+          "text": "1 mol ideal gas:  H = E + RT",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.34
+            ],
+            "en": [
+              1,
+              0.34
+            ]
+          }
+        },
+        {
+          "id": "m2",
+          "type": "text",
+          "at": [
+            -1.2,
+            -0.3
+          ],
+          "text": "d/dT:  C_P = C_V + R",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "m3",
+          "type": "text",
+          "at": [
+            -1.2,
+            -1.6
+          ],
+          "text": "C_P − C_V = R     γ = C_P / C_V",
+          "size": 26,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Chemistry gets it in two lines. For one mole of ideal gas, P V is R T, so H equals E plus R T.",
+          "en": "Chemistry gets it in two lines. For one mole of ideal gas, P V is R T, so H equals E plus R T.",
+          "mood": "calm"
+        },
+        {
+          "t": "Differentiate with temperature: d H by d T is d E by d T plus R. So C p equals C v plus R.",
+          "en": "Differentiate with temperature: d H by d T is d E by d T plus R. So C p equals C v plus R.",
+          "mood": "calm"
+        },
+        {
+          "t": "C p minus C v equals R, Mayer's formula, the same one you proved in physics, a different way. And their ratio, C p over C v, is gamma, called Poisson's ratio.",
+          "en": "C p minus C v equals R, Mayer's formula, the same one you proved in physics, a different way. And their ratio, C p over C v, is gamma, called Poisson's ratio.",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "<b>C_P = dH/dT, C_V = dE/dT;  ΔH = nC_P,mΔT, ΔE = nC_V,mΔT;  C_P − C_V = R;  γ = C_P/C_V</b>",
+      "speak": [
+        {
+          "t": "Into your notes: C p, C v, and Mayer's formula.",
+          "en": "Into your notes: C p, C v, and Mayer's formula.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "C_P = dH/dT, C_V = dE/dT;  ΔH = nC_P,mΔT, ΔE = nC_V,mΔT;  C_P − C_V = R;  γ = C_P/C_V",
+        "points": [
+          "C_P = dH/dT, C_V = dE/dT;  ΔH = nC_P,mΔT, ΔE = nC_V,mΔT;  C_P − C_V = R;  γ = C_P/C_V"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the C p and C v line in.",
+            "en": "{name}, copy the C p and C v line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Practice: 2 mol of an ideal gas with $C_{V,m} = \\frac{3}{2}R$ is heated from 300 K to 400 K at constant pressure. Find ΔE and ΔH. (R = 8.314 J mol⁻¹ K⁻¹)",
+      "hide": [
+        "p1",
+        "p2",
+        "p3",
+        "m1",
+        "m2",
+        "m3"
+      ],
+      "speak": [
+        {
+          "t": "Your turn. Two moles of an ideal gas, C v m is three halves R, heated from three hundred to four hundred kelvin at constant pressure. Find delta E and delta H.",
+          "en": "Your turn. Two moles of an ideal gas, C v m is three halves R, heated from three hundred to four hundred kelvin at constant pressure. Find delta E and delta H.",
+          "mood": "curious"
+        },
+        {
+          "t": "You'll need C p m too. Mayer's formula gives it. Press done when you're ready.",
+          "en": "You'll need C p m too. Mayer's formula gives it. Press done when you're ready.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div>$\\Delta E = nC_{V,m}\\Delta T = 2 \\times \\frac{3}{2} \\times 8.314 \\times 100 = 2494$ J · $C_{P,m} = C_{V,m} + R = \\frac{5}{2}R$ · $\\Delta H = 2 \\times \\frac{5}{2} \\times 8.314 \\times 100 = 4157$ J",
+      "add": [
+        {
+          "id": "s1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "ΔE = 2 × (3/2)(8.314) × 100 ≈ 2494 J",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.093
+            ],
+            "en": [
+              1,
+              0.093
+            ]
+          }
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.2
+          ],
+          "text": "C_P,m = 3R/2 + R = 5R/2",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "s3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.1
+          ],
+          "text": "ΔH = 2 × (5/2)(8.314) × 100 ≈ 4157 J",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.253
+            ],
+            "en": [
+              2,
+              0.253
+            ]
+          }
+        },
+        {
+          "id": "s4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.8
+          ],
+          "text": "check: ΔH − ΔE = nRΔT = 1663 J",
+          "size": 20,
+          "color": "green",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. Delta E is n C v m delta T: two, times three halves R, times a hundred. About two thousand four hundred and ninety four joules.",
+          "en": "Let's check. Delta E is n C v m delta T: two, times three halves R, times a hundred. About two thousand four hundred and ninety four joules.",
+          "mood": "calm"
+        },
+        {
+          "t": "C p m is C v m plus R, five halves R. So delta H is two, times five halves R, times a hundred: about four thousand one hundred and fifty seven joules.",
+          "en": "C p m is C v m plus R, five halves R. So delta H is two, times five halves R, times a hundred: about four thousand one hundred and fifty seven joules.",
+          "mood": "calm"
+        },
+        {
+          "t": "A neat check: the difference is n R delta T, which is delta of P V for an ideal gas. Everything ties together.",
+          "en": "A neat check: the difference is n R delta T, which is delta of P V for an ideal gas. Everything ties together.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: heat capacity (extensive), molar and specific heat capacity (intensive) · $C_P = dH/dT$, $C_V = dE/dT$ · $\\Delta H = nC_{P,m}\\Delta T$, $\\Delta E = nC_{V,m}\\Delta T$ · $C_P - C_V = R$, γ = $C_P/C_V$.<br>Next: <b>5.10 Work done in different processes</b>: reversible and irreversible.",
+      "speak": [
+        {
+          "t": "Let's look back. Iron heats faster than water because it needs less heat per degree. That's heat capacity, per mole or per gram.",
+          "en": "Let's look back. Iron heats faster than water because it needs less heat per degree. That's heat capacity, per mole or per gram.",
+          "mood": "warm"
+        },
+        {
+          "t": "At constant pressure it's tied to delta H, at constant volume to delta E. And C p minus C v equals R, the same law physics gave us.",
+          "en": "At constant pressure it's tied to delta H, at constant volume to delta E. And C p minus C v equals R, the same law physics gave us.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, wonderful work. Homework: find water's molar heat capacity from its specific heat, four point one eight four joules per gram per kelvin. Hint: multiply by eighteen.",
+          "en": "{name}, wonderful work. Homework: find water's molar heat capacity from its specific heat, four point one eight four joules per gram per kelvin. Hint: multiply by eighteen.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: how much work a gas really does when it expands reversibly versus irreversibly. See you there!",
+          "en": "Next lecture: how much work a gas really does when it expands reversibly versus irreversibly. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

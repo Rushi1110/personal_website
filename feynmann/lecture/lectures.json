@@ -68,6 +68,24 @@
         "title": "Lecture 2 · The first law, and constant volume",
         "minutes": 9,
         "blurb": "Q = ΔU + W, signs first, boiling and melting, a two-path problem, and the isochoric process"
+      },
+      {
+        "id": "th-l3",
+        "title": "Lecture 3 · Constant pressure, and constant temperature",
+        "minutes": 8,
+        "blurb": "Isobaric: W = PΔV, Q = ΔU + PΔV, C_P > C_V · isothermal: ΔU = 0, Q = W = 2.303μRT log(V₂/V₁) · two moles doubling in volume"
+      },
+      {
+        "id": "th-l4",
+        "title": "Lecture 4 · No heat in or out: the adiabatic process",
+        "minutes": 7,
+        "blurb": "Q = 0, PV^γ constant, ΔU = −W; the bicycle pump and diesel engine; steeper than an isotherm; free expansion; which expansion does most work"
+      },
+      {
+        "id": "th-l5",
+        "title": "Lecture 5 · Degrees of freedom, C_V, C_P and γ",
+        "minutes": 7,
+        "blurb": "½kT per degree of freedom, U = (f/2)μRT, the γ table, and Mayer's formula C_P − C_V = R"
       }
     ]
   },
@@ -88,6 +106,24 @@
         "title": "Lecture 2 · Processes, and work the chemist's way",
         "minutes": 8,
         "blurb": "Isothermal, isobaric, isochoric, adiabatic; cycles; reversible vs irreversible; w = −P_ext ΔV"
+      },
+      {
+        "id": "ct-l3",
+        "title": "Lecture 3 · Internal energy and the first law",
+        "minutes": 7,
+        "blurb": "Only ΔE is measurable, ΔE = q + w with chemistry signs, and what it says for isothermal, isochoric, adiabatic, cyclic and isobaric processes (q_P = ΔH)"
+      },
+      {
+        "id": "ct-l4",
+        "title": "Lecture 4 · Enthalpy, and ΔH versus ΔE",
+        "minutes": 7,
+        "blurb": "H = E + PV, ΔH = ΔE + Δn_g RT counting only gas moles, and when ΔH is bigger, smaller or equal to ΔE"
+      },
+      {
+        "id": "ct-l5",
+        "title": "Lecture 5 · Heat capacity",
+        "minutes": 6,
+        "blurb": "Heat, molar and specific heat capacity, C_P = dH/dT and C_V = dE/dT, and Mayer's formula the chemistry way"
       }
     ]
   },
@@ -108,6 +144,24 @@
         "title": "Lecture 2 · Cell junctions and the free surface",
         "minutes": 7,
         "blurb": "Tight, gap, desmosome, interdigitation; microvilli, cilia, stereocilia; origin from all three germ layers"
+      },
+      {
+        "id": "an-l3",
+        "title": "Lecture 3 · The shapes of epithelium: squamous and cuboidal",
+        "minutes": 7,
+        "blurb": "Simple vs compound, flat squamous cells for diffusion, cube cells for secretion and absorption, and their brush-bordered and ciliated forms"
+      },
+      {
+        "id": "an-l4",
+        "title": "Lecture 4 · Tall cells: columnar and pseudostratified",
+        "minutes": 6,
+        "blurb": "Tall cells with basal nuclei, goblet cells, microvilli, cilia and stereocilia, and the one-layer tissue that looks like two"
+      },
+      {
+        "id": "an-l5",
+        "title": "Lecture 5 · Layers for protection: compound epithelium",
+        "minutes": 7,
+        "blurb": "Transitional epithelium that stretches in the bladder, keratinised and non-keratinised stratified squamous, stratified cuboidal and columnar"
       }
     ]
   }

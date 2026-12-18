@@ -4081,7 +4081,7 @@
       "ask": 1
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div>Constant pressure, so $W = P\\,\\Delta V = 8\\text{ atm} \\times 3\\text{ L} = 24\\text{ L·atm} \\approx 24 \\times 101.3\\text{ J} \\approx 2.4\\text{ kJ}$",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div>Constant pressure, so $W = P\\,\\Delta V = 8\\text{ atm} \\times 3\\text{ L} = 24\\text{ L}\\cdot\\text{atm} \\approx 24 \\times 101.3\\text{ J} \\approx 2.4\\text{ kJ}$",
       "add": [
         {
           "id": "jax",

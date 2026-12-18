@@ -1,0 +1,2249 @@
+{
+  "title": "Animal Tissues · Lecture 4: tall cells — columnar and pseudostratified epithelium",
+  "question": "NEET Biology · Structural Organisation in Animals (Animal Tissues). English only. Follows the ALLEN module in order: simple columnar epithelium (tall slender cells, basal nuclei, secretion and absorption, stomach and intestine), its modifications (brush-bordered: gall bladder; glandular with goblet cells: stomach, caecum, colon, rectum; glandular brush-bordered: small intestine; ciliated: fallopian tube, ependyma, bronchioles; stereociliated: epididymis, vas deferens, macula and crista), pseudostratified epithelium and PSCCGE (nasal chambers, trachea, bronchi). The student tries first.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Start with the gall bladder: it concentrates bile, so it absorbs water.",
+        "en": "Start with the gall bladder: it concentrates bile, so it absorbs water.",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: goblet cells make mucus; microvilli absorb; cilia move things; long and short cells together means pseudostratified.",
+        "en": "Hint: goblet cells make mucus; microvilli absorb; cilia move things; long and short cells together means pseudostratified.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Animal Tissues · Lecture 4</div>Last time: flat cells and cube cells. Today: tall cells, lining your stomach and intestines.",
+      "add": [
+        {
+          "id": "ov0",
+          "type": "segment",
+          "from": [
+            0.4,
+            -0.8
+          ],
+          "to": [
+            0.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ov1",
+          "type": "segment",
+          "from": [
+            1.4,
+            -0.8
+          ],
+          "to": [
+            1.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ov2",
+          "type": "segment",
+          "from": [
+            2.4,
+            -0.8
+          ],
+          "to": [
+            2.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ov3",
+          "type": "segment",
+          "from": [
+            3.4,
+            -0.8
+          ],
+          "to": [
+            3.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ov4",
+          "type": "segment",
+          "from": [
+            4.4,
+            -0.8
+          ],
+          "to": [
+            4.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ov5",
+          "type": "segment",
+          "from": [
+            5.4,
+            -0.8
+          ],
+          "to": [
+            5.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ov6",
+          "type": "segment",
+          "from": [
+            6.4,
+            -0.8
+          ],
+          "to": [
+            6.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ov7",
+          "type": "segment",
+          "from": [
+            7.4,
+            -0.8
+          ],
+          "to": [
+            7.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ov8",
+          "type": "segment",
+          "from": [
+            8.4,
+            -0.8
+          ],
+          "to": [
+            8.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ot",
+          "type": "segment",
+          "from": [
+            0.4,
+            2.2
+          ],
+          "to": [
+            8.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ob",
+          "type": "segment",
+          "from": [
+            0.4,
+            -0.8
+          ],
+          "to": [
+            8.4,
+            -0.8
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "on0",
+          "type": "point",
+          "at": [
+            0.9,
+            -0.26
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "on1",
+          "type": "point",
+          "at": [
+            1.9,
+            -0.26
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "on2",
+          "type": "point",
+          "at": [
+            2.9,
+            -0.26
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "on3",
+          "type": "point",
+          "at": [
+            3.9,
+            -0.26
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "on4",
+          "type": "point",
+          "at": [
+            4.9,
+            -0.26
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "on5",
+          "type": "point",
+          "at": [
+            5.9,
+            -0.26
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "on6",
+          "type": "point",
+          "at": [
+            6.9,
+            -0.26
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "on7",
+          "type": "point",
+          "at": [
+            7.9,
+            -0.26
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Hello {name}! Last time, flat squamous cells and cube-shaped cuboidal cells. Today, the tall ones.",
+          "en": "Hello {name}! Last time, flat squamous cells and cube-shaped cuboidal cells. Today, the tall ones.",
+          "mood": "warm"
+        },
+        {
+          "t": "Here they are: tall, slender cells standing side by side, lining your stomach and your intestines. Look carefully at where the nuclei sit.",
+          "en": "Here they are: tall, slender cells standing side by side, lining your stomach and your intestines. Look carefully at where the nuclei sit.",
+          "mood": "curious"
+        }
+      ]
+    },
+    {
+      "say": "In these tall columnar cells, where are the nuclei?",
+      "speak": [
+        {
+          "t": "Where are the nuclei in these tall cells?",
+          "en": "Where are the nuclei in these tall cells?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "In the centre",
+          "Near the base",
+          "Near the top"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Near the base. In columnar cells the nuclei sit low, near the basement membrane.",
+            "en": "Near the base. In columnar cells the nuclei sit low, near the basement membrane.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Look at the drawing again.",
+            "en": "Look at the drawing again.",
+            "mood": "warm"
+          },
+          {
+            "t": "The nuclei sit low, near the base of each cell.",
+            "en": "The nuclei sit low, near the base of each cell.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">(C) Simple columnar epithelium</div><i>“The columnar epithelium is composed of a single layer of tall and slender cells. Their nuclei are located at the base. Free surface may have microvilli.”</i> Found in the lining of <b>stomach and intestine</b> · secretion and absorption · also in liver, bile duct and uterus",
+      "add": [
+        {
+          "id": "cl",
+          "type": "text",
+          "at": [
+            9.8,
+            1.8
+          ],
+          "text": "tall cells",
+          "size": 19,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cl2",
+          "type": "text",
+          "at": [
+            9.8,
+            1.1
+          ],
+          "text": "nuclei at the base",
+          "size": 19,
+          "color": "purple",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cl3",
+          "type": "text",
+          "at": [
+            9.8,
+            0.4
+          ],
+          "text": "stomach, intestine",
+          "size": 19,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "That's simple columnar epithelium. A single layer of tall, slender cells, with nuclei at the base. Their free surface may carry microvilli.",
+          "en": "That's simple columnar epithelium. A single layer of tall, slender cells, with nuclei at the base. Their free surface may carry microvilli.",
+          "mood": "calm"
+        },
+        {
+          "t": "They line the stomach and the intestine, where they secrete and absorb. You also find them in the liver, the bile duct and the uterus.",
+          "en": "They line the stomach and the intestine, where they secrete and absorb. You also find them in the liver, the bile duct and the uterus.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Modifications of simple columnar</div>(i) <b>Brush-bordered</b> (microvilli): gall bladder, helps concentrate bile · (ii) <b>Glandular</b> (unicellular mucus-secreting <b>goblet cells</b> between the columnar cells): stomach, caecum, colon, rectum · (iii) <b>Glandular brush-bordered</b> (microvilli + goblet cells): small intestine (duodenum, jejunum, ileum) · (iv) <b>Ciliated</b>: fallopian tube, ependymal epithelium, bronchioles · (v) <b>Stereociliated</b>: epididymis, vas deferens, macula and crista of the ear",
+      "hide": [
+        "ov0",
+        "ov1",
+        "ov2",
+        "ov3",
+        "ov4",
+        "ov5",
+        "ov6",
+        "ov7",
+        "ov8",
+        "ot",
+        "ob",
+        "on0",
+        "on1",
+        "on2",
+        "on3",
+        "on4",
+        "on5",
+        "on6",
+        "on7",
+        "cl",
+        "cl2",
+        "cl3"
+      ],
+      "add": [
+        {
+          "id": "m1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "+ microvilli: brush-bordered → gall bladder",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.353
+            ],
+            "en": [
+              1,
+              0.353
+            ]
+          }
+        },
+        {
+          "id": "m2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.8
+          ],
+          "text": "+ goblet cells: glandular → stomach, colon, rectum",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "m3",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.0
+          ],
+          "text": "+ both: glandular brush-bordered → small intestine",
+          "size": 19,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "m4",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.2
+          ],
+          "text": "+ cilia: ciliated → fallopian tube, bronchioles",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              4,
+              0.0
+            ],
+            "en": [
+              4,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "m5",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.4
+          ],
+          "text": "+ stereocilia → epididymis, vas deferens",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              4,
+              0.586
+            ],
+            "en": [
+              4,
+              0.586
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Columnar cells come with add-ons, just like cuboidal ones. Add microvilli, and it's brush-bordered columnar: the gall bladder, which absorbs water to concentrate bile.",
+          "en": "Columnar cells come with add-ons, just like cuboidal ones. Add microvilli, and it's brush-bordered columnar: the gall bladder, which absorbs water to concentrate bile.",
+          "mood": "calm"
+        },
+        {
+          "t": "Add goblet cells, single cells shaped like a goblet that secrete mucus, scattered between the columnar cells, and it's glandular columnar: the stomach, the caecum, the colon and the rectum.",
+          "en": "Add goblet cells, single cells shaped like a goblet that secrete mucus, scattered between the columnar cells, and it's glandular columnar: the stomach, the caecum, the colon and the rectum.",
+          "mood": "calm"
+        },
+        {
+          "t": "Add both microvilli and goblet cells, and it's glandular brush-bordered: the small intestine, which must absorb, and also stay slippery.",
+          "en": "Add both microvilli and goblet cells, and it's glandular brush-bordered: the small intestine, which must absorb, and also stay slippery.",
+          "mood": "calm"
+        },
+        {
+          "t": "Add cilia: ciliated columnar, in the fallopian tube, the brain's ependyma and the bronchioles. And stereocilia: the epididymis and vas deferens, from lecture two.",
+          "en": "Add cilia: ciliated columnar, in the fallopian tube, the brain's ependyma and the bronchioles. And stereocilia: the epididymis and vas deferens, from lecture two.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "The small intestine must absorb digested food and also keep its lining slippery with mucus. Which modification fits?",
+      "speak": [
+        {
+          "t": "Test it. The small intestine must absorb digested food, and keep its lining slippery with mucus. Which modification fits?",
+          "en": "Test it. The small intestine must absorb digested food, and keep its lining slippery with mucus. Which modification fits?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Brush-bordered only",
+          "Glandular only",
+          "Glandular brush-bordered"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "Glandular brush-bordered. Microvilli to absorb, goblet cells for mucus.",
+            "en": "Glandular brush-bordered. Microvilli to absorb, goblet cells for mucus.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "It needs two things, absorbing and mucus.",
+            "en": "It needs two things, absorbing and mucus.",
+            "mood": "warm"
+          },
+          {
+            "t": "Microvilli for absorbing, goblet cells for mucus: glandular brush-bordered.",
+            "en": "Microvilli for absorbing, goblet cells for mucus: glandular brush-bordered.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Simple columnar: tall cells, basal nuclei; stomach, intestine · brush-bordered: gall bladder · goblet cells: stomach, colon · both: small intestine · ciliated: oviduct · stereocilia: epididymis</b>",
+      "speak": [
+        {
+          "t": "Into your notes: columnar and its modifications.",
+          "en": "Into your notes: columnar and its modifications.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Simple columnar: tall cells, basal nuclei; stomach, intestine · brush-bordered: gall bladder · goblet cells: stomach, colon · both: small intestine · ciliated: oviduct · stereocilia: epididymis",
+        "points": [
+          "Simple columnar: tall cells, basal nuclei; stomach, intestine · brush-bordered: gall bladder · goblet cells: stomach, colon · both: small intestine · ciliated: oviduct · stereocilia: epididymis"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the columnar line in.",
+            "en": "{name}, copy the columnar line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">(D) Pseudostratified epithelium</div>Look at this tissue. The nuclei sit at two different heights. How many layers of cells does it have?",
+      "speak": [
+        {
+          "t": "Now look at this tissue. The nuclei sit at two different heights, so it looks like two layers.",
+          "en": "Now look at this tissue. The nuclei sit at two different heights, so it looks like two layers.",
+          "mood": "calm"
+        },
+        {
+          "t": "How many layers of cells does it really have?",
+          "en": "How many layers of cells does it really have?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "One",
+          "Two",
+          "Many"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "One! Every cell touches the same basement membrane. Some are just too short to reach the top. Pseudo means false: it only pretends to be layered.",
+            "en": "One! Every cell touches the same basement membrane. Some are just too short to reach the top. Pseudo means false: it only pretends to be layered.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Look at the bottom of every cell.",
+            "en": "Look at the bottom of every cell.",
+            "mood": "warm"
+          },
+          {
+            "t": "They all stand on the same basement membrane. Some are just short. So it's really one layer. Pseudo means false.",
+            "en": "They all stand on the same basement membrane. Some are just short. So it's really one layer. Pseudo means false.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5"
+      ],
+      "add": [
+        {
+          "id": "pb",
+          "type": "segment",
+          "from": [
+            0.4,
+            -0.8
+          ],
+          "to": [
+            9.4,
+            -0.8
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pv0",
+          "type": "segment",
+          "from": [
+            0.4,
+            -0.8
+          ],
+          "to": [
+            0.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pv1",
+          "type": "segment",
+          "from": [
+            1.4,
+            -0.8
+          ],
+          "to": [
+            1.4,
+            1.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pv2",
+          "type": "segment",
+          "from": [
+            2.4,
+            -0.8
+          ],
+          "to": [
+            2.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pv3",
+          "type": "segment",
+          "from": [
+            3.4,
+            -0.8
+          ],
+          "to": [
+            3.4,
+            1.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pv4",
+          "type": "segment",
+          "from": [
+            4.4,
+            -0.8
+          ],
+          "to": [
+            4.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pv5",
+          "type": "segment",
+          "from": [
+            5.4,
+            -0.8
+          ],
+          "to": [
+            5.4,
+            1.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pv6",
+          "type": "segment",
+          "from": [
+            6.4,
+            -0.8
+          ],
+          "to": [
+            6.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pv7",
+          "type": "segment",
+          "from": [
+            7.4,
+            -0.8
+          ],
+          "to": [
+            7.4,
+            1.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pv8",
+          "type": "segment",
+          "from": [
+            8.4,
+            -0.8
+          ],
+          "to": [
+            8.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pv9",
+          "type": "segment",
+          "from": [
+            9.4,
+            -0.8
+          ],
+          "to": [
+            9.4,
+            1.0
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pn0",
+          "type": "point",
+          "at": [
+            0.9,
+            1.4
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pn1",
+          "type": "point",
+          "at": [
+            1.9,
+            -0.3
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pn2",
+          "type": "point",
+          "at": [
+            2.9,
+            1.4
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pn3",
+          "type": "point",
+          "at": [
+            3.9,
+            -0.3
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pn4",
+          "type": "point",
+          "at": [
+            4.9,
+            1.4
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pn5",
+          "type": "point",
+          "at": [
+            5.9,
+            -0.3
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pn6",
+          "type": "point",
+          "at": [
+            6.9,
+            1.4
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pn7",
+          "type": "point",
+          "at": [
+            7.9,
+            -0.3
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pn8",
+          "type": "point",
+          "at": [
+            8.9,
+            1.4
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pt",
+          "type": "segment",
+          "from": [
+            0.4,
+            2.2
+          ],
+          "to": [
+            9.4,
+            2.2
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "Pseudostratified: a modification of columnar epithelium with <b>long and short cells</b>; nuclei at different levels so it appears bilayered, <i>“but all cells are present on single basement membrane, so it is unilayered.”</i><br><b>PSCCGE</b> (pseudostratified columnar ciliated glandular epithelium): cilia on the long cells + goblet cells · respiratory epithelium of nasal chambers, trachea, bronchi and bronchioles",
+      "add": [
+        {
+          "id": "pc0",
+          "type": "segment",
+          "from": [
+            0.6,
+            2.2
+          ],
+          "to": [
+            0.75,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc1",
+          "type": "segment",
+          "from": [
+            1.1,
+            2.2
+          ],
+          "to": [
+            1.25,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc2",
+          "type": "segment",
+          "from": [
+            1.6,
+            2.2
+          ],
+          "to": [
+            1.75,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc3",
+          "type": "segment",
+          "from": [
+            2.1,
+            2.2
+          ],
+          "to": [
+            2.25,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc4",
+          "type": "segment",
+          "from": [
+            2.6,
+            2.2
+          ],
+          "to": [
+            2.75,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc5",
+          "type": "segment",
+          "from": [
+            3.1,
+            2.2
+          ],
+          "to": [
+            3.25,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc6",
+          "type": "segment",
+          "from": [
+            3.6,
+            2.2
+          ],
+          "to": [
+            3.75,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc7",
+          "type": "segment",
+          "from": [
+            4.1,
+            2.2
+          ],
+          "to": [
+            4.25,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc8",
+          "type": "segment",
+          "from": [
+            4.6,
+            2.2
+          ],
+          "to": [
+            4.75,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc9",
+          "type": "segment",
+          "from": [
+            5.1,
+            2.2
+          ],
+          "to": [
+            5.25,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc10",
+          "type": "segment",
+          "from": [
+            5.6,
+            2.2
+          ],
+          "to": [
+            5.75,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc11",
+          "type": "segment",
+          "from": [
+            6.1,
+            2.2
+          ],
+          "to": [
+            6.25,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc12",
+          "type": "segment",
+          "from": [
+            6.6,
+            2.2
+          ],
+          "to": [
+            6.75,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc13",
+          "type": "segment",
+          "from": [
+            7.1,
+            2.2
+          ],
+          "to": [
+            7.25,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc14",
+          "type": "segment",
+          "from": [
+            7.6,
+            2.2
+          ],
+          "to": [
+            7.75,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc15",
+          "type": "segment",
+          "from": [
+            8.1,
+            2.2
+          ],
+          "to": [
+            8.25,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc16",
+          "type": "segment",
+          "from": [
+            8.6,
+            2.2
+          ],
+          "to": [
+            8.75,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pc17",
+          "type": "segment",
+          "from": [
+            9.1,
+            2.2
+          ],
+          "to": [
+            9.25,
+            2.7
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pl",
+          "type": "text",
+          "at": [
+            9.8,
+            2.4
+          ],
+          "text": "cilia on long cells",
+          "size": 18,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "pl2",
+          "type": "text",
+          "at": [
+            9.8,
+            1.4
+          ],
+          "text": "all on one membrane",
+          "size": 18,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              1,
+              0.661
+            ],
+            "en": [
+              1,
+              0.661
+            ]
+          }
+        },
+        {
+          "id": "pl3",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "PSCCGE: nose, trachea, bronchi",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "So pseudostratified epithelium is a version of columnar with long and short cells. The nuclei sit at different levels, so it looks two-layered. But all the cells stand on one basement membrane. So it's truly one layer.",
+          "en": "So pseudostratified epithelium is a version of columnar with long and short cells. The nuclei sit at different levels, so it looks two-layered. But all the cells stand on one basement membrane. So it's truly one layer.",
+          "mood": "calm"
+        },
+        {
+          "t": "Its famous form has cilia on the long cells, and goblet cells too. That's a mouthful: pseudostratified columnar ciliated glandular epithelium, P S C C G E for short.",
+          "en": "Its famous form has cilia on the long cells, and goblet cells too. That's a mouthful: pseudostratified columnar ciliated glandular epithelium, P S C C G E for short.",
+          "mood": "calm"
+        },
+        {
+          "t": "It lines your nose, trachea and bronchi. The goblet cells make sticky mucus that traps dust, and the cilia sweep it up and out. That's why you cough up phlegm when you have a cold.",
+          "en": "It lines your nose, trachea and bronchi. The goblet cells make sticky mucus that traps dust, and the cilia sweep it up and out. That's why you cough up phlegm when you have a cold.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Pseudostratified: long + short cells, nuclei at 2 levels, but 1 layer (one basement membrane) · PSCCGE: nose, trachea, bronchi</b>",
+      "speak": [
+        {
+          "t": "Into your notes: pseudostratified, and where P S C C G E is found.",
+          "en": "Into your notes: pseudostratified, and where P S C C G E is found.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Pseudostratified: long + short cells, nuclei at 2 levels, but 1 layer (one basement membrane) · PSCCGE: nose, trachea, bronchi",
+        "points": [
+          "Pseudostratified: long + short cells, nuclei at 2 levels, but 1 layer (one basement membrane) · PSCCGE: nose, trachea, bronchi"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the pseudostratified line in.",
+            "en": "{name}, copy the pseudostratified line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Name the epithelium: (a) gall bladder (b) colon (c) fallopian tube (d) trachea (e) epididymis (f) small intestine (ileum)",
+      "hide": [
+        "pb",
+        "pv0",
+        "pv1",
+        "pv2",
+        "pv3",
+        "pv4",
+        "pv5",
+        "pv6",
+        "pv7",
+        "pv8",
+        "pv9",
+        "pn0",
+        "pn1",
+        "pn2",
+        "pn3",
+        "pn4",
+        "pn5",
+        "pn6",
+        "pn7",
+        "pn8",
+        "pt",
+        "pc0",
+        "pc1",
+        "pc2",
+        "pc3",
+        "pc4",
+        "pc5",
+        "pc6",
+        "pc7",
+        "pc8",
+        "pc9",
+        "pc10",
+        "pc11",
+        "pc12",
+        "pc13",
+        "pc14",
+        "pc15",
+        "pc16",
+        "pc17",
+        "pl",
+        "pl2",
+        "pl3"
+      ],
+      "speak": [
+        {
+          "t": "Your turn on the pad. Name the epithelium. A, gall bladder. B, colon. C, fallopian tube.",
+          "en": "Your turn on the pad. Name the epithelium. A, gall bladder. B, colon. C, fallopian tube.",
+          "mood": "curious"
+        },
+        {
+          "t": "D, trachea. E, epididymis. F, the small intestine, the ileum. Write all six, then press done.",
+          "en": "D, trachea. E, epididymis. F, the small intestine, the ileum. Write all six, then press done.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Answers</div>(a) brush-bordered columnar (b) glandular columnar (goblet cells) (c) ciliated columnar (d) pseudostratified columnar ciliated glandular (PSCCGE) (e) stereociliated columnar (f) glandular brush-bordered columnar",
+      "add": [
+        {
+          "id": "a1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "(a) brush-bordered columnar",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.125
+            ],
+            "en": [
+              1,
+              0.125
+            ]
+          }
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.4
+          ],
+          "text": "(b) glandular columnar (goblet cells)",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.394
+            ],
+            "en": [
+              1,
+              0.394
+            ]
+          }
+        },
+        {
+          "id": "a3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.5
+          ],
+          "text": "(c) ciliated columnar",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.798
+            ],
+            "en": [
+              1,
+              0.798
+            ]
+          }
+        },
+        {
+          "id": "a4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.6
+          ],
+          "text": "(d) PSCCGE",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "a5",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.7
+          ],
+          "text": "(e) stereociliated columnar",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.23
+            ],
+            "en": [
+              2,
+              0.23
+            ]
+          }
+        },
+        {
+          "id": "a6",
+          "type": "text",
+          "at": [
+            -1.2,
+            -0.2
+          ],
+          "text": "(f) glandular brush-bordered columnar",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.452
+            ],
+            "en": [
+              2,
+              0.452
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. A, brush-bordered columnar. B, glandular columnar, with goblet cells. C, ciliated columnar.",
+          "en": "Let's check. A, brush-bordered columnar. B, glandular columnar, with goblet cells. C, ciliated columnar.",
+          "mood": "calm"
+        },
+        {
+          "t": "D, the trachea: P S C C G E. E, stereociliated columnar. F, glandular brush-bordered columnar. Five or six right is excellent.",
+          "en": "D, the trachea: P S C C G E. E, stereociliated columnar. F, glandular brush-bordered columnar. Five or six right is excellent.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: simple columnar (tall, basal nuclei; stomach, intestine) and its modifications: brush-bordered (gall bladder), glandular with goblet cells (stomach, colon), glandular brush-bordered (small intestine), ciliated (oviduct, bronchioles), stereociliated (epididymis) · pseudostratified: one layer that looks like two; PSCCGE in the airways.<br>Next: <b>compound epithelium</b>: transitional and stratified.",
+      "speak": [
+        {
+          "t": "Let's look back. Tall columnar cells line the gut, and their add-ons match their jobs: microvilli to absorb, goblet cells for mucus, cilia to move things along.",
+          "en": "Let's look back. Tall columnar cells line the gut, and their add-ons match their jobs: microvilli to absorb, goblet cells for mucus, cilia to move things along.",
+          "mood": "warm"
+        },
+        {
+          "t": "And pseudostratified epithelium only pretends to be layered. All its cells stand on one basement membrane.",
+          "en": "And pseudostratified epithelium only pretends to be layered. All its cells stand on one basement membrane.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, great going. Homework: make a three-column table, modification, what's added, and one place it's found.",
+          "en": "{name}, great going. Homework: make a three-column table, modification, what's added, and one place it's found.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: the layered ones, compound epithelium, including one that can stretch to hold half a litre. See you there!",
+          "en": "Next lecture: the layered ones, compound epithelium, including one that can stretch to hold half a litre. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

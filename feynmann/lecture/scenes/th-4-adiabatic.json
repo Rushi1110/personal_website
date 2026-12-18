@@ -1,0 +1,1681 @@
+{
+  "title": "Thermodynamics · Lecture 4: no heat in or out — the adiabatic process",
+  "question": "NEET Physics · Thermodynamics. English only. Follows the ALLEN module (Thermal Physics 5.4) in order: adiabatic process (no heat exchange, sudden processes, PV^γ = constant, TV^(γ−1) = constant, W = (P1V1 − P2V2)/(γ − 1) = μR(T1 − T2)/(γ − 1), ΔU = −W, cooling on expansion, slope γ times the isotherm's, examples), free expansion, golden key points (work in isobaric > isothermal > adiabatic expansion), the first law applied to each process. The student tries first.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Start with the isochoric row: W is zero, so Q equals delta U.",
+        "en": "Start with the isochoric row: W is zero, so Q equals delta U.",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: isothermal means delta U is zero; adiabatic means Q is zero; a cycle brings delta U back to zero.",
+        "en": "Hint: isothermal means delta U is zero; adiabatic means Q is zero; a cycle brings delta U back to zero.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamics · Lecture 4</div>Back to the bicycle pump from Lecture 1: you squeeze the air fast, and the pump gets hot. Today we name exactly what happened.",
+      "add": [
+        {
+          "id": "h1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "squeeze fast: no time for heat to escape",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.2
+          ],
+          "text": "→ the air gets hot",
+          "size": 22,
+          "color": "red",
+          "cue": {
+            "hi": [
+              2,
+              0.542
+            ],
+            "en": [
+              2,
+              0.542
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Hello {name}! Remember the bicycle pump from our very first lecture? Pump fast, and the bottom gets hot. Today we finally give that process its name.",
+          "en": "Hello {name}! Remember the bicycle pump from our very first lecture? Pump fast, and the bottom gets hot. Today we finally give that process its name.",
+          "mood": "warm"
+        },
+        {
+          "t": "You squeeze the air so fast that there's no time for heat to leak out. So the work you do on it stays inside, and the air heats up.",
+          "en": "You squeeze the air so fast that there's no time for heat to leak out. So the work you do on it stays inside, and the air heats up.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "A cycle tube bursts and the air rushes out, expanding suddenly. The escaping air feels…",
+      "speak": [
+        {
+          "t": "Now the reverse. A cycle tube bursts, and the air rushes out, expanding very suddenly. How does that air feel?",
+          "en": "Now the reverse. A cycle tube bursts, and the air rushes out, expanding very suddenly. How does that air feel?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Hot",
+          "Cold",
+          "Same as the room"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Cold! It expanded so fast that no heat could come in. It did work pushing the outside air back, and paid for it from its own internal energy. So it cooled.",
+            "en": "Cold! It expanded so fast that no heat could come in. It did work pushing the outside air back, and paid for it from its own internal energy. So it cooled.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "It expanded too fast for any heat to flow in.",
+            "en": "It expanded too fast for any heat to flow in.",
+            "mood": "warm"
+          },
+          {
+            "t": "It pushed the outside air back, doing work, and that energy came from its own internal energy. So it cooled down. The air feels cold.",
+            "en": "It pushed the outside air back, doing work, and that energy came from its own internal energy. So it cooled down. The air feels cold.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Adiabatic process</div><i>“It is that thermodynamic process in which pressure, volume and temperature of the system do change but there is no exchange of heat between the system and the surroundings.”</i> <i>“A sudden and quick process will be adiabatic.”</i> Equations: $PV^\\gamma$ = constant, $TV^{\\gamma-1}$ = constant, $T^\\gamma P^{1-\\gamma}$ = constant",
+      "hide": [
+        "h1",
+        "h2"
+      ],
+      "add": [
+        {
+          "id": "a1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "adiabatic: Q = 0",
+          "size": 26,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.3
+          ],
+          "text": "sudden, or perfectly insulated",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "a3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.2
+          ],
+          "text": "PV^γ = constant",
+          "size": 24,
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "a4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.2
+          ],
+          "text": "TV^(γ−1) = constant",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.464
+            ],
+            "en": [
+              3,
+              0.464
+            ]
+          }
+        },
+        {
+          "id": "a5",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.2
+          ],
+          "text": "T^γ P^(1−γ) = constant",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.464
+            ],
+            "en": [
+              3,
+              0.464
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "A process with no heat exchange at all is called adiabatic. Pressure, volume and temperature all change, but Q is zero.",
+          "en": "A process with no heat exchange at all is called adiabatic. Pressure, volume and temperature all change, but Q is zero.",
+          "mood": "calm"
+        },
+        {
+          "t": "Two ways to get one: do it suddenly, so there's no time for heat to flow, or wrap the system in perfect insulation.",
+          "en": "Two ways to get one: do it suddenly, so there's no time for heat to flow, or wrap the system in perfect insulation.",
+          "mood": "calm"
+        },
+        {
+          "t": "Its equation is P V to the power gamma equals constant, where gamma is C p over C v. Combine it with P V equals mu R T and you get these two forms as well, in T and V, and in T and P.",
+          "en": "Its equation is P V to the power gamma equals constant, where gamma is C p over C v. Combine it with P V equals mu R T and you get these two forms as well, in T and V, and in T and P.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "First law with Q = 0: $\\Delta U = -W$. Expansion: W > 0, the gas cools ($T_1 > T_2$). Compression: W < 0, the gas heats up ($T_1 < T_2$). Work: $W = \\frac{P_1V_1 - P_2V_2}{\\gamma - 1} = \\frac{\\mu R(T_1 - T_2)}{\\gamma - 1}$",
+      "add": [
+        {
+          "id": "a6",
+          "type": "text",
+          "at": [
+            6.6,
+            4.4
+          ],
+          "text": "Q = 0  →  ΔU = −W",
+          "size": 24,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "a7",
+          "type": "text",
+          "at": [
+            6.6,
+            3.3
+          ],
+          "text": "expand: cools   ·   compress: heats",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "a8",
+          "type": "text",
+          "at": [
+            6.6,
+            2.0
+          ],
+          "text": "W = (P₁V₁ − P₂V₂) / (γ − 1)",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "a9",
+          "type": "text",
+          "at": [
+            6.6,
+            1.0
+          ],
+          "text": "  = μR(T₁ − T₂) / (γ − 1)",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Now the first law. Q is zero, so delta U equals minus W. Any work the gas does comes straight out of its internal energy.",
+          "en": "Now the first law. Q is zero, so delta U equals minus W. Any work the gas does comes straight out of its internal energy.",
+          "mood": "calm"
+        },
+        {
+          "t": "So when it expands, it does work and cools. When it's compressed, work is done on it and it heats up. Your bicycle pump, and the burst tyre.",
+          "en": "So when it expands, it does work and cools. When it's compressed, work is done on it and it heats up. Your bicycle pump, and the burst tyre.",
+          "mood": "calm"
+        },
+        {
+          "t": "And the work done by the gas is P one V one minus P two V two, over gamma minus one. Or, using P V equals mu R T, mu R times T one minus T two, over gamma minus one.",
+          "en": "And the work done by the gas is P one V one minus P two V two, over gamma minus one. Or, using P V equals mu R T, mu R times T one minus T two, over gamma minus one.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "A diesel engine has no spark plug. So what sets the fuel on fire?",
+      "speak": [
+        {
+          "t": "Here's a nice one. A diesel engine has no spark plug at all. So what sets the fuel on fire?",
+          "en": "Here's a nice one. A diesel engine has no spark plug at all. So what sets the fuel on fire?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "A hot wire",
+          "Squeezing the air so fast that it gets hot enough",
+          "The exhaust"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Exactly! The air is compressed so fast that it heats up adiabatically, hot enough to ignite the diesel. No spark needed.",
+            "en": "Exactly! The air is compressed so fast that it heats up adiabatically, hot enough to ignite the diesel. No spark needed.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Think about what we just learned about fast compression.",
+            "en": "Think about what we just learned about fast compression.",
+            "mood": "warm"
+          },
+          {
+            "t": "Squeeze air suddenly, and it heats up. In a diesel engine it gets hot enough to ignite the fuel. That's adiabatic compression.",
+            "en": "Squeeze air suddenly, and it heats up. In a diesel engine it gets hot enough to ignite the fuel. That's adiabatic compression.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Adiabatic: Q = 0, PV^γ = const, ΔU = −W, W = μR(T₁ − T₂)/(γ − 1);  expand → cools, compress → heats</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the adiabatic process, its equation, and its work.",
+          "en": "Into your notes: the adiabatic process, its equation, and its work.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Adiabatic: Q = 0, PV^γ = const, ΔU = −W, W = μR(T₁ − T₂)/(γ − 1);  expand → cools, compress → heats",
+        "points": [
+          "Adiabatic: Q = 0, PV^γ = const, ΔU = −W, W = μR(T₁ − T₂)/(γ − 1);  expand → cools, compress → heats"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the adiabatic line in.",
+            "en": "{name}, copy the adiabatic line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "From the same starting point, a gas expands once isothermally and once adiabatically. On the P–V diagram, which curve falls more steeply?",
+      "speak": [
+        {
+          "t": "Now the picture. From the same starting point, a gas can expand isothermally or adiabatically.",
+          "en": "Now the picture. From the same starting point, a gas can expand isothermally or adiabatically.",
+          "mood": "calm"
+        },
+        {
+          "t": "Which curve falls more steeply on the P V diagram?",
+          "en": "Which curve falls more steeply on the P V diagram?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "The isothermal one",
+          "The adiabatic one",
+          "They're the same"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "The adiabatic one. As it expands, the pressure drops for two reasons: more volume, and it's cooling down too.",
+            "en": "The adiabatic one. As it expands, the pressure drops for two reasons: more volume, and it's cooling down too.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Think about what happens to the temperature.",
+            "en": "Think about what happens to the temperature.",
+            "mood": "warm"
+          },
+          {
+            "t": "In the adiabatic expansion the gas also cools, so the pressure falls even faster. The adiabatic curve is steeper.",
+            "en": "In the adiabatic expansion the gas also cools, so the pressure falls even faster. The adiabatic curve is steeper.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "a1",
+        "a2",
+        "a3",
+        "a4",
+        "a5",
+        "a6",
+        "a7",
+        "a8",
+        "a9"
+      ],
+      "add": [
+        {
+          "id": "sax",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            12,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "say",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.9
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "sxl",
+          "type": "text",
+          "at": [
+            11.6,
+            -0.55
+          ],
+          "text": "V",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "syl",
+          "type": "text",
+          "at": [
+            -0.75,
+            4.7
+          ],
+          "text": "P",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "s0",
+          "type": "point",
+          "at": [
+            2,
+            4
+          ],
+          "color": "yellow",
+          "size": 5,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "Slope of the isothermal curve: $\\frac{dP}{dV} = -\\frac{P}{V}$ · slope of the adiabatic curve: $\\frac{dP}{dV} = -\\gamma\\frac{P}{V}$. <i>“Since γ is always greater than one so an adiabatic curve is steeper than an isothermal curve.”</i>",
+      "add": [
+        {
+          "id": "si",
+          "type": "curve",
+          "fn": "8/x",
+          "domain": [
+            1.7,
+            11
+          ],
+          "color": "white",
+          "width": 3,
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "sa",
+          "type": "curve",
+          "fn": "4*(2/x)^1.4",
+          "domain": [
+            1.8,
+            11
+          ],
+          "color": "lightblue",
+          "width": 3,
+          "cue": {
+            "hi": [
+              1,
+              0.467
+            ],
+            "en": [
+              1,
+              0.467
+            ]
+          }
+        },
+        {
+          "id": "sil",
+          "type": "text",
+          "at": [
+            8.6,
+            1.3
+          ],
+          "text": "isothermal",
+          "size": 18,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "sal",
+          "type": "text",
+          "at": [
+            5.2,
+            0.6
+          ],
+          "text": "adiabatic: steeper",
+          "size": 18,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              1,
+              0.467
+            ],
+            "en": [
+              1,
+              0.467
+            ]
+          }
+        },
+        {
+          "id": "sl1",
+          "type": "text",
+          "at": [
+            6.6,
+            4.6
+          ],
+          "text": "isothermal slope: −P/V",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "sl2",
+          "type": "text",
+          "at": [
+            6.6,
+            3.9
+          ],
+          "text": "adiabatic slope: −γ P/V",
+          "size": 19,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Here's the isotherm. Its slope is minus P over V. And the adiabat. Its slope is minus gamma times P over V.",
+          "en": "Here's the isotherm. Its slope is minus P over V. And the adiabat. Its slope is minus gamma times P over V.",
+          "mood": "calm"
+        },
+        {
+          "t": "Gamma is always more than one, so the adiabatic curve is always steeper. That's a very common NEET question.",
+          "en": "Gamma is always more than one, so the adiabatic curve is always steeper. That's a very common NEET question.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "Examples of adiabatic processes: sudden compression in a thermally insulated cylinder · sudden expansion (cooling) · <b>bursting of a cycle tube</b> · <b>propagation of sound waves in a gas</b> · <b>diesel engines</b> (adiabatic compression ignites the fuel).",
+      "hide": [
+        "sax",
+        "say",
+        "sxl",
+        "syl",
+        "si",
+        "sa",
+        "s0",
+        "sil",
+        "sal",
+        "sl1",
+        "sl2"
+      ],
+      "add": [
+        {
+          "id": "e1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "bursting cycle tube",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.145
+            ],
+            "en": [
+              1,
+              0.145
+            ]
+          }
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.3
+          ],
+          "text": "sound waves in a gas",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.274
+            ],
+            "en": [
+              1,
+              0.274
+            ]
+          }
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.3
+          ],
+          "text": "diesel engine (no spark plug)",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.777
+            ],
+            "en": [
+              1,
+              0.777
+            ]
+          }
+        },
+        {
+          "id": "e4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.3
+          ],
+          "text": "fast pumping of a bicycle tyre",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.883
+            ],
+            "en": [
+              1,
+              0.883
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "So, examples to remember. A bursting cycle tube. Sound travelling through a gas: the squeezes and stretches are too fast for heat to flow. The diesel engine. And our bicycle pump.",
+          "en": "So, examples to remember. A bursting cycle tube. Sound travelling through a gas: the squeezes and stretches are too fast for heat to flow. The diesel engine. And our bicycle pump.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Free expansion</div>Two insulated bottles joined by a tap: one has an ideal gas, the other is a vacuum. Open the tap. When it settles, the gas temperature is…",
+      "speak": [
+        {
+          "t": "One special case: free expansion. Two insulated bottles joined by a tap. One holds an ideal gas, the other is completely empty, a vacuum. Open the tap, the gas rushes across.",
+          "en": "One special case: free expansion. Two insulated bottles joined by a tap. One holds an ideal gas, the other is completely empty, a vacuum. Open the tap, the gas rushes across.",
+          "mood": "calm"
+        },
+        {
+          "t": "When it all settles down, what's the temperature?",
+          "en": "When it all settles down, what's the temperature?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Lower, it expanded",
+          "Higher",
+          "Exactly the same"
+        ],
+        "answer": 2,
+        "right": [
+          {
+            "t": "Exactly the same! It's insulated, so Q is zero. It pushed against nothing, so W is zero. So delta U is zero, and the temperature doesn't change.",
+            "en": "Exactly the same! It's insulated, so Q is zero. It pushed against nothing, so W is zero. So delta U is zero, and the temperature doesn't change.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "It's tempting to say it cooled, like the burst tyre.",
+            "en": "It's tempting to say it cooled, like the burst tyre.",
+            "mood": "warm"
+          },
+          {
+            "t": "But the tyre's air pushed the atmosphere back. Here there's nothing to push: W is zero. Insulated, so Q is zero. So delta U is zero and the temperature stays the same.",
+            "en": "But the tyre's air pushed the atmosphere back. Here there's nothing to push: W is zero. Insulated, so Q is zero. So delta U is zero and the temperature stays the same.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "e1",
+        "e2",
+        "e3",
+        "e4"
+      ]
+    },
+    {
+      "say": "Free expansion: Q = 0 (insulated) and W = 0 (no external pressure), so $\\Delta U = 0$ and T is unchanged. <i>“The internal energy U(T) of an ideal gas depends only on the temperature.”</i>",
+      "add": [
+        {
+          "id": "f1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "free expansion: Q = 0, W = 0",
+          "size": 23,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "f2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.2
+          ],
+          "text": "→ ΔU = 0,  T unchanged",
+          "size": 23,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "f3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.8
+          ],
+          "text": "U of an ideal gas depends only on T",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "No heat, no work, so no change in internal energy, and no change in temperature, even though the volume doubled.",
+          "en": "No heat, no work, so no change in internal energy, and no change in temperature, even though the volume doubled.",
+          "mood": "calm"
+        },
+        {
+          "t": "And that's the proof of something I told you in lecture one: the internal energy of an ideal gas depends only on its temperature, not its volume.",
+          "en": "And that's the proof of something I told you in lecture one: the internal energy of an ideal gas depends only on its temperature, not its volume.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Free expansion: Q = 0, W = 0, ΔU = 0, T same — U of an ideal gas depends only on T</b>",
+      "speak": [
+        {
+          "t": "Into your notes: free expansion, and what it proves.",
+          "en": "Into your notes: free expansion, and what it proves.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Free expansion: Q = 0, W = 0, ΔU = 0, T same — U of an ideal gas depends only on T",
+        "points": [
+          "Free expansion: Q = 0, W = 0, ΔU = 0, T same — U of an ideal gas depends only on T"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the free expansion line in.",
+            "en": "{name}, copy the free expansion line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "A gas expands from V to 2V three ways: isobaric, isothermal, adiabatic. Which does the most work?",
+      "speak": [
+        {
+          "t": "Last comparison. A gas starts here and expands from V to two V, three different ways.",
+          "en": "Last comparison. A gas starts here and expands from V to two V, three different ways.",
+          "mood": "calm"
+        },
+        {
+          "t": "Isobaric, isothermal, adiabatic. Which does the most work?",
+          "en": "Isobaric, isothermal, adiabatic. Which does the most work?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Isobaric",
+          "Isothermal",
+          "Adiabatic"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Isobaric. Work is the area under the curve, and the flat isobaric line has the biggest area under it. Adiabatic falls fastest, so the least.",
+            "en": "Isobaric. Work is the area under the curve, and the flat isobaric line has the biggest area under it. Adiabatic falls fastest, so the least.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Work is the area under each curve.",
+            "en": "Work is the area under each curve.",
+            "mood": "warm"
+          },
+          {
+            "t": "The flat isobaric line stays highest, so it has the most area: the most work. Then isothermal, then adiabatic, which falls fastest.",
+            "en": "The flat isobaric line stays highest, so it has the most area: the most work. Then isothermal, then adiabatic, which falls fastest.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "f1",
+        "f2",
+        "f3"
+      ],
+      "add": [
+        {
+          "id": "cax",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            12,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cay",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.9
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cxl",
+          "type": "text",
+          "at": [
+            11.6,
+            -0.55
+          ],
+          "text": "V",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cyl",
+          "type": "text",
+          "at": [
+            -0.75,
+            4.7
+          ],
+          "text": "P",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c0",
+          "type": "point",
+          "at": [
+            2,
+            4
+          ],
+          "color": "white",
+          "size": 5,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cb",
+          "type": "arrow",
+          "from": [
+            2,
+            4
+          ],
+          "to": [
+            4,
+            4
+          ],
+          "color": "orange",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ct",
+          "type": "curve",
+          "fn": "8/x",
+          "domain": [
+            2,
+            4
+          ],
+          "color": "white",
+          "width": 3,
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ca",
+          "type": "curve",
+          "fn": "4*(2/x)^1.4",
+          "domain": [
+            2,
+            4
+          ],
+          "color": "lightblue",
+          "width": 3,
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cd",
+          "type": "segment",
+          "from": [
+            4,
+            0
+          ],
+          "to": [
+            4,
+            4
+          ],
+          "color": "gray",
+          "width": 1,
+          "dash": true,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cl1",
+          "type": "text",
+          "at": [
+            4.3,
+            4.1
+          ],
+          "text": "isobaric",
+          "size": 18,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cl2",
+          "type": "text",
+          "at": [
+            4.3,
+            2.1
+          ],
+          "text": "isothermal",
+          "size": 18,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cl3",
+          "type": "text",
+          "at": [
+            4.3,
+            1.3
+          ],
+          "text": "adiabatic",
+          "size": 18,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cv1",
+          "type": "text",
+          "at": [
+            2,
+            -0.6
+          ],
+          "text": "V",
+          "size": 17,
+          "color": "gray",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cv2",
+          "type": "text",
+          "at": [
+            4,
+            -0.6
+          ],
+          "text": "2V",
+          "size": 17,
+          "color": "gray",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Golden key points</div>Expansion from V to 2V: $W_{IB} > W_{IT} > W_{AD}$, and the final pressure $P_{IB} > P_{IT} > P_{AD}$.",
+      "add": [
+        {
+          "id": "g1",
+          "type": "text",
+          "at": [
+            7.0,
+            4.4
+          ],
+          "text": "W: isobaric > isothermal > adiabatic",
+          "size": 19,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "g2",
+          "type": "text",
+          "at": [
+            7.0,
+            3.5
+          ],
+          "text": "final P: same order",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.405
+            ],
+            "en": [
+              1,
+              0.405
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "So in expansion: isobaric work is the most, then isothermal, then adiabatic. And the final pressures come in the same order. Remember the picture, not the list, and you'll never mix them up.",
+          "en": "So in expansion: isobaric work is the most, then isothermal, then adiabatic. And the final pressures come in the same order. Remember the picture, not the list, and you'll never mix them up.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Write the first law ($Q = \\Delta U + W$) for each process. Fill in Q, ΔU and W for: (1) isochoric (2) isobaric (3) isothermal (4) adiabatic (5) cyclic.",
+      "hide": [
+        "cax",
+        "cay",
+        "cxl",
+        "cyl",
+        "c0",
+        "cb",
+        "ct",
+        "ca",
+        "cd",
+        "cl1",
+        "cl2",
+        "cl3",
+        "cv1",
+        "cv2",
+        "g1",
+        "g2"
+      ],
+      "speak": [
+        {
+          "t": "Your turn on the pad. This is the summary of the whole chapter so far. For five processes, write what Q, delta U and W are.",
+          "en": "Your turn on the pad. This is the summary of the whole chapter so far. For five processes, write what Q, delta U and W are.",
+          "mood": "curious"
+        },
+        {
+          "t": "Isochoric, isobaric, isothermal, adiabatic, and cyclic. Make a little table, then press done.",
+          "en": "Isochoric, isobaric, isothermal, adiabatic, and cyclic. Make a little table, then press done.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div>Isochoric: W = 0, Q = ΔU = μC_VΔT · Isobaric: Q = μC_PΔT, ΔU = μC_VΔT, W = P(V_f − V_i) · Isothermal: ΔU = 0, Q = W · Adiabatic: Q = 0, ΔU = −W · Cyclic: ΔU = 0, Q = W = area of the closed curve",
+      "add": [
+        {
+          "id": "r0",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "process        Q              ΔU             W",
+          "size": 19,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.088
+            ],
+            "en": [
+              1,
+              0.088
+            ]
+          }
+        },
+        {
+          "id": "r1",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.7
+          ],
+          "text": "isochoric      ΔU             μC_VΔT        0",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.088
+            ],
+            "en": [
+              1,
+              0.088
+            ]
+          }
+        },
+        {
+          "id": "r2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.8
+          ],
+          "text": "isobaric       μC_PΔT         μC_VΔT        PΔV",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.476
+            ],
+            "en": [
+              1,
+              0.476
+            ]
+          }
+        },
+        {
+          "id": "r3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.9
+          ],
+          "text": "isothermal     W              0             2.303μRT log",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "r4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.0
+          ],
+          "text": "adiabatic      0              −W            μRΔT/(γ−1)",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.5
+            ],
+            "en": [
+              2,
+              0.5
+            ]
+          }
+        },
+        {
+          "id": "r5",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.1
+          ],
+          "text": "cyclic         W              0             area of loop",
+          "size": 19,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. Isochoric: no work, so Q equals delta U, mu C v delta T. Isobaric: Q is mu C p delta T, delta U is mu C v delta T, and W is P delta V.",
+          "en": "Let's check. Isochoric: no work, so Q equals delta U, mu C v delta T. Isobaric: Q is mu C p delta T, delta U is mu C v delta T, and W is P delta V.",
+          "mood": "calm"
+        },
+        {
+          "t": "Isothermal: delta U is zero, so Q equals W. Adiabatic: Q is zero, so delta U is minus W.",
+          "en": "Isothermal: delta U is zero, so Q equals W. Adiabatic: Q is zero, so delta U is minus W.",
+          "mood": "calm"
+        },
+        {
+          "t": "And cyclic: back to the start, delta U is zero, so Q equals W, the area of the loop. If your table matches, you own this chapter's core.",
+          "en": "And cyclic: back to the start, delta U is zero, so Q equals W, the area of the loop. If your table matches, you own this chapter's core.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: adiabatic (Q = 0, $PV^\\gamma$ = constant, ΔU = −W; expansion cools, compression heats; steeper than an isotherm) · free expansion (Q = W = ΔU = 0) · in expansion, $W_{IB} > W_{IT} > W_{AD}$.<br>Next: <b>degrees of freedom</b>, $C_V$, $C_P$ and γ.",
+      "speak": [
+        {
+          "t": "Let's look back. We finally named the bicycle pump: adiabatic compression. No heat in or out, so the work went straight into internal energy.",
+          "en": "Let's look back. We finally named the bicycle pump: adiabatic compression. No heat in or out, so the work went straight into internal energy.",
+          "mood": "warm"
+        },
+        {
+          "t": "The adiabatic curve is steeper than the isotherm, free expansion leaves an ideal gas's temperature untouched, and isobaric expansion does the most work.",
+          "en": "The adiabatic curve is steeper than the isotherm, free expansion leaves an ideal gas's temperature untouched, and isobaric expansion does the most work.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, excellent. Homework: draw the three expansion curves from one point and label which does the most work. And fill the five process table once more from memory.",
+          "en": "{name}, excellent. Homework: draw the three expansion curves from one point and label which does the most work. And fill the five process table once more from memory.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: why different gases have different C v and C p, and where gamma comes from. See you there!",
+          "en": "Next lecture: why different gases have different C v and C p, and where gamma comes from. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

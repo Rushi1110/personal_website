@@ -1,0 +1,1032 @@
+{
+  "title": "Thermodynamics · Lecture 5: degrees of freedom, C_V, C_P and γ",
+  "question": "NEET Physics · Thermodynamics. English only. Follows the ALLEN module (Thermal Physics 5.5) in order: energy ½kT per degree of freedom, U = (f/2)μRT, C_V = (f/2)R, C_P = (f/2 + 1)R, γ = 1 + 2/f, the table for monoatomic, diatomic and non-linear polyatomic gases, C_P > C_V, Mayer's formula C_P − C_V = R, Illustration 58. The student tries first.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Start with the moles: 20 grams of nitrogen over 28.",
+        "en": "Start with the moles: 20 grams of nitrogen over 28.",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: nitrogen is diatomic, so C_P is seven halves R. Then Q equals mu C_P delta T.",
+        "en": "Hint: nitrogen is diatomic, so C_P is seven halves R. Then Q equals mu C_P delta T.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamics · Lecture 5</div>One mole of helium and one mole of oxygen, each in a rigid can. Give both the same heat. Which one's temperature rises more?",
+      "speak": [
+        {
+          "t": "Hello {name}! Today, why different gases behave differently. Start with a puzzle. One mole of helium, one mole of oxygen, each in a rigid can. Give them exactly the same heat.",
+          "en": "Hello {name}! Today, why different gases behave differently. Start with a puzzle. One mole of helium, one mole of oxygen, each in a rigid can. Give them exactly the same heat.",
+          "mood": "calm"
+        },
+        {
+          "t": "Which one's temperature rises more?",
+          "en": "Which one's temperature rises more?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Helium",
+          "Oxygen",
+          "Both the same"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Helium! Oxygen has more ways to store energy, so some of the heat goes into spinning its molecules, not into speed. Helium can only put it into speed, so it warms more.",
+            "en": "Helium! Oxygen has more ways to store energy, so some of the heat goes into spinning its molecules, not into speed. Helium can only put it into speed, so it warms more.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "It's surprising, but they don't warm the same.",
+            "en": "It's surprising, but they don't warm the same.",
+            "mood": "warm"
+          },
+          {
+            "t": "Oxygen molecules can also spin, so part of the heat goes into rotation, not into temperature. Helium can only move, so all the heat raises its temperature. Helium warms more.",
+            "en": "Oxygen molecules can also spin, so part of the heat goes into rotation, not into temperature. Helium can only move, so all the heat raises its temperature. Helium warms more.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.5 Degrees of freedom and specific heat</div>Energy with each degree of freedom of a molecule = ½kT · with all f degrees: (f/2)kT per molecule, (f/2)RT per mole.",
+      "add": [
+        {
+          "id": "m1",
+          "type": "point",
+          "at": [
+            1.5,
+            3.2
+          ],
+          "color": "orange",
+          "size": 10,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.462
+            ],
+            "en": [
+              1,
+              0.462
+            ]
+          }
+        },
+        {
+          "id": "mx",
+          "type": "arrow",
+          "from": [
+            1.5,
+            3.2
+          ],
+          "to": [
+            2.7,
+            3.2
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.462
+            ],
+            "en": [
+              1,
+              0.462
+            ]
+          }
+        },
+        {
+          "id": "my",
+          "type": "arrow",
+          "from": [
+            1.5,
+            3.2
+          ],
+          "to": [
+            1.5,
+            4.4
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.462
+            ],
+            "en": [
+              1,
+              0.462
+            ]
+          }
+        },
+        {
+          "id": "mz",
+          "type": "arrow",
+          "from": [
+            1.5,
+            3.2
+          ],
+          "to": [
+            0.7,
+            2.4
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.462
+            ],
+            "en": [
+              1,
+              0.462
+            ]
+          }
+        },
+        {
+          "id": "ml",
+          "type": "text",
+          "at": [
+            0.0,
+            1.6
+          ],
+          "text": "monoatomic: 3 (moving)",
+          "size": 19,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              1,
+              0.462
+            ],
+            "en": [
+              1,
+              0.462
+            ]
+          }
+        },
+        {
+          "id": "d1",
+          "type": "point",
+          "at": [
+            7.0,
+            3.2
+          ],
+          "color": "lightblue",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "d2",
+          "type": "point",
+          "at": [
+            8.6,
+            3.2
+          ],
+          "color": "lightblue",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "dd",
+          "type": "segment",
+          "from": "d1",
+          "to": "d2",
+          "color": "lightblue",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "dl",
+          "type": "text",
+          "at": [
+            6.2,
+            1.6
+          ],
+          "text": "diatomic: 3 moving + 2 spinning = 5",
+          "size": 19,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ke",
+          "type": "text",
+          "at": [
+            1.0,
+            -0.6
+          ],
+          "text": "each degree of freedom: ½ kT",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Each independent way a molecule can store energy is called a degree of freedom. A helium atom is a single ball. It can only move: along x, y and z. Three degrees of freedom.",
+          "en": "Each independent way a molecule can store energy is called a degree of freedom. A helium atom is a single ball. It can only move: along x, y and z. Three degrees of freedom.",
+          "mood": "calm"
+        },
+        {
+          "t": "An oxygen molecule is like a dumbbell. It can move in three directions, and it can also spin about two axes. Five degrees of freedom.",
+          "en": "An oxygen molecule is like a dumbbell. It can move in three directions, and it can also spin about two axes. Five degrees of freedom.",
+          "mood": "calm"
+        },
+        {
+          "t": "And here's the rule: each degree of freedom holds, on average, half k T of energy. So a molecule with f degrees has f over two k T. One mole has f over two R T.",
+          "en": "And here's the rule: each degree of freedom holds, on average, half k T of energy. So a molecule with f degrees has f over two k T. One mole has f over two R T.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "Internal energy of μ moles: $U = \\frac{f}{2}\\mu RT$, so $C_V = \\frac{dU}{dT} = \\frac{f}{2}R$ · $C_P = C_V + R = \\left(\\frac{f}{2} + 1\\right)R$ · $\\gamma = \\frac{C_P}{C_V} = 1 + \\frac{2}{f}$",
+      "hide": [
+        "m1",
+        "mx",
+        "my",
+        "mz",
+        "ml",
+        "d1",
+        "d2",
+        "dd",
+        "dl",
+        "ke"
+      ],
+      "add": [
+        {
+          "id": "u1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "U = (f/2) μRT",
+          "size": 26,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "u2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.2
+          ],
+          "text": "C_V = (f/2) R",
+          "size": 26,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "So the internal energy of mu moles is f over two, mu R T. The kinetic theory says molecules don't attract each other, so it's all kinetic energy.",
+          "en": "So the internal energy of mu moles is f over two, mu R T. The kinetic theory says molecules don't attract each other, so it's all kinetic energy.",
+          "mood": "calm"
+        },
+        {
+          "t": "At constant volume, all the heat goes into U. So C v, the heat per mole per degree, is f over two R.",
+          "en": "At constant volume, all the heat goes into U. So C v, the heat per mole per degree, is f over two R.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "For a monoatomic gas, f = 3. So C_V is…",
+      "speak": [
+        {
+          "t": "Try it. A monoatomic gas has f equal to three. What's C v?",
+          "en": "Try it. A monoatomic gas has f equal to three. What's C v?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "3/2 R",
+          "5/2 R",
+          "3 R"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Three halves R. f over two, times R.",
+            "en": "Three halves R. f over two, times R.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "C v is f over two times R.",
+            "en": "C v is f over two times R.",
+            "mood": "warm"
+          },
+          {
+            "t": "With f equal to three, that's three halves R.",
+            "en": "With f equal to three, that's three halves R.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Why is C_P always bigger than C_V? (You met this in Lecture 3.)",
+      "speak": [
+        {
+          "t": "And here's a callback. Why is C p always bigger than C v?",
+          "en": "And here's a callback. Why is C p always bigger than C v?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "At constant pressure some heat is spent doing work",
+          "Gases are heavier at constant pressure",
+          "It isn't always bigger"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Yes. At constant pressure the gas expands and does work, so it needs extra heat for the same rise in temperature.",
+            "en": "Yes. At constant pressure the gas expands and does work, so it needs extra heat for the same rise in temperature.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Remember the piston that was free to move in lecture three.",
+            "en": "Remember the piston that was free to move in lecture three.",
+            "mood": "warm"
+          },
+          {
+            "t": "At constant pressure the gas expands and does work, so it needs extra heat for the same rise in temperature. That's why C p is bigger.",
+            "en": "At constant pressure the gas expands and does work, so it needs extra heat for the same rise in temperature. That's why C p is bigger.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Mayer's formula</div>At constant pressure: $dQ = \\mu C_P dT$, $dU = \\mu C_V dT$, $dW = P\\,dV = \\mu R\\,dT$. First law $dQ = dU + dW$ gives $\\mu C_P dT = \\mu C_V dT + \\mu R dT$, so $C_P - C_V = R$",
+      "add": [
+        {
+          "id": "y1",
+          "type": "text",
+          "at": [
+            6.4,
+            4.4
+          ],
+          "text": "dQ = μC_P dT",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.329
+            ],
+            "en": [
+              1,
+              0.329
+            ]
+          }
+        },
+        {
+          "id": "y2",
+          "type": "text",
+          "at": [
+            6.4,
+            3.6
+          ],
+          "text": "dU = μC_V dT",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.441
+            ],
+            "en": [
+              1,
+              0.441
+            ]
+          }
+        },
+        {
+          "id": "y3",
+          "type": "text",
+          "at": [
+            6.4,
+            2.8
+          ],
+          "text": "dW = P dV = μR dT",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.695
+            ],
+            "en": [
+              1,
+              0.695
+            ]
+          }
+        },
+        {
+          "id": "y4",
+          "type": "text",
+          "at": [
+            6.4,
+            1.6
+          ],
+          "text": "C_P − C_V = R",
+          "size": 30,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's prove exactly how much bigger. Heat a gas at constant pressure. The heat is mu C p d T. The rise in internal energy is mu C v d T, as always. And the work is P d V, which from P V equals mu R T, is mu R d T.",
+          "en": "Let's prove exactly how much bigger. Heat a gas at constant pressure. The heat is mu C p d T. The rise in internal energy is mu C v d T, as always. And the work is P d V, which from P V equals mu R T, is mu R d T.",
+          "mood": "calm"
+        },
+        {
+          "t": "Put them in the first law and cancel mu d T. C p minus C v equals R. That's Mayer's formula. You'll meet it in chemistry too.",
+          "en": "Put them in the first law and cancel mu d T. C p minus C v equals R. That's Mayer's formula. You'll meet it in chemistry too.",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "<b>U = (f/2)μRT · C_V = (f/2)R · C_P = C_V + R (Mayer) · γ = C_P/C_V = 1 + 2/f</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the degrees of freedom formulas, and Mayer's formula.",
+          "en": "Into your notes: the degrees of freedom formulas, and Mayer's formula.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "U = (f/2)μRT · C_V = (f/2)R · C_P = C_V + R (Mayer) · γ = C_P/C_V = 1 + 2/f",
+        "points": [
+          "U = (f/2)μRT · C_V = (f/2)R · C_P = C_V + R (Mayer) · γ = C_P/C_V = 1 + 2/f"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the formula line in.",
+            "en": "{name}, copy the formula line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Table</b> · Monoatomic: f = 3, $C_V = \\frac{3}{2}R$, $C_P = \\frac{5}{2}R$, γ = 5/3 ≈ 1.67 · Diatomic (and linear triatomic, at normal temperature): f = 5, $C_V = \\frac{5}{2}R$, $C_P = \\frac{7}{2}R$, γ = 7/5 = 1.4 · Polyatomic non-linear: f = 6, $C_V = 3R$, $C_P = 4R$, γ = 4/3 ≈ 1.33",
+      "hide": [
+        "u1",
+        "u2",
+        "y1",
+        "y2",
+        "y3",
+        "y4"
+      ],
+      "add": [
+        {
+          "id": "k0",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "gas                 f      C_V      C_P      γ",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.207
+            ],
+            "en": [
+              1,
+              0.207
+            ]
+          }
+        },
+        {
+          "id": "k1",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.6
+          ],
+          "text": "monoatomic (He)     3      3R/2     5R/2     1.67",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.207
+            ],
+            "en": [
+              1,
+              0.207
+            ]
+          }
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.6
+          ],
+          "text": "diatomic (O₂, N₂)   5      5R/2     7R/2     1.4",
+          "size": 20,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.6
+          ],
+          "text": "non-linear poly     6      3R       4R       1.33",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.2
+          ],
+          "text": "more degrees of freedom → smaller γ",
+          "size": 20,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              4,
+              0.0
+            ],
+            "en": [
+              4,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Now the table you must know cold. Monoatomic, like helium: f is three, C v is three halves R, C p is five halves R, gamma is five thirds, about one point six seven.",
+          "en": "Now the table you must know cold. Monoatomic, like helium: f is three, C v is three halves R, C p is five halves R, gamma is five thirds, about one point six seven.",
+          "mood": "calm"
+        },
+        {
+          "t": "Diatomic, like oxygen and nitrogen: f is five, C v five halves R, C p seven halves R, gamma one point four.",
+          "en": "Diatomic, like oxygen and nitrogen: f is five, C v five halves R, C p seven halves R, gamma one point four.",
+          "mood": "calm"
+        },
+        {
+          "t": "Non-linear polyatomic: f is six, C v three R, C p four R, gamma four thirds, about one point three three.",
+          "en": "Non-linear polyatomic: f is six, C v three R, C p four R, gamma four thirds, about one point three three.",
+          "mood": "calm"
+        },
+        {
+          "t": "Notice the pattern: the more ways to store energy, the smaller gamma. And now you know why helium warmed more than oxygen.",
+          "en": "Notice the pattern: the more ways to store energy, the smaller gamma. And now you know why helium warmed more than oxygen.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Monoatomic: f 3, γ 1.67 · Diatomic: f 5, C_P = 7R/2, γ 1.4 · Non-linear: f 6, γ 1.33</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the gamma table.",
+          "en": "Into your notes: the gamma table.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Monoatomic: f 3, γ 1.67 · Diatomic: f 5, C_P = 7R/2, γ 1.4 · Non-linear: f 6, γ 1.33",
+        "points": [
+          "Monoatomic: f 3, γ 1.67 · Diatomic: f 5, C_P = 7R/2, γ 1.4 · Non-linear: f 6, γ 1.33"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the table in.",
+            "en": "{name}, copy the table in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "What is γ for nitrogen gas, N₂?",
+      "speak": [
+        {
+          "t": "Quick check. What's gamma for nitrogen, N two?",
+          "en": "Quick check. What's gamma for nitrogen, N two?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "1.67",
+          "1.4",
+          "1.33"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "One point four. It's diatomic.",
+            "en": "One point four. It's diatomic.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Nitrogen is N two: two atoms, a dumbbell.",
+            "en": "Nitrogen is N two: two atoms, a dumbbell.",
+            "mood": "warm"
+          },
+          {
+            "t": "Diatomic, so f is five and gamma is seven over five, one point four.",
+            "en": "Diatomic, so f is five and gamma is seven over five, one point four.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Also: gases of the same atomicity have the same $C_V$, $C_P$ and γ · the change $dU = \\mu C_V dT$ is process independent: it holds for <b>every</b> process, not only at constant volume.",
+      "hide": [
+        "k0",
+        "k1",
+        "k2",
+        "k3",
+        "k4"
+      ],
+      "add": [
+        {
+          "id": "z1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.2
+          ],
+          "text": "ΔU = μ C_V ΔT  for EVERY process",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "z2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.0
+          ],
+          "text": "(U is a state function: only T matters)",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.487
+            ],
+            "en": [
+              1,
+              0.487
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "One more thing that catches people. Delta U equals mu C v delta T for every process, not just constant volume. Because U is a state function, and for an ideal gas it only depends on T. C v is just the cleanest way to measure it.",
+          "en": "One more thing that catches people. Delta U equals mu C v delta T for every process, not just constant volume. Because U is a state function, and for an ideal gas it only depends on T. C v is just the cleanest way to measure it.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>What amount of heat must be supplied to 2.0 × 10⁻² kg of nitrogen (at room temperature) to raise the temperature by 45 °C at constant pressure? (Molecular mass of N₂ = 28, R = 8.3 J mol⁻¹ K⁻¹)",
+      "hide": [
+        "z1",
+        "z2"
+      ],
+      "speak": [
+        {
+          "t": "Your turn on the pad. Twenty grams of nitrogen, at room temperature. How much heat raises its temperature by forty five degrees, at constant pressure?",
+          "en": "Your turn on the pad. Twenty grams of nitrogen, at room temperature. How much heat raises its temperature by forty five degrees, at constant pressure?",
+          "mood": "curious"
+        },
+        {
+          "t": "Find the moles first, then pick the right C p. Press done when you're ready.",
+          "en": "Find the moles first, then pick the right C p. Press done when you're ready.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div>$\\mu = \\frac{20}{28} = \\frac{5}{7}$ mol · N₂ is diatomic: $C_P = \\frac{7}{2}R$ · $Q = \\mu C_P\\Delta T = \\frac{5}{7}\\times\\frac{7}{2}\\times 8.3\\times 45 = 933.75$ J",
+      "add": [
+        {
+          "id": "q1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.0
+          ],
+          "text": "μ = 20 / 28 = 5/7 mol",
+          "size": 23,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.111
+            ],
+            "en": [
+              1,
+              0.111
+            ]
+          }
+        },
+        {
+          "id": "q2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.9
+          ],
+          "text": "diatomic: C_P = 7R/2",
+          "size": 23,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.598
+            ],
+            "en": [
+              1,
+              0.598
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.8
+          ],
+          "text": "Q = (5/7)(7/2)(8.3)(45) = 933.75 J",
+          "size": 23,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. Twenty grams over twenty eight: five sevenths of a mole. Nitrogen is diatomic, so C p is seven halves R.",
+          "en": "Let's check. Twenty grams over twenty eight: five sevenths of a mole. Nitrogen is diatomic, so C p is seven halves R.",
+          "mood": "calm"
+        },
+        {
+          "t": "Q is mu C p delta T. The sevens cancel nicely: five halves, times eight point three, times forty five. Nine hundred and thirty three point seven five joules. And a change of forty five degrees Celsius is the same as forty five kelvin.",
+          "en": "Q is mu C p delta T. The sevens cancel nicely: five halves, times eight point three, times forty five. Nine hundred and thirty three point seven five joules. And a change of forty five degrees Celsius is the same as forty five kelvin.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: ½kT per degree of freedom · $U = \\frac{f}{2}\\mu RT$, $C_V = \\frac{f}{2}R$ · Mayer: $C_P - C_V = R$ · γ: 1.67, 1.4, 1.33 · $\\Delta U = \\mu C_V\\Delta T$ for every process.<br>Next: <b>5.6 Heat engines and refrigerators</b>.",
+      "speak": [
+        {
+          "t": "Let's look back. Helium warmed more than oxygen because oxygen spends some of the heat on spinning. Each degree of freedom holds half k T.",
+          "en": "Let's look back. Helium warmed more than oxygen because oxygen spends some of the heat on spinning. Each degree of freedom holds half k T.",
+          "mood": "warm"
+        },
+        {
+          "t": "From that we got C v, C p, Mayer's formula, and the gamma table. And delta U is mu C v delta T for every process.",
+          "en": "From that we got C v, C p, Mayer's formula, and the gamma table. And delta U is mu C v delta T for every process.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, that's five lectures of thermodynamics. Homework: write the gamma table from memory, and explain to someone, in one line, why C p is bigger than C v.",
+          "en": "{name}, that's five lectures of thermodynamics. Homework: write the gamma table from memory, and explain to someone, in one line, why C p is bigger than C v.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: heat engines and refrigerators, how we turn heat into useful work, and why we can never turn all of it. See you there!",
+          "en": "Next lecture: heat engines and refrigerators, how we turn heat into useful work, and why we can never turn all of it. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

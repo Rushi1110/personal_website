@@ -1,0 +1,927 @@
+{
+  "title": "Chemical Thermodynamics · Lecture 3: internal energy and the first law",
+  "question": "NEET Chemistry · Chemical Thermodynamics. English only. Follows the ALLEN module in order: 5.6 internal energy (its parts, extensive, only ΔE measurable, bomb calorimeter, state function), 5.7 laws of thermodynamics, first law (ΔE = q + w, IUPAC sign conventions), conclusions for isothermal, isochoric, adiabatic, cyclic and isobaric processes (q_P = ΔH), Illustrations 5, 6, 7. The student tries first.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Start with the initial volume: V equals n R T over P.",
+        "en": "Start with the initial volume: V equals n R T over P.",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: isothermal, so delta E is zero. Find w from minus P external delta V, then q equals minus w.",
+        "en": "Hint: isothermal, so delta E is zero. Find w from minus P external delta V, then q equals minus w.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Chemical Thermodynamics · Lecture 3</div>Can anyone measure the total internal energy of a glass of water?",
+      "speak": [
+        {
+          "t": "Hello {name}! Last time: processes, and the chemist's sign for work. Today we put it all into the first law. But first, a question.",
+          "en": "Hello {name}! Last time: processes, and the chemist's sign for work. Today we put it all into the first law. But first, a question.",
+          "mood": "calm"
+        },
+        {
+          "t": "Can anyone measure the total internal energy of a glass of water?",
+          "en": "Can anyone measure the total internal energy of a glass of water?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Yes, with a good calorimeter",
+          "No, only changes in it can be measured"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Right. The total includes energy locked inside every atom, even the nuclei. We can never measure all of it. Only the change, delta E.",
+            "en": "Right. The total includes energy locked inside every atom, even the nuclei. We can never measure all of it. Only the change, delta E.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Even the best instrument can't do it.",
+            "en": "Even the best instrument can't do it.",
+            "mood": "warm"
+          },
+          {
+            "t": "The total includes energy locked deep in every atom and nucleus. We can only ever measure the change, delta E.",
+            "en": "The total includes energy locked deep in every atom and nucleus. We can only ever measure the change, delta E.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.6 Internal energy (E or U)</div><i>“Internal energy of a system is defined as the sum of different energies associated with its atoms and molecules like potential energy, kinetic energy (due to translatory, rotatory and vibratory motion), electronic energy, nuclear energy etc.”</i> (i) extensive · (ii) absolute value can't be found; ΔE is measured in a <b>bomb calorimeter</b> (constant volume) · (iii) state function: $\\Delta E = E_f - E_i$, for a reaction $\\Delta E = E_P - E_R$",
+      "add": [
+        {
+          "id": "i1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.5
+          ],
+          "text": "E = potential + kinetic (moving, rotating, vibrating)",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "i2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.8
+          ],
+          "text": "     + electronic + nuclear ...",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "i3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.7
+          ],
+          "text": "extensive · state function",
+          "size": 22,
+          "color": "green",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "i4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.7
+          ],
+          "text": "only ΔE can be measured",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.544
+            ],
+            "en": [
+              2,
+              0.544
+            ]
+          }
+        },
+        {
+          "id": "i5",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.7
+          ],
+          "text": "bomb calorimeter: constant volume",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "i6",
+          "type": "text",
+          "at": [
+            -1.2,
+            -0.4
+          ],
+          "text": "reaction:  ΔE = E_products − E_reactants",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.537
+            ],
+            "en": [
+              3,
+              0.537
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Internal energy is the sum of every kind of energy inside: the potential energy between molecules, their moving, rotating and vibrating, the electrons' energy, even the nuclei.",
+          "en": "Internal energy is the sum of every kind of energy inside: the potential energy between molecules, their moving, rotating and vibrating, the electrons' energy, even the nuclei.",
+          "mood": "calm"
+        },
+        {
+          "t": "It's extensive, double the stuff, double the energy. And it's a state function. But we can never know the total, so we only ever work with delta E.",
+          "en": "It's extensive, double the stuff, double the energy. And it's a state function. But we can never know the total, so we only ever work with delta E.",
+          "mood": "calm"
+        },
+        {
+          "t": "We measure it in a bomb calorimeter, a sealed steel container where reactions run at constant volume. For a reaction, delta E is the energy of the products minus the energy of the reactants.",
+          "en": "We measure it in a bomb calorimeter, a sealed steel container where reactions run at constant volume. For a reaction, delta E is the energy of the products minus the energy of the reactants.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Internal energy E: extensive, state function; only ΔE is measured (bomb calorimeter, constant V); ΔE = E_P − E_R</b>",
+      "speak": [
+        {
+          "t": "Into your notes: internal energy in one line.",
+          "en": "Into your notes: internal energy in one line.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Internal energy E: extensive, state function; only ΔE is measured (bomb calorimeter, constant V); ΔE = E_P − E_R",
+        "points": [
+          "Internal energy E: extensive, state function; only ΔE is measured (bomb calorimeter, constant V); ΔE = E_P − E_R"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the internal energy line in.",
+            "en": "{name}, copy the internal energy line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.7 First law of thermodynamics</div>Laws of thermodynamics are based on human experience: there is no formal proof. Given by <b>Robert Mayer and Helmholtz</b>. <i>“Energy can neither be created nor destroyed but can be transformed from one form to another.”</i> The total energy of the universe (an isolated system) is constant. $\\Delta E = q + w$ · <b>q +</b>: heat into the system · <b>w +</b>: work done on the system",
+      "hide": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "add": [
+        {
+          "id": "f0",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.5
+          ],
+          "text": "energy can't be created or destroyed",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "f1",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.4
+          ],
+          "text": "ΔE = q + w",
+          "size": 36,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "f2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.0
+          ],
+          "text": "q +: heat flows IN      q −: heat flows OUT",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.26
+            ],
+            "en": [
+              2,
+              0.26
+            ]
+          }
+        },
+        {
+          "id": "f3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.1
+          ],
+          "text": "w +: work done ON      w −: work done BY",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.26
+            ],
+            "en": [
+              2,
+              0.26
+            ]
+          }
+        },
+        {
+          "id": "f4",
+          "type": "text",
+          "at": [
+            -1.2,
+            -0.3
+          ],
+          "text": "Mayer and Helmholtz · no proof, only experience",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "The first law is conservation of energy: energy can't be created or destroyed, only changed from one form to another. So the total energy of the universe stays constant.",
+          "en": "The first law is conservation of energy: energy can't be created or destroyed, only changed from one form to another. So the total energy of the universe stays constant.",
+          "mood": "calm"
+        },
+        {
+          "t": "In chemistry we write it as delta E equals q plus w. And everything is from the system's point of view, like a bank account. Heat coming in, plus. Work done on the system, plus. Anything going out, minus.",
+          "en": "In chemistry we write it as delta E equals q plus w. And everything is from the system's point of view, like a bank account. Heat coming in, plus. Work done on the system, plus. Anything going out, minus.",
+          "mood": "calm"
+        },
+        {
+          "t": "It came from Robert Mayer and Helmholtz. And here's something interesting: nobody has ever proved it. It's based purely on human experience. It has just never been seen to fail.",
+          "en": "It came from Robert Mayer and Helmholtz. And here's something interesting: nobody has ever proved it. It's based purely on human experience. It has just never been seen to fail.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "A system is given 100 J of heat, and 20 J of work is done on it. ΔE is…",
+      "speak": [
+        {
+          "t": "Use it. A system is given a hundred joules of heat, and twenty joules of work is done on it. What's delta E?",
+          "en": "Use it. A system is given a hundred joules of heat, and twenty joules of work is done on it. What's delta E?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "80 J",
+          "120 J",
+          "100 J"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "A hundred and twenty. Both come in: q is plus a hundred, w is plus twenty.",
+            "en": "A hundred and twenty. Both come in: q is plus a hundred, w is plus twenty.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Both of those are energy coming into the system.",
+            "en": "Both of those are energy coming into the system.",
+            "mood": "warm"
+          },
+          {
+            "t": "q is plus a hundred, w is plus twenty. Delta E is a hundred and twenty joules.",
+            "en": "q is plus a hundred, w is plus twenty. Delta E is a hundred and twenty joules.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "A gas expands against 1 atm from 2 L to 12 L, and absorbs 600 J of heat. (1 L·atm = 101.3 J) ΔE is…",
+      "speak": [
+        {
+          "t": "Harder. A gas expands against one atmosphere, from two litres to twelve, and absorbs six hundred joules of heat. What's delta E?",
+          "en": "Harder. A gas expands against one atmosphere, from two litres to twelve, and absorbs six hundred joules of heat. What's delta E?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "+1613 J",
+          "−413 J",
+          "+413 J"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Minus four hundred and thirteen. The work is minus ten litre atmospheres, minus a thousand and thirteen joules. Six hundred minus a thousand and thirteen.",
+            "en": "Minus four hundred and thirteen. The work is minus ten litre atmospheres, minus a thousand and thirteen joules. Six hundred minus a thousand and thirteen.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Find w first: minus P delta V, minus one times ten, minus ten litre atmospheres.",
+            "en": "Find w first: minus P delta V, minus one times ten, minus ten litre atmospheres.",
+            "mood": "warm"
+          },
+          {
+            "t": "That's minus a thousand and thirteen joules. Delta E is six hundred minus a thousand and thirteen: minus four hundred and thirteen. It spent more on work than it took in as heat.",
+            "en": "That's minus a thousand and thirteen joules. Delta E is six hundred minus a thousand and thirteen: minus four hundred and thirteen. It spent more on work than it took in as heat.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>First law: ΔE = q + w;  q + heat in, w + work on the system (IUPAC)</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the first law with its sign rules.",
+          "en": "Into your notes: the first law with its sign rules.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "First law: ΔE = q + w;  q + heat in, w + work on the system (IUPAC)",
+        "points": [
+          "First law: ΔE = q + w;  q + heat in, w + work on the system (IUPAC)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the first law in.",
+            "en": "{name}, copy the first law in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Conclusions from the first law</div>Isothermal (ideal gas): ΔE = 0, so $q = -w$ · Isochoric: w = 0, so $\\Delta E = q_V$ · Adiabatic: q = 0, so $\\Delta E = w$ · Cyclic: ΔE = 0, so $q = -w$ · Isobaric: $q_P = \\Delta E + P\\Delta V = \\Delta H$, with $H = E + PV$",
+      "hide": [
+        "f0",
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "add": [
+        {
+          "id": "c1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.5
+          ],
+          "text": "isothermal:  ΔE = 0  →  q = −w",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.369
+            ],
+            "en": [
+              1,
+              0.369
+            ]
+          }
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.5
+          ],
+          "text": "isochoric:  w = 0  →  ΔE = q_V",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.5
+          ],
+          "text": "adiabatic:  q = 0  →  ΔE = w",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.5
+          ],
+          "text": "cyclic:  ΔE = 0  →  q = −w",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.61
+            ],
+            "en": [
+              3,
+              0.61
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Now let's run the first law through every process from last time. Isothermal, for an ideal gas: delta E is zero, so q equals minus w. Heat absorbed equals work done by the system.",
+          "en": "Now let's run the first law through every process from last time. Isothermal, for an ideal gas: delta E is zero, so q equals minus w. Heat absorbed equals work done by the system.",
+          "mood": "calm"
+        },
+        {
+          "t": "Isochoric: no volume change, no work, so delta E equals q v. The heat at constant volume is the change in internal energy. That's why the bomb calorimeter measures delta E.",
+          "en": "Isochoric: no volume change, no work, so delta E equals q v. The heat at constant volume is the change in internal energy. That's why the bomb calorimeter measures delta E.",
+          "mood": "calm"
+        },
+        {
+          "t": "Adiabatic: q is zero, so delta E equals w. Compress it adiabatically and its internal energy rises. Cyclic: back to the start, delta E is zero, so q equals minus w.",
+          "en": "Adiabatic: q is zero, so delta E equals w. Compress it adiabatically and its internal energy rises. Cyclic: back to the start, delta E is zero, so q equals minus w.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "At constant pressure, w = −PΔV. Substitute into ΔE = q + w. The heat at constant pressure, q_P, equals…",
+      "speak": [
+        {
+          "t": "And the most important one: isobaric, constant pressure, like every open beaker. Here w is minus P delta V. Put that into delta E equals q plus w.",
+          "en": "And the most important one: isobaric, constant pressure, like every open beaker. Here w is minus P delta V. Put that into delta E equals q plus w.",
+          "mood": "calm"
+        },
+        {
+          "t": "What does q p, the heat at constant pressure, equal?",
+          "en": "What does q p, the heat at constant pressure, equal?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "ΔE",
+          "ΔE + PΔV",
+          "ΔE − PΔV"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Yes. q p equals delta E plus P delta V. And that combination is so useful it gets its own name.",
+            "en": "Yes. q p equals delta E plus P delta V. And that combination is so useful it gets its own name.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Rearrange: q equals delta E minus w.",
+            "en": "Rearrange: q equals delta E minus w.",
+            "mood": "warm"
+          },
+          {
+            "t": "And minus w is plus P delta V. So q p equals delta E plus P delta V.",
+            "en": "And minus w is plus P delta V. So q p equals delta E plus P delta V.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "$q_P = (E_2 - E_1) + P(V_2 - V_1) = (E_2 + PV_2) - (E_1 + PV_1)$. Define <b>enthalpy</b> $H = E + PV$: then $q_P = \\Delta H$. At constant pressure the heat absorbed equals the increase in enthalpy.",
+      "add": [
+        {
+          "id": "c5",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.3
+          ],
+          "text": "isobaric:  q_P = ΔE + PΔV = ΔH",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c6",
+          "type": "text",
+          "at": [
+            -1.2,
+            -0.8
+          ],
+          "text": "enthalpy  H = E + PV",
+          "size": 24,
+          "color": "green",
+          "cue": {
+            "hi": [
+              1,
+              0.469
+            ],
+            "en": [
+              1,
+              0.469
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Write it out: E two plus P V two, minus E one plus P V one. So define a new quantity, H equals E plus P V. It's called enthalpy.",
+          "en": "Write it out: E two plus P V two, minus E one plus P V one. So define a new quantity, H equals E plus P V. It's called enthalpy.",
+          "mood": "calm"
+        },
+        {
+          "t": "Then q p is simply delta H. The heat you measure in an open beaker is the change in enthalpy. That's why chemists love enthalpy, and it's our whole next lecture.",
+          "en": "Then q p is simply delta H. The heat you measure in an open beaker is the change in enthalpy. That's why chemists love enthalpy, and it's our whole next lecture.",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "<b>Isothermal q = −w · isochoric ΔE = q_V · adiabatic ΔE = w · cyclic q = −w · isobaric q_P = ΔH (H = E + PV)</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the first law for each process.",
+          "en": "Into your notes: the first law for each process.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Isothermal q = −w · isochoric ΔE = q_V · adiabatic ΔE = w · cyclic q = −w · isobaric q_P = ΔH (H = E + PV)",
+        "points": [
+          "Isothermal q = −w · isochoric ΔE = q_V · adiabatic ΔE = w · cyclic q = −w · isobaric q_P = ΔH (H = E + PV)"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the five processes in.",
+            "en": "{name}, copy the five processes in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Two moles of an ideal gas at 2 atm and 27 °C is compressed isothermally to one half of its volume by a constant external pressure of 4 atm. Calculate q, w and ΔE. (R = 0.082 L atm mol⁻¹ K⁻¹, 1 L atm = 101.3 J)",
+      "hide": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "speak": [
+        {
+          "t": "Your turn. Two moles of an ideal gas at two atmospheres and twenty seven degrees are compressed isothermally to half their volume, by a constant outside pressure of four atmospheres. Find q, w and delta E.",
+          "en": "Your turn. Two moles of an ideal gas at two atmospheres and twenty seven degrees are compressed isothermally to half their volume, by a constant outside pressure of four atmospheres. Find q, w and delta E.",
+          "mood": "curious"
+        },
+        {
+          "t": "Start by finding the starting volume. Then use the chemistry sign for work. Press done when you're ready.",
+          "en": "Start by finding the starting volume. Then use the chemistry sign for work. Press done when you're ready.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div>$V_i = \\frac{nRT}{P} = \\frac{2 \\times 0.082 \\times 300}{2} = 24.6$ L, $V_f = 12.3$ L · $w = -P_{ext}\\Delta V = -4(12.3 - 24.6) = +49.2$ L atm ≈ +4984 J · isothermal: ΔE = 0 · $q = -w = -4984$ J",
+      "add": [
+        {
+          "id": "s1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "V_i = 2 × 0.082 × 300 / 2 = 24.6 L,  V_f = 12.3 L",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.076
+            ],
+            "en": [
+              1,
+              0.076
+            ]
+          }
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.2
+          ],
+          "text": "w = −4 × (12.3 − 24.6) = +49.2 L atm ≈ +4984 J",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "s3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.1
+          ],
+          "text": "isothermal:  ΔE = 0",
+          "size": 22,
+          "color": "green",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "s4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.0
+          ],
+          "text": "q = −w = −4984 J  (heat given out)",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.188
+            ],
+            "en": [
+              3,
+              0.188
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. V initial is n R T over P: two times zero point zero eight two times three hundred, over two. Twenty four point six litres. Half of it is twelve point three.",
+          "en": "Let's check. V initial is n R T over P: two times zero point zero eight two times three hundred, over two. Twenty four point six litres. Half of it is twelve point three.",
+          "mood": "calm"
+        },
+        {
+          "t": "w is minus P external delta V: minus four, times twelve point three minus twenty four point six. That's plus forty nine point two litre atmospheres, about plus four thousand nine hundred and eighty four joules. Positive, because it was compressed: work done on it.",
+          "en": "w is minus P external delta V: minus four, times twelve point three minus twenty four point six. That's plus forty nine point two litre atmospheres, about plus four thousand nine hundred and eighty four joules. Positive, because it was compressed: work done on it.",
+          "mood": "calm"
+        },
+        {
+          "t": "Isothermal, so delta E is zero. So q is minus w: minus four thousand nine hundred and eighty four joules. The gas gives out exactly the heat equal to the work done on it.",
+          "en": "Isothermal, so delta E is zero. So q is minus w: minus four thousand nine hundred and eighty four joules. The gas gives out exactly the heat equal to the work done on it.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: internal energy (extensive, state function, only ΔE measurable, bomb calorimeter) · first law ΔE = q + w, IUPAC signs · isothermal q = −w, isochoric ΔE = q_V, adiabatic ΔE = w, cyclic q = −w, isobaric q_P = ΔH.<br>Next: <b>5.8 Enthalpy</b>, and how ΔH and ΔE differ for a reaction.",
+      "speak": [
+        {
+          "t": "Let's look back. We can't measure all of a system's internal energy, only its change. And the first law, delta E equals q plus w, told us what happens in every process.",
+          "en": "Let's look back. We can't measure all of a system's internal energy, only its change. And the first law, delta E equals q plus w, told us what happens in every process.",
+          "mood": "warm"
+        },
+        {
+          "t": "At constant volume, heat equals delta E. At constant pressure, heat equals delta H. And enthalpy, E plus P V, was born.",
+          "en": "At constant volume, heat equals delta E. At constant pressure, heat equals delta H. And enthalpy, E plus P V, was born.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, well done. Homework: write the first law for the five processes, the chemistry way, from memory.",
+          "en": "{name}, well done. Homework: write the first law for the five processes, the chemistry way, from memory.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: enthalpy properly, and a neat formula that connects delta H and delta E for any reaction with gases. See you there!",
+          "en": "Next lecture: enthalpy properly, and a neat formula that connects delta H and delta E for any reaction with gases. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

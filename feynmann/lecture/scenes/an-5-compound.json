@@ -1,0 +1,2518 @@
+{
+  "title": "Animal Tissues · Lecture 5: layers for protection — compound epithelium",
+  "question": "NEET Biology · Structural Organisation in Animals (Animal Tissues). English only. Follows the ALLEN module in order: compound epithelium (multi-layered, limited secretion and absorption, protection against chemical and mechanical stress), transitional epithelium (urothelium: 4–6 layers, cube, pear and oval cells, flattens on stretching, interdigitation, waterproof, renal pelvis, ureter, urinary bladder), non-stretchable stratified epithelium: stratified squamous (germinativum, desmosomes; keratinised: epidermis, hair, horns, hooves, scales, feathers; non-keratinised: buccal cavity, pharynx, oesophagus, cornea...), stratified cuboidal (ducts of sweat, mammary, salivary glands, pancreatic duct), stratified columnar (ciliated: larynx; non-ciliated: distal male urethra, epiglottis). The student tries first.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Start with the skin: dry, rubbed all day, dead flat cells on top.",
+        "en": "Start with the skin: dry, rubbed all day, dead flat cells on top.",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: stretchy means transitional; moist and living on top means non-keratinised; ducts of glands mean stratified cuboidal.",
+        "en": "Hint: stretchy means transitional; moist and living on top means non-keratinised; ducts of glands mean stratified cuboidal.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Animal Tissues · Lecture 5</div>Your urinary bladder can hold 50 mL or 500 mL. Its lining has to stretch tenfold without tearing or leaking. How?",
+      "speak": [
+        {
+          "t": "Hello {name}! We've done every simple epithelium, one layer each. Today, the layered ones: compound epithelium.",
+          "en": "Hello {name}! We've done every simple epithelium, one layer each. Today, the layered ones: compound epithelium.",
+          "mood": "warm"
+        },
+        {
+          "t": "Here's a puzzle to start. Your urinary bladder can hold fifty millilitres, or five hundred. Its lining has to stretch about ten times, without tearing, and without letting urine leak into the tissue below. How?",
+          "en": "Here's a puzzle to start. Your urinary bladder can hold fifty millilitres, or five hundred. Its lining has to stretch about ten times, without tearing, and without letting urine leak into the tissue below. How?",
+          "mood": "curious"
+        }
+      ]
+    },
+    {
+      "say": "Compound epithelium has several layers of cells. How good is it at absorbing or secreting?",
+      "speak": [
+        {
+          "t": "First, a general question. Compound epithelium has several layers of cells. How good do you think it is at absorbing or secreting?",
+          "en": "First, a general question. Compound epithelium has several layers of cells. How good do you think it is at absorbing or secreting?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Very good, more cells",
+          "Poor, too many layers to cross"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Poor. Anything would have to cross layer after layer. Its job isn't absorbing, it's protection.",
+            "en": "Poor. Anything would have to cross layer after layer. Its job isn't absorbing, it's protection.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Imagine a molecule trying to get through five layers of cells.",
+            "en": "Imagine a molecule trying to get through five layers of cells.",
+            "mood": "warm"
+          },
+          {
+            "t": "It's slow and hard. So compound epithelium is poor at absorbing and secreting. Its job is protection.",
+            "en": "It's slow and hard. So compound epithelium is poor at absorbing and secreting. Its job is protection.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">(2) Compound epithelium</div><i>“Compound epithelium is made up of more than one layer (multi-layered) of cells and thus has a limited role in secretion and absorption. Their main function is to provide protection against chemical and mechanical stresses.”</i> Covers the dry surface of the skin, the moist surface of the buccal cavity, pharynx, inner lining of ducts of salivary glands and pancreatic ducts. Two types: (A) <b>transitional</b> (stretchable) (B) <b>stratified</b> (non-stretchable)",
+      "add": [
+        {
+          "id": "c1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "many layers → protection",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.3
+          ],
+          "text": "limited secretion and absorption",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.2
+          ],
+          "text": "transitional: stretches",
+          "size": 22,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "c4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.2
+          ],
+          "text": "stratified: doesn't stretch",
+          "size": 22,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Compound epithelium has many layers, so it's poor at secretion and absorption. Its main job is protection, against chemical and mechanical stress. It covers your dry skin, and the moist inside of your mouth and pharynx, and lines the ducts of glands.",
+          "en": "Compound epithelium has many layers, so it's poor at secretion and absorption. Its main job is protection, against chemical and mechanical stress. It covers your dry skin, and the moist inside of your mouth and pharynx, and lines the ducts of glands.",
+          "mood": "calm"
+        },
+        {
+          "t": "It comes in two kinds, by whether it can stretch. Transitional epithelium stretches. Stratified epithelium doesn't.",
+          "en": "It comes in two kinds, by whether it can stretch. Transitional epithelium stretches. Stratified epithelium doesn't.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">(A) Transitional epithelium (urothelium)</div>4–6 layers · innermost: cube-like cells · middle 2–4 layers: pear-shaped / polyhedral cells · outermost 1–2 layers: oval cells · these shapes are seen only at rest; <b>when stretched, all the cells become flattened</b> · the basement membrane becomes invisible during stretching · cells joined by <b>interdigitation</b> · stretchable and <b>waterproof</b> · renal pelvis, ureter, urinary bladder, proximal part of the male urethra",
+      "hide": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "add": [
+        {
+          "id": "tb",
+          "type": "segment",
+          "from": [
+            0.4,
+            -0.6
+          ],
+          "to": [
+            9.4,
+            -0.6
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc0",
+          "type": "point",
+          "at": [
+            0.75,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc1",
+          "type": "point",
+          "at": [
+            1.5,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc2",
+          "type": "point",
+          "at": [
+            2.25,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc3",
+          "type": "point",
+          "at": [
+            3.0,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc4",
+          "type": "point",
+          "at": [
+            3.75,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc5",
+          "type": "point",
+          "at": [
+            4.5,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc6",
+          "type": "point",
+          "at": [
+            5.25,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc7",
+          "type": "point",
+          "at": [
+            6.0,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc8",
+          "type": "point",
+          "at": [
+            6.75,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc9",
+          "type": "point",
+          "at": [
+            7.5,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc10",
+          "type": "point",
+          "at": [
+            8.25,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tc11",
+          "type": "point",
+          "at": [
+            9.0,
+            -0.2
+          ],
+          "color": "pink",
+          "size": 9,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tm0",
+          "type": "point",
+          "at": [
+            0.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 13,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.632
+            ],
+            "en": [
+              1,
+              0.632
+            ]
+          }
+        },
+        {
+          "id": "tm1",
+          "type": "point",
+          "at": [
+            1.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 13,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.632
+            ],
+            "en": [
+              1,
+              0.632
+            ]
+          }
+        },
+        {
+          "id": "tm2",
+          "type": "point",
+          "at": [
+            2.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 13,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.632
+            ],
+            "en": [
+              1,
+              0.632
+            ]
+          }
+        },
+        {
+          "id": "tm3",
+          "type": "point",
+          "at": [
+            3.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 13,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.632
+            ],
+            "en": [
+              1,
+              0.632
+            ]
+          }
+        },
+        {
+          "id": "tm4",
+          "type": "point",
+          "at": [
+            4.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 13,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.632
+            ],
+            "en": [
+              1,
+              0.632
+            ]
+          }
+        },
+        {
+          "id": "tm5",
+          "type": "point",
+          "at": [
+            5.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 13,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.632
+            ],
+            "en": [
+              1,
+              0.632
+            ]
+          }
+        },
+        {
+          "id": "tm6",
+          "type": "point",
+          "at": [
+            6.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 13,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.632
+            ],
+            "en": [
+              1,
+              0.632
+            ]
+          }
+        },
+        {
+          "id": "tm7",
+          "type": "point",
+          "at": [
+            7.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 13,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.632
+            ],
+            "en": [
+              1,
+              0.632
+            ]
+          }
+        },
+        {
+          "id": "tm8",
+          "type": "point",
+          "at": [
+            8.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 13,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.632
+            ],
+            "en": [
+              1,
+              0.632
+            ]
+          }
+        },
+        {
+          "id": "to0",
+          "type": "point",
+          "at": [
+            1.2,
+            1.6
+          ],
+          "color": "lightblue",
+          "size": 17,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.845
+            ],
+            "en": [
+              1,
+              0.845
+            ]
+          }
+        },
+        {
+          "id": "to1",
+          "type": "point",
+          "at": [
+            2.5999999999999996,
+            1.6
+          ],
+          "color": "lightblue",
+          "size": 17,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.845
+            ],
+            "en": [
+              1,
+              0.845
+            ]
+          }
+        },
+        {
+          "id": "to2",
+          "type": "point",
+          "at": [
+            4.0,
+            1.6
+          ],
+          "color": "lightblue",
+          "size": 17,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.845
+            ],
+            "en": [
+              1,
+              0.845
+            ]
+          }
+        },
+        {
+          "id": "to3",
+          "type": "point",
+          "at": [
+            5.3999999999999995,
+            1.6
+          ],
+          "color": "lightblue",
+          "size": 17,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.845
+            ],
+            "en": [
+              1,
+              0.845
+            ]
+          }
+        },
+        {
+          "id": "to4",
+          "type": "point",
+          "at": [
+            6.8,
+            1.6
+          ],
+          "color": "lightblue",
+          "size": 17,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.845
+            ],
+            "en": [
+              1,
+              0.845
+            ]
+          }
+        },
+        {
+          "id": "to5",
+          "type": "point",
+          "at": [
+            8.2,
+            1.6
+          ],
+          "color": "lightblue",
+          "size": 17,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.845
+            ],
+            "en": [
+              1,
+              0.845
+            ]
+          }
+        },
+        {
+          "id": "tl1",
+          "type": "text",
+          "at": [
+            9.8,
+            -0.2
+          ],
+          "text": "cube-like",
+          "size": 18,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              1,
+              0.409
+            ],
+            "en": [
+              1,
+              0.409
+            ]
+          }
+        },
+        {
+          "id": "tl2",
+          "type": "text",
+          "at": [
+            9.8,
+            0.6
+          ],
+          "text": "pear-shaped",
+          "size": 18,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              1,
+              0.632
+            ],
+            "en": [
+              1,
+              0.632
+            ]
+          }
+        },
+        {
+          "id": "tl3",
+          "type": "text",
+          "at": [
+            9.8,
+            1.6
+          ],
+          "text": "oval",
+          "size": 18,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              1,
+              0.845
+            ],
+            "en": [
+              1,
+              0.845
+            ]
+          }
+        },
+        {
+          "id": "tl4",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "stretched: all cells flatten",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Here's the answer to the bladder puzzle: transitional epithelium, also called urothelium. Four to six layers. The innermost are cube-like. The middle two to four layers are pear-shaped. The outermost one or two are oval.",
+          "en": "Here's the answer to the bladder puzzle: transitional epithelium, also called urothelium. Four to six layers. The innermost are cube-like. The middle two to four layers are pear-shaped. The outermost one or two are oval.",
+          "mood": "calm"
+        },
+        {
+          "t": "But those shapes only show at rest. When the bladder fills and stretches, every cell flattens out, like dough being rolled, and the lining gets thinner and wider. It's waterproof, so nothing leaks.",
+          "en": "But those shapes only show at rest. When the bladder fills and stretches, every cell flattens out, like dough being rolled, and the lining gets thinner and wider. It's waterproof, so nothing leaks.",
+          "mood": "calm"
+        },
+        {
+          "t": "It lines the whole urinary tract: the renal pelvis, the ureters, the bladder, and the first part of the male urethra.",
+          "en": "It lines the whole urinary tract: the renal pelvis, the ureters, the bladder, and the first part of the male urethra.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Transitional cells must stay joined while they slide and flatten. Which junction from Lecture 2 holds them?",
+      "speak": [
+        {
+          "t": "A callback to lecture two. These cells must stay joined while they slide and flatten. Which junction holds them?",
+          "en": "A callback to lecture two. These cells must stay joined while they slide and flatten. Which junction holds them?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Tight junction",
+          "Interdigitation",
+          "Gap junction"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Interdigitation! Interlocked fingers, that can slide apart a little without letting go. Exactly what a stretching tissue needs.",
+            "en": "Interdigitation! Interlocked fingers, that can slide apart a little without letting go. Exactly what a stretching tissue needs.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Think of fingers clasped together, sliding but not letting go.",
+            "en": "Think of fingers clasped together, sliding but not letting go.",
+            "mood": "warm"
+          },
+          {
+            "t": "That's interdigitation, the junction of transitional epithelium.",
+            "en": "That's interdigitation, the junction of transitional epithelium.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Transitional (urothelium): 4–6 layers, cube / pear / oval cells, flatten on stretching, interdigitation, waterproof; renal pelvis, ureter, bladder</b>",
+      "speak": [
+        {
+          "t": "Into your notes: transitional epithelium.",
+          "en": "Into your notes: transitional epithelium.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Transitional (urothelium): 4–6 layers, cube / pear / oval cells, flatten on stretching, interdigitation, waterproof; renal pelvis, ureter, bladder",
+        "points": [
+          "Transitional (urothelium): 4–6 layers, cube / pear / oval cells, flatten on stretching, interdigitation, waterproof; renal pelvis, ureter, bladder"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the transitional line in.",
+            "en": "{name}, copy the transitional line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">(B) Stratified epithelium</div>Named by the shape of the cells of the <b>outermost</b> layer: (i) stratified squamous (ii) stratified cuboidal (iii) stratified columnar.<br><b>Stratified squamous</b>: innermost layer cuboidal / columnar, dividing to form the outer cells (<b>germinativum</b>) · middle layers of polygonal cells joined by <b>desmosomes</b> · outermost: flat, scale-like cells",
+      "hide": [
+        "tb",
+        "tc0",
+        "tc1",
+        "tc2",
+        "tc3",
+        "tc4",
+        "tc5",
+        "tc6",
+        "tc7",
+        "tc8",
+        "tc9",
+        "tc10",
+        "tc11",
+        "tm0",
+        "tm1",
+        "tm2",
+        "tm3",
+        "tm4",
+        "tm5",
+        "tm6",
+        "tm7",
+        "tm8",
+        "to0",
+        "to1",
+        "to2",
+        "to3",
+        "to4",
+        "to5",
+        "tl1",
+        "tl2",
+        "tl3",
+        "tl4"
+      ],
+      "add": [
+        {
+          "id": "gb",
+          "type": "segment",
+          "from": [
+            0.4,
+            -0.6
+          ],
+          "to": [
+            9.4,
+            -0.6
+          ],
+          "color": "white",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv0",
+          "type": "segment",
+          "from": [
+            0.4,
+            -0.5
+          ],
+          "to": [
+            0.4,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv1",
+          "type": "segment",
+          "from": [
+            1.15,
+            -0.5
+          ],
+          "to": [
+            1.15,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv2",
+          "type": "segment",
+          "from": [
+            1.9,
+            -0.5
+          ],
+          "to": [
+            1.9,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv3",
+          "type": "segment",
+          "from": [
+            2.65,
+            -0.5
+          ],
+          "to": [
+            2.65,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv4",
+          "type": "segment",
+          "from": [
+            3.4,
+            -0.5
+          ],
+          "to": [
+            3.4,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv5",
+          "type": "segment",
+          "from": [
+            4.15,
+            -0.5
+          ],
+          "to": [
+            4.15,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv6",
+          "type": "segment",
+          "from": [
+            4.9,
+            -0.5
+          ],
+          "to": [
+            4.9,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv7",
+          "type": "segment",
+          "from": [
+            5.65,
+            -0.5
+          ],
+          "to": [
+            5.65,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv8",
+          "type": "segment",
+          "from": [
+            6.4,
+            -0.5
+          ],
+          "to": [
+            6.4,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv9",
+          "type": "segment",
+          "from": [
+            7.15,
+            -0.5
+          ],
+          "to": [
+            7.15,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv10",
+          "type": "segment",
+          "from": [
+            7.9,
+            -0.5
+          ],
+          "to": [
+            7.9,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv11",
+          "type": "segment",
+          "from": [
+            8.65,
+            -0.5
+          ],
+          "to": [
+            8.65,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcv12",
+          "type": "segment",
+          "from": [
+            9.4,
+            -0.5
+          ],
+          "to": [
+            9.4,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gct",
+          "type": "segment",
+          "from": [
+            0.4,
+            0.09999999999999998
+          ],
+          "to": [
+            9.4,
+            0.09999999999999998
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gcb",
+          "type": "segment",
+          "from": [
+            0.4,
+            -0.5
+          ],
+          "to": [
+            9.4,
+            -0.5
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "gm0",
+          "type": "point",
+          "at": [
+            0.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 12,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm1",
+          "type": "point",
+          "at": [
+            1.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 12,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm2",
+          "type": "point",
+          "at": [
+            2.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 12,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm3",
+          "type": "point",
+          "at": [
+            3.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 12,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm4",
+          "type": "point",
+          "at": [
+            4.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 12,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm5",
+          "type": "point",
+          "at": [
+            5.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 12,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm6",
+          "type": "point",
+          "at": [
+            6.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 12,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm7",
+          "type": "point",
+          "at": [
+            7.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 12,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm8",
+          "type": "point",
+          "at": [
+            8.9,
+            0.6
+          ],
+          "color": "orange",
+          "size": 12,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm20",
+          "type": "point",
+          "at": [
+            0.9,
+            1.4
+          ],
+          "color": "orange",
+          "size": 11,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm21",
+          "type": "point",
+          "at": [
+            1.9,
+            1.4
+          ],
+          "color": "orange",
+          "size": 11,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm22",
+          "type": "point",
+          "at": [
+            2.9,
+            1.4
+          ],
+          "color": "orange",
+          "size": 11,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm23",
+          "type": "point",
+          "at": [
+            3.9,
+            1.4
+          ],
+          "color": "orange",
+          "size": 11,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm24",
+          "type": "point",
+          "at": [
+            4.9,
+            1.4
+          ],
+          "color": "orange",
+          "size": 11,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm25",
+          "type": "point",
+          "at": [
+            5.9,
+            1.4
+          ],
+          "color": "orange",
+          "size": 11,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm26",
+          "type": "point",
+          "at": [
+            6.9,
+            1.4
+          ],
+          "color": "orange",
+          "size": 11,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm27",
+          "type": "point",
+          "at": [
+            7.9,
+            1.4
+          ],
+          "color": "orange",
+          "size": 11,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gm28",
+          "type": "point",
+          "at": [
+            8.9,
+            1.4
+          ],
+          "color": "orange",
+          "size": 11,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "gf0",
+          "type": "segment",
+          "from": [
+            0.4,
+            2.05
+          ],
+          "to": [
+            9.4,
+            2.05
+          ],
+          "color": "lightblue",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.456
+            ],
+            "en": [
+              3,
+              0.456
+            ]
+          }
+        },
+        {
+          "id": "gf1",
+          "type": "segment",
+          "from": [
+            0.4,
+            2.23
+          ],
+          "to": [
+            9.4,
+            2.23
+          ],
+          "color": "lightblue",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.456
+            ],
+            "en": [
+              3,
+              0.456
+            ]
+          }
+        },
+        {
+          "id": "gf2",
+          "type": "segment",
+          "from": [
+            0.4,
+            2.4099999999999997
+          ],
+          "to": [
+            9.4,
+            2.4099999999999997
+          ],
+          "color": "lightblue",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.456
+            ],
+            "en": [
+              3,
+              0.456
+            ]
+          }
+        },
+        {
+          "id": "sl1",
+          "type": "text",
+          "at": [
+            9.8,
+            -0.3
+          ],
+          "text": "germinativum: divides",
+          "size": 17,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              2,
+              0.272
+            ],
+            "en": [
+              2,
+              0.272
+            ]
+          }
+        },
+        {
+          "id": "sl2",
+          "type": "text",
+          "at": [
+            9.8,
+            1.0
+          ],
+          "text": "polygonal + desmosomes",
+          "size": 17,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "sl3",
+          "type": "text",
+          "at": [
+            9.8,
+            2.3
+          ],
+          "text": "flat, scale-like",
+          "size": 17,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              3,
+              0.456
+            ],
+            "en": [
+              3,
+              0.456
+            ]
+          }
+        },
+        {
+          "id": "sl4",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "named by the OUTERMOST layer",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Now the stratified ones, which don't stretch. They're named after the shape of the cells in the outermost layer only. Squamous, cuboidal or columnar.",
+          "en": "Now the stratified ones, which don't stretch. They're named after the shape of the cells in the outermost layer only. Squamous, cuboidal or columnar.",
+          "mood": "calm"
+        },
+        {
+          "t": "The most important is stratified squamous. At the bottom, a layer of cube-like cells that keep dividing to make new cells. It's called the germinativum layer.",
+          "en": "The most important is stratified squamous. At the bottom, a layer of cube-like cells that keep dividing to make new cells. It's called the germinativum layer.",
+          "mood": "calm"
+        },
+        {
+          "t": "In the middle, polygonal cells, riveted together by desmosomes, from lecture two. And on top, flat, scale-like cells. As they're pushed up, they get flatter, and finally flake off.",
+          "en": "In the middle, polygonal cells, riveted together by desmosomes, from lecture two. And on top, flat, scale-like cells. As they're pushed up, they get flatter, and finally flake off.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "The inside of your cheek is lined by stratified squamous epithelium. It's moist, and its top cells are alive. Is it keratinised?",
+      "speak": [
+        {
+          "t": "The inside of your cheek is also stratified squamous. But it's moist, and its top cells are alive. Is it keratinised, filled with the tough protein keratin?",
+          "en": "The inside of your cheek is also stratified squamous. But it's moist, and its top cells are alive. Is it keratinised, filled with the tough protein keratin?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "No. Keratin kills the cells and makes them dry and tough. Your cheek is non-keratinised: moist and living.",
+            "en": "No. Keratin kills the cells and makes them dry and tough. Your cheek is non-keratinised: moist and living.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Keratin is what makes skin, hair and nails dry and tough.",
+            "en": "Keratin is what makes skin, hair and nails dry and tough.",
+            "mood": "warm"
+          },
+          {
+            "t": "Your cheek is soft, moist and alive on top. So it's non-keratinised.",
+            "en": "Your cheek is soft, moist and alive on top. So it's non-keratinised.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "gb",
+        "gcv0",
+        "gcv1",
+        "gcv2",
+        "gcv3",
+        "gcv4",
+        "gcv5",
+        "gcv6",
+        "gcv7",
+        "gcv8",
+        "gcv9",
+        "gcv10",
+        "gcv11",
+        "gcv12",
+        "gct",
+        "gcb",
+        "gm0",
+        "gm1",
+        "gm2",
+        "gm3",
+        "gm4",
+        "gm5",
+        "gm6",
+        "gm7",
+        "gm8",
+        "gm20",
+        "gm21",
+        "gm22",
+        "gm23",
+        "gm24",
+        "gm25",
+        "gm26",
+        "gm27",
+        "gm28",
+        "gf0",
+        "gf1",
+        "gf2",
+        "sl1",
+        "sl2",
+        "sl3",
+        "sl4"
+      ]
+    },
+    {
+      "say": "<b>(a) Keratinised stratified squamous</b>: keratin present, outer cells non-nucleated and dead · epidermis of skin and skin derivatives: hair, horns, hooves, scales, feathers<br><b>(b) Non-keratinised</b>: no keratin, cells nucleated and living · moist surfaces: buccal cavity, pharynx, oesophagus, anal canal, vagina · cornea and conjunctiva of the eye · inner lining of cheeks, lips, hard palate",
+      "add": [
+        {
+          "id": "k1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "keratinised: dead, dry top cells",
+          "size": 22,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "at": [
+            -0.6,
+            3.5
+          ],
+          "text": "skin, hair, horns, hooves, feathers",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.3
+          ],
+          "text": "non-keratinised: living, moist",
+          "size": 22,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k4",
+          "type": "text",
+          "at": [
+            -0.6,
+            1.4
+          ],
+          "text": "mouth, pharynx, oesophagus, cornea, vagina",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "So stratified squamous comes two ways. Keratinised: the top cells fill with keratin, lose their nuclei and die. That's your skin's epidermis, and things made from it: hair, horns, hooves, scales and feathers.",
+          "en": "So stratified squamous comes two ways. Keratinised: the top cells fill with keratin, lose their nuclei and die. That's your skin's epidermis, and things made from it: hair, horns, hooves, scales and feathers.",
+          "mood": "calm"
+        },
+        {
+          "t": "Non-keratinised: no keratin, the cells stay alive and moist. That's the inside of your mouth, the pharynx, the oesophagus, the anal canal, the vagina, and the cornea of your eye.",
+          "en": "Non-keratinised: no keratin, the cells stay alive and moist. That's the inside of your mouth, the pharynx, the oesophagus, the anal canal, the vagina, and the cornea of your eye.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<b>(ii) Stratified cuboidal</b>: outermost cells cube-like, nucleated, living · secretory ducts of sweat, mammary, salivary and sebaceous glands · pancreatic duct<br><b>(iii) Stratified columnar</b>: outermost cells pillar-shaped, nucleated · (a) ciliated: larynx, buccopharyngeal cavity of frog · (b) non-ciliated: distal part of male urethra, epiglottis",
+      "hide": [
+        "k1",
+        "k2",
+        "k3",
+        "k4"
+      ],
+      "add": [
+        {
+          "id": "q1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "stratified cuboidal: ducts of glands",
+          "size": 22,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "q2",
+          "type": "text",
+          "at": [
+            -0.6,
+            3.5
+          ],
+          "text": "sweat, mammary, salivary glands; pancreatic duct",
+          "size": 18,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.3
+          ],
+          "text": "stratified columnar:",
+          "size": 22,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "type": "text",
+          "at": [
+            -0.6,
+            1.4
+          ],
+          "text": "ciliated: larynx   ·   non-ciliated: epiglottis",
+          "size": 18,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Stratified cuboidal: the top cells are cubes. It lines the ducts of glands: sweat glands, mammary glands, salivary glands, and the pancreatic duct. Tough enough to protect, with a clear channel.",
+          "en": "Stratified cuboidal: the top cells are cubes. It lines the ducts of glands: sweat glands, mammary glands, salivary glands, and the pancreatic duct. Tough enough to protect, with a clear channel.",
+          "mood": "calm"
+        },
+        {
+          "t": "And stratified columnar, with tall cells on top, is rare. Ciliated, in the larynx. Non-ciliated, in the epiglottis and the far end of the male urethra.",
+          "en": "And stratified columnar, with tall cells on top, is rare. Ciliated, in the larynx. Non-ciliated, in the epiglottis and the far end of the male urethra.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Stratified squamous: keratinised (skin, hair, horns) / non-keratinised (mouth, oesophagus, cornea) · stratified cuboidal: gland ducts · stratified columnar: larynx, epiglottis</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the three stratified epithelia, with examples.",
+          "en": "Into your notes: the three stratified epithelia, with examples.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Stratified squamous: keratinised (skin, hair, horns) / non-keratinised (mouth, oesophagus, cornea) · stratified cuboidal: gland ducts · stratified columnar: larynx, epiglottis",
+        "points": [
+          "Stratified squamous: keratinised (skin, hair, horns) / non-keratinised (mouth, oesophagus, cornea) · stratified cuboidal: gland ducts · stratified columnar: larynx, epiglottis"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the stratified line in.",
+            "en": "{name}, copy the stratified line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Name the epithelium: (a) epidermis of skin (b) lining of oesophagus (c) urinary bladder (d) duct of a sweat gland (e) cornea (f) larynx",
+      "hide": [
+        "q1",
+        "q2",
+        "q3",
+        "q4"
+      ],
+      "speak": [
+        {
+          "t": "Your turn on the pad. Name the epithelium. A, the epidermis of the skin. B, the lining of the oesophagus. C, the urinary bladder.",
+          "en": "Your turn on the pad. Name the epithelium. A, the epidermis of the skin. B, the lining of the oesophagus. C, the urinary bladder.",
+          "mood": "curious"
+        },
+        {
+          "t": "D, the duct of a sweat gland. E, the cornea. F, the larynx. Write all six, then press done.",
+          "en": "D, the duct of a sweat gland. E, the cornea. F, the larynx. Write all six, then press done.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Answers</div>(a) keratinised stratified squamous (b) non-keratinised stratified squamous (c) transitional (d) stratified cuboidal (e) non-keratinised stratified squamous (f) ciliated stratified columnar",
+      "add": [
+        {
+          "id": "a1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "(a) keratinised stratified squamous",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.124
+            ],
+            "en": [
+              1,
+              0.124
+            ]
+          }
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.4
+          ],
+          "text": "(b) non-keratinised stratified squamous",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.467
+            ],
+            "en": [
+              1,
+              0.467
+            ]
+          }
+        },
+        {
+          "id": "a3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.5
+          ],
+          "text": "(c) transitional",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.848
+            ],
+            "en": [
+              1,
+              0.848
+            ]
+          }
+        },
+        {
+          "id": "a4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.6
+          ],
+          "text": "(d) stratified cuboidal",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "a5",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.7
+          ],
+          "text": "(e) non-keratinised stratified squamous",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.129
+            ],
+            "en": [
+              2,
+              0.129
+            ]
+          }
+        },
+        {
+          "id": "a6",
+          "type": "text",
+          "at": [
+            -1.2,
+            -0.2
+          ],
+          "text": "(f) ciliated stratified columnar",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.554
+            ],
+            "en": [
+              2,
+              0.554
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. A, keratinised stratified squamous. B, non-keratinised stratified squamous. C, transitional.",
+          "en": "Let's check. A, keratinised stratified squamous. B, non-keratinised stratified squamous. C, transitional.",
+          "mood": "calm"
+        },
+        {
+          "t": "D, stratified cuboidal. E, the cornea, non-keratinised stratified squamous. Many people miss that one. F, ciliated stratified columnar. Five or six right, and you've mastered epithelium.",
+          "en": "D, stratified cuboidal. E, the cornea, non-keratinised stratified squamous. Many people miss that one. F, ciliated stratified columnar. Five or six right, and you've mastered epithelium.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: compound epithelium protects · transitional (urothelium): flattens on stretching, interdigitation, waterproof, urinary tract · stratified squamous: keratinised (skin, hair, horns) vs non-keratinised (mouth, oesophagus, cornea) · stratified cuboidal: gland ducts · stratified columnar: larynx, epiglottis.<br>Next: <b>04. Glands</b>.",
+      "speak": [
+        {
+          "t": "Let's look back. The bladder stretches tenfold because transitional cells flatten out, held by interdigitations, waterproof all the way.",
+          "en": "Let's look back. The bladder stretches tenfold because transitional cells flatten out, held by interdigitations, waterproof all the way.",
+          "mood": "warm"
+        },
+        {
+          "t": "Stratified squamous protects: dead and keratinised on your skin, alive and moist in your mouth. Stratified cuboidal lines gland ducts, and stratified columnar is rare.",
+          "en": "Stratified squamous protects: dead and keratinised on your skin, alive and moist in your mouth. Stratified cuboidal lines gland ducts, and stratified columnar is rare.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, you've now covered every type of epithelium. Homework: draw the full epithelium tree, simple and compound, with one example under every branch.",
+          "en": "{name}, you've now covered every type of epithelium. Homework: draw the full epithelium tree, simple and compound, with one example under every branch.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: glands, the epithelial cells that make sweat, saliva, milk and hormones. See you there!",
+          "en": "Next lecture: glands, the epithelial cells that make sweat, saliva, milk and hormones. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

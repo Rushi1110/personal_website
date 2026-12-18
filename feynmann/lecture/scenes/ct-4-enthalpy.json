@@ -1,0 +1,776 @@
+{
+  "title": "Chemical Thermodynamics · Lecture 4: enthalpy, and ΔH versus ΔE",
+  "question": "NEET Chemistry · Chemical Thermodynamics. English only. Follows the ALLEN module in order: 5.8 enthalpy (H = E + PV, heat at constant pressure, only ΔH measurable, extensive, state function), ΔH = ΔE + Δ(PV), ΔH = ΔE + PΔV at constant P, ΔH = ΔE + Δn_g RT and q_P = q_V + Δn_g RT, golden key points for Δn_g = 0, > 0, < 0, Illustrations 12 and 14. The student tries first.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Start with delta n g: count only the gas moles, products minus reactants.",
+        "en": "Start with delta n g: count only the gas moles, products minus reactants.",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: delta E equals delta H minus delta n g R T. Use R as 8.314 times ten to the minus three kilojoules.",
+        "en": "Hint: delta E equals delta H minus delta n g R T. Use R as 8.314 times ten to the minus three kilojoules.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Chemical Thermodynamics · Lecture 4</div>Last time: at constant pressure, the heat absorbed $q_P$ equals ΔH. Today: what enthalpy is, and how ΔH differs from ΔE.",
+      "add": [
+        {
+          "id": "h1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "open beaker  →  constant P  →  heat = ΔH",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "h2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.1
+          ],
+          "text": "bomb calorimeter  →  constant V  →  heat = ΔE",
+          "size": 22,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              2,
+              0.518
+            ],
+            "en": [
+              2,
+              0.518
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Hello {name}! Last lecture ended with a new quantity, enthalpy. Today we get to know it properly.",
+          "en": "Hello {name}! Last lecture ended with a new quantity, enthalpy. Today we get to know it properly.",
+          "mood": "warm"
+        },
+        {
+          "t": "Most reactions you'll ever do are in open containers, at constant pressure. The heat you measure there is delta H. But a bomb calorimeter works at constant volume, and measures delta E. So we need a bridge between the two.",
+          "en": "Most reactions you'll ever do are in open containers, at constant pressure. The heat you measure there is delta H. But a bomb calorimeter works at constant volume, and measures delta E. So we need a bridge between the two.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">5.8 Enthalpy (H)</div><i>“Mathematically it is heat contained in the system measured at constant pressure.”</i> <i>“The sum of internal energy and pressure volume (PV) energy is known as enthalpy.”</i> $H = E + PV$ · only ΔH can be found · extensive (E and V are) · a state function (E, P, V are)",
+      "hide": [
+        "h1",
+        "h2"
+      ],
+      "add": [
+        {
+          "id": "e1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "H = E + PV",
+          "size": 34,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "e2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.1
+          ],
+          "text": "only ΔH = H_final − H_initial",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "e3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.1
+          ],
+          "text": "extensive · state function",
+          "size": 21,
+          "color": "green",
+          "cue": {
+            "hi": [
+              2,
+              0.435
+            ],
+            "en": [
+              2,
+              0.435
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Enthalpy is internal energy plus the P V energy, the energy it took to make room for the system by pushing back the surroundings. H equals E plus P V.",
+          "en": "Enthalpy is internal energy plus the P V energy, the energy it took to make room for the system by pushing back the surroundings. H equals E plus P V.",
+          "mood": "calm"
+        },
+        {
+          "t": "Like internal energy, we can't know its absolute value, only delta H. It's extensive, because E and V are. And it's a state function, because E, P and V all are.",
+          "en": "Like internal energy, we can't know its absolute value, only delta H. It's extensive, because E and V are. And it's a state function, because E, P and V all are.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "$\\Delta H = \\Delta E + \\Delta(PV)$ · at constant P: $\\Delta H = \\Delta E + P\\Delta V$ · for a reaction at constant T and P: $P\\Delta V = \\Delta n_g RT$, so $\\Delta H = \\Delta E + \\Delta n_g RT$, i.e. $q_P = q_V + \\Delta n_g RT$",
+      "add": [
+        {
+          "id": "e4",
+          "type": "text",
+          "at": [
+            -1.2,
+            0.8
+          ],
+          "text": "constant P:  ΔH = ΔE + PΔV",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "e5",
+          "type": "text",
+          "at": [
+            -1.2,
+            -0.3
+          ],
+          "text": "PΔV = Δn_g RT",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "e6",
+          "type": "text",
+          "at": [
+            -1.2,
+            -1.6
+          ],
+          "text": "ΔH = ΔE + Δn_g RT",
+          "size": 30,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "At constant pressure, delta H is delta E plus P delta V.",
+          "en": "At constant pressure, delta H is delta E plus P delta V.",
+          "mood": "calm"
+        },
+        {
+          "t": "Now, in a reaction, the volume changes mainly because the number of gas molecules changes. Solids and liquids barely take up any space. For gases, P delta V is delta n g R T, where delta n g is the change in moles of gas.",
+          "en": "Now, in a reaction, the volume changes mainly because the number of gas molecules changes. Solids and liquids barely take up any space. For gases, P delta V is delta n g R T, where delta n g is the change in moles of gas.",
+          "mood": "calm"
+        },
+        {
+          "t": "So delta H equals delta E plus delta n g R T. This is the bridge. Measure delta E in a bomb calorimeter, and you get delta H.",
+          "en": "So delta H equals delta E plus delta n g R T. This is the bridge. Measure delta E in a bomb calorimeter, and you get delta H.",
+          "mood": "excited"
+        }
+      ]
+    },
+    {
+      "say": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l). What is Δn_g?",
+      "speak": [
+        {
+          "t": "Try it. Methane burning. What's delta n g?",
+          "en": "Try it. Methane burning. What's delta n g?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "−2",
+          "0",
+          "+1"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Minus two. Gas products: one mole of CO two. Gas reactants: one plus two, three. One minus three. The water is liquid, so it doesn't count.",
+            "en": "Minus two. Gas products: one mole of CO two. Gas reactants: one plus two, three. One minus three. The water is liquid, so it doesn't count.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Count only the gases. Water here is a liquid.",
+            "en": "Count only the gases. Water here is a liquid.",
+            "mood": "warm"
+          },
+          {
+            "t": "Products: one mole of CO two gas. Reactants: one plus two, three moles of gas. One minus three is minus two.",
+            "en": "Products: one mole of CO two gas. Reactants: one plus two, three moles of gas. One minus three is minus two.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "add": [
+        {
+          "id": "r1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+          "size": 24,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "<b>H = E + PV;  ΔH = ΔE + Δn_g RT  (Δn_g = moles of gaseous products − moles of gaseous reactants);  q_P = q_V + Δn_g RT</b>",
+      "speak": [
+        {
+          "t": "Into your notes: enthalpy, and the bridge between delta H and delta E.",
+          "en": "Into your notes: enthalpy, and the bridge between delta H and delta E.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "H = E + PV;  ΔH = ΔE + Δn_g RT  (Δn_g = moles of gaseous products − moles of gaseous reactants);  q_P = q_V + Δn_g RT",
+        "points": [
+          "H = E + PV;  ΔH = ΔE + Δn_g RT  (Δn_g = moles of gaseous products − moles of gaseous reactants);  q_P = q_V + Δn_g RT"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the enthalpy line in.",
+            "en": "{name}, copy the enthalpy line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Golden key points</div>Δn_g = 0 → ΔH = ΔE (e.g. H₂(g) + I₂(g) → 2HI(g)) · Δn_g > 0 → ΔH > ΔE (e.g. PCl₅(g) → PCl₃(g) + Cl₂(g)) · Δn_g < 0 → ΔH < ΔE (e.g. N₂(g) + 3H₂(g) → 2NH₃(g))",
+      "hide": [
+        "r1"
+      ],
+      "add": [
+        {
+          "id": "g1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "Δn_g = 0  →  ΔH = ΔE      H₂ + I₂ → 2HI",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "g2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.3
+          ],
+          "text": "Δn_g > 0  →  ΔH > ΔE      PCl₅ → PCl₃ + Cl₂",
+          "size": 21,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "g3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.2
+          ],
+          "text": "Δn_g < 0  →  ΔH < ΔE      N₂ + 3H₂ → 2NH₃",
+          "size": 21,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Three cases follow. If the gas moles don't change, delta H equals delta E. Hydrogen and iodine make two H I: two moles of gas on each side.",
+          "en": "Three cases follow. If the gas moles don't change, delta H equals delta E. Hydrogen and iodine make two H I: two moles of gas on each side.",
+          "mood": "calm"
+        },
+        {
+          "t": "If gas moles increase, delta H is bigger than delta E. P C l five breaks into two gas molecules.",
+          "en": "If gas moles increase, delta H is bigger than delta E. P C l five breaks into two gas molecules.",
+          "mood": "calm"
+        },
+        {
+          "t": "If gas moles decrease, delta H is smaller than delta E. Nitrogen and hydrogen, four moles, make two moles of ammonia. Compare them with their signs.",
+          "en": "If gas moles decrease, delta H is smaller than delta E. Nitrogen and hydrogen, four moles, make two moles of ammonia. Compare them with their signs.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "A reaction involves only solids and liquids. Then…",
+      "speak": [
+        {
+          "t": "Quick. A reaction has only solids and liquids. How do delta H and delta E compare?",
+          "en": "Quick. A reaction has only solids and liquids. How do delta H and delta E compare?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "ΔH > ΔE",
+          "ΔH = ΔE",
+          "ΔH < ΔE"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Equal. No gases, so delta n g is zero.",
+            "en": "Equal. No gases, so delta n g is zero.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Solids and liquids barely change volume.",
+            "en": "Solids and liquids barely change volume.",
+            "mood": "warm"
+          },
+          {
+            "t": "No gases means delta n g is zero, so delta H equals delta E.",
+            "en": "No gases means delta n g is zero, so delta H equals delta E.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Δn_g = 0: ΔH = ΔE · Δn_g > 0: ΔH > ΔE · Δn_g < 0: ΔH < ΔE</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the three cases.",
+          "en": "Into your notes: the three cases.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Δn_g = 0: ΔH = ΔE · Δn_g > 0: ΔH > ΔE · Δn_g < 0: ΔH < ΔE",
+        "points": [
+          "Δn_g = 0: ΔH = ΔE · Δn_g > 0: ΔH > ΔE · Δn_g < 0: ΔH < ΔE"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the three cases in.",
+            "en": "{name}, copy the three cases in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Worked example</div>The heat of combustion of methane at constant volume (bomb calorimeter, 298 K) is −885.4 kJ mol⁻¹. ΔH? · Δn_g = 1 − 3 = −2 · $\\Delta H = \\Delta E + \\Delta n_g RT = -885400 + (-2)(8.314)(298) = -885400 - 4955 = -890355$ J = −890.355 kJ",
+      "hide": [
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "add": [
+        {
+          "id": "w1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "ΔE = −885.4 kJ,   Δn_g = −2",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.261
+            ],
+            "en": [
+              1,
+              0.261
+            ]
+          }
+        },
+        {
+          "id": "w2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.3
+          ],
+          "text": "ΔH = −885400 + (−2)(8.314)(298)",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "w3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.2
+          ],
+          "text": "ΔH = −890355 J ≈ −890.4 kJ",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's do one together, with our methane. In a bomb calorimeter, delta E is minus eight eight five point four kilojoules. And we found delta n g is minus two.",
+          "en": "Let's do one together, with our methane. In a bomb calorimeter, delta E is minus eight eight five point four kilojoules. And we found delta n g is minus two.",
+          "mood": "calm"
+        },
+        {
+          "t": "Delta H is delta E plus delta n g R T: minus eight eight five four hundred joules, plus minus two times eight point three one four times two ninety eight.",
+          "en": "Delta H is delta E plus delta n g R T: minus eight eight five four hundred joules, plus minus two times eight point three one four times two ninety eight.",
+          "mood": "calm"
+        },
+        {
+          "t": "That's minus eight nine zero three five five joules, about minus eight ninety kilojoules. A little more negative than delta E, exactly as the rule said: delta n g negative, delta H smaller.",
+          "en": "That's minus eight nine zero three five five joules, about minus eight ninety kilojoules. A little more negative than delta E, exactly as the rule said: delta n g negative, delta H smaller.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>The enthalpy change for the reaction CaCO₃(s) → CaO(s) + CO₂(g) at 1000 K is 176 kJ mol⁻¹. Calculate the change in internal energy. (R = 8.314 J mol⁻¹ K⁻¹)",
+      "hide": [
+        "w1",
+        "w2",
+        "w3"
+      ],
+      "speak": [
+        {
+          "t": "Your turn. Limestone breaking down. C a C O three, solid, gives C a O, solid, plus C O two gas, at a thousand kelvin. Delta H is a hundred and seventy six kilojoules. Find delta E.",
+          "en": "Your turn. Limestone breaking down. C a C O three, solid, gives C a O, solid, plus C O two gas, at a thousand kelvin. Delta H is a hundred and seventy six kilojoules. Find delta E.",
+          "mood": "curious"
+        },
+        {
+          "t": "Count the gas moles carefully, and watch the units: kilojoules and joules. Press done when you're ready.",
+          "en": "Count the gas moles carefully, and watch the units: kilojoules and joules. Press done when you're ready.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div>Δn_g = 1 − 0 = +1 · $\\Delta E = \\Delta H - \\Delta n_g RT = 176 - (1)(8.314 \\times 10^{-3})(1000) = 176 - 8.314 = 167.686$ kJ",
+      "add": [
+        {
+          "id": "z1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "Δn_g = 1 − 0 = +1   (only CO₂ is a gas)",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.155
+            ],
+            "en": [
+              1,
+              0.155
+            ]
+          }
+        },
+        {
+          "id": "z2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.2
+          ],
+          "text": "ΔE = 176 − (1)(8.314 × 10⁻³)(1000)",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "z3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.1
+          ],
+          "text": "ΔE = 167.686 kJ",
+          "size": 26,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. The only gas is the C O two on the product side. Delta n g is plus one.",
+          "en": "Let's check. The only gas is the C O two on the product side. Delta n g is plus one.",
+          "mood": "calm"
+        },
+        {
+          "t": "Delta E is delta H minus delta n g R T. R in kilojoules is eight point three one four times ten to the minus three, times a thousand kelvin, that's eight point three one four.",
+          "en": "Delta E is delta H minus delta n g R T. R in kilojoules is eight point three one four times ten to the minus three, times a thousand kelvin, that's eight point three one four.",
+          "mood": "calm"
+        },
+        {
+          "t": "A hundred and seventy six minus eight point three one four: a hundred and sixty seven point six eight six kilojoules. Delta n g positive, so delta E is smaller than delta H. Just as the rule says.",
+          "en": "A hundred and seventy six minus eight point three one four: a hundred and sixty seven point six eight six kilojoules. Delta n g positive, so delta E is smaller than delta H. Just as the rule says.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: $H = E + PV$ (extensive, state function) · $\\Delta H = \\Delta E + \\Delta n_g RT$, counting gas moles only · Δn_g = 0, > 0, < 0 → ΔH =, >, < ΔE.<br>Next: <b>5.9 Heat capacity</b>, $C_P$, $C_V$ and $C_P - C_V = R$.",
+      "speak": [
+        {
+          "t": "Let's look back. Enthalpy is internal energy plus P V energy, the heat at constant pressure.",
+          "en": "Let's look back. Enthalpy is internal energy plus P V energy, the heat at constant pressure.",
+          "mood": "warm"
+        },
+        {
+          "t": "And delta H equals delta E plus delta n g R T: count only the gases, and the sign of delta n g tells you which is bigger.",
+          "en": "And delta H equals delta E plus delta n g R T: count only the gases, and the sign of delta n g tells you which is bigger.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, great work. Homework: for three reactions of your choice, find delta n g and say whether delta H is bigger, smaller or equal to delta E.",
+          "en": "{name}, great work. Homework: for three reactions of your choice, find delta n g and say whether delta H is bigger, smaller or equal to delta E.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: heat capacity, and a formula you'll recognise from physics, C p minus C v equals R. See you there!",
+          "en": "Next lecture: heat capacity, and a formula you'll recognise from physics, C p minus C v equals R. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

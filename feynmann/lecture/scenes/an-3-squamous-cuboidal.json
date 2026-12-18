@@ -1,0 +1,2750 @@
+{
+  "title": "Animal Tissues · Lecture 3: the shapes of epithelium — squamous and cuboidal",
+  "question": "NEET Biology · Structural Organisation in Animals (Animal Tissues). English only. Follows the ALLEN module in order: classification of epithelium (simple: squamous, cuboidal, columnar, pseudostratified; compound: transitional, stratified), simple squamous epithelium (pavement, tessellated, diffusion and filtration, examples), simple cuboidal epithelium (secretion and absorption, examples, germinal epithelium), its modifications (brush-bordered: PCT; ciliated: collecting duct). The student tries first.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Start with the lungs: air sacs need the thinnest possible cells.",
+        "en": "Start with the lungs: air sacs need the thinnest possible cells.",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: thin and flat is squamous; cube-shaped is cuboidal; with microvilli it's brush-bordered.",
+        "en": "Hint: thin and flat is squamous; cube-shaped is cuboidal; with microvilli it's brush-bordered.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Animal Tissues · Lecture 3</div>The air sacs of your lungs and the tubules of your kidney are both lined by epithelium. Do you think the cells look the same?",
+      "speak": [
+        {
+          "t": "Hello {name}! So far: what epithelium is, how its cells hold on, and what grows on top. Today: its shapes. Because shape tells you the job.",
+          "en": "Hello {name}! So far: what epithelium is, how its cells hold on, and what grows on top. Today: its shapes. Because shape tells you the job.",
+          "mood": "warm"
+        },
+        {
+          "t": "The air sacs of your lungs and the tubules of your kidney are both lined by epithelium. One has to let gases slip straight through. The other has to work hard, pulling substances back into the blood. Do you think the cells look the same?",
+          "en": "The air sacs of your lungs and the tubules of your kidney are both lined by epithelium. One has to let gases slip straight through. The other has to work hard, pulling substances back into the blood. Do you think the cells look the same?",
+          "mood": "curious"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Classification</div>Your skin is rubbed and scraped all day. Would its epithelium be one layer of cells, or many?",
+      "speak": [
+        {
+          "t": "Start with the first split. Your skin is rubbed and scraped all day long. One layer of cells, or many?",
+          "en": "Start with the first split. Your skin is rubbed and scraped all day long. One layer of cells, or many?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "One layer",
+          "Many layers"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Many. Protection needs layers. A single layer is for lining things, where substances need to pass through.",
+            "en": "Many. Protection needs layers. A single layer is for lining things, where substances need to pass through.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "One layer would wear through in a day.",
+            "en": "One layer would wear through in a day.",
+            "mood": "warm"
+          },
+          {
+            "t": "Protection needs many layers. A single layer is used for lining, where things need to pass through.",
+            "en": "Protection needs many layers. A single layer is used for lining, where things need to pass through.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<b>Simple epithelium</b>: a single layer of cells · lines body cavities, ducts and tubes. <b>Compound (stratified) epithelium</b>: 2 or more layers · protection, as in our skin.<br>Simple: (A) squamous (B) cuboidal (C) columnar (D) pseudostratified · Compound: (A) transitional (stretchable) (B) stratified (squamous, cuboidal, columnar)",
+      "add": [
+        {
+          "id": "k0",
+          "type": "text",
+          "at": [
+            4.6,
+            4.6
+          ],
+          "text": "epithelium",
+          "size": 24,
+          "color": "white",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ka",
+          "type": "arrow",
+          "from": [
+            3.6,
+            4.2
+          ],
+          "to": [
+            1.8,
+            3.4
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "kb",
+          "type": "arrow",
+          "from": [
+            5.6,
+            4.2
+          ],
+          "to": [
+            8.2,
+            3.4
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.538
+            ],
+            "en": [
+              1,
+              0.538
+            ]
+          }
+        },
+        {
+          "id": "k1",
+          "type": "text",
+          "at": [
+            1.8,
+            3.0
+          ],
+          "text": "simple: 1 layer (lining)",
+          "size": 20,
+          "color": "pink",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "at": [
+            8.6,
+            3.0
+          ],
+          "text": "compound: 2+ layers (protection)",
+          "size": 20,
+          "color": "orange",
+          "align": "middle",
+          "cue": {
+            "hi": [
+              1,
+              0.538
+            ],
+            "en": [
+              1,
+              0.538
+            ]
+          }
+        },
+        {
+          "id": "k3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.9
+          ],
+          "text": "squamous · cuboidal · columnar",
+          "size": 19,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.2
+          ],
+          "text": "pseudostratified",
+          "size": 19,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k5",
+          "type": "text",
+          "at": [
+            6.2,
+            1.9
+          ],
+          "text": "transitional (stretchable)",
+          "size": 19,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.446
+            ],
+            "en": [
+              2,
+              0.446
+            ]
+          }
+        },
+        {
+          "id": "k6",
+          "type": "text",
+          "at": [
+            6.2,
+            1.2
+          ],
+          "text": "stratified: squamous, cuboidal, columnar",
+          "size": 19,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.446
+            ],
+            "en": [
+              2,
+              0.446
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "So, epithelium splits two ways. Simple: a single layer, for lining body cavities, ducts and tubes. Compound, also called stratified: two or more layers, for protection, like your skin.",
+          "en": "So, epithelium splits two ways. Simple: a single layer, for lining body cavities, ducts and tubes. Compound, also called stratified: two or more layers, for protection, like your skin.",
+          "mood": "calm"
+        },
+        {
+          "t": "Simple epithelium comes in four kinds: squamous, cuboidal, columnar and pseudostratified. Compound comes as transitional, which stretches, and stratified, which comes in squamous, cuboidal and columnar.",
+          "en": "Simple epithelium comes in four kinds: squamous, cuboidal, columnar and pseudostratified. Compound comes as transitional, which stretches, and stratified, which comes in squamous, cuboidal and columnar.",
+          "mood": "calm"
+        },
+        {
+          "t": "Today we take the first two simple ones. Columnar and pseudostratified next time, then the compound ones.",
+          "en": "Today we take the first two simple ones. Columnar and pseudostratified next time, then the compound ones.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Simple (1 layer, lining): squamous, cuboidal, columnar, pseudostratified · Compound (2+ layers, protection): transitional, stratified</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the classification tree.",
+          "en": "Into your notes: the classification tree.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Simple (1 layer, lining): squamous, cuboidal, columnar, pseudostratified · Compound (2+ layers, protection): transitional, stratified",
+        "points": [
+          "Simple (1 layer, lining): squamous, cuboidal, columnar, pseudostratified · Compound (2+ layers, protection): transitional, stratified"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the classification in.",
+            "en": "{name}, copy the classification in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Oxygen has to cross from the air sacs of your lungs into the blood in a split second. What shape of cell would you want lining the air sacs?",
+      "speak": [
+        {
+          "t": "Now, the lungs. Oxygen has to cross from the air sacs into the blood in a split second. What shape of cell would you want lining them?",
+          "en": "Now, the lungs. Oxygen has to cross from the air sacs into the blood in a split second. What shape of cell would you want lining them?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Flat and thin",
+          "Cube-shaped",
+          "Tall and thick"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Flat and thin. The thinner the wall, the faster the gas gets across.",
+            "en": "Flat and thin. The thinner the wall, the faster the gas gets across.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Think about distance.",
+            "en": "Think about distance.",
+            "mood": "warm"
+          },
+          {
+            "t": "Gases cross fastest through the thinnest possible wall. So, flat and thin cells.",
+            "en": "Gases cross fastest through the thinnest possible wall. So, flat and thin cells.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "k0",
+        "ka",
+        "kb",
+        "k1",
+        "k2",
+        "k3",
+        "k4",
+        "k5",
+        "k6"
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">(A) Simple squamous epithelium</div><i>“The squamous epithelium is made up of a single thin layer of flattened cells with irregular boundaries.”</i> Found in walls of blood vessels and air sacs of lungs · forms a <b>diffusion boundary</b> · also called <b>pavement</b> epithelium (tile-like) and <b>tessellated</b> epithelium (wavy) · filtration and diffusion",
+      "add": [
+        {
+          "id": "qv0",
+          "type": "segment",
+          "from": [
+            0.4,
+            0.6
+          ],
+          "to": [
+            0.4,
+            1.1
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qv1",
+          "type": "segment",
+          "from": [
+            2.4,
+            0.6
+          ],
+          "to": [
+            2.4,
+            1.1
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qv2",
+          "type": "segment",
+          "from": [
+            4.4,
+            0.6
+          ],
+          "to": [
+            4.4,
+            1.1
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qv3",
+          "type": "segment",
+          "from": [
+            6.4,
+            0.6
+          ],
+          "to": [
+            6.4,
+            1.1
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qv4",
+          "type": "segment",
+          "from": [
+            8.4,
+            0.6
+          ],
+          "to": [
+            8.4,
+            1.1
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qv5",
+          "type": "segment",
+          "from": [
+            10.4,
+            0.6
+          ],
+          "to": [
+            10.4,
+            1.1
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qt",
+          "type": "segment",
+          "from": [
+            0.4,
+            1.1
+          ],
+          "to": [
+            10.4,
+            1.1
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qb",
+          "type": "segment",
+          "from": [
+            0.4,
+            0.6
+          ],
+          "to": [
+            10.4,
+            0.6
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qn0",
+          "type": "point",
+          "at": [
+            1.4,
+            0.85
+          ],
+          "color": "purple",
+          "size": 5,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qn1",
+          "type": "point",
+          "at": [
+            3.4,
+            0.85
+          ],
+          "color": "purple",
+          "size": 5,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qn2",
+          "type": "point",
+          "at": [
+            5.4,
+            0.85
+          ],
+          "color": "purple",
+          "size": 5,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qn3",
+          "type": "point",
+          "at": [
+            7.4,
+            0.85
+          ],
+          "color": "purple",
+          "size": 5,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "qn4",
+          "type": "point",
+          "at": [
+            9.4,
+            0.85
+          ],
+          "color": "purple",
+          "size": 5,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ql",
+          "type": "text",
+          "at": [
+            0.4,
+            1.6
+          ],
+          "text": "flat, thin cells: a diffusion boundary",
+          "size": 20,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              1,
+              0.605
+            ],
+            "en": [
+              1,
+              0.605
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "That's simple squamous epithelium: a single thin layer of flat cells, with irregular edges. It forms a diffusion boundary: things pass straight through.",
+          "en": "That's simple squamous epithelium: a single thin layer of flat cells, with irregular edges. It forms a diffusion boundary: things pass straight through.",
+          "mood": "calm"
+        },
+        {
+          "t": "From above, the cells fit together like floor tiles, so it's also called pavement epithelium. And because their edges are wavy, tessellated epithelium. It handles filtration and diffusion.",
+          "en": "From above, the cells fit together like floor tiles, so it's also called pavement epithelium. And because their edges are wavy, tessellated epithelium. It handles filtration and diffusion.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Examples: <b>alveoli</b> of lungs (type I pneumocytes) · <b>endothelium</b> (inner lining of blood and lymph vessels) · <b>endocardium</b> (innermost lining of the heart) · <b>mesothelium</b> (lining of the coelom) · <b>Bowman's capsule</b> (podocytes) · thin part of the loop of Henle · peritoneum · outer surface of the intestine",
+      "add": [
+        {
+          "id": "x1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "air sacs of lungs (type I pneumocytes)",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.243
+            ],
+            "en": [
+              1,
+              0.243
+            ]
+          }
+        },
+        {
+          "id": "x2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.8
+          ],
+          "text": "endothelium: lining of blood vessels",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.343
+            ],
+            "en": [
+              1,
+              0.343
+            ]
+          }
+        },
+        {
+          "id": "x3",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.0
+          ],
+          "text": "endocardium · mesothelium · peritoneum",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.631
+            ],
+            "en": [
+              1,
+              0.631
+            ]
+          }
+        },
+        {
+          "id": "x4",
+          "type": "text",
+          "at": [
+            6.4,
+            4.6
+          ],
+          "text": "Bowman's capsule (podocytes)",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "x5",
+          "type": "text",
+          "at": [
+            6.4,
+            3.8
+          ],
+          "text": "thin part of loop of Henle",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Where do you find it? Wherever things must pass through quickly. The air sacs of the lungs. The inner lining of blood vessels and lymph vessels, called the endothelium. The inner lining of the heart, the endocardium, and the lining of the body cavity, the mesothelium.",
+          "en": "Where do you find it? Wherever things must pass through quickly. The air sacs of the lungs. The inner lining of blood vessels and lymph vessels, called the endothelium. The inner lining of the heart, the endocardium, and the lining of the body cavity, the mesothelium.",
+          "mood": "calm"
+        },
+        {
+          "t": "And in the kidney, where blood is filtered: Bowman's capsule, and the thin part of the loop of Henle.",
+          "en": "And in the kidney, where blood is filtered: Bowman's capsule, and the thin part of the loop of Henle.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Simple squamous: flat thin cells, diffusion and filtration; pavement / tessellated; alveoli, endothelium, endocardium, mesothelium, Bowman's capsule</b>",
+      "speak": [
+        {
+          "t": "Into your notes: simple squamous, with its examples.",
+          "en": "Into your notes: simple squamous, with its examples.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Simple squamous: flat thin cells, diffusion and filtration; pavement / tessellated; alveoli, endothelium, endocardium, mesothelium, Bowman's capsule",
+        "points": [
+          "Simple squamous: flat thin cells, diffusion and filtration; pavement / tessellated; alveoli, endothelium, endocardium, mesothelium, Bowman's capsule"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the squamous line in.",
+            "en": "{name}, copy the squamous line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">(B) Simple cuboidal epithelium</div><i>“The cuboidal epithelium is composed of a single layer of cube-like cells.”</i> Rounded nucleus in the centre · square in vertical section · main functions: <b>secretion and absorption</b> · found in ducts of glands and tubular parts of nephrons",
+      "hide": [
+        "qv0",
+        "qv1",
+        "qv2",
+        "qv3",
+        "qv4",
+        "qv5",
+        "qt",
+        "qb",
+        "qn0",
+        "qn1",
+        "qn2",
+        "qn3",
+        "qn4",
+        "ql",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "add": [
+        {
+          "id": "uv0",
+          "type": "segment",
+          "from": [
+            0.4,
+            0.6
+          ],
+          "to": [
+            0.4,
+            1.9
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "uv1",
+          "type": "segment",
+          "from": [
+            1.7000000000000002,
+            0.6
+          ],
+          "to": [
+            1.7000000000000002,
+            1.9
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "uv2",
+          "type": "segment",
+          "from": [
+            3.0,
+            0.6
+          ],
+          "to": [
+            3.0,
+            1.9
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "uv3",
+          "type": "segment",
+          "from": [
+            4.300000000000001,
+            0.6
+          ],
+          "to": [
+            4.300000000000001,
+            1.9
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "uv4",
+          "type": "segment",
+          "from": [
+            5.6000000000000005,
+            0.6
+          ],
+          "to": [
+            5.6000000000000005,
+            1.9
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "uv5",
+          "type": "segment",
+          "from": [
+            6.9,
+            0.6
+          ],
+          "to": [
+            6.9,
+            1.9
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "uv6",
+          "type": "segment",
+          "from": [
+            8.200000000000001,
+            0.6
+          ],
+          "to": [
+            8.200000000000001,
+            1.9
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "uv7",
+          "type": "segment",
+          "from": [
+            9.5,
+            0.6
+          ],
+          "to": [
+            9.5,
+            1.9
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ut",
+          "type": "segment",
+          "from": [
+            0.4,
+            1.9
+          ],
+          "to": [
+            9.5,
+            1.9
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ub",
+          "type": "segment",
+          "from": [
+            0.4,
+            0.6
+          ],
+          "to": [
+            9.5,
+            0.6
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "un0",
+          "type": "point",
+          "at": [
+            1.05,
+            1.25
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "un1",
+          "type": "point",
+          "at": [
+            2.35,
+            1.25
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "un2",
+          "type": "point",
+          "at": [
+            3.65,
+            1.25
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "un3",
+          "type": "point",
+          "at": [
+            4.95,
+            1.25
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "un4",
+          "type": "point",
+          "at": [
+            6.250000000000001,
+            1.25
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "un5",
+          "type": "point",
+          "at": [
+            7.550000000000001,
+            1.25
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "un6",
+          "type": "point",
+          "at": [
+            8.850000000000001,
+            1.25
+          ],
+          "color": "purple",
+          "size": 6,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ul",
+          "type": "text",
+          "at": [
+            0.4,
+            2.3
+          ],
+          "text": "cube cells: secretion and absorption",
+          "size": 20,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Next, simple cuboidal epithelium. A single layer of cube-shaped cells, each with a round nucleus right in the centre.",
+          "en": "Next, simple cuboidal epithelium. A single layer of cube-shaped cells, each with a round nucleus right in the centre.",
+          "mood": "calm"
+        },
+        {
+          "t": "Cube cells have more room inside for machinery, so their jobs are secretion and absorption. You find them in the ducts of glands and in the tubules of the kidney.",
+          "en": "Cube cells have more room inside for machinery, so their jobs are secretion and absorption. You find them in the ducts of glands and in the tubules of the kidney.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Examples: follicles of the <b>thyroid</b> · acini of the <b>pancreas</b> · secretory unit of sweat glands · type II pneumocytes · iris, choroid, ciliary body, retina · DCT and thick part of the loop of Henle · also called <b>germinal epithelium</b>: in testes and ovaries, cuboidal cells divide to form sperm and eggs",
+      "add": [
+        {
+          "id": "y1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.6
+          ],
+          "text": "thyroid follicles · pancreas acini · sweat glands",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "y2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.8
+          ],
+          "text": "DCT and thick loop of Henle",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.585
+            ],
+            "en": [
+              1,
+              0.585
+            ]
+          }
+        },
+        {
+          "id": "y3",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.0
+          ],
+          "text": "germinal epithelium of testes and ovaries",
+          "size": 19,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Examples: the follicles of the thyroid, the acini of the pancreas, the secretory part of sweat glands. In the kidney, the distal tubule and the thick part of the loop of Henle.",
+          "en": "Examples: the follicles of the thyroid, the acini of the pancreas, the secretory part of sweat glands. In the kidney, the distal tubule and the thick part of the loop of Henle.",
+          "mood": "calm"
+        },
+        {
+          "t": "And in the testes and ovaries, cuboidal cells divide to form sperm and eggs. That's why it's also called germinal epithelium.",
+          "en": "And in the testes and ovaries, cuboidal cells divide to form sperm and eggs. That's why it's also called germinal epithelium.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "The PCT of the kidney reabsorbs most of what was filtered, as fast as possible. What would you expect on its cuboidal cells?",
+      "speak": [
+        {
+          "t": "A callback to last lecture. The proximal tubule of the kidney, the P C T, has to absorb most of the filtered water and nutrients back, fast. What would you expect on top of its cuboidal cells?",
+          "en": "A callback to last lecture. The proximal tubule of the kidney, the P C T, has to absorb most of the filtered water and nutrients back, fast. What would you expect on top of its cuboidal cells?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Microvilli",
+          "Cilia",
+          "Nothing"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Microvilli! A brush border of microvilli, to multiply the surface for absorption.",
+            "en": "Microvilli! A brush border of microvilli, to multiply the surface for absorption.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Remember what increases surface area for absorption.",
+            "en": "Remember what increases surface area for absorption.",
+            "mood": "warm"
+          },
+          {
+            "t": "Microvilli. The P C T has a brush border of microvilli.",
+            "en": "Microvilli. The P C T has a brush border of microvilli.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "y1",
+        "y2",
+        "y3"
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Modifications of simple cuboidal</div>(i) <b>Brush-bordered cuboidal</b>: microvilli on the free end · PCT of nephron · (ii) <b>Ciliated cuboidal</b>: cilia on the free end · collecting duct",
+      "add": [
+        {
+          "id": "mv0",
+          "type": "segment",
+          "from": [
+            0.55,
+            1.9
+          ],
+          "to": [
+            0.55,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv1",
+          "type": "segment",
+          "from": [
+            0.81,
+            1.9
+          ],
+          "to": [
+            0.81,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv2",
+          "type": "segment",
+          "from": [
+            1.07,
+            1.9
+          ],
+          "to": [
+            1.07,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv3",
+          "type": "segment",
+          "from": [
+            1.33,
+            1.9
+          ],
+          "to": [
+            1.33,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv4",
+          "type": "segment",
+          "from": [
+            1.59,
+            1.9
+          ],
+          "to": [
+            1.59,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv5",
+          "type": "segment",
+          "from": [
+            1.85,
+            1.9
+          ],
+          "to": [
+            1.85,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv6",
+          "type": "segment",
+          "from": [
+            2.1100000000000003,
+            1.9
+          ],
+          "to": [
+            2.1100000000000003,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv7",
+          "type": "segment",
+          "from": [
+            2.37,
+            1.9
+          ],
+          "to": [
+            2.37,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv8",
+          "type": "segment",
+          "from": [
+            2.63,
+            1.9
+          ],
+          "to": [
+            2.63,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv9",
+          "type": "segment",
+          "from": [
+            2.8899999999999997,
+            1.9
+          ],
+          "to": [
+            2.8899999999999997,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv10",
+          "type": "segment",
+          "from": [
+            3.1500000000000004,
+            1.9
+          ],
+          "to": [
+            3.1500000000000004,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv11",
+          "type": "segment",
+          "from": [
+            3.41,
+            1.9
+          ],
+          "to": [
+            3.41,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv12",
+          "type": "segment",
+          "from": [
+            3.67,
+            1.9
+          ],
+          "to": [
+            3.67,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv13",
+          "type": "segment",
+          "from": [
+            3.9299999999999997,
+            1.9
+          ],
+          "to": [
+            3.9299999999999997,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv14",
+          "type": "segment",
+          "from": [
+            4.19,
+            1.9
+          ],
+          "to": [
+            4.19,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv15",
+          "type": "segment",
+          "from": [
+            4.45,
+            1.9
+          ],
+          "to": [
+            4.45,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv16",
+          "type": "segment",
+          "from": [
+            4.71,
+            1.9
+          ],
+          "to": [
+            4.71,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv17",
+          "type": "segment",
+          "from": [
+            4.97,
+            1.9
+          ],
+          "to": [
+            4.97,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv18",
+          "type": "segment",
+          "from": [
+            5.2299999999999995,
+            1.9
+          ],
+          "to": [
+            5.2299999999999995,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv19",
+          "type": "segment",
+          "from": [
+            5.49,
+            1.9
+          ],
+          "to": [
+            5.49,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv20",
+          "type": "segment",
+          "from": [
+            5.75,
+            1.9
+          ],
+          "to": [
+            5.75,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv21",
+          "type": "segment",
+          "from": [
+            6.01,
+            1.9
+          ],
+          "to": [
+            6.01,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv22",
+          "type": "segment",
+          "from": [
+            6.2700000000000005,
+            1.9
+          ],
+          "to": [
+            6.2700000000000005,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv23",
+          "type": "segment",
+          "from": [
+            6.53,
+            1.9
+          ],
+          "to": [
+            6.53,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv24",
+          "type": "segment",
+          "from": [
+            6.79,
+            1.9
+          ],
+          "to": [
+            6.79,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv25",
+          "type": "segment",
+          "from": [
+            7.05,
+            1.9
+          ],
+          "to": [
+            7.05,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv26",
+          "type": "segment",
+          "from": [
+            7.31,
+            1.9
+          ],
+          "to": [
+            7.31,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv27",
+          "type": "segment",
+          "from": [
+            7.57,
+            1.9
+          ],
+          "to": [
+            7.57,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv28",
+          "type": "segment",
+          "from": [
+            7.83,
+            1.9
+          ],
+          "to": [
+            7.83,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv29",
+          "type": "segment",
+          "from": [
+            8.09,
+            1.9
+          ],
+          "to": [
+            8.09,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv30",
+          "type": "segment",
+          "from": [
+            8.350000000000001,
+            1.9
+          ],
+          "to": [
+            8.350000000000001,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv31",
+          "type": "segment",
+          "from": [
+            8.610000000000001,
+            1.9
+          ],
+          "to": [
+            8.610000000000001,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv32",
+          "type": "segment",
+          "from": [
+            8.870000000000001,
+            1.9
+          ],
+          "to": [
+            8.870000000000001,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv33",
+          "type": "segment",
+          "from": [
+            9.13,
+            1.9
+          ],
+          "to": [
+            9.13,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "mv34",
+          "type": "segment",
+          "from": [
+            9.39,
+            1.9
+          ],
+          "to": [
+            9.39,
+            2.3
+          ],
+          "color": "pink",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ml",
+          "type": "text",
+          "at": [
+            9.8,
+            2.0
+          ],
+          "text": "brush border:",
+          "size": 18,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ml2",
+          "type": "text",
+          "at": [
+            9.8,
+            1.4
+          ],
+          "text": "PCT of nephron",
+          "size": 18,
+          "color": "pink",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "cil",
+          "type": "text",
+          "at": [
+            9.8,
+            0.4
+          ],
+          "text": "ciliated: collecting duct",
+          "size": 18,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.607
+            ],
+            "en": [
+              1,
+              0.607
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "So, two variations. With microvilli on top, it's brush-bordered cuboidal epithelium: the P C T of the nephron. With cilia on top, ciliated cuboidal epithelium: in the collecting duct.",
+          "en": "So, two variations. With microvilli on top, it's brush-bordered cuboidal epithelium: the P C T of the nephron. With cilia on top, ciliated cuboidal epithelium: in the collecting duct.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Simple cuboidal: secretion, absorption; thyroid, pancreas, DCT; germinal epithelium · brush-bordered (microvilli): PCT · ciliated: collecting duct</b>",
+      "speak": [
+        {
+          "t": "Into your notes: simple cuboidal and its two variations.",
+          "en": "Into your notes: simple cuboidal and its two variations.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Simple cuboidal: secretion, absorption; thyroid, pancreas, DCT; germinal epithelium · brush-bordered (microvilli): PCT · ciliated: collecting duct",
+        "points": [
+          "Simple cuboidal: secretion, absorption; thyroid, pancreas, DCT; germinal epithelium · brush-bordered (microvilli): PCT · ciliated: collecting duct"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the cuboidal line in.",
+            "en": "{name}, copy the cuboidal line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Name the epithelium: (a) alveoli of lungs (b) thyroid follicles (c) PCT of the nephron (d) inner lining of blood vessels (e) collecting duct (f) Bowman's capsule",
+      "hide": [
+        "uv0",
+        "uv1",
+        "uv2",
+        "uv3",
+        "uv4",
+        "uv5",
+        "uv6",
+        "uv7",
+        "ut",
+        "ub",
+        "un0",
+        "un1",
+        "un2",
+        "un3",
+        "un4",
+        "un5",
+        "un6",
+        "mv0",
+        "mv1",
+        "mv2",
+        "mv3",
+        "mv4",
+        "mv5",
+        "mv6",
+        "mv7",
+        "mv8",
+        "mv9",
+        "mv10",
+        "mv11",
+        "mv12",
+        "mv13",
+        "mv14",
+        "mv15",
+        "mv16",
+        "mv17",
+        "mv18",
+        "mv19",
+        "mv20",
+        "mv21",
+        "mv22",
+        "mv23",
+        "mv24",
+        "mv25",
+        "mv26",
+        "mv27",
+        "mv28",
+        "mv29",
+        "mv30",
+        "mv31",
+        "mv32",
+        "mv33",
+        "mv34",
+        "ul",
+        "ml",
+        "ml2",
+        "cil"
+      ],
+      "speak": [
+        {
+          "t": "Your turn on the pad. Name the epithelium in each. A, the alveoli of the lungs. B, thyroid follicles. C, the P C T.",
+          "en": "Your turn on the pad. Name the epithelium in each. A, the alveoli of the lungs. B, thyroid follicles. C, the P C T.",
+          "mood": "curious"
+        },
+        {
+          "t": "D, the inner lining of blood vessels. E, the collecting duct. F, Bowman's capsule. Write all six, then press done.",
+          "en": "D, the inner lining of blood vessels. E, the collecting duct. F, Bowman's capsule. Write all six, then press done.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Answers</div>(a) simple squamous (b) simple cuboidal (c) brush-bordered cuboidal (d) simple squamous (endothelium) (e) ciliated cuboidal (f) simple squamous",
+      "add": [
+        {
+          "id": "a1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.3
+          ],
+          "text": "(a) simple squamous      (b) simple cuboidal",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.082
+            ],
+            "en": [
+              1,
+              0.082
+            ]
+          }
+        },
+        {
+          "id": "a2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.2
+          ],
+          "text": "(c) brush-bordered cuboidal",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.333
+            ],
+            "en": [
+              1,
+              0.333
+            ]
+          }
+        },
+        {
+          "id": "a3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.1
+          ],
+          "text": "(d) squamous (endothelium)   (e) ciliated cuboidal",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.509
+            ],
+            "en": [
+              1,
+              0.509
+            ]
+          }
+        },
+        {
+          "id": "a4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.0
+          ],
+          "text": "(f) simple squamous",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.881
+            ],
+            "en": [
+              1,
+              0.881
+            ]
+          }
+        },
+        {
+          "id": "a5",
+          "type": "text",
+          "at": [
+            -1.2,
+            -0.4
+          ],
+          "text": "thin = pass through · cube = work hard",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. A, simple squamous. B, simple cuboidal. C, brush-bordered cuboidal. D, simple squamous, the endothelium. E, ciliated cuboidal. F, simple squamous.",
+          "en": "Let's check. A, simple squamous. B, simple cuboidal. C, brush-bordered cuboidal. D, simple squamous, the endothelium. E, ciliated cuboidal. F, simple squamous.",
+          "mood": "calm"
+        },
+        {
+          "t": "The thread through all of it: where things must pass through, flat and thin. Where cells must work, secreting or absorbing, cubes.",
+          "en": "The thread through all of it: where things must pass through, flat and thin. Where cells must work, secreting or absorbing, cubes.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: simple vs compound epithelium · simple squamous (diffusion, filtration: alveoli, endothelium, Bowman's capsule) · simple cuboidal (secretion, absorption: thyroid, pancreas, DCT; germinal epithelium) · brush-bordered cuboidal: PCT · ciliated cuboidal: collecting duct.<br>Next: <b>simple columnar</b> and <b>pseudostratified</b> epithelium.",
+      "speak": [
+        {
+          "t": "Let's look back. Shape tells the job. Flat squamous cells let things diffuse through, in the lungs and blood vessels. Cube cells secrete and absorb, in glands and kidney tubules.",
+          "en": "Let's look back. Shape tells the job. Flat squamous cells let things diffuse through, in the lungs and blood vessels. Cube cells secrete and absorb, in glands and kidney tubules.",
+          "mood": "warm"
+        },
+        {
+          "t": "And the variations: microvilli in the P C T, cilia in the collecting duct.",
+          "en": "And the variations: microvilli in the P C T, cilia in the collecting duct.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, lovely work. Homework: draw a row of squamous cells and a row of cuboidal cells, and write three places each is found.",
+          "en": "{name}, lovely work. Homework: draw a row of squamous cells and a row of cuboidal cells, and write three places each is found.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: the tall cells, columnar epithelium, and one that pretends to have layers. See you there!",
+          "en": "Next lecture: the tall cells, columnar epithelium, and one that pretends to have layers. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

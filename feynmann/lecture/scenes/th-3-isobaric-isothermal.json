@@ -1,0 +1,1738 @@
+{
+  "title": "Thermodynamics · Lecture 3: constant pressure, and constant temperature",
+  "question": "NEET Physics · Thermodynamics. English only. Follows the ALLEN module (Thermal Physics 5.4) in order: isobaric process (V/T constant, W = P(Vf − Vi), Q = ΔU + PΔV, μCpΔT = μCvΔT + PΔV, Cp), isothermal process (PV constant, W = 2.303μRT log(V2/V1), ΔU = 0 so Q = W, isotherms, examples), Illustration 59. The student tries first.",
+  "mistake": {
+    "who": "lecture",
+    "student_wrote": "—",
+    "why": "Press ▶ Play as lecture."
+  },
+  "board": {
+    "box": [
+      -1.6,
+      5.2,
+      13.6,
+      -3.6
+    ],
+    "square": false,
+    "axis": false
+  },
+  "nudges": {
+    "notes": [
+      {
+        "t": "{name}, one second.",
+        "en": "{name}, one second.",
+        "mood": "warm"
+      },
+      {
+        "t": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "en": "Put one line of what's on the board into your notes. Writing it is how it stays.",
+        "mood": "warm"
+      }
+    ],
+    "blank": [
+      {
+        "t": "{name}, the pad is still empty.",
+        "en": "{name}, the pad is still empty.",
+        "mood": "warm"
+      },
+      {
+        "t": "Start with T in kelvin: 127 plus 273. Then W equals 2.303 mu R T log of V2 over V1.",
+        "en": "Start with T in kelvin: 127 plus 273. Then W equals 2.303 mu R T log of V2 over V1.",
+        "mood": "warm"
+      }
+    ],
+    "stuck": [
+      {
+        "t": "{name}, stuck?",
+        "en": "{name}, stuck?",
+        "mood": "curious"
+      },
+      {
+        "t": "Hint: the volume doubles, so V2 over V1 is 2, and log 2 is 0.3010.",
+        "en": "Hint: the volume doubles, so V2 over V1 is 2, and log 2 is 0.3010.",
+        "mood": "warm"
+      }
+    ],
+    "predict": [
+      {
+        "t": "{name}, just pick one.",
+        "en": "{name}, just pick one.",
+        "mood": "warm"
+      },
+      {
+        "t": "Don't worry about being wrong. A guess is where learning starts.",
+        "en": "Don't worry about being wrong. A guess is where learning starts.",
+        "mood": "warm"
+      }
+    ],
+    "press": [
+      {
+        "t": "{name}, done? Then press the button below.",
+        "en": "{name}, done? Then press the button below.",
+        "mood": "warm"
+      },
+      {
+        "t": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "en": "Stuck is fine too. Write what you have, press the button, and we'll look at it together.",
+        "mood": "calm"
+      }
+    ]
+  },
+  "v": 1,
+  "lang": "en",
+  "steps": [
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Thermodynamics · Lecture 3</div>Last time the walls couldn't move. Now the piston is free, with a fixed weight on it, so the pressure stays the same while we heat the gas.",
+      "add": [
+        {
+          "id": "ac1",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            8.5,
+            0
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ac2",
+          "type": "segment",
+          "from": [
+            0,
+            3
+          ],
+          "to": [
+            8.5,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ac3",
+          "type": "segment",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            3
+          ],
+          "color": "white",
+          "width": 3,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "p",
+          "type": "slider",
+          "at": [
+            [
+              100,
+              100
+            ],
+            [
+              101,
+              100
+            ]
+          ],
+          "range": [
+            0,
+            0,
+            2
+          ],
+          "hidden": true
+        },
+        {
+          "id": "apa",
+          "type": "point",
+          "at": [
+            "6+p",
+            0
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "apb",
+          "type": "point",
+          "at": [
+            "6+p",
+            3
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "apis",
+          "type": "segment",
+          "from": "apa",
+          "to": "apb",
+          "color": "yellow",
+          "width": 7,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ara",
+          "type": "point",
+          "at": [
+            "6+p",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "arb",
+          "type": "point",
+          "at": [
+            "10+p",
+            1.5
+          ],
+          "color": "white",
+          "size": 0,
+          "label": "",
+          "params": {
+            "p": "p"
+          }
+        },
+        {
+          "id": "arod",
+          "type": "segment",
+          "from": "ara",
+          "to": "arb",
+          "color": "yellow",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag0",
+          "type": "point",
+          "at": [
+            "1*(6+p)/6",
+            0.7
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag1",
+          "type": "point",
+          "at": [
+            "2.2*(6+p)/6",
+            2.1
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag2",
+          "type": "point",
+          "at": [
+            "3.1*(6+p)/6",
+            1.0
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag3",
+          "type": "point",
+          "at": [
+            "4.3*(6+p)/6",
+            2.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag4",
+          "type": "point",
+          "at": [
+            "5.1*(6+p)/6",
+            0.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag5",
+          "type": "point",
+          "at": [
+            "1.6*(6+p)/6",
+            1.6
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag6",
+          "type": "point",
+          "at": [
+            "3.8*(6+p)/6",
+            1.8
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag7",
+          "type": "point",
+          "at": [
+            "2.6*(6+p)/6",
+            0.4
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ag8",
+          "type": "point",
+          "at": [
+            "4.9*(6+p)/6",
+            1.5
+          ],
+          "color": "orange",
+          "size": 2,
+          "label": "",
+          "params": {
+            "p": "p"
+          },
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "hq",
+          "type": "arrow",
+          "from": [
+            4.2,
+            -2.2
+          ],
+          "to": [
+            4.2,
+            -0.2
+          ],
+          "color": "red",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "hql",
+          "type": "text",
+          "at": [
+            4.6,
+            -1.9
+          ],
+          "text": "heat in",
+          "size": 20,
+          "color": "red",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "wt",
+          "type": "text",
+          "at": [
+            6.2,
+            3.5
+          ],
+          "text": "fixed weight: P stays the same",
+          "size": 19,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.149
+            ],
+            "en": [
+              2,
+              0.149
+            ]
+          }
+        }
+      ],
+      "run": [
+        {
+          "slider": "p",
+          "from": 0,
+          "to": 1.6,
+          "ms": 3500,
+          "beat": 3
+        }
+      ],
+      "speak": [
+        {
+          "t": "Hello {name}! Last time we locked the gas in a rigid can: constant volume, and every joule of heat went into internal energy. Today we let the piston move.",
+          "en": "Hello {name}! Last time we locked the gas in a rigid can: constant volume, and every joule of heat went into internal energy. Today we let the piston move.",
+          "mood": "warm"
+        },
+        {
+          "t": "Same cylinder. But now there's a fixed weight on the piston, so the pressure on the gas can't change.",
+          "en": "Same cylinder. But now there's a fixed weight on the piston, so the pressure on the gas can't change.",
+          "mood": "calm"
+        },
+        {
+          "t": "Heat it, and watch: the gas warms up, and the piston slides out, holding the same pressure all the way.",
+          "en": "Heat it, and watch: the gas warms up, and the piston slides out, holding the same pressure all the way.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "Give the same 100 J of heat to the same gas, once at constant volume and once at constant pressure. When does its temperature rise more?",
+      "speak": [
+        {
+          "t": "Here's my question. The same hundred joules, once with the walls locked, once with the piston free. When does the temperature rise more?",
+          "en": "Here's my question. The same hundred joules, once with the walls locked, once with the piston free. When does the temperature rise more?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "At constant volume",
+          "At constant pressure",
+          "The same both ways"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Yes! At constant volume all of it raises the temperature. At constant pressure some of it is spent pushing the piston, so less is left to warm the gas.",
+            "en": "Yes! At constant volume all of it raises the temperature. At constant pressure some of it is spent pushing the piston, so less is left to warm the gas.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Use the first law: Q equals delta U plus W.",
+            "en": "Use the first law: Q equals delta U plus W.",
+            "mood": "warm"
+          },
+          {
+            "t": "At constant pressure the gas does work pushing the piston out, so less of the heat is left for internal energy. The temperature rises more at constant volume.",
+            "en": "At constant pressure the gas does work pushing the piston out, so less of the heat is left for internal energy. The temperature rises more at constant volume.",
+            "mood": "slow"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Isobaric process</div><i>“Isobaric process is a thermodynamic process that takes place at constant pressure, but volume and temperature varies.”</i> $V/T$ = constant · $W = P(V_f - V_i)$ · first law: $Q = \\Delta U + P(V_f - V_i)$, i.e. $\\mu C_P\\Delta T = \\mu C_V\\Delta T + P\\Delta V$",
+      "hide": [
+        "ac1",
+        "ac2",
+        "ac3",
+        "p",
+        "apa",
+        "apb",
+        "apis",
+        "ara",
+        "arb",
+        "arod",
+        "ag0",
+        "ag1",
+        "ag2",
+        "ag3",
+        "ag4",
+        "ag5",
+        "ag6",
+        "ag7",
+        "ag8",
+        "hq",
+        "hql",
+        "wt"
+      ],
+      "add": [
+        {
+          "id": "bax",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            12,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "bay",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.9
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "bxl",
+          "type": "text",
+          "at": [
+            11.6,
+            -0.55
+          ],
+          "text": "V",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "byl",
+          "type": "text",
+          "at": [
+            -0.75,
+            4.7
+          ],
+          "text": "P",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "bl",
+          "type": "arrow",
+          "from": [
+            2,
+            3
+          ],
+          "to": [
+            8,
+            3
+          ],
+          "color": "orange",
+          "width": 4,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "bsh",
+          "type": "polygon",
+          "pts": [
+            [
+              2,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.333
+            ],
+            "en": [
+              2,
+              0.333
+            ]
+          }
+        },
+        {
+          "id": "bw",
+          "type": "text",
+          "at": [
+            3.4,
+            1.5
+          ],
+          "text": "W = P(V_f − V_i)",
+          "size": 22,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.333
+            ],
+            "en": [
+              2,
+              0.333
+            ]
+          }
+        },
+        {
+          "id": "b1",
+          "type": "text",
+          "at": [
+            8.8,
+            4.5
+          ],
+          "text": "isobaric: P constant",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "b2",
+          "type": "text",
+          "at": [
+            8.8,
+            3.7
+          ],
+          "text": "V / T = constant",
+          "size": 21,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.418
+            ],
+            "en": [
+              1,
+              0.418
+            ]
+          }
+        },
+        {
+          "id": "b3",
+          "type": "text",
+          "at": [
+            8.8,
+            2.4
+          ],
+          "text": "Q = ΔU + PΔV",
+          "size": 22,
+          "color": "green",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "A process at constant pressure is called isobaric. The volume grows in step with the temperature: V over T stays constant.",
+          "en": "A process at constant pressure is called isobaric. The volume grows in step with the temperature: V over T stays constant.",
+          "mood": "calm"
+        },
+        {
+          "t": "On the P V diagram, it's a flat line. The work is the area under it, a rectangle: P times V final minus V initial.",
+          "en": "On the P V diagram, it's a flat line. The work is the area under it, a rectangle: P times V final minus V initial.",
+          "mood": "calm"
+        },
+        {
+          "t": "And the first law says the heat does two jobs: it raises the internal energy, and it does the work of pushing the surroundings back.",
+          "en": "And the first law says the heat does two jobs: it raises the internal energy, and it does the work of pushing the surroundings back.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<b>$C_P$</b>: <i>“The quantity of heat required to raise the temperature of 1 gram mole gas through 1°C at constant pressure.”</i> e.g. heating water at atmospheric pressure; melting of solids and boiling of liquids at atmospheric pressure.",
+      "add": [
+        {
+          "id": "b4",
+          "type": "text",
+          "at": [
+            8.8,
+            1.2
+          ],
+          "text": "C_P > C_V",
+          "size": 26,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.451
+            ],
+            "en": [
+              1,
+              0.451
+            ]
+          }
+        },
+        {
+          "id": "b5",
+          "type": "text",
+          "at": [
+            8.8,
+            0.3
+          ],
+          "text": "e.g. boiling in an open pan",
+          "size": 19,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "The heat needed to warm one mole by one degree at constant pressure is called C p. And now you know why C p is bigger than C v: at constant pressure, part of the heat is spent on work.",
+          "en": "The heat needed to warm one mole by one degree at constant pressure is called C p. And now you know why C p is bigger than C v: at constant pressure, part of the heat is spent on work.",
+          "mood": "calm"
+        },
+        {
+          "t": "Heating water in an open pan, or boiling it at atmospheric pressure: those are isobaric.",
+          "en": "Heating water in an open pan, or boiling it at atmospheric pressure: those are isobaric.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Isobaric: P constant, V/T constant, W = P(V_f − V_i), Q = ΔU + PΔV;  C_P > C_V</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the isobaric process, and why C p is bigger than C v.",
+          "en": "Into your notes: the isobaric process, and why C p is bigger than C v.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Isobaric: P constant, V/T constant, W = P(V_f − V_i), Q = ΔU + PΔV;  C_P > C_V",
+        "points": [
+          "Isobaric: P constant, V/T constant, W = P(V_f − V_i), Q = ΔU + PΔV;  C_P > C_V"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the isobaric line in.",
+            "en": "{name}, copy the isobaric line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Isothermal process</div>Now a gas expands, but its temperature is held exactly the same. For an ideal gas, what is ΔU?",
+      "speak": [
+        {
+          "t": "Next, the opposite idea. A gas expands, but we keep its temperature exactly the same the whole time.",
+          "en": "Next, the opposite idea. A gas expands, but we keep its temperature exactly the same the whole time.",
+          "mood": "calm"
+        },
+        {
+          "t": "For an ideal gas, what's delta U? Think back to lecture one.",
+          "en": "For an ideal gas, what's delta U? Think back to lecture one.",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Zero",
+          "Positive",
+          "Negative"
+        ],
+        "answer": 0,
+        "right": [
+          {
+            "t": "Zero! For an ideal gas, internal energy depends only on temperature. Same temperature, same internal energy.",
+            "en": "Zero! For an ideal gas, internal energy depends only on temperature. Same temperature, same internal energy.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Remember lecture one: for an ideal gas, U depends only on T.",
+            "en": "Remember lecture one: for an ideal gas, U depends only on T.",
+            "mood": "warm"
+          },
+          {
+            "t": "The temperature doesn't change, so U doesn't change. Delta U is zero.",
+            "en": "The temperature doesn't change, so U doesn't change. Delta U is zero.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "bax",
+        "bay",
+        "bxl",
+        "byl",
+        "bl",
+        "bsh",
+        "bw",
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ]
+    },
+    {
+      "say": "<i>“In this process pressure and volume of system change but temperature remains constant.”</i> Heat exchange with the surroundings is allowed · it must be <b>extremely slow</b> · $PV$ = constant (Boyle's law) · first law: $\\Delta U = 0$, so $Q = W$: <i>“whole of the heat energy supplied to the system is utilized by the system in doing external work.”</i>",
+      "add": [
+        {
+          "id": "t1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "isothermal: T constant",
+          "size": 24,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "t2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.3
+          ],
+          "text": "PV = constant   (Boyle's law)",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.714
+            ],
+            "en": [
+              1,
+              0.714
+            ]
+          }
+        },
+        {
+          "id": "t3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.2
+          ],
+          "text": "ΔU = 0,  so  Q = W",
+          "size": 26,
+          "color": "green",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "t4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.0
+          ],
+          "text": "very slow, in a conducting cylinder",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "A process at constant temperature is called isothermal. Pressure and volume change, temperature doesn't. So P V stays constant. That's Boyle's law.",
+          "en": "A process at constant temperature is called isothermal. Pressure and volume change, temperature doesn't. So P V stays constant. That's Boyle's law.",
+          "mood": "calm"
+        },
+        {
+          "t": "And since delta U is zero, the first law gives Q equals W. All the heat that goes in comes straight out as work.",
+          "en": "And since delta U is zero, the first law gives Q equals W. All the heat that goes in comes straight out as work.",
+          "mood": "calm"
+        },
+        {
+          "t": "How do you keep the temperature fixed? Use a conducting cylinder, and go very, very slowly. As the gas expands it tries to cool, but heat flows in from outside just as fast and keeps it steady.",
+          "en": "How do you keep the temperature fixed? Use a conducting cylinder, and go very, very slowly. As the gas expands it tries to cool, but heat flows in from outside just as fast and keeps it steady.",
+          "mood": "slow"
+        }
+      ]
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Work done in an isothermal expansion of μ moles from $V_1$ to $V_2$ at temperature T: start from $W = \\int_{V_1}^{V_2} P\\,dV$ and $PV = \\mu RT$. <b>How far can you get?</b>",
+      "add": [
+        {
+          "id": "t5",
+          "type": "text",
+          "at": [
+            6.6,
+            4.4
+          ],
+          "text": "W = ∫ P dV",
+          "size": 24,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.243
+            ],
+            "en": [
+              1,
+              0.243
+            ]
+          }
+        },
+        {
+          "id": "t6",
+          "type": "text",
+          "at": [
+            6.6,
+            3.4
+          ],
+          "text": "P = μRT / V",
+          "size": 24,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.602
+            ],
+            "en": [
+              1,
+              0.602
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Now let's find the work. Work is still the integral of P d V. And for an ideal gas, P is mu R T over V.",
+          "en": "Now let's find the work. Work is still the integral of P d V. And for an ideal gas, P is mu R T over V.",
+          "mood": "calm"
+        },
+        {
+          "t": "Your turn. Put the two together and do the integral. Remember, T is a constant here. Go as far as you can on the pad.",
+          "en": "Your turn. Put the two together and do the integral. Remember, T is a constant here. Go as far as you can on the pad.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 2,
+      "try": true
+    },
+    {
+      "say": "$W = \\int_{V_1}^{V_2}\\frac{\\mu RT}{V}dV = \\mu RT\\ln\\frac{V_2}{V_1} = 2.303\\,\\mu RT\\log_{10}\\frac{V_2}{V_1} = 2.303\\,\\mu RT\\log_{10}\\frac{P_1}{P_2}$",
+      "add": [
+        {
+          "id": "t7",
+          "type": "text",
+          "at": [
+            6.6,
+            2.2
+          ],
+          "text": "W = μRT ln(V₂/V₁)",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "t8",
+          "type": "text",
+          "at": [
+            6.6,
+            1.2
+          ],
+          "text": "= 2.303 μRT log(V₂/V₁)",
+          "size": 22,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              2,
+              0.414
+            ],
+            "en": [
+              2,
+              0.414
+            ]
+          }
+        },
+        {
+          "id": "t9",
+          "type": "text",
+          "at": [
+            6.6,
+            0.2
+          ],
+          "text": "= 2.303 μRT log(P₁/P₂)",
+          "size": 20,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's look. mu R T is constant, so it comes out of the integral. The integral of d V over V is log V.",
+          "en": "Let's look. mu R T is constant, so it comes out of the integral. The integral of d V over V is log V.",
+          "mood": "calm"
+        },
+        {
+          "t": "So W is mu R T times the natural log of V two over V one. In exam form, two point three zero three mu R T, log base ten of V two over V one.",
+          "en": "So W is mu R T times the natural log of V two over V one. In exam form, two point three zero three mu R T, log base ten of V two over V one.",
+          "mood": "calm"
+        },
+        {
+          "t": "And since P V is constant, V two over V one is the same as P one over P two. Either works. If you got to the log, well done.",
+          "en": "And since P V is constant, V two over V one is the same as P one over P two. Either works. If you got to the log, well done.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Two isotherms of the same gas, at temperatures T₁ and T₂. Can they ever cross?",
+      "speak": [
+        {
+          "t": "On a P V diagram, an isothermal process is a curve called an isotherm, a hyperbola. Here's another one, at a higher temperature, further from the origin.",
+          "en": "On a P V diagram, an isothermal process is a curve called an isotherm, a hyperbola. Here's another one, at a higher temperature, further from the origin.",
+          "mood": "calm"
+        },
+        {
+          "t": "Can two isotherms of the same gas ever cross?",
+          "en": "Can two isotherms of the same gas ever cross?",
+          "mood": "curious"
+        }
+      ],
+      "predict": {
+        "options": [
+          "Yes, somewhere",
+          "No, never"
+        ],
+        "answer": 1,
+        "right": [
+          {
+            "t": "Never. Where they crossed, P and V would be the same, so P V over mu R would give one temperature. It can't be T one and T two at once.",
+            "en": "Never. Where they crossed, P and V would be the same, so P V over mu R would give one temperature. It can't be T one and T two at once.",
+            "mood": "excited"
+          }
+        ],
+        "wrong": [
+          {
+            "t": "Imagine they did cross.",
+            "en": "Imagine they did cross.",
+            "mood": "warm"
+          },
+          {
+            "t": "At that point P and V are the same for both, so T equals P V over mu R would be the same too. But they're different temperatures. So they never cross.",
+            "en": "At that point P and V are the same for both, so T equals P V over mu R would be the same too. But they're different temperatures. So they never cross.",
+            "mood": "slow"
+          }
+        ]
+      },
+      "hide": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6",
+        "t7",
+        "t8",
+        "t9"
+      ],
+      "add": [
+        {
+          "id": "iax",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            12,
+            0
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "iay",
+          "type": "arrow",
+          "from": [
+            0,
+            0
+          ],
+          "to": [
+            0,
+            4.9
+          ],
+          "color": "gray",
+          "width": 2,
+          "dash": false,
+          "label": "",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "ixl",
+          "type": "text",
+          "at": [
+            11.6,
+            -0.55
+          ],
+          "text": "V",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "iyl",
+          "type": "text",
+          "at": [
+            -0.75,
+            4.7
+          ],
+          "text": "P",
+          "size": 18,
+          "color": "gray",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "i1",
+          "type": "curve",
+          "fn": "6/x",
+          "domain": [
+            1.25,
+            11
+          ],
+          "color": "white",
+          "width": 3,
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "i2",
+          "type": "curve",
+          "fn": "10/x",
+          "domain": [
+            2.1,
+            11
+          ],
+          "color": "yellow",
+          "width": 3,
+          "cue": {
+            "hi": [
+              1,
+              0.549
+            ],
+            "en": [
+              1,
+              0.549
+            ]
+          }
+        },
+        {
+          "id": "i1l",
+          "type": "text",
+          "at": [
+            11.0,
+            0.15
+          ],
+          "text": "T₁",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.0
+            ],
+            "en": [
+              1,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "i2l",
+          "type": "text",
+          "at": [
+            11.0,
+            1.25
+          ],
+          "text": "T₂ > T₁",
+          "size": 20,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.549
+            ],
+            "en": [
+              1,
+              0.549
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "say": "Isotherms of the same gas at different temperatures <i>“are mutually parallel and do not cut each other.”</i> · The temperature stays constant during <b>melting</b> and <b>boiling</b>, so they are isothermal processes.",
+      "add": [
+        {
+          "id": "t10",
+          "type": "text",
+          "at": [
+            3.2,
+            4.6
+          ],
+          "text": "melting and boiling: isothermal",
+          "size": 20,
+          "color": "green",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "So isotherms never cut each other. Higher temperature, further out.",
+          "en": "So isotherms never cut each other. Higher temperature, further out.",
+          "mood": "calm"
+        },
+        {
+          "t": "And two isothermal processes you know: melting and boiling. The temperature stays put while it happens.",
+          "en": "And two isothermal processes you know: melting and boiling. The temperature stays put while it happens.",
+          "mood": "calm"
+        }
+      ]
+    },
+    {
+      "say": "<b>Isothermal: T constant, PV constant, ΔU = 0, Q = W = 2.303 μRT log(V₂/V₁);  isotherms never cross</b>",
+      "speak": [
+        {
+          "t": "Into your notes: the isothermal process and its work formula.",
+          "en": "Into your notes: the isothermal process and its work formula.",
+          "mood": "warm"
+        }
+      ],
+      "likho": {
+        "prompt": "Copy this into your notes:",
+        "prompt_en": "Copy this into your notes:",
+        "copy": "Isothermal: T constant, PV constant, ΔU = 0, Q = W = 2.303 μRT log(V₂/V₁);  isotherms never cross",
+        "points": [
+          "Isothermal: T constant, PV constant, ΔU = 0, Q = W = 2.303 μRT log(V₂/V₁);  isotherms never cross"
+        ],
+        "nudge": [
+          {
+            "t": "{name}, copy the isothermal line in.",
+            "en": "{name}, copy the isothermal line in.",
+            "mood": "warm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Two moles of a gas at 127 °C expand isothermally until the volume is doubled. Calculate the work done. (R = 8.3 J mol⁻¹ K⁻¹, log 2 = 0.3010)",
+      "hide": [
+        "iax",
+        "iay",
+        "ixl",
+        "iyl",
+        "i1",
+        "i2",
+        "i1l",
+        "i2l",
+        "t10"
+      ],
+      "speak": [
+        {
+          "t": "A real question now. Two moles of a gas, at a hundred and twenty seven degrees Celsius, expand isothermally until the volume doubles. How much work is done?",
+          "en": "A real question now. Two moles of a gas, at a hundred and twenty seven degrees Celsius, expand isothermally until the volume doubles. How much work is done?",
+          "mood": "curious"
+        },
+        {
+          "t": "Watch the temperature: the formula needs kelvin. Solve it on the pad, then press done.",
+          "en": "Watch the temperature: the formula needs kelvin. Solve it on the pad, then press done.",
+          "mood": "warm"
+        }
+      ],
+      "ask": 1
+    },
+    {
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Solution</div>μ = 2, T = 127 + 273 = 400 K, $V_2/V_1 = 2$. $W = 2.303 \\times 2 \\times 8.3 \\times 400 \\times \\log 2 = 2.303 \\times 2 \\times 8.3 \\times 400 \\times 0.3010 \\approx 4.6 \\times 10^3$ J",
+      "add": [
+        {
+          "id": "s1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.0
+          ],
+          "text": "T = 127 + 273 = 400 K,   V₂/V₁ = 2",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              1,
+              0.138
+            ],
+            "en": [
+              1,
+              0.138
+            ]
+          }
+        },
+        {
+          "id": "s2",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.8
+          ],
+          "text": "W = 2.303 × 2 × 8.3 × 400 × 0.3010",
+          "size": 22,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "s3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.6
+          ],
+          "text": "W ≈ 4.6 × 10³ J",
+          "size": 28,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
+      "speak": [
+        {
+          "t": "Let's check. Mu is two, T is four hundred kelvin, and the volume doubles, so the ratio is two.",
+          "en": "Let's check. Mu is two, T is four hundred kelvin, and the volume doubles, so the ratio is two.",
+          "mood": "calm"
+        },
+        {
+          "t": "W is two point three zero three, times two, times eight point three, times four hundred, times log two, zero point three zero one.",
+          "en": "W is two point three zero three, times two, times eight point three, times four hundred, times log two, zero point three zero one.",
+          "mood": "calm"
+        },
+        {
+          "t": "That's about four point six thousand joules. The most common slip is using a hundred and twenty seven instead of four hundred. If you used kelvin, you're right.",
+          "en": "That's about four point six thousand joules. The most common slip is using a hundred and twenty seven instead of four hundred. If you used kelvin, you're right.",
+          "mood": "warm"
+        }
+      ]
+    },
+    {
+      "say": "Today: isobaric (P constant, $W = P\\Delta V$, $Q = \\Delta U + P\\Delta V$, $C_P > C_V$) · isothermal (T constant, $\\Delta U = 0$, $Q = W = 2.303\\mu RT\\log\\frac{V_2}{V_1}$; isotherms never cross).<br>Next: <b>adiabatic</b> processes and free expansion.",
+      "speak": [
+        {
+          "t": "Let's look back. With the piston free, the pressure stayed fixed and the heat split between internal energy and work. That's isobaric, and it's why C p is bigger than C v.",
+          "en": "Let's look back. With the piston free, the pressure stayed fixed and the heat split between internal energy and work. That's isobaric, and it's why C p is bigger than C v.",
+          "mood": "warm"
+        },
+        {
+          "t": "With the temperature held fixed, internal energy didn't change at all, so every joule of heat became work, and you found that work with an integral.",
+          "en": "With the temperature held fixed, internal energy didn't change at all, so every joule of heat became work, and you found that work with an integral.",
+          "mood": "calm"
+        },
+        {
+          "t": "{name}, great job. Homework: write the isothermal work formula from memory, and redo the two moles question without looking.",
+          "en": "{name}, great job. Homework: write the isothermal work formula from memory, and redo the two moles question without looking.",
+          "mood": "warm"
+        },
+        {
+          "t": "Next lecture: the adiabatic process, where no heat gets in or out at all. And we'll finally see what really happened in that bicycle pump. See you there!",
+          "en": "Next lecture: the adiabatic process, where no heat gets in or out at all. And we'll finally see what really happened in that bicycle pump. See you there!",
+          "mood": "excited"
+        }
+      ]
+    }
+  ]
+}

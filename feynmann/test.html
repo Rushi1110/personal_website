@@ -94,6 +94,10 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   /* pad mode: the system cursor sits where the pen points on the MONITOR, the ink goes where it points on the PAD; two
      pointers confused (29 Nov pen lab), so while the pen is near only the pen dot (the ink's place) shows */
   body.penpad, body.penpad * { cursor: none !important; }
+  #pages { position: fixed; z-index: 6; display: flex; gap: 6px; align-items: center; background: #fffdf8; border: 1px solid #d9d2c3; border-radius: 10px; padding: 4px 6px; font: 13px Inter, system-ui, sans-serif; color: #444; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+  #pages button { font: inherit; padding: 4px 10px; border-radius: 7px; border: 1px solid #cfc6b4; background: #fff; cursor: pointer; }
+  #pages button:disabled { opacity: .4; cursor: default; }
+  #pages.old { background: #f3efe5; }
   #penDot { position: fixed; width: 8px; height: 8px; transform: translate(-50%, -50%); border-radius: 50%; background: #000; box-shadow: 0 0 0 1.5px #fff; pointer-events: none; z-index: 5; }
   #penDot.erase { background: rgba(198, 40, 40, .08); border: 2px solid #c62828; box-shadow: none; }
   /* ...and nothing under the system cursor can take the pen: no button, option, answer box or link gets its touch (the
@@ -151,7 +155,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
              align-items: center; justify-content: center; gap: 14px; padding: 16px; text-align: center; }
   .overlay h1 { margin: 0; font-size: 28px; }
 </style>
-  <script type="module" crossorigin src="./assets/test-D3O1euPP.js"></script>
+  <script type="module" crossorigin src="./assets/test-C5vNKjux.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/api-DZcHm4Vz.js">
   <link rel="modulepreload" crossorigin href="./assets/heart-_8v80v8a.js">
   <link rel="modulepreload" crossorigin href="./assets/pen-B5J3EOKZ.js">
@@ -174,6 +178,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
     <div id="stat"></div>
     <div id="camSnips" hidden></div>
   </div>
+  <div id="pages" hidden><button id="pgBack" title="Page Up">← Page</button><span id="pgName"></span><button id="pgNext" title="Page Down">Page →</button></div>
   <div id="penDot" hidden></div>
   <div id="huionDown" hidden>The notebook lost its connection. Reconnecting… stop writing for a moment: ink written now isn't saved.</div>
   <div id="fsBar" hidden>The pen writes best in full screen: it can't click the browser's bars there. <button>Go full screen</button></div>
