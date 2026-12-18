@@ -36,11 +36,11 @@
 </head>
 <body>
 <main>
-  <div class="brand"><a href="index.html"><img src="logo.png" alt="">Feynmann</a><a href="lectures.html" style="font: 14px Inter">← Lectures</a></div>
+  <div class="brand"><a href="index.html"><img src="logo.png" alt="">Feynmann</a><a href="index.html" onclick="if (document.referrer.startsWith(location.origin) && history.length > 1) { history.back(); return false; }" style="font: 14px Inter">← Back</a></div>
   <h1>My notes</h1>
   <p class="lede">Your notebook for each chapter: every lecture's notes, in order. Use ← → or Page Up / Page Down to turn pages.</p>
   <div class="tabs" id="tabs"></div>
   <div id="book" class="book"><p class="empty">Loading…</p></div>
-</main>
+</main>
 </body>
 </html>

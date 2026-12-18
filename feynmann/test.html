@@ -204,6 +204,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
 </div>
 
 <div id="start" class="overlay">
+  <a href="index.html" onclick="if (document.referrer.startsWith(location.origin) && history.length > 1) { history.back(); return false; }" style="align-self:flex-start;font-size:14px">← Back</a>
   <h1 id="title">Ink Capture</h1>
   <div id="info"></div>
   <div id="howTo">Write your working on the pad. Put your final answer in the box under each question.</div>
@@ -229,6 +230,6 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   <div id="lecEnd" hidden></div>
   <div id="quick" hidden></div>
 </div>
-
+
 </body>
 </html>
