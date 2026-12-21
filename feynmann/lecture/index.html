@@ -385,7 +385,7 @@ $("doubt").onclick = () => {
   if (doubting) return;
   doubting = { auto }; auto = false; speechSynthesis.cancel(); clip.pause(); seq++; $("play").textContent = "▶ Play";
   $("say").insertAdjacentHTML("beforeend", `<div class="likho" id="dbt">✋ ${W.dbt}<br>
-    <input id="dq" placeholder="e.g. Heat aur temperature mein kya fark hai?" style="width:70%;font:inherit;font-size:16px;padding:6px 8px;margin:6px 0">
+    <input id="dq" placeholder="${EN ? "e.g. What is the difference between heat and temperature?" : "e.g. Heat aur temperature mein kya fark hai?"}" style="width:70%;font:inherit;font-size:16px;padding:6px 8px;margin:6px 0">
     <button onclick="askDoubt()">${W.ask}</button> <button id="mic" onclick="micDoubt()">${W.mic}</button> <button onclick="endDoubt()">${W.skip}</button><div id="da"></div></div>`);
   $("dbt").scrollIntoView({ block: "nearest" }); $("dq").focus();
   tell({ type: "doubt", on: true });
