@@ -173,9 +173,15 @@
   "lectures": [
    {
     "id": "sm-l1",
-    "title": "Lecture 1 · The Marxist and the structure–function approaches",
-    "minutes": 11,
-    "blurb": "Why an approach, the Marxist approach, the structure–function approach, then one protest read both ways"
+    "title": "Lecture 1 · The Marxist approach",
+    "minutes": 8,
+    "blurb": "Why an approach, then the Marxist approach: class, hegemony, struggle, Desai, the Subaltern debate"
+   },
+   {
+    "id": "sm-l2",
+    "title": "Lecture 2 · The structure–function approach",
+    "minutes": 5,
+    "blurb": "Liberals on mass society, Huntington's gap, Kothari, Bayley, then both lenses side by side"
    }
   ]
  }
