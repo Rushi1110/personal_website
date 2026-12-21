@@ -1,168 +1,182 @@
 [
-  {
-    "chapter": "Rectilinear Motion",
-    "subject": "Physics",
-    "source": "your Resonance JEE module (theory)",
-    "lectures": [
-      {
-        "id": "rm-l1",
-        "title": "Lecture 1 · Distance vs displacement",
-        "minutes": 7,
-        "blurb": "Motion needs an observer, position, distance vs displacement, then the module's Example 1"
-      }
-    ]
-  },
-  {
-    "chapter": "Wave on a string",
-    "subject": "Physics",
-    "source": "your Resonance JEE module (theory)",
-    "lectures": [
-      {
-        "id": "wv-l1",
-        "title": "Lecture 1 · What moves, and what doesn't",
-        "minutes": 9,
-        "blurb": "Waves, transverse vs longitudinal, v = fλ, the travelling-wave equation y = f(t − x/v), then the module's Example 1"
-      }
-    ]
-  },
-  {
-    "chapter": "General Organic Chemistry (GOC)-I",
-    "subject": "Chemistry",
-    "source": "your Resonance JEE module (theory)",
-    "lectures": [
-      {
-        "id": "goc-l1",
-        "title": "Lecture 1 · Electronic effects and the inductive effect",
-        "minutes": 8,
-        "blurb": "Electron displacement effects, the inductive effect in 1-chlorobutane, −I and +I series, then the module's COOH vs COO⁻ example"
-      }
-    ]
-  },
-  {
-    "chapter": "Complex Numbers",
-    "subject": "Maths",
-    "source": "your Resonance JEE module (theory)",
-    "lectures": [
-      {
-        "id": "cn-l1",
-        "title": "Lecture 1 · From i² = −1 to the Argand plane",
-        "minutes": 9,
-        "blurb": "z = a + ib, the √a√b trap, dividing with the conjugate, Example 1, then z as a point: modulus, argument and × i as a 90° turn"
-      }
-    ]
-  },
-  {
-    "chapter": "Thermodynamics",
-    "subject": "Physics",
-    "course": "neet",
-    "source": "your ALLEN NEET module (Thermal Physics)",
-    "lectures": [
-      {
-        "id": "th-l1",
-        "title": "Lecture 1 · The system, internal energy and work",
-        "minutes": 15,
-        "blurb": "System and surrounding, internal energy (path doesn't matter), the sign convention, the P–V diagram, and work = area under it"
-      },
-      {
-        "id": "th-l2",
-        "title": "Lecture 2 · The first law, and constant volume",
-        "minutes": 9,
-        "blurb": "Q = ΔU + W, signs first, boiling and melting, a two-path problem, and the isochoric process"
-      },
-      {
-        "id": "th-l3",
-        "title": "Lecture 3 · Constant pressure, and constant temperature",
-        "minutes": 8,
-        "blurb": "Isobaric: W = PΔV, Q = ΔU + PΔV, C_P > C_V · isothermal: ΔU = 0, Q = W = 2.303μRT log(V₂/V₁) · two moles doubling in volume"
-      },
-      {
-        "id": "th-l4",
-        "title": "Lecture 4 · No heat in or out: the adiabatic process",
-        "minutes": 7,
-        "blurb": "Q = 0, PV^γ constant, ΔU = −W; the bicycle pump and diesel engine; steeper than an isotherm; free expansion; which expansion does most work"
-      },
-      {
-        "id": "th-l5",
-        "title": "Lecture 5 · Degrees of freedom, C_V, C_P and γ",
-        "minutes": 7,
-        "blurb": "½kT per degree of freedom, U = (f/2)μRT, the γ table, and Mayer's formula C_P − C_V = R"
-      }
-    ]
-  },
-  {
-    "chapter": "Chemical Thermodynamics",
-    "subject": "Chemistry",
-    "course": "neet",
-    "source": "your ALLEN NEET module (Chemical Thermodynamics & Energetics)",
-    "lectures": [
-      {
-        "id": "ct-l1",
-        "title": "Lecture 1 · System, types of system and state functions",
-        "minutes": 10,
-        "blurb": "System, surrounding and boundary; open, closed and isolated; state vs path functions; intensive vs extensive"
-      },
-      {
-        "id": "ct-l2",
-        "title": "Lecture 2 · Processes, and work the chemist's way",
-        "minutes": 8,
-        "blurb": "Isothermal, isobaric, isochoric, adiabatic; cycles; reversible vs irreversible; w = −P_ext ΔV"
-      },
-      {
-        "id": "ct-l3",
-        "title": "Lecture 3 · Internal energy and the first law",
-        "minutes": 7,
-        "blurb": "Only ΔE is measurable, ΔE = q + w with chemistry signs, and what it says for isothermal, isochoric, adiabatic, cyclic and isobaric processes (q_P = ΔH)"
-      },
-      {
-        "id": "ct-l4",
-        "title": "Lecture 4 · Enthalpy, and ΔH versus ΔE",
-        "minutes": 7,
-        "blurb": "H = E + PV, ΔH = ΔE + Δn_g RT counting only gas moles, and when ΔH is bigger, smaller or equal to ΔE"
-      },
-      {
-        "id": "ct-l5",
-        "title": "Lecture 5 · Heat capacity",
-        "minutes": 6,
-        "blurb": "Heat, molar and specific heat capacity, C_P = dH/dT and C_V = dE/dT, and Mayer's formula the chemistry way"
-      }
-    ]
-  },
-  {
-    "chapter": "Structural Organisation in Animals",
-    "subject": "Biology",
-    "course": "neet",
-    "source": "your ALLEN NEET module (Animal Tissues)",
-    "lectures": [
-      {
-        "id": "an-l1",
-        "title": "Lecture 1 · Tissues and the epithelium",
-        "minutes": 9,
-        "blurb": "Tissue to organ system, the four basic tissues, the names NEET asks, and the epithelium with its basement membrane"
-      },
-      {
-        "id": "an-l2",
-        "title": "Lecture 2 · Cell junctions and the free surface",
-        "minutes": 7,
-        "blurb": "Tight, gap, desmosome, interdigitation; microvilli, cilia, stereocilia; origin from all three germ layers"
-      },
-      {
-        "id": "an-l3",
-        "title": "Lecture 3 · The shapes of epithelium: squamous and cuboidal",
-        "minutes": 7,
-        "blurb": "Simple vs compound, flat squamous cells for diffusion, cube cells for secretion and absorption, and their brush-bordered and ciliated forms"
-      },
-      {
-        "id": "an-l4",
-        "title": "Lecture 4 · Tall cells: columnar and pseudostratified",
-        "minutes": 6,
-        "blurb": "Tall cells with basal nuclei, goblet cells, microvilli, cilia and stereocilia, and the one-layer tissue that looks like two"
-      },
-      {
-        "id": "an-l5",
-        "title": "Lecture 5 · Layers for protection: compound epithelium",
-        "minutes": 7,
-        "blurb": "Transitional epithelium that stretches in the bladder, keratinised and non-keratinised stratified squamous, stratified cuboidal and columnar"
-      }
-    ]
-  }
+ {
+  "chapter": "Rectilinear Motion",
+  "subject": "Physics",
+  "source": "your Resonance JEE module (theory)",
+  "lectures": [
+   {
+    "id": "rm-l1",
+    "title": "Lecture 1 · Distance vs displacement",
+    "minutes": 7,
+    "blurb": "Motion needs an observer, position, distance vs displacement, then the module's Example 1"
+   }
+  ]
+ },
+ {
+  "chapter": "Wave on a string",
+  "subject": "Physics",
+  "source": "your Resonance JEE module (theory)",
+  "lectures": [
+   {
+    "id": "wv-l1",
+    "title": "Lecture 1 · What moves, and what doesn't",
+    "minutes": 9,
+    "blurb": "Waves, transverse vs longitudinal, v = fλ, the travelling-wave equation y = f(t − x/v), then the module's Example 1"
+   }
+  ]
+ },
+ {
+  "chapter": "General Organic Chemistry (GOC)-I",
+  "subject": "Chemistry",
+  "source": "your Resonance JEE module (theory)",
+  "lectures": [
+   {
+    "id": "goc-l1",
+    "title": "Lecture 1 · Electronic effects and the inductive effect",
+    "minutes": 8,
+    "blurb": "Electron displacement effects, the inductive effect in 1-chlorobutane, −I and +I series, then the module's COOH vs COO⁻ example"
+   }
+  ]
+ },
+ {
+  "chapter": "Complex Numbers",
+  "subject": "Maths",
+  "source": "your Resonance JEE module (theory)",
+  "lectures": [
+   {
+    "id": "cn-l1",
+    "title": "Lecture 1 · From i² = −1 to the Argand plane",
+    "minutes": 9,
+    "blurb": "z = a + ib, the √a√b trap, dividing with the conjugate, Example 1, then z as a point: modulus, argument and × i as a 90° turn"
+   }
+  ]
+ },
+ {
+  "chapter": "Thermodynamics",
+  "subject": "Physics",
+  "course": "neet",
+  "source": "your ALLEN NEET module (Thermal Physics)",
+  "lectures": [
+   {
+    "id": "th-l1",
+    "title": "Lecture 1 · The system, internal energy and work",
+    "minutes": 15,
+    "blurb": "System and surrounding, internal energy (path doesn't matter), the sign convention, the P–V diagram, and work = area under it"
+   },
+   {
+    "id": "th-l2",
+    "title": "Lecture 2 · The first law, and constant volume",
+    "minutes": 9,
+    "blurb": "Q = ΔU + W, signs first, boiling and melting, a two-path problem, and the isochoric process"
+   },
+   {
+    "id": "th-l3",
+    "title": "Lecture 3 · Constant pressure, and constant temperature",
+    "minutes": 8,
+    "blurb": "Isobaric: W = PΔV, Q = ΔU + PΔV, C_P > C_V · isothermal: ΔU = 0, Q = W = 2.303μRT log(V₂/V₁) · two moles doubling in volume"
+   },
+   {
+    "id": "th-l4",
+    "title": "Lecture 4 · No heat in or out: the adiabatic process",
+    "minutes": 7,
+    "blurb": "Q = 0, PV^γ constant, ΔU = −W; the bicycle pump and diesel engine; steeper than an isotherm; free expansion; which expansion does most work"
+   },
+   {
+    "id": "th-l5",
+    "title": "Lecture 5 · Degrees of freedom, C_V, C_P and γ",
+    "minutes": 7,
+    "blurb": "½kT per degree of freedom, U = (f/2)μRT, the γ table, and Mayer's formula C_P − C_V = R"
+   }
+  ]
+ },
+ {
+  "chapter": "Chemical Thermodynamics",
+  "subject": "Chemistry",
+  "course": "neet",
+  "source": "your ALLEN NEET module (Chemical Thermodynamics & Energetics)",
+  "lectures": [
+   {
+    "id": "ct-l1",
+    "title": "Lecture 1 · System, types of system and state functions",
+    "minutes": 10,
+    "blurb": "System, surrounding and boundary; open, closed and isolated; state vs path functions; intensive vs extensive"
+   },
+   {
+    "id": "ct-l2",
+    "title": "Lecture 2 · Processes, and work the chemist's way",
+    "minutes": 8,
+    "blurb": "Isothermal, isobaric, isochoric, adiabatic; cycles; reversible vs irreversible; w = −P_ext ΔV"
+   },
+   {
+    "id": "ct-l3",
+    "title": "Lecture 3 · Internal energy and the first law",
+    "minutes": 7,
+    "blurb": "Only ΔE is measurable, ΔE = q + w with chemistry signs, and what it says for isothermal, isochoric, adiabatic, cyclic and isobaric processes (q_P = ΔH)"
+   },
+   {
+    "id": "ct-l4",
+    "title": "Lecture 4 · Enthalpy, and ΔH versus ΔE",
+    "minutes": 7,
+    "blurb": "H = E + PV, ΔH = ΔE + Δn_g RT counting only gas moles, and when ΔH is bigger, smaller or equal to ΔE"
+   },
+   {
+    "id": "ct-l5",
+    "title": "Lecture 5 · Heat capacity",
+    "minutes": 6,
+    "blurb": "Heat, molar and specific heat capacity, C_P = dH/dT and C_V = dE/dT, and Mayer's formula the chemistry way"
+   }
+  ]
+ },
+ {
+  "chapter": "Structural Organisation in Animals",
+  "subject": "Biology",
+  "course": "neet",
+  "source": "your ALLEN NEET module (Animal Tissues)",
+  "lectures": [
+   {
+    "id": "an-l1",
+    "title": "Lecture 1 · Tissues and the epithelium",
+    "minutes": 9,
+    "blurb": "Tissue to organ system, the four basic tissues, the names NEET asks, and the epithelium with its basement membrane"
+   },
+   {
+    "id": "an-l2",
+    "title": "Lecture 2 · Cell junctions and the free surface",
+    "minutes": 7,
+    "blurb": "Tight, gap, desmosome, interdigitation; microvilli, cilia, stereocilia; origin from all three germ layers"
+   },
+   {
+    "id": "an-l3",
+    "title": "Lecture 3 · The shapes of epithelium: squamous and cuboidal",
+    "minutes": 7,
+    "blurb": "Simple vs compound, flat squamous cells for diffusion, cube cells for secretion and absorption, and their brush-bordered and ciliated forms"
+   },
+   {
+    "id": "an-l4",
+    "title": "Lecture 4 · Tall cells: columnar and pseudostratified",
+    "minutes": 6,
+    "blurb": "Tall cells with basal nuclei, goblet cells, microvilli, cilia and stereocilia, and the one-layer tissue that looks like two"
+   },
+   {
+    "id": "an-l5",
+    "title": "Lecture 5 · Layers for protection: compound epithelium",
+    "minutes": 7,
+    "blurb": "Transitional epithelium that stretches in the bladder, keratinised and non-keratinised stratified squamous, stratified cuboidal and columnar"
+   }
+  ]
+ },
+ {
+  "chapter": "Approaches to Social Movements",
+  "subject": "Political Science",
+  "course": "soc",
+  "source": "your textbook, sections 2.1–2.3",
+  "lectures": [
+   {
+    "id": "sm-l1",
+    "title": "Lecture 1 · The Marxist and the structure–function approaches",
+    "minutes": 11,
+    "blurb": "Why an approach, the Marxist approach, the structure–function approach, then one protest read both ways"
+   }
+  ]
+ }
 ]
