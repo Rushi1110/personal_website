@@ -22,6 +22,7 @@
   .soft { color: var(--soft); }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 22px; margin: 16px 0; }
   .card.due { border: 2px solid var(--teal); }
+  .count { color: var(--teal); font-weight: 600; }
   .line { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
   .line:first-of-type { border-top: 0; }
   .line small { display: block; color: var(--soft); font-size: 13px; }
@@ -39,7 +40,7 @@
   details summary { cursor: pointer; font-weight: 600; }
   .linkish { display: block; font: inherit; font-size: 13px; background: none; border: 0; padding: 0; margin-top: 4px; color: var(--teal); text-decoration: underline; cursor: pointer; }
 </style>
-  <script type="module" crossorigin src="./assets/week-D8pIPrYh.js"></script>
+  <script type="module" crossorigin src="./assets/week-B0KFv6wv.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/api-Do5LQc55.js">
   <link rel="modulepreload" crossorigin href="./assets/trail-BWHCnZ3F.js">
@@ -52,10 +53,10 @@
   <h1 id="title">Your week</h1>
   <div class="soft" id="sub"></div>
   <section class="card due" id="wait" hidden></section>
-  <section class="card due" id="checkin" hidden></section>
   <section class="card" id="lectures" hidden></section>
+  <section class="card due" id="checkin" hidden></section>
   <section class="card" id="plan"></section>
   <section class="card" id="backlog" hidden></section>
-</main>
+</main>
 </body>
 </html>

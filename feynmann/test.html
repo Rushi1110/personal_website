@@ -118,6 +118,13 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   #camSnips { padding: 0 16px 8px; display: flex; gap: 8px; flex-wrap: wrap; align-items: flex-start; font-size: 12px; color: #666; }
   #camSnips figure { margin: 0; } #camSnips img { max-height: 160px; max-width: 420px; border: 1px solid #ddd; display: block; }
   body.sit header { background: #1d2433; }
+  body.lecture #start { gap: 16px; }
+  body.lecture #start h1 { font: 600 32px Georgia, 'Times New Roman', serif; color: #1d2433; margin: 0; }
+  body.lecture #howTo { max-width: 620px; text-align: left; }
+  body.lecture #howTo ol { margin: 0; padding: 18px 24px 18px 44px; background: #fff; border: 1px solid #e5ddcc; border-radius: 14px; line-height: 1.6; font-size: 16px; }
+  body.lecture #howTo li { margin: 6px 0; } body.lecture #howTo .soft { color: #666; font-size: 14px; margin: 12px 4px 0; }
+  body.lecture #go { background: #1f6f6b; color: #fff; border: 0; border-radius: 999px; padding: 12px 40px; font-weight: 700; font-size: 17px; cursor: pointer; }
+  body.lecture #info { display: none; }
   body.sit #start { gap: 18px; }
   body.sit #start h1 { font: 600 34px Georgia, 'Times New Roman', serif; color: #1d2433; }
   body.sit #info { font-size: 17px; color: #555; }
@@ -156,7 +163,7 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
              align-items: center; justify-content: center; gap: 14px; padding: 16px; text-align: center; }
   .overlay h1 { margin: 0; font-size: 28px; }
 </style>
-  <script type="module" crossorigin src="./assets/test-DsDgVZyB.js"></script>
+  <script type="module" crossorigin src="./assets/test-DMLwFnso.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/api-Do5LQc55.js">
   <link rel="modulepreload" crossorigin href="./assets/heart-CSAmny4Y.js">
@@ -214,9 +221,9 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   <label>Have you studied this yet? <select id="studied"><option value="">Skip</option><option value="yes">Yes</option><option value="partly">Partly</option><option value="no">Not yet</option></select></label>
   <label>Timer <select id="limit"><option value="">No timer</option><option>5</option><option>10</option><option>15</option><option>20</option><option>30</option><option>45</option><option>60</option><option>90</option><option>180</option></select> <span id="limitNote"></span></label>
   <label id="langRow" hidden>Lecture language <select id="lang"><option value="hi">Hinglish</option><option value="en">English only</option></select></label>
-  <label>Pen tablet covers <select id="padMode"><option value="screen">the whole screen</option><option value="area">only the rough-work pad</option></select></label>
+  <label>Your pen pad covers <select id="padMode"><option value="screen">the whole screen</option><option value="area">only the writing pad</option></select></label>
   <div id="hrRow">Heart-rate band (optional): <button id="hrBtn">Connect</button> <span id="hrStat"></span></div>
-  <div id="huionRow">Huion Note (write in the notebook; optional): <button id="huionBtn">Connect (Bluetooth)</button> <button id="huionUsb">Use it over USB</button> <span id="huionStat"></span></div>
+  <div id="huionRow">Notebook pen (optional): <button id="huionBtn">Connect (Bluetooth)</button> <button id="huionUsb">Use it over USB</button> <span id="huionStat"></span></div>
   <button id="go">Start</button>
   <button id="recover" hidden>Download unfinished attempt</button>
 </div>
@@ -230,6 +237,6 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   <div id="lecEnd" hidden></div>
   <div id="quick" hidden></div>
 </div>
-
+
 </body>
 </html>

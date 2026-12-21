@@ -34,20 +34,20 @@
   #corner h2 { font-size: 28px; margin: 0; } #corner .big { font-size: 64px; line-height: 1; }
   @media print { .noprint { display: none; } body { background: #fff; } .card { break-inside: avoid; } }
 </style>
-  <script type="module" crossorigin src="./assets/pen-setup-CFU1xaTF.js"></script>
+  <script type="module" crossorigin src="./assets/pen-setup-BrlLjoZd.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/pen-DQhjTTnW.js">
 </head>
 <body>
 <main>
   <h1>Set up your pen</h1>
-  <p class="sub">For an XP-Pen Deco pen pad on a Windows laptop. About 10 minutes, once. After this the whole pad is your sheet of paper.</p>
+  <p class="sub">For a pen pad on a Windows laptop. About 10 minutes, once. After this the whole pad is your sheet of paper.</p>
 
   <h2>1. Once, outside Feynmann</h2>
 
-  <div class="card"><h3>The XP-Pen app</h3>
+  <div class="card"><h3>Your pen pad's app</h3>
     <ol>
-      <li><a href="https://www.xp-pen.com/download/" target="_blank" rel="noopener">Install the latest XP-Pen app</a> for your pad. Uninstall any other pen-tablet app (Wacom, Huion) first.</li>
+      <li><a href="https://www.xp-pen.com/download/" target="_blank" rel="noopener">Install the latest app for your pen pad</a> for your pad. Uninstall any other pen-tablet app (Wacom, Huion) first.</li>
       <li>Tick <b>Windows Ink</b>. <span class="why">Without it the browser sees a mouse: no pressure, no eraser.</span></li>
       <li>Work area: <b>this laptop's screen</b> (not all monitors), and the <b>full area</b> of the pad. Leave the screen-ratio option off.</li>
       <li>Pen buttons: <b>upper button = Right click</b>, <b>lower button = Disabled</b>.
@@ -86,9 +86,9 @@
   <div class="card noprint">
     <h3>Your pad and screen</h3>
     <p>Pad: <select id="pad">
-      <option value="254,158.75">Deco 01 V3 / Deco L / Deco LW (10 × 6.25 in)</option>
-      <option value="177.8,111.1">Deco mini7 (7 × 4.37 in)</option>
-      <option value="101.6,76.2">Deco mini4 (4 × 3 in)</option>
+      <option value="254,158.75">Large: 10 × 6.25 in</option>
+      <option value="177.8,111.1">Medium: 7 × 4.37 in</option>
+      <option value="101.6,76.2">Small: 4 × 3 in</option>
       <option value="other">Another pad (type its writing area)</option>
     </select>
     <span id="padOther" hidden><input id="tw" type="number" step="0.1" style="width: 6em"> × <input id="th" type="number" step="0.1" style="width: 6em"> mm</span></p>
@@ -108,6 +108,6 @@
   </div>
   <p class="noprint"><button class="btn light" onclick="print()">Print this page</button> <a href="index.html" style="margin-left: 12px">Back to Feynmann</a></p>
 </main>
-<div id="corner" hidden><div class="big" id="arrow">↖</div><h2 id="cTitle"></h2><p id="cSub"></p></div>
+<div id="corner" hidden><div class="big" id="arrow">↖</div><h2 id="cTitle"></h2><p id="cSub"></p></div>
 </body>
 </html>
