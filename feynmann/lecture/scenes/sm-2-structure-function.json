@@ -1319,7 +1319,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Adivasis protest against a dam that will flood their forest land. Explain this movement first as a Marxist would, then as a structure–function scholar would. Two or three lines each.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Adivasis protest against a dam that will flood their forest land. Explain it both ways, two or three lines each.<br><b>Marxist:</b> who gains and who loses, and what the struggle finally aims at. <b>Structure–function:</b> which gap led to the protest, and what should be fixed.",
       "hide": [
         "t1",
         "t2",
@@ -1338,6 +1338,92 @@
         "tf",
         "tg"
       ],
+      "add": [
+        {
+          "id": "k1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "Marxist",
+          "size": 22,
+          "color": "orange",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.5
+          ],
+          "text": "1. who gains, who loses?   2. final aim?",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.0
+            ],
+            "en": [
+              2,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k3",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.9
+          ],
+          "text": "structure–function",
+          "size": 22,
+          "color": "green",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        },
+        {
+          "id": "k4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.0
+          ],
+          "text": "3. which gap?   4. what should be fixed?",
+          "size": 19,
+          "color": "white",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
+        }
+      ],
       "speak": [
         {
           "t": "Now you use both lenses. Adivasis protest against a dam that will flood their forest land.",
@@ -1345,15 +1431,26 @@
           "mood": "curious"
         },
         {
-          "t": "Explain it first the way a Marxist would, then the way a structure function scholar would. Two or three lines each, on the pad. Then press done.",
-          "en": "Explain it first the way a Marxist would, then the way a structure function scholar would. Two or three lines each, on the pad. Then press done.",
+          "t": "First, the Marxist way: who gains and who loses, and what does the struggle finally aim at?",
+          "en": "First, the Marxist way: who gains and who loses, and what does the struggle finally aim at?",
+          "mood": "calm"
+        },
+        {
+          "t": "Then, the structure function way: which gap led to the protest, and what should be fixed? Two or three lines each. Then press done.",
+          "en": "Then, the structure function way: which gap led to the protest, and what should be fixed? Two or three lines each. Then press done.",
           "mood": "warm"
         }
       ],
       "ask": 1
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">One way to answer</div><b>Marxist:</b> the forest is their means of livelihood and production; the state and the propertied classes take it for others' profit, as Desai described. The protest is class struggle, and it won't end through parliament alone. <b>Structure–function:</b> their expectations of a say and fair compensation outran what rigid institutions delivered; with no working channel of redress, protest became the channel (Huntington, Bayley). The fix: better institutions, not a new system.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">One way to answer</div><b>Marxist:</b> 1. The owners and the state gain; the Adivasis lose the forest they live by. That's class conflict. 2. The aim: change who owns the means of production. <b>Structure–function:</b> 3. People expected to be heard, and the institutions were too rigid to respond: the gap grew, and it came out as protest (Huntington). 4. Fix the institutions, not the whole system.",
+      "hide": [
+        "k1",
+        "k2",
+        "k3",
+        "k4"
+      ],
       "add": [
         {
           "id": "a1",
@@ -1368,11 +1465,11 @@
           "cue": {
             "hi": [
               1,
-              0.074
+              0.087
             ],
             "en": [
               1,
-              0.074
+              0.087
             ]
           }
         },
@@ -1383,17 +1480,17 @@
             -1.2,
             3.5
           ],
-          "text": "forest = means of livelihood, taken",
+          "text": "1. owners gain, Adivasis lose: class conflict",
           "size": 19,
           "color": "white",
           "cue": {
             "hi": [
               1,
-              0.074
+              0.087
             ],
             "en": [
               1,
-              0.074
+              0.087
             ]
           }
         },
@@ -1404,17 +1501,17 @@
             -1.2,
             2.7
           ],
-          "text": "class struggle; parliament won't settle it",
+          "text": "2. aim: change who owns production",
           "size": 19,
           "color": "white",
           "cue": {
             "hi": [
               1,
-              0.7
+              0.665
             ],
             "en": [
               1,
-              0.7
+              0.665
             ]
           }
         },
@@ -1446,7 +1543,7 @@
             -1.2,
             0.5
           ],
-          "text": "expectations outran institutions",
+          "text": "3. expectations > what institutions deliver",
           "size": 19,
           "color": "white",
           "cue": {
@@ -1467,35 +1564,35 @@
             -1.2,
             -0.3
           ],
-          "text": "no channel of redress → protest",
+          "text": "4. fix the institutions, not the system",
           "size": 19,
           "color": "white",
           "cue": {
             "hi": [
               2,
-              0.537
+              0.769
             ],
             "en": [
               2,
-              0.537
+              0.769
             ]
           }
         }
       ],
       "speak": [
         {
-          "t": "Let's compare. A Marxist sees the forest as their means of livelihood, being taken by the state and the propertied for someone else's profit. So it's class struggle, and parliament alone won't settle it.",
-          "en": "Let's compare. A Marxist sees the forest as their means of livelihood, being taken by the state and the propertied for someone else's profit. So it's class struggle, and parliament alone won't settle it.",
+          "t": "Let's compare. The Marxist: the owners gain, and the Adivasis lose the forest they live by. That's class conflict. And the aim is to change who owns the means of production.",
+          "en": "Let's compare. The Marxist: the owners gain, and the Adivasis lose the forest they live by. That's class conflict. And the aim is to change who owns the means of production.",
           "mood": "calm"
         },
         {
-          "t": "The structure function scholar sees expectations, of a say and of fair compensation, outrunning rigid institutions. No working channel for the grievance, so protest became the channel. The fix is better institutions.",
-          "en": "The structure function scholar sees expectations, of a say and of fair compensation, outrunning rigid institutions. No working channel for the grievance, so protest became the channel. The fix is better institutions.",
+          "t": "The structure function scholar: people expected to be heard, and rigid institutions didn't respond. That's Huntington's gap, and it came out as protest. So fix the institutions, not the whole system.",
+          "en": "The structure function scholar: people expected to be heard, and rigid institutions didn't respond. That's Huntington's gap, and it came out as protest. So fix the institutions, not the whole system.",
           "mood": "calm"
         },
         {
-          "t": "If your answer had the owners and the surplus on one side, and the gap and the failed channels on the other, you've got both lenses.",
-          "en": "If your answer had the owners and the surplus on one side, and the gap and the failed channels on the other, you've got both lenses.",
+          "t": "If you had who gains and who loses on one side, and the gap on the other, you've got both lenses. Your words can be different from mine.",
+          "en": "If you had who gains and who loses on one side, and the gap on the other, you've got both lenses. Your words can be different from mine.",
           "mood": "warm"
         }
       ]

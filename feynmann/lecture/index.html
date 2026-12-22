@@ -165,7 +165,7 @@ function render() {
   const st = scene.steps[step];
   answered = false;
   showInk(st.ink);
-  $("say").innerHTML = st.say + (st.predict ? `<div class="predict">${st.predict.options.map((o, i) => `<button onclick="answer(${i})">${o}</button>`).join("")}</div>` : "") + (st.likho ? `<div class="likho">✍️ <b>${W.likho}</b> ${EN && st.likho.prompt_en || st.likho.prompt}<br><button onclick="wrote()">${W.wrote}</button><div id="kp"></div></div>` : "") + (st.ask && EMBED ? `<div class="likho">✍️ ${st.try ? W.try : W.solve}<br><button onclick="tell({ type: 'worked', step })">${W.done}</button><div id="kp"></div></div>` : "");
+  $("say").innerHTML = st.say + (st.predict ? `<div class="predict">${st.predict.options.map((o, i) => `<button onclick="answer(${i})">${o}</button>`).join("")}</div>` : "") + (st.likho ? `<div class="likho">✍️ <b>${W.likho}</b> ${EN && st.likho.prompt_en || st.likho.prompt}<br><button onclick="wrote()">${W.wrote}</button><div id="kp"></div></div>` : "") + (st.ask && EMBED ? `<div class="likho">✍️ ${st.try ? W.try : W.solve}<br><button onclick="tell({ type: 'worked', step, taught: taught() })">${W.done}</button><div id="kp"></div></div>` : "");
   const u = new URLSearchParams(location.search); u.set("scene", sceneFile); u.set("step", step + 1);
   history.replaceState(null, "", "?" + u); // a link to this exact step, to send a student back to (embed and name kept)
   dispatchEvent(new Event("resize"));   // the text above the board changed height: fit the board again, nothing clipped
@@ -259,11 +259,12 @@ function wrote(checked) {
 }
 
 // the page's tutor is reading the notes (server/lecture.mjs notesRead): wait for it, then show what it said
-function reading() { $("kp").innerHTML = "<i>Sir dekh rahe hain…</i>"; }
+function reading() { $("kp").innerHTML = `<i>${W.reading}</i>`; }
 function tutorSaid(m) {
   const st = scene.steps[step];
-  $("kp").innerHTML = `<div style="margin:6px 0"><b>Sir:</b> ${m.reply}</div>` + (st.likho && !st.likho.copy ? W.key + "<ul>" + st.likho.points.map((p, i) =>
+  $("kp").innerHTML = `<div style="margin:6px 0"><b>${W.sir}:</b> ${m.reply}</div>` + (st.likho && !st.likho.copy ? W.key + "<ul>" + st.likho.points.map((p, i) =>
     `<li>${(m.covered || []).includes(i + 1) ? "✅ " : (m.missing || []).includes(i + 1) ? "➕ " : ""}${p}</li>`).join("") + "</ul>" : "");
+  if (!m.ok && !m.move) $("kp").insertAdjacentHTML("beforeend", `<button onclick="tell({ type: 'carry-on', step })">${st.ask ? W.show : W.go}</button>`);
   renderMathInElement($("kp"), { delimiters: [{ left: "$", right: "$", display: false }] });
 }
 function notWritten() {
@@ -289,13 +290,13 @@ const spoken = (st) => st.speak || st.say.replace(/<[^>]+>/g, "").replace(/\$([^
 // Sarvam audio from voice.py. A step's "speak" is a string or a list of beats: "text" or { t, mood }.
 // Beats with {name} are voiced per student (audio/<scene>/name-<name>/...). Missing audio falls back to the browser voice.
 const EN = new URLSearchParams(location.search).get("lang") === "en";   // English only (the student's choice); else Hinglish
-const W = EN ? { likho: "Write:", wrote: "Done ✓", try: "<b>Try it yourself first.</b> Write as far as you get, even if you get stuck.", solve: "<b>Solve it on the pad.</b> Tell me when you're done.", done: "Done ✓",
+const W = EN ? { sir: "Tutor", reading: "Reading what you wrote…", go: "Carry on →", show: "Show me the full answer →", likho: "Write:", wrote: "Done ✓", try: "<b>Try it yourself first.</b> Write as far as you get, even if you get stuck.", solve: "<b>Solve it on the pad.</b> Tell me when you're done.", done: "Done ✓",
     check: "Check your notes. Did you write:", key: "Key points:", empty: "<b>Nothing on the pad yet.</b> Write on the pad first, then press the button.",
     dbt: "<b>Ask your doubt.</b> Write it on the pad, or type it here.", ask: "Ask", mic: "🎤 Say it", skip: "Never mind", think: "Thinking…", stop: "⏹ Done, ask",
     listen: "🔴 Go ahead, I'm listening… press the button when you're done.", nomic: "<b>No microphone found.</b> Allow the mic in the browser, or write / type the doubt.",
-    first: "<b>Write the doubt first</b>, on the pad or by typing above.", unclear: "<b>Couldn't hear that clearly.</b> Say it again, or write it.", failed: `<b>Sir:</b> No answer yet. Press "Ask" once more.`,
+    first: "<b>Write the doubt first</b>, on the pad or by typing above.", unclear: "<b>Couldn't hear that clearly.</b> Say it again, or write it.", failed: `<b>Tutor:</b> No answer yet. Press "Ask" once more.`,
     heard: "You asked:", got: "Got it, carry on ✓", more: "Another doubt" }
-  : { likho: "Likho:", wrote: "Likh liya ✓", try: "<b>Pehle khud try karo.</b> Jahan tak pahuncho, wahan tak likho, atak gaye to bhi.", solve: "<b>Pad pe solve karo.</b> Ho jaaye to batao.", done: "Ho gaya ✓",
+  : { sir: "Sir", reading: "Sir dekh rahe hain…", go: "Aage chalo →", show: "Poora jawab dikhao →", likho: "Likho:", wrote: "Likh liya ✓", try: "<b>Pehle khud try karo.</b> Jahan tak pahuncho, wahan tak likho, atak gaye to bhi.", solve: "<b>Pad pe solve karo.</b> Ho jaaye to batao.", done: "Ho gaya ✓",
     check: "Check your notes. Did you write:", key: "Key points:", empty: "<b>Pad pe abhi kuch nahi dikha.</b> Pehle pad pe likho, phir button dabao.",
     dbt: "<b>Doubt poochho.</b> Pad pe likho, ya yahan type karo.", ask: "Poochho", mic: "🎤 Bolke poochho", skip: "Rehne do", think: "Sir soch rahe hain…", stop: "⏹ Bas, poochho",
     listen: "🔴 Bolo, sun raha hoon… ho jaaye to button dabao.", nomic: "<b>Mic nahi mila.</b> Browser mein mic ki permission do, ya pad pe likho / type karo.",
@@ -390,9 +391,11 @@ $("doubt").onclick = () => {
   $("dbt").scrollIntoView({ block: "nearest" }); $("dq").focus();
   tell({ type: "doubt", on: true });
 };
+// what this lecture has said and shown so far, in words (21 Dec: speak is a list of beats; it went out as "[object Object]")
+const taught = () => scene.steps.slice(0, step + 1).map((st) => [st.say.replace(/<[^>]+>/g, " "), ...(st.add || []).map((a) => a.text), ...beats(st.speak).map((b) => EN && b.en || b.t)].filter(Boolean).join(" ").replace(/\s+/g, " ")).join("\n");
 window.askDoubt = (audio) => {
   $("da").innerHTML = `<i>${W.think}</i>`;
-  tell({ type: "doubt-ask", step, text: $("dq").value.trim(), audio, topic: scene.title, taught: scene.steps.slice(0, step + 1).map(spoken).join("\n") });
+  tell({ type: "doubt-ask", step, text: $("dq").value.trim(), audio, topic: scene.title, taught: taught() });
 };
 // a spoken doubt: press to start, press again to stop (30 s at most); the recording goes with the doubt, heard on the server
 let rec = null;
@@ -420,16 +423,32 @@ window.endDoubt = () => {
 function doubtAnswered(m) {
   if (!$("da")) return;
   $("da").innerHTML = m.error === "empty" ? W.first : /hear/.test(m.error || "") ? W.unclear : m.error ? W.failed
-    : `${m.heard ? `<div style="font-size:15px;color:#555">${W.heard} “${m.heard}”</div>` : ""}<div style="margin:6px 0"><b>Sir:</b> ${m.reply}</div>${m.board ? `<div style="font-size:15px;color:#555">📌 ${m.board}</div>` : ""}
+    : `${m.heard ? `<div style="font-size:15px;color:#555">${W.heard} “${m.heard}”</div>` : ""}<div style="margin:6px 0"><b>${W.sir}:</b> ${m.reply}</div>${m.board ? `<div style="font-size:15px;color:#555">📌 ${m.board}</div>` : ""}
       <button onclick="endDoubt()">${W.got}</button> <button onclick="$('dq').value='';$('da').innerHTML='';$('dq').focus()">${W.more}</button>`;
   renderMathInElement($("da"), { delimiters: [{ left: "$", right: "$", display: false }] });
 }
+// Keys, so a number pad can run the whole lecture: 1-5 answer · Enter the button being waited for · 0 play or pause ·
+// + next · - back · * doubt (- in the empty doubt box: never mind). The page passes its keys on when it has the focus.
+function key(k) {
+  const press = (b) => b && !b.disabled && (b.click(), true), dbt = $("dbt");
+  if (k === "Enter") return press(dbt ? $("da").querySelector("button") || dbt.querySelector("button") : $("say").querySelector(".likho button"));
+  if (dbt) return k === "-" && !$("dq").value && press(dbt.querySelector("[onclick='endDoubt()']"));
+  if (k >= "1" && k <= "5") return press($("say").querySelectorAll(".predict button")[k - 1]);
+  return press({ 0: $("play"), "+": $("next"), "-": $("back"), "*": $("doubt").hidden ? null : $("doubt") }[k]);
+}
+addEventListener("keydown", (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || !/^([0-9+*-]|Enter)$/.test(e.key)) return;
+  const box = e.target.matches("input, textarea, select");
+  if (box && !(e.target.id === "dq" && (e.key === "Enter" || (e.key === "-" && !e.target.value)))) return;
+  if (key(e.key)) e.preventDefault();
+});
 addEventListener("message", (e) => {
   if (e.origin !== location.origin || !e.data?.lecture) return;
   const m = e.data, st = scene.steps[step];
+  if (m.lecture === "key") key(m.key);
   if (m.lecture === "start") { auto = true; voiceOn = true; $("play").textContent = "⏸ Pause"; $("voice").textContent = "🔊 Voice on"; render(); }
   if (m.lecture === "names") nameClips = m.clips || {};
-  if (m.lecture === "resume" && step < scene.steps.length - 1) { step++; render(); }
+  if (m.lecture === "resume" && (m.step ?? step) === step && step < scene.steps.length - 1) { step++; render(); }
   if (m.lecture === "notes") m.ok ? (m.reading ? reading() : wrote(true)) : notWritten();
   if (m.lecture === "tutor") tutorSaid(m);
   if (m.lecture === "doubt-answer") doubtAnswered(m);

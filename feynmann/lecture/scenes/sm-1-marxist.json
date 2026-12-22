@@ -1561,7 +1561,7 @@
       ]
     },
     {
-      "say": "<b>Marxist goal: small gains build solidarity → crack the system → change who owns production. Subaltern Studies: history from below.</b>",
+      "say": "<b>Marxist goal: small gains build solidarity → crack the system → change who owns production, violently or not. Subaltern Studies: history from below.</b>",
       "speak": [
         {
           "t": "Into your notes: what the struggle is for, and the debate.",
@@ -1572,9 +1572,9 @@
       "likho": {
         "prompt": "Copy this into your notes:",
         "prompt_en": "Copy this into your notes:",
-        "copy": "Marxist goal: small gains build solidarity → crack the system → change who owns production. Subaltern Studies: history from below.",
+        "copy": "Marxist goal: small gains build solidarity → crack the system → change who owns production, violently or not. Subaltern Studies: history from below.",
         "points": [
-          "Marxist goal: small gains build solidarity → crack the system → change who owns production. Subaltern Studies: history from below."
+          "Marxist goal: small gains build solidarity → crack the system → change who owns production, violently or not. Subaltern Studies: history from below."
         ],
         "nudge": [
           {
@@ -1586,7 +1586,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Adivasis protest against a dam that will flood their forest land. Explain this movement the way a Marxist would. Three or four lines.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Adivasis protest against a dam that will flood their forest land. Explain it the way a Marxist would, a line on each:<br>1. Who gains from the dam, and who loses? 2. Why won't parliament settle it? 3. What does the struggle finally aim at?",
       "hide": [
         "s0",
         "s1",
@@ -1595,6 +1595,92 @@
         "s4",
         "s5"
       ],
+      "add": [
+        {
+          "id": "k1",
+          "type": "text",
+          "at": [
+            -1.2,
+            4.4
+          ],
+          "text": "Adivasis vs the dam: the Marxist way",
+          "size": 21,
+          "color": "yellow",
+          "cue": {
+            "hi": [
+              1,
+              0.316
+            ],
+            "en": [
+              1,
+              0.316
+            ]
+          }
+        },
+        {
+          "id": "k2",
+          "type": "text",
+          "at": [
+            -1.2,
+            3.2
+          ],
+          "text": "1. who gains, who loses?",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.293
+            ],
+            "en": [
+              2,
+              0.293
+            ]
+          }
+        },
+        {
+          "id": "k3",
+          "type": "text",
+          "at": [
+            -1.2,
+            2.2
+          ],
+          "text": "2. why won't parliament settle it?",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.505
+            ],
+            "en": [
+              2,
+              0.505
+            ]
+          }
+        },
+        {
+          "id": "k4",
+          "type": "text",
+          "at": [
+            -1.2,
+            1.2
+          ],
+          "text": "3. what is the final aim?",
+          "size": 20,
+          "color": "white",
+          "cue": {
+            "hi": [
+              2,
+              0.679
+            ],
+            "en": [
+              2,
+              0.679
+            ]
+          }
+        }
+      ],
       "speak": [
         {
           "t": "Now you use the Marxist lens. Adivasis protest against a dam that will flood their forest land.",
@@ -1602,15 +1688,21 @@
           "mood": "curious"
         },
         {
-          "t": "Explain it the way a Marxist would: who owns what, who loses, and where it's heading. Three or four lines on the pad, then press done.",
-          "en": "Explain it the way a Marxist would: who owns what, who loses, and where it's heading. Three or four lines on the pad, then press done.",
+          "t": "Explain it the way a Marxist would, one line on each. Who gains from the dam, and who loses? Why won't parliament settle it? And what does the struggle finally aim at? Then press done.",
+          "en": "Explain it the way a Marxist would, one line on each. Who gains from the dam, and who loses? Why won't parliament settle it? And what does the struggle finally aim at? Then press done.",
           "mood": "warm"
         }
       ],
       "ask": 1
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">One way to answer</div>The forest is the Adivasis' means of livelihood and production. The state and the propertied classes take it for others' profit: the surplus goes up, as Desai described for rural have-nots losing land, forest and water. Law and parliament give that domination its sanction, so the conflict can't be settled through them. The protest is class struggle: each fight for compensation builds solidarity, and the end is a change in who controls the means of production.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">One way to answer</div>1. The owners gain; the Adivasis lose the forest they live by. That is class conflict. 2. In a capitalist state, law and parliament protect the owners: Desai called parliament “inadequate” for the rights of the have-nots. 3. Fighting for land or compensation builds solidarity; the final aim is to change who owns the means of production. The means may be violent or non-violent: for the Marxist, the end matters more.",
+      "hide": [
+        "k1",
+        "k2",
+        "k3",
+        "k4"
+      ],
       "add": [
         {
           "id": "m1",
@@ -1619,17 +1711,17 @@
             -1.2,
             4.4
           ],
-          "text": "forest = their means of livelihood",
-          "size": 20,
+          "text": "1. owners gain, Adivasis lose their forest",
+          "size": 19,
           "color": "yellow",
           "cue": {
             "hi": [
               1,
-              0.096
+              0.142
             ],
             "en": [
               1,
-              0.096
+              0.142
             ]
           }
         },
@@ -1638,19 +1730,19 @@
           "type": "text",
           "at": [
             -1.2,
-            3.4
+            3.5
           ],
-          "text": "taken for others' profit: surplus goes up",
+          "text": "→ class conflict",
           "size": 19,
-          "color": "white",
+          "color": "orange",
           "cue": {
             "hi": [
               1,
-              0.455
+              0.792
             ],
             "en": [
               1,
-              0.455
+              0.792
             ]
           }
         },
@@ -1661,9 +1753,9 @@
             -1.2,
             2.4
           ],
-          "text": "law, parliament sanction it",
+          "text": "2. law, parliament protect the owners (Desai)",
           "size": 19,
-          "color": "orange",
+          "color": "white",
           "cue": {
             "hi": [
               2,
@@ -1680,19 +1772,19 @@
           "type": "text",
           "at": [
             -1.2,
-            1.4
+            1.3
           ],
-          "text": "→ class struggle, not a policy dispute",
+          "text": "3. small gains → solidarity →",
           "size": 19,
           "color": "green",
           "cue": {
             "hi": [
-              2,
-              0.664
+              3,
+              0.0
             ],
             "en": [
-              2,
-              0.664
+              3,
+              0.0
             ]
           }
         },
@@ -1701,37 +1793,37 @@
           "type": "text",
           "at": [
             -1.2,
-            0.4
+            0.5
           ],
-          "text": "end: change who controls production",
+          "text": "change who owns production, violently or not",
           "size": 19,
-          "color": "yellow",
+          "color": "green",
           "cue": {
             "hi": [
               3,
-              0.0
+              0.169
             ],
             "en": [
               3,
-              0.0
+              0.169
             ]
           }
         }
       ],
       "speak": [
         {
-          "t": "Let's compare. For a Marxist, the forest is their means of livelihood. It's being taken so someone else can profit: the surplus goes up, just as Desai said.",
-          "en": "Let's compare. For a Marxist, the forest is their means of livelihood. It's being taken so someone else can profit: the surplus goes up, just as Desai said.",
+          "t": "Let's compare. One: the owners gain, and the Adivasis lose the forest they live by. That's class conflict.",
+          "en": "Let's compare. One: the owners gain, and the Adivasis lose the forest they live by. That's class conflict.",
           "mood": "calm"
         },
         {
-          "t": "And the law and parliament give that taking its sanction, so it can't be settled through them. So this is class struggle, not a policy dispute.",
-          "en": "And the law and parliament give that taking its sanction, so it can't be settled through them. So this is class struggle, not a policy dispute.",
+          "t": "Two: in a capitalist state, the law and parliament protect the owners. That's Desai's point, parliament is inadequate for the have-nots.",
+          "en": "Two: in a capitalist state, the law and parliament protect the owners. That's Desai's point, parliament is inadequate for the have-nots.",
           "mood": "calm"
         },
         {
-          "t": "Every fight for compensation builds solidarity, and the end is a change in who controls production. If you had the owners, the surplus and the struggle, you've got the lens.",
-          "en": "Every fight for compensation builds solidarity, and the end is a change in who controls production. If you had the owners, the surplus and the struggle, you've got the lens.",
+          "t": "Three: each small gain builds solidarity, and the final aim is to change who owns production. Violently or not: for the Marxist, the end matters more than the means. Your words can be different from mine. If you had these three, you've got the lens.",
+          "en": "Three: each small gain builds solidarity, and the final aim is to change who owns production. Violently or not: for the Marxist, the end matters more than the means. Your words can be different from mine. If you had these three, you've got the lens.",
           "mood": "warm"
         }
       ]
