@@ -4052,7 +4052,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>At 8 atm pressure a monoatomic gas expands from 2 litre to 5 litre. Calculate the work done by the gas.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>At 8 atm pressure a monoatomic gas expands from 2 litre to 5 litre. Calculate the work done by the gas. (1 L·atm = 101.3 J)",
       "hide": [
         "lax",
         "lay",

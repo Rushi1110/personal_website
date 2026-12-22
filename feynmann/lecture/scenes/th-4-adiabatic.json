@@ -1417,7 +1417,7 @@
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Golden key points</div>Expansion from V to 2V: $W_{IB} > W_{IT} > W_{AD}$, and the final pressure $P_{IB} > P_{IT} > P_{AD}$.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Golden key points</div>Expansion from V to 2V: $W_{IB} > W_{IT} > W_{AD}$, and the final pressure $P_{IB} > P_{IT} > P_{AD}$.<br><b>Cyclic process:</b> the gas returns to its starting state, so ΔU = 0 and Q = W = area of the loop.",
       "add": [
         {
           "id": "g1",
@@ -1460,6 +1460,48 @@
               0.405
             ]
           }
+        },
+        {
+          "id": "g3",
+          "type": "text",
+          "at": [
+            7.0,
+            2.2
+          ],
+          "text": "cycle: back to the start → ΔU = 0",
+          "size": 19,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              2,
+              0.421
+            ],
+            "en": [
+              2,
+              0.421
+            ]
+          }
+        },
+        {
+          "id": "g4",
+          "type": "text",
+          "at": [
+            7.0,
+            1.3
+          ],
+          "text": "so Q = W = area of the loop",
+          "size": 19,
+          "color": "lightblue",
+          "cue": {
+            "hi": [
+              3,
+              0.0
+            ],
+            "en": [
+              3,
+              0.0
+            ]
+          }
         }
       ],
       "speak": [
@@ -1467,11 +1509,21 @@
           "t": "So in expansion: isobaric work is the most, then isothermal, then adiabatic. And the final pressures come in the same order. Remember the picture, not the list, and you'll never mix them up.",
           "en": "So in expansion: isobaric work is the most, then isothermal, then adiabatic. And the final pressures come in the same order. Remember the picture, not the list, and you'll never mix them up.",
           "mood": "warm"
+        },
+        {
+          "t": "One more process before you try a question: the cycle from lecture one. The gas comes back to the state it started in, so its internal energy is back too. Delta U is zero.",
+          "en": "One more process before you try a question: the cycle from lecture one. The gas comes back to the state it started in, so its internal energy is back too. Delta U is zero.",
+          "mood": "calm"
+        },
+        {
+          "t": "So whatever heat went in, on the whole, came out as work: Q equals W, the area of the loop.",
+          "en": "So whatever heat went in, on the whole, came out as work: Q equals W, the area of the loop.",
+          "mood": "slow"
         }
       ]
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Write the first law ($Q = \\Delta U + W$) for each process. Fill in Q, ΔU and W for: (1) isochoric (2) isobaric (3) isothermal (4) adiabatic (5) cyclic.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Write the first law ($Q = \\Delta U + W$) for each process: (1) isochoric (2) isobaric (3) isothermal (4) adiabatic (5) cyclic.<br>For each, say which of Q, ΔU and W is zero (if any), and how the others are related.",
       "hide": [
         "cax",
         "cay",
@@ -1488,12 +1540,14 @@
         "cv1",
         "cv2",
         "g1",
-        "g2"
+        "g2",
+        "g3",
+        "g4"
       ],
       "speak": [
         {
-          "t": "Your turn on the pad. This is the summary of the whole chapter so far. For five processes, write what Q, delta U and W are.",
-          "en": "Your turn on the pad. This is the summary of the whole chapter so far. For five processes, write what Q, delta U and W are.",
+          "t": "Your turn on the pad. This is the summary of the whole chapter so far. Five processes. For each one: which of Q, delta U and W is zero, if any, and how are the others related?",
+          "en": "Your turn on the pad. This is the summary of the whole chapter so far. Five processes. For each one: which of Q, delta U and W is zero, if any, and how are the others related?",
           "mood": "curious"
         },
         {
@@ -1646,8 +1700,8 @@
           "mood": "calm"
         },
         {
-          "t": "And cyclic: back to the start, delta U is zero, so Q equals W, the area of the loop. If your table matches, you own this chapter's core.",
-          "en": "And cyclic: back to the start, delta U is zero, so Q equals W, the area of the loop. If your table matches, you own this chapter's core.",
+          "t": "And cyclic: back to the start, delta U is zero, so Q equals W, the area of the loop. The formulas are extra. If you got the zeros right, you own this chapter's core.",
+          "en": "And cyclic: back to the start, delta U is zero, so Q equals W, the area of the loop. The formulas are extra. If you got the zeros right, you own this chapter's core.",
           "mood": "warm"
         }
       ]

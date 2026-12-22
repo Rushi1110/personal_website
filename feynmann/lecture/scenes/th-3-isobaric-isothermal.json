@@ -1598,7 +1598,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Two moles of a gas at 127 °C expand isothermally until the volume is doubled. Calculate the work done. (R = 8.3 J mol⁻¹ K⁻¹, log 2 = 0.3010)",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Two moles of a gas at 127 °C expand isothermally until the volume is doubled. Calculate the work done. (R = 8.3 J mol⁻¹ K⁻¹, log 2 = 0.3010; T in kelvin = °C + 273)",
       "hide": [
         "iax",
         "iay",

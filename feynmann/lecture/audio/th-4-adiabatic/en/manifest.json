@@ -42,12 +42,14 @@
 "13-w-1.mp3": "Work is the area under each curve.",
 "13-w-2.mp3": "The flat isobaric line stays highest, so it has the most area: the most work. Then isothermal, then adiabatic, which falls fastest.",
 "14-1.mp3": "So in expansion: isobaric work is the most, then isothermal, then adiabatic. And the final pressures come in the same order. Remember the picture, not the list, and you'll never mix them up.",
-"15-1.mp3": "Your turn on the pad. This is the summary of the whole chapter so far. For five processes, write what Q, delta U and W are.",
+"15-1.mp3": "Your turn on the pad. This is the summary of the whole chapter so far. Five processes. For each one: which of Q, delta U and W is zero, if any, and how are the others related?",
 "15-2.mp3": "Isochoric, isobaric, isothermal, adiabatic, and cyclic. Make a little table, then press done.",
 "16-1.mp3": "Let's check. Isochoric: no work, so Q equals delta U, mu C v delta T. Isobaric: Q is mu C p delta T, delta U is mu C v delta T, and W is P delta V.",
 "16-2.mp3": "Isothermal: delta U is zero, so Q equals W. Adiabatic: Q is zero, so delta U is minus W.",
-"16-3.mp3": "And cyclic: back to the start, delta U is zero, so Q equals W, the area of the loop. If your table matches, you own this chapter's core.",
+"16-3.mp3": "And cyclic: back to the start, delta U is zero, so Q equals W, the area of the loop. The formulas are extra. If you got the zeros right, you own this chapter's core.",
 "17-1.mp3": "Let's look back. We finally named the bicycle pump: adiabatic compression. No heat in or out, so the work went straight into internal energy.",
 "17-2.mp3": "The adiabatic curve is steeper than the isotherm, free expansion leaves an ideal gas's temperature untouched, and isobaric expansion does the most work.",
-"17-4.mp3": "Next lecture: why different gases have different C v and C p, and where gamma comes from. See you there!"
+"17-4.mp3": "Next lecture: why different gases have different C v and C p, and where gamma comes from. See you there!",
+"14-2.mp3": "One more process before you try a question: the cycle from lecture one. The gas comes back to the state it started in, so its internal energy is back too. Delta U is zero.",
+"14-3.mp3": "So whatever heat went in, on the whole, came out as work: Q equals W, the area of the loop."
 }

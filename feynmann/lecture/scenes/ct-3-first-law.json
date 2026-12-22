@@ -769,7 +769,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Two moles of an ideal gas at 2 atm and 27 °C is compressed isothermally to one half of its volume by a constant external pressure of 4 atm. Calculate q, w and ΔE. (R = 0.082 L atm mol⁻¹ K⁻¹, 1 L atm = 101.3 J)",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Your turn</div>Two moles of an ideal gas at 2 atm and 27 °C is compressed isothermally to one half of its volume by a constant external pressure of 4 atm. Calculate q, w and ΔE. (PV = nRT gives the starting volume; R = 0.082 L atm mol⁻¹ K⁻¹, 1 L atm = 101.3 J)",
       "hide": [
         "c1",
         "c2",
@@ -785,8 +785,8 @@
           "mood": "curious"
         },
         {
-          "t": "Start by finding the starting volume. Then use the chemistry sign for work. Press done when you're ready.",
-          "en": "Start by finding the starting volume. Then use the chemistry sign for work. Press done when you're ready.",
+          "t": "Start by finding the starting volume, with P V equals n R T. Then use the chemistry sign for work. Press done when you're ready.",
+          "en": "Start by finding the starting volume, with P V equals n R T. Then use the chemistry sign for work. Press done when you're ready.",
           "mood": "warm"
         }
       ],

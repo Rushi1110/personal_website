@@ -1816,7 +1816,7 @@
       }
     },
     {
-      "say": "<div style=\"font-size:.85em;opacity:.8\">Example # 1</div><i>“Find the multiplicative inverse of 4 + 3i.”</i> Your turn, on the pad.",
+      "say": "<div style=\"font-size:.85em;opacity:.8\">Example # 1</div><i>“Find the multiplicative inverse of 4 + 3i.”</i> That is the z for which z × (4 + 3i) = 1. Your turn, on the pad.",
       "hide": [
         "o1",
         "o2",
