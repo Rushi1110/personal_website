@@ -86,10 +86,9 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   #ans .opt.pick::before { background: radial-gradient(#1565c0 45%, #fff 50%); border-color: #1565c0; }
   #ans .mrow { display: flex; gap: 4px; align-items: center; width: 100%; }
   #ans input { min-width: 18em; }
-  #q { max-height: 40vh; overflow: auto; }
   input, button { font: inherit; padding: 6px 12px; }
   button.on { background: #222; color: #fff; }
-  canvas { display: block; flex: 1 1 0; min-height: 120px; margin: 0 16px 8px; width: calc(100% - 32px);
+  canvas { display: block; margin: 0 16px 8px; width: calc(100% - 32px);
            background: #fff; border: 1px solid #ccc; touch-action: none; cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Ccircle cx='6' cy='6' r='4' fill='%23000' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E") 6 6, crosshair; }
   /* pad mode: the system cursor sits where the pen points on the MONITOR, the ink goes where it points on the PAD; two
      pointers confused (29 Nov pen lab), so while the pen is near only the pen dot (the ink's place) shows */
@@ -107,11 +106,11 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   /* pad mode with room for 1:1 (1 Dec): the question, answer and palette in a column on the left, the pad at the
      tablet's real size on the right (its width and height set by layout()). The palette's row (1fr) takes the spare
      height and scrolls, so the pad's height doesn't spread the left column apart. */
-  body.padmode #main { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: repeat(5, auto) minmax(0, 1fr); background: #fff; }
+  body.padmode #main { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: repeat(4, auto) minmax(150px, 1fr); background: #fff; }
   body.padmode #left { display: contents; }
-  body.padmode #qhead { grid-area: 1 / 1; } body.padmode #q { grid-area: 2 / 1; } body.padmode #ans { grid-area: 3 / 1; }
-  body.padmode #fb { grid-area: 4 / 1; } body.padmode #stat { grid-area: 5 / 1; }
-  body.padmode #side { grid-area: 6 / 1; width: auto; border-left: 0; border-top: 1px solid #ccc; }
+  body.padmode #qhead { grid-area: 1 / 1; } body.padmode #ask { grid-area: 2 / 1; }
+  body.padmode #fb { grid-area: 3 / 1; } body.padmode #stat { grid-area: 4 / 1; }
+  body.padmode #side { grid-area: 5 / 1; width: auto; border-left: 0; border-top: 1px solid #ccc; }
   body.padmode #c { grid-area: 1 / 2 / -1 / 3; flex: none; margin: 8px 16px; }
   #stat { padding: 6px 16px; font-size: 13px; color: #666; }
   #modePill { position: fixed; bottom: 64px; left: 50%; transform: translateX(-50%); z-index: 45; background: #1d2433; color: #fff; border-radius: 999px; padding: 8px 16px; font-size: 15px; pointer-events: none; }
@@ -163,13 +162,13 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   #fb .vid { margin-top: 10px; width: min(560px, 100%); aspect-ratio: 16 / 9; border: 0; display: block; }
   #fb button { margin-top: 10px; background: #1f3864; color: #fff; border: 0; border-radius: 4px; font-weight: 600; }
   .overlay { position: fixed; inset: 0; background: #f6f4ef; display: flex; flex-direction: column;
-             align-items: center; justify-content: center; gap: 14px; padding: 16px; text-align: center; }
+             align-items: center; justify-content: safe center; overflow: auto; gap: 14px; padding: 16px; text-align: center; }
   .overlay h1 { margin: 0; font-size: 28px; }
 </style>
-  <script type="module" crossorigin src="./assets/test-DbFF1j3u.js"></script>
+  <script type="module" crossorigin src="./assets/test-BqMc6j9P.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/api-Do5LQc55.js">
-  <link rel="modulepreload" crossorigin href="./assets/heart-CSAmny4Y.js">
+  <link rel="modulepreload" crossorigin href="./assets/heart-B096yvz2.js">
   <link rel="modulepreload" crossorigin href="./assets/pen-DQhjTTnW.js">
   <link rel="modulepreload" crossorigin href="./assets/trail-BWHCnZ3F.js">
   <link rel="modulepreload" crossorigin href="./assets/padkeys-DFfRsNqx.js">
@@ -185,10 +184,9 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
 <div id="main">
   <div id="left">
     <div id="qhead"></div>
-    <div id="q"></div>
-    <div id="ans"></div>
+    <div id="ask" class="qpane"><div id="q"></div><div id="ans"></div></div>
     <div id="fb" hidden role="status"></div>
-    <canvas id="c"></canvas>
+    <canvas id="c" class="qwork"></canvas>
     <div id="stat"></div>
     <div id="camSnips" hidden></div>
   </div>
