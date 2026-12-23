@@ -164,8 +164,13 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   .overlay { position: fixed; inset: 0; background: #f6f4ef; display: flex; flex-direction: column;
              align-items: center; justify-content: safe center; overflow: auto; gap: 14px; padding: 16px; text-align: center; }
   .overlay h1 { margin: 0; font-size: 28px; }
+  #sure { border: 0; border-radius: 10px; padding: 24px 28px; max-width: min(440px, 90vw); text-align: center; box-shadow: 0 10px 40px #0005; }
+  #sure::backdrop { background: #1f386699; }
+  #sure h2 { margin: 0 0 10px; font-size: 22px; } #sure p { margin: 0 0 20px; line-height: 1.6; white-space: pre-line; }
+  #sure button { min-height: 44px; padding: 8px 20px; margin: 0 5px; border-radius: 6px; font-size: 16px; }
+  #sureYes { background: #1f3864; color: #fff; border: 1px solid #1f3864; font-weight: 600; }
 </style>
-  <script type="module" crossorigin src="./assets/test-BZYMxV8-.js"></script>
+  <script type="module" crossorigin src="./assets/test-C7SSAOL3.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/api-Do5LQc55.js">
   <link rel="modulepreload" crossorigin href="./assets/heart-XkFEzaEl.js">
@@ -230,6 +235,8 @@ Eraser: hold the pen's side button, or press E. Work is also kept in localStorag
   <button id="go">Start</button>
   <button id="recover" hidden>Download unfinished attempt</button>
 </div>
+<dialog id="sure" aria-labelledby="sureTitle"><h2 id="sureTitle"></h2><p id="sureMsg"></p>
+  <button id="sureNo" autofocus>Keep working</button><button id="sureYes"></button></dialog>
 <div id="done" class="overlay" hidden>
   <h1 id="doneTitle">Test over</h1>
   <div id="doneMsg">Your work has been downloaded as a JSON file.</div>
