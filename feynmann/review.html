@@ -117,6 +117,7 @@ Every call's tokens and cost are shown live and saved in the review file (Downlo
   #draw .from { font-size: 14px; color: #6b4a00; background: #fff3cd; border-radius: 4px; padding: 3px 8px; margin: 6px 0; }
   #draw .say { margin: 6px 0 10px; line-height: 1.5; } #draw .btns { display: flex; gap: 8px; flex-wrap: wrap; }
   #draw .btns button { min-height: 40px; } #draw .parts button { min-height: 32px; font-size: 13px; padding: 3px 10px; }
+  #drawGo { margin: 0 8px 8px; min-height: 44px; border: 1px solid #1d3557; background: #e3ecfb; color: #1d3557; border-radius: 8px; font-weight: 600; cursor: pointer; }
   #draw button[aria-pressed="true"] { background: #1d2433; color: #fff; }
   #q mark { background: #ffe08a; color: inherit; border-radius: 3px; }
   .drawfig { display: block; background: #fff; border-radius: 6px; margin: 8px 0; max-height: 300px; }
@@ -125,7 +126,7 @@ Every call's tokens and cost are shown live and saved in the review file (Downlo
   .drawfig .hot line, .drawfig .hot path, .drawfig .hot circle, .drawfig .hot ellipse { stroke: #c2410c; stroke-width: 2.6; }
   .drawfig .hot .dot, .drawfig .hot text { fill: #c2410c; } .drawfig .hot .fill { fill: #f59e5b; }
 </style>
-  <script type="module" crossorigin src="./assets/review-CAmk03HH.js"></script>
+  <script type="module" crossorigin src="./assets/review-diBY3-kq.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/api-Do5LQc55.js">
   <link rel="modulepreload" crossorigin href="./assets/trail-BWHCnZ3F.js">
@@ -167,6 +168,7 @@ Every call's tokens and cost are shown live and saved in the review file (Downlo
   <section id="chat">
     <div id="draw" hidden></div>
     <div id="log"></div>
+    <button type="button" id="drawGo" hidden>✎ Help me draw it: build the diagram step by step</button>
     <form id="f">
       <textarea id="msg" placeholder="Type or say your reply, or write on the board, then Send"></textarea>
       <button type="button" id="mic" hidden title="Say your reply: your words appear in the box as you speak">🎤 Speak</button>
