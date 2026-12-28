@@ -43,7 +43,8 @@
   .opt:hover:enabled { border-color: var(--navy); } .opt.ok { border-color: var(--teal); background: #e6f1ee; } .opt.no { border-color: var(--red); background: #f8e9e4; } .opt:disabled { cursor: default; }
   .tell { border-left: 4px solid var(--teal); padding: 4px 0 4px 14px; margin: 0 0 14px; } .tell.no { border-color: var(--red); } .way { margin: 0 0 14px; padding-left: 22px; }
   .two { display: grid; grid-template-columns: 5fr 6fr; gap: 20px; } @media (max-width: 1080px) { .two { grid-template-columns: 1fr; } }
-  .two #pad { height: 300px; }
+  .two #pad { height: 300px; } .two.big #pad { height: 400px; }
+  .line { display: flex; gap: 8px; margin: 0 0 10px; } .line input { width: 130px; font: inherit; border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 12px; background: #fff; color: inherit; } .line input:focus { outline: 2px solid var(--navy); } .group { font: 600 18px Fraunces, Georgia, serif; margin: 20px 0 8px; }
   .small { font: inherit; font-size: 14px; font-weight: 600; background: none; border: 1.5px solid var(--navy); color: var(--navy); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
   .less { display: flex; width: 100%; font: inherit; text-align: left; color: inherit; gap: 14px; align-items: center; background: none; border: 0; border-top: 1px solid var(--line); padding: 13px 4px; cursor: pointer; } .less:hover b { color: var(--navy); } .less > span:nth-child(2) { flex: 1; } .less b { display: block; }
   .tick { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; font-size: 14px; font-weight: 700; flex: none; } .tick.on { background: var(--teal); border-color: var(--teal); color: #fff; }
@@ -55,7 +56,7 @@
   @media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); } aside { position: static; max-height: 440px; } }
   @media (max-width: 560px) { .row { grid-template-columns: 104px 1fr 78px; font-size: 14px; } }
 </style>
-  <script type="module" crossorigin src="./assets/plan-B3NR37Tq.js"></script>
+  <script type="module" crossorigin src="./assets/plan-BN4NBPUu.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/api-Do5LQc55.js">
   <link rel="modulepreload" crossorigin href="./assets/trail-BWHCnZ3F.js">
@@ -73,6 +74,6 @@
     <div class="chips" id="chips"></div>
     <form id="ask"><textarea id="q" aria-label="Your question for Steve" placeholder="Ask Steve anything, or ask why"></textarea><button class="btn">Ask</button></form>
   </aside>
-</main>
+</main>
 </body>
 </html>
