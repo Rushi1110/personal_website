@@ -1,0 +1,78 @@
+<!doctype html>
+<!-- The last-week plan (28 Dec): Steve AI walks an XAT student through where they stand, what recent XATs ask and the days
+     left, then teaches the lessons in lib/steve.mjs. They can ask Steve anything (the server's live "lecture-doubt"). road.html opens it once for a student with 3 past papers, until the exam.
+     Their numbers come from their own saved papers; nothing about a student is written in this file.
+     ponytail: the screens are a fixed script, only the answers to questions use the model; dates are XAT 2027's. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feynmann · Your plan</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+  :root { --bg: #f6f1e7; --card: #fffdf8; --ink: #1d2433; --soft: #6b6559; --line: #e5ddcc; --teal: #1f6f6b; --gold: #b8832b; --red: #b4513f; --navy: #24426e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--ink); font: 17px/1.5 Inter, system-ui, sans-serif; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; border-bottom: 1px solid var(--line); }
+  .brand { font: 600 22px Fraunces, Georgia, serif; } header a { color: var(--soft); font-size: 14px; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 40px; }
+  .who { display: flex; gap: 12px; align-items: center; margin-bottom: 14px; }
+  .who { display: flex; gap: 12px; align-items: center; margin-bottom: 14px; }
+  .who b { display: block; line-height: 1.2; } .soft { color: var(--soft); font-size: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 22px 24px; min-height: 380px; }
+  h1 { font: 600 26px/1.25 Fraunces, Georgia, serif; margin: 0 0 8px; } h1:focus { outline: none; } p { margin: 0 0 14px; }
+  .row { display: grid; grid-template-columns: 150px 1fr 92px; gap: 12px; align-items: center; margin: 9px 0; font-size: 15px; }
+  .row > b:last-child { text-align: right; white-space: nowrap; }
+  .bar { height: 16px; border-radius: 6px; background: var(--line); display: flex; overflow: hidden; } .bar i { background: var(--teal); } .bar i.w { background: var(--red); }
+  .key { display: flex; gap: 16px; } .key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  .day { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); } .day.now { font-weight: 600; } .day.now b { color: var(--teal); } .day.past-day { opacity: .5; }
+  ol { margin: 0 0 14px; padding-left: 22px; } li { margin: 6px 0; }
+  .why li { margin: 8px 0; }
+  footer { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
+  .btn { font: inherit; font-weight: 700; font-size: 16px; background: var(--teal); color: #fff; border: 0; border-radius: 999px; padding: 13px 28px; cursor: pointer; }
+  .ghost { background: none; color: var(--soft); padding: 13px 8px; } .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  .face { width: 46px; height: 46px; flex: none; }
+  main { max-width: 1180px; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; align-items: start; }
+  .fig { display: block; width: min(100%, 380px); margin: 4px 0 14px; } .fig line, .fig path, .fig circle, .fig rect { stroke: var(--ink); stroke-width: 2; fill: none; } .fig .hot { stroke: var(--red); } .fig .dash { stroke-dasharray: 5 5; }
+  .fig text { font: 600 13px Inter, sans-serif; fill: var(--ink); stroke: none; text-anchor: middle; } .fig text.hot { fill: var(--red); stroke: none; }
+  .past { background: var(--bg); border-radius: 14px; padding: 14px 16px; margin: 0 0 14px; font-size: 16px; } .past b { color: var(--navy); } .past ul { margin: 8px 0 0; padding-left: 20px; font-size: 15px; }
+  .opts { display: grid; gap: 8px; margin: 0 0 12px; max-width: 460px; } .opt { font: inherit; text-align: left; background: var(--card); border: 1.5px solid var(--line); border-radius: 12px; padding: 10px 14px; cursor: pointer; color: inherit; }
+  .opt:hover:enabled { border-color: var(--navy); } .opt.ok { border-color: var(--teal); background: #e6f1ee; } .opt.no { border-color: var(--red); background: #f8e9e4; } .opt:disabled { cursor: default; }
+  .tell { border-left: 4px solid var(--teal); padding: 4px 0 4px 14px; margin: 0 0 14px; } .tell.no { border-color: var(--red); } .way { margin: 0 0 14px; padding-left: 22px; }
+  .two { display: grid; grid-template-columns: 5fr 6fr; gap: 20px; } @media (max-width: 1080px) { .two { grid-template-columns: 1fr; } }
+  .two #pad { height: 300px; }
+  .small { font: inherit; font-size: 14px; font-weight: 600; background: none; border: 1.5px solid var(--navy); color: var(--navy); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+  .less { display: flex; width: 100%; font: inherit; text-align: left; color: inherit; gap: 14px; align-items: center; background: none; border: 0; border-top: 1px solid var(--line); padding: 13px 4px; cursor: pointer; } .less:hover b { color: var(--navy); } .less > span:nth-child(2) { flex: 1; } .less b { display: block; }
+  .tick { width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; font-size: 14px; font-weight: 700; flex: none; } .tick.on { background: var(--teal); border-color: var(--teal); color: #fff; }
+  #pad { display: block; width: 100%; height: 230px; background: #fff; border: 1.5px dashed #cbbfa8; border-radius: 12px; touch-action: none; cursor: crosshair; } .padrow { display: flex; gap: 10px; align-items: center; margin: 0 0 6px; font-size: 14px; }
+  aside { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 16px; position: sticky; top: 16px; display: flex; flex-direction: column; max-height: calc(100vh - 32px); }
+  #talk { overflow-y: auto; flex: 1; min-height: 120px; font-size: 15px; } .msg { border-radius: 14px; padding: 9px 13px; margin: 0 0 8px; white-space: pre-wrap; } .msg.s { background: #e9eef6; margin-right: 18px; } .msg.me { background: var(--bg); margin-left: 34px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; } .chips button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: none; color: var(--navy); border-radius: 999px; padding: 5px 11px; cursor: pointer; }
+  #ask { display: flex; gap: 8px; } #ask textarea { flex: 1; min-width: 0; font: inherit; font-size: 15px; border: 1.5px solid var(--line); border-radius: 12px; padding: 9px 11px; resize: none; height: 62px; background: #fff; color: inherit; } #ask button { padding: 0 16px; }
+  @media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); } aside { position: static; max-height: 440px; } }
+  @media (max-width: 560px) { .row { grid-template-columns: 104px 1fr 78px; font-size: 14px; } }
+</style>
+  <script type="module" crossorigin src="./assets/plan-BDCp_7vF.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="modulepreload" crossorigin href="./assets/api-Do5LQc55.js">
+  <link rel="modulepreload" crossorigin href="./assets/trail-BWHCnZ3F.js">
+  <link rel="modulepreload" crossorigin href="./assets/maths-Cq50GH3H.js">
+  <link rel="modulepreload" crossorigin href="./assets/road-C5Kfh8DW.js">
+</head>
+<body>
+<header><div class="brand">Feynmann</div><a href="road.html">Skip to my page</a></header>
+<main>
+  <div><section class="card" id="card"></section>
+  <footer><button class="btn ghost" id="back">Back</button><span class="soft" id="step"></span><button class="btn" id="next">Next</button></footer></div>
+  <aside aria-label="Ask Steve">
+    <div class="who"><svg class="face" viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="23" fill="#24426e"/><path d="M23 9l4.1 9.2 10 1-7.500 6.700 2.200 9.800L23 30.600l-8.800 5.100 2.200-9.800L8.900 19.200l10-1z" fill="#fffdf8"/></svg><div><b>Steve AI</b><span class="soft">In your corner until 3 January</span></div></div>
+    <div id="talk" aria-live="polite"></div>
+    <div class="chips" id="chips"></div>
+    <form id="ask"><textarea id="q" aria-label="Your question for Steve" placeholder="Ask Steve anything, or ask why"></textarea><button class="btn">Ask</button></form>
+  </aside>
+</main>
+</body>
+</html>
