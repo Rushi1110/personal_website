@@ -1,13 +1,12 @@
 <!doctype html>
-<!-- The last-week plan (28 Dec): Steve AI walks an XAT student through where they stand, what recent XATs ask and the days
-     left, then teaches the lessons in lib/steve.mjs. They can ask Steve anything (the server's live "lecture-doubt"). road.html opens it once for a student with 3 past papers, until the exam.
-     Their numbers come from their own saved papers; nothing about a student is written in this file.
-     ponytail: the screens are a fixed script, only the answers to questions use the model; dates are XAT 2027's. -->
+<!-- The XAT roadmap (29 Dec): what we recommend each day until the exam, ticked from the student's own record, and the lessons in
+     lib/steve.mjs. Nothing is locked. In a lesson they can ask the tutor (the server's live "lecture-doubt"). For students switched on in live.html.
+     Nothing about a student is written in this file; dates are XAT 2027's. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Feynmann · Your plan</title>
+<title>Feynmann · Your XAT roadmap</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
@@ -35,9 +34,10 @@
   .btn { font: inherit; font-weight: 700; font-size: 16px; background: var(--teal); color: #fff; border: 0; border-radius: 999px; padding: 13px 28px; cursor: pointer; }
   .ghost { background: none; color: var(--soft); padding: 13px 8px; } .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
   footer[hidden] { display: none; }
-  .say { border-radius: 14px; padding: 12px 16px; margin: 0 0 18px; background: #e9eef6; border-left: 6px solid var(--navy); } .say.angry { background: #f8e9e4; border-color: var(--red); } .say.proud { background: #e6f1ee; border-color: var(--teal); }
-  .now { border: 2px solid var(--teal); border-radius: 16px; padding: 18px 20px; margin: 0 0 18px; } .now h1 { margin: 4px 0 8px; } .now .btn { display: inline-block; text-decoration: none; margin: 6px 14px 0 0; } .now .small { margin-top: 8px; }
-  .todo { display: flex; gap: 12px; align-items: baseline; padding: 9px 0; border-top: 1px solid var(--line); } .todo span:nth-child(2) { flex: 1; } .todo.done { color: var(--teal); }
+  .dayc { border-top: 1px solid var(--line); padding: 16px 0 8px; } .dayc.now { border: 2px solid var(--teal); border-radius: 16px; padding: 16px 18px 8px; margin: 0 0 10px; } .dayc h2 { font: 600 19px/1.3 Fraunces, Georgia, serif; margin: 0 0 4px; } .dayc h2 span { color: var(--teal); }
+  .it { display: flex; gap: 12px; align-items: center; padding: 10px 0; } .it > i { flex: none; width: 24px; height: 24px; border: 2px solid var(--line); border-radius: 50%; display: grid; place-items: center; font-style: normal; font-size: 14px; color: #fff; } .it.done > i { background: var(--teal); border-color: var(--teal); }
+  .it > span { flex: 1; } .it b { font-weight: 600; } .it small { display: block; color: var(--soft); font-size: 14px; } .it a { flex: none; color: var(--teal); font-weight: 700; border: 1.5px solid var(--teal); border-radius: 999px; padding: 7px 18px; text-decoration: none; } .it.done a { border-color: var(--line); color: var(--soft); font-weight: 500; }
+  details.dayc summary { cursor: pointer; font-weight: 600; } aside[hidden] { display: none; } main.one { max-width: 800px; grid-template-columns: minmax(0, 1fr); }
   .face { width: 46px; height: 46px; flex: none; }
   main { max-width: 1180px; display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; align-items: start; }
   .fig { display: block; width: min(100%, 380px); margin: 4px 0 14px; } .fig line, .fig path, .fig circle, .fig rect { stroke: var(--ink); stroke-width: 2; fill: none; } .fig .hot { stroke: var(--red); } .fig .dash { stroke-dasharray: 5 5; }
@@ -60,23 +60,23 @@
   @media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); } aside { position: static; max-height: 440px; } }
   @media (max-width: 560px) { .row { grid-template-columns: 104px 1fr 78px; font-size: 14px; } }
 </style>
-  <script type="module" crossorigin src="./assets/plan-C4Qqp5nT.js"></script>
+  <script type="module" crossorigin src="./assets/plan-q-pQ923Q.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
   <link rel="modulepreload" crossorigin href="./assets/api-Do5LQc55.js">
   <link rel="modulepreload" crossorigin href="./assets/trail-BWHCnZ3F.js">
   <link rel="modulepreload" crossorigin href="./assets/maths-Cq50GH3H.js">
-  <link rel="modulepreload" crossorigin href="./assets/road-C5Kfh8DW.js">
+  <link rel="modulepreload" crossorigin href="./assets/plan-Dfz897C7.js">
 </head>
 <body>
-<header><div class="brand">Feynmann</div><a href="road.html?all=1">Everything else</a></header>
+<header><div class="brand">Feynmann</div><a href="road.html">My page</a></header>
 <main>
   <div><section class="card" id="card"></section>
   <footer><button class="btn ghost" id="back">Back</button><span class="soft" id="step"></span><button class="btn" id="next">Next</button></footer></div>
-  <aside aria-label="Ask Steve">
-    <div class="who"><svg class="face" viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="23" fill="#24426e"/><path d="M23 9l4.1 9.2 10 1-7.500 6.700 2.200 9.800L23 30.600l-8.800 5.100 2.200-9.800L8.900 19.200l10-1z" fill="#fffdf8"/></svg><div><b>Steve AI</b><span class="soft">In your corner until 3 January</span></div></div>
+  <aside aria-label="Ask Feynmann" id="aside" hidden>
+    <div class="who"><div><b>Ask Feynmann</b><span class="soft">About this lesson, or your rough work</span></div></div>
     <div id="talk" aria-live="polite"></div>
     <div class="chips" id="chips"></div>
-    <form id="ask"><textarea id="q" aria-label="Your question for Steve" placeholder="Ask Steve anything, or ask why"></textarea><button class="btn">Ask</button></form>
+    <form id="ask"><textarea id="q" aria-label="Your question" placeholder="Ask anything, or ask why"></textarea><button class="btn">Ask</button></form>
   </aside>
 </main>
 </body>
