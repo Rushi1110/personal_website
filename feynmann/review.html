@@ -138,7 +138,7 @@ Every call's tokens and cost are shown live and saved in the review file (Downlo
 <body>
 <header>
   <span id="title">Review with Feynmann</span>
-  <a href="index.html" class="home">← Home</a>
+  <a href="index.html" class="home">← Home</a><script>if (Date.now() < Date.parse('2027-01-03T18:00:00+05:30') && localStorage.getItem('steve-seen')) { const a = document.querySelector('.home'); a.href = 'plan.html'; a.textContent = '← Back to Steve'; }</script>
   <label id="fileLabel">Open test file <input type="file" id="file" accept=".json,application/json"></label>
   <button id="dl" hidden>Download review</button>
   <a id="profile" href="profile.html" target="_blank">What Feynmann knows about you</a>
