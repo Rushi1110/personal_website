@@ -57,21 +57,27 @@
   #talk { overflow-y: auto; flex: 1; min-height: 120px; font-size: 15px; } .msg { border-radius: 14px; padding: 9px 13px; margin: 0 0 8px; white-space: pre-wrap; } .msg.s { background: #e9eef6; margin-right: 18px; } .msg.me { background: var(--bg); margin-left: 34px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; } .chips button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: none; color: var(--navy); border-radius: 999px; padding: 5px 11px; cursor: pointer; }
   #ask { display: flex; gap: 8px; } #ask textarea { flex: 1; min-width: 0; font: inherit; font-size: 15px; border: 1.5px solid var(--line); border-radius: 12px; padding: 9px 11px; resize: none; height: 62px; background: #fff; color: inherit; } #ask button { padding: 0 16px; }
+  .link { border: 0; font: inherit; text-decoration: underline; cursor: pointer; padding: 6px; } .picbox .cols.none { grid-template-columns: 1fr; } .picbox [aria-pressed="true"] { background: var(--navy); color: #fff; }
+  .picbox { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; margin: 0 0 14px; background: #fff; } .picbox p { margin: 0 0 8px; } .picbox .cols { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; align-items: center; } @media (max-width: 700px) { .picbox .cols { grid-template-columns: 1fr; } } .picbox .row2 { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .drawfig { display: block; max-height: 380px; margin: 4px 0; } .drawfig line, .drawfig path, .drawfig circle, .drawfig ellipse { stroke: #222; fill: none; stroke-width: 1.6; } .drawfig .dot { fill: #222; } .drawfig .fill { fill: #7fb0ea; fill-opacity: .35; }
+  .drawfig text { font: 15px system-ui, sans-serif; fill: #222; stroke: #fff; stroke-width: 4px; paint-order: stroke; } .drawfig .len { fill: #1a56db; }
+  .drawfig .hot line, .drawfig .hot path, .drawfig .hot circle, .drawfig .hot ellipse { stroke: #c2410c; stroke-width: 2.6; } .drawfig .hot .dot, .drawfig .hot text { fill: #c2410c; } .drawfig .hot .fill { fill: #f59e5b; }
   @media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); } aside { position: static; max-height: 440px; } }
   @media (max-width: 560px) { .row { grid-template-columns: 104px 1fr 78px; font-size: 14px; } }
 </style>
-  <script type="module" crossorigin src="./assets/plan-UnsZzD_w.js"></script>
+  <script type="module" crossorigin src="./assets/plan-CSqWuN3y.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
-  <link rel="modulepreload" crossorigin href="./assets/api-Do5LQc55.js">
-  <link rel="modulepreload" crossorigin href="./assets/trail-BWHCnZ3F.js">
+  <link rel="modulepreload" crossorigin href="./assets/api-BOPxNeV4.js">
+  <link rel="modulepreload" crossorigin href="./assets/trail-VwaYCh4t.js">
   <link rel="modulepreload" crossorigin href="./assets/maths-Cq50GH3H.js">
   <link rel="modulepreload" crossorigin href="./assets/plan-Dfz897C7.js">
+  <link rel="modulepreload" crossorigin href="./assets/draw-BGklBNj4.js">
 </head>
 <body>
 <header><div class="brand">Feynmann</div><a href="road.html">My page</a></header>
 <main>
   <div><section class="card" id="card"></section>
-  <footer><button class="btn ghost" id="back">Back</button><span class="soft" id="step"></span><button class="btn" id="next">Next</button></footer></div>
+  <footer><button class="btn ghost" id="back">Back</button><span class="soft"><span id="step"></span> <button class="ghost link" id="redo" hidden>Start again</button></span><button class="btn" id="next">Next</button></footer></div>
   <aside aria-label="Ask Feynmann" id="aside" hidden>
     <div class="who"><div><b>Ask Feynmann</b><span class="soft">About this lesson, or your rough work</span></div></div>
     <div id="talk" aria-live="polite"></div>
